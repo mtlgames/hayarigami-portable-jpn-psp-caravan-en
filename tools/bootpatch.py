@@ -319,6 +319,13 @@ BOXES = [
     (0x24AE4, "addu $t1, $zero, $zero", "addiu $t1, $zero, -2"),
     # the Deduction Logic topic line: the longest answers are wider than the bar at full size
     (0x2CBB8, "addu $t1, $zero, $zero", "addiu $t1, $zero, -1"),
+    # the name entry: eight letters, not five ("Kazami" was cut to "Kazam"). The two lengths the pause menu asks for
+    # (insert.story changes the two the story asks for), and the 32 px cells moved left to make room
+    (0x1E020, "addiu $a0, $zero, 5", "addiu $a0, $zero, 8"),
+    (0x1E0A0, "addiu $a0, $zero, 5", "addiu $a0, $zero, 8"),
+    (0x24EDC, "addiu $s0, $a0, 0x20", "addiu $s0, $a0, 12"),     # the letters
+    (0x25938, "addiu $a0, $a0, 0x1e", "addiu $a0, $a0, 10"),     # the bar under the next one
+    (0x2623C, "addiu $s1, $zero, 0x20", "addiu $s1, $zero, 12"),  # the letters behind "Is this correct?"
 ]
 
 

@@ -133,6 +133,10 @@ def story(bank, texts, compact=False):
             continue
         op = u16(bank.raw, e.pos+2)
         header = bank.raw[e.pos+4:e.pos+4+ARG_TEXT[op][1]]
+        if compact and op == 0x3E9:  # the name prompts: its third byte is how many letters the entry takes
+            if header[2] != 5:
+                raise ValueError(f"name prompt at {e.pos:x} asks for {header[2]} letters")
+            header = header[:2] + bytes([fit.CELLS]) + header[3:]
         raw = (stored(texts[e.id], None, invert=True) if compact and op == 0x579
                else latin(texts[e.id], invert=True)) + b"\0"
         slots[e.pos] = command(op, header + (pad(raw, 2) if op == 0x579 else raw))
