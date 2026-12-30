@@ -22,11 +22,18 @@ CENTRE = 224  # px from the left edge of the text to the middle of the screen
 # measured budget of today's window is in docs/boxes.tsv. Emptied as each one is done there.
 PLANNED = {
     "choice": 350,  # x56 to the message's own right edge (x442) less one trailing icon; no frame stands there
-    "logic_slot": 350,  # free-floating banner at x275: start it further left (0579 header)
+    "logic_slot": 444,  # frameless banner at x275: start each as far left as its text needs (0579 header)
     "keyword": 260,  # the list panel (x342-454) made wider to the left
     "logic_topic": 505,  # drawn at 70% instead of 80%; also needs the menu reader to take single bytes (45 letters)
     "occult_title": 330,  # drawn smaller, or the two key hints beside it moved
     "name_default": CELLS * 19,  # eight entry cells instead of five
+    "name_confirm": 210,  # the line starts 5 px further left
+    "menu": 44,  # Back: 3 px past the measured gap to the next key hint
+    "logic_menu": 118,  # Change Mode: the label starts 4 px further left
+    "key_config": 118,  # the labels start further from the console picture, on the longer rules of bg5557's art
+    "pause_menu": 160,  # the panel (x145-309) has the room; the centred labels keep 2 px of it on each side
+    "drama_title": 190,  # drawn at 72% instead of 80%
+    "drama_body": 280,  # drawn at 70% instead of 80%
 }
 CHOICE_ROWS = 5  # lines of choices; with more than 3 the build starts the message higher (y), as the original does
 CODE = re.compile(r"(\[[^\]]*\])")
@@ -369,7 +376,7 @@ def fit(box, group, text, jp, words=None, y=230):
         if rows and len(lines) > rows:
             raise Fit(f"{len(lines)} lines, the box holds {rows}")
         return "[n]".join(lines)
-    if box in ("drama_body", "sharing", "save"):
+    if box in ("drama_body", "sharing", "save") and group != "save_stat":  # a stat is one line round its number
         lines = wrap_lines(re.sub(r"\[0D\]|\r", "", text).replace("[0A]", "[n]").replace("\n", "[n]"), room, face)
         if len(lines) > rows:
             raise Fit(f"{len(lines)} lines, the box holds {rows}")

@@ -12,8 +12,8 @@
   ],
   "max": null,
   "jp": "「女の名は、[var:f500]。歴史に悪名を轟かす[n]女吸血鬼や」[c:04b1:8bff6b000000060064006400000100000000][wait:10][c:0392:840080800000][wait:60][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The woman's name is... [var:f500]. A lady vampire whose infamy's echoed all down through history.\"[c:04b1:8bff6b000000060064006400000100000000][wait:10][c:0392:840080800000][wait:60][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   ],
   "max": null,
   "jp": "                『友達の友達程度の間柄において[n]                  口伝という手段によって伝播する噂』[c:01f6:620097ffffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
-  "en": "",
-  "status": "new",
+  "en": " 'A rumor spread by word of mouth[n] between people who are friends of friends'[c:01f6:620097ffffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   ],
   "max": null,
   "jp": "                  『奇怪で魅力的な、[n]                    真偽が明らかにならないような噂』[c:01f6:7000d3ffffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
-  "en": "",
-  "status": "new",
+  "en": " 'A strange and alluring rumor[n] whose truth never comes to light'[c:01f6:7000d3ffffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   ],
   "max": null,
   "jp": "                    『半分くらいは真実かもしれないと[n]                      信じてしまうような噂』[c:01f6:80000d00ffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
-  "en": "",
-  "status": "new",
+  "en": " 'A rumor that makes you believe[n] about half of it might be true'[c:01f6:80000d00ffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   ],
   "max": null,
   "jp": "                     米国都市伝説研究の第一人者[n]                    ブルンバンによる都市伝説の定義[c:01f6:80004b00ffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:00d8:8080800064000000][c:01f7:0000000064000100][wait:200][c:01f7:5555558064000300][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": " Definition of the urban legend by Brunvand,[n] America's foremost scholar in the field[c:01f6:80004b00ffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:00d8:8080800064000000][c:01f7:0000000064000100][wait:200][c:01f7:5555558064000300][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   ],
   "max": null,
   "jp": "[c:01f6:78003e00ffff00000100][c:01f8:f000960000000100]                      友達の友達[c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:808080005a000000][c:01f8:d0023c0100000200][c:01f6:88ffe7ff1a2700000200][c:01f7:8080808064000200][c:01f5:88130000][c:01f9:00000000b9012d0000000000][c:01f8:b9012d0000000000][c:01f6:14006e00c83200000000][c:01f7:0000000000000000][c:01f7:8080808064000000][wait:250][c:01f7:0000000064000000][c:01f7:0000000064000200][wait:150]",
-  "en": "",
-  "status": "new",
+  "en": "[c:01f6:78003e00ffff00000100][c:01f8:f000960000000100] A Friend of a Friend[c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:808080005a000000][c:01f8:d0023c0100000200][c:01f6:88ffe7ff1a2700000200][c:01f7:8080808064000200][c:01f5:88130000][c:01f9:00000000b9012d0000000000][c:01f8:b9012d0000000000][c:01f6:14006e00c83200000000][c:01f7:0000000000000000][c:01f7:8080808064000000][wait:250][c:01f7:0000000064000000][c:01f7:0000000064000200][wait:150]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -335,8 +335,8 @@
   ],
   "max": null,
   "jp": "見渡す限り黒一色の世界に、視力までも置き忘れてきたの[n]かと思ったが、どうやらそうではなかったらしい。[c:0193:8080808064000000][c:0195:000038ff90010000][p]",
-  "en": "",
-  "status": "new",
+  "en": "The world was solid black as far as I could see. I wondered if I had left even my eyesight behind somewhere, but that, it seemed, was not the case.[c:0193:8080808064000000][c:0195:000038ff90010000][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   ],
   "max": null,
   "jp": "ここは暗い。[wait:30]暗い部屋のようだ。[w]窓一つない、四方をコンクリートで閉ざされた密室。[w]地上なのか地下なのか知る術はないが、まるで特大の棺[n]桶といった様相だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "It was dark here. [wait:30]I seemed to be in a dark room.[w]A sealed chamber without a single window, shut in on all four sides by concrete.[w]I had no way of knowing whether it was above ground or below, but it looked for all the world like an oversized coffin.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -624,8 +624,8 @@
   ],
   "max": null,
   "jp": "【消えるヒッチハ・・・】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: The Vanishing Hitchhiker",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -641,7 +641,7 @@
   ],
   "max": null,
   "jp": "【ベッドの下の斧男】登録",
-  "en": "Added: The Axe Man...",
+  "en": "Added: The Axe Man Under the Bed",
   "status": "translated",
   "notes": ""
  },
@@ -658,8 +658,8 @@
   ],
   "max": null,
   "jp": "[slot:54a8][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][slot:54e4][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][slot:5524][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500]「いずれも大人なら誰も信じはしない[rb:こうとうむけい]荒唐無稽[/rb]な内容だ。[w]しかし、現実にそれらの噂話は[wait:30]『怪談』[c:006a:0001d207][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:0100d207][c:006b][wait:30]『都市伝説』[c:006a:0001d307][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:0100d307][c:006b][wait:30]『耳袋』[c:006a:0001d407][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:0100d407][c:006b][n]などと呼ばれ、私たちの身近に存在している」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[slot:54a8][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][slot:54e4][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][slot:5524][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500]\"Each of them is an absurdity that no adult would believe.[w]And yet in reality such rumors, known as [wait:30]'ghost stories,' [c:006a:0001d207][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:0100d207][c:006b][wait:30]'urban legends,' [c:006a:0001d307][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:0100d307][c:006b][wait:30]'Mimibukuro' [c:006a:0001d407][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:0100d407][c:006b]and the like, exist right here beside us.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -726,8 +726,8 @@
   ],
   "max": null,
   "jp": "「それはなぜか？ [wait:30]考えたことはあるかな？」[wait:60][n][c:0066][c:00d6:4800][choice:0000000000000000]「考えたこともない」[c:006a:0100cc10][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]「毎日のように考えている」[c:006a:0100cd10][c:00d9:0e00][c:006b][/choice][c:0067][c:07d3:05000164][c:07d3:06000164][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073]",
-  "en": "",
-  "status": "new",
+  "en": "\"Why is that? [wait:30]Have you ever thought about it?\"[wait:60][n][c:0066][c:00d6:4800][choice:0000000000000000]\"I've never thought about it\"[c:006a:0100cc10][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]\"I think about it every day\"[c:006a:0100cd10][c:00d9:0e00][c:006b][/choice][c:0067][c:07d3:05000164][c:07d3:06000164][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -862,8 +862,8 @@
   ],
   "max": null,
   "jp": "殺風景この上ない部屋の中を、唯一彩る安物の机と資料[n]の山。[pause:00000000]その頂上に一枚の写真があった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "In that utterly bleak room, the only touch of color was a cheap desk with a mountain of documents. [pause:00000000]On its summit lay a single photograph.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   ],
   "max": null,
   "jp": "「信じる信じないは、キミの自由だ。[n][pause:00000000]だが嫌でも思い知ることになる」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You are free to believe it or not. [pause:00000000]But you will come to know it, whether you like it or not.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1287,8 +1287,8 @@
   ],
   "max": null,
   "jp": "[slot:6b90][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000]【チュートリアル『データベース』】[w]捜査の途中、専門知識が登場することがあります。[w]例えば、米国都市伝説研究の第一人者『ブルンバン[c:006a:0001d107][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100d107][c:006b]』[w]・・・・・・と、このようにデータベースに登録されます。[w]登録された用語は[c:00d9:0300]ボタンを押して『データベース』を[n]選べば、いつでも参照することができます。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[slot:6b90][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000]Tutorial: Database[w]Specialized terms will come up in the course of your investigation.[w]Take, for example, America's foremost scholar of urban legends, 'Brunvand[c:006a:0001d107][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100d107][c:006b]'[w]...Just like that, a term is added to the Database.[w]You can look up any added term at any time by pressing the [c:00d9:0300] button and choosing Database.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1321,8 +1321,8 @@
   ],
   "max": null,
   "jp": "データベースは全２００項目に及びます。[w]ルートによっては登録されない用語もありますので、[n]ご注意ください。[n][w]データベースの収集率によって[n]新しい道が開けることも・・・・・・[p][c:00d8:000000003c000000][wait:60]",
-  "en": "",
-  "status": "new",
+  "en": "The Database has 200 entries in all.[w]Please note that some terms will not be added, depending on the route you take.[w]And depending on how much of the Database you collect, a new path may even open up...[p][c:00d8:000000003c000000][wait:60]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1338,8 +1338,8 @@
   ],
   "max": null,
   "jp": "「さて・・・・・・。[w]キミは、この事件をどう受け止める？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well, now...[w]What do you make of this case?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1355,8 +1355,8 @@
   ],
   "max": null,
   "jp": "一体、どれほどの時間が経過しただろう。[n]正体不明の男は、延々と[name:8]と[n]やらが体験した事件について語った。[p]",
-  "en": "",
-  "status": "new",
+  "en": "How much time had gone by, I wondered. The man, whoever he was, had talked on and on about the case that this [name:8] person had been through.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1372,8 +1372,8 @@
   ],
   "max": null,
   "jp": "その内容は、とても信じ難いものだった。[w]川原ミユキの名は聞いたことがある。[w]しかしまさか、そんな事実が世間の目を逃れ、[n]隠されていようとは誰が知ろうか。[p]",
-  "en": "",
-  "status": "new",
+  "en": "What he told me was very hard to believe.[w]I had heard the name Miyuki Kawahara before.[w]But who could have guessed that facts like these lay hidden, out of sight of the public?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1389,8 +1389,8 @@
   ],
   "max": null,
   "jp": "「どうやら私の言葉が信じられないようだな。[w]まぁ、無理もない。[w]むしろ安易に信じてもらっては困る」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"It seems that you cannot believe what I say.[w]Well, that is only natural.[w]Indeed, it would trouble me if you believed it too easily.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1406,8 +1406,8 @@
   ],
   "max": null,
   "jp": "「信じるということは、裏を返せば[n]思考の放棄とも言える。[w]強い信念は人間を盲目的にし、[n]時には危険にさらす」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"One could also say that to believe is to stop thinking.[w]Strong convictions blind us and sometimes put us in danger.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1423,8 +1423,8 @@
   ],
   "max": null,
   "jp": "「それに、これから知りゆく真実を思えば、今のキミが持つ[n]常識や信念など・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Besides, considering the truth that you are about to learn, the common sense and convictions you hold at present are...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1440,8 +1440,8 @@
   ],
   "max": null,
   "jp": "男の言葉が歯切れ悪く途絶えた。[w]それは[rb:りょしゅう]虜囚[/rb]に対する哀れみなのか、[pause:00000000]それとも悪魔のたくらみ[n]なのか。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The man faltered, and his words broke off.[w]Was it pity for his captive, [pause:00000000]or was it some scheme of the devil's?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1457,8 +1457,8 @@
   ],
   "max": null,
   "jp": "「ただ、これだけは覚えておくがいい。[n]我々人間が見聞きする事象すべてを不可思議なもの[n]と認めてしまえば、迷いは無くなる」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Remember this much, however. Once you accept that everything we humans see and hear is a mystery, you will no longer waver.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1474,8 +1474,8 @@
   ],
   "max": null,
   "jp": "「友達の友達が流布する噂話に隠された真実を見極めら[n]れるようになるだろう[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You will become able to discern the truth hidden in the rumors that friends of friends spread[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1491,8 +1491,8 @@
   ],
   "max": null,
   "jp": "男が初めて口にした忠告だった。[w]暗闇に監禁され続けてはいるが、これ以上の危害を[n]加えるつもりはないのだろうか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "It was the first advice the man had ever given me.[w]He was still keeping me locked up in the dark, but did this mean he had no intention of harming me any further?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1508,8 +1508,8 @@
   ],
   "max": null,
   "jp": "男の言動に真意を図りかねたが、[n]こちらは囚われの身。[w]黙って男の話を聞くしかないようだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I couldn't fathom what the man really meant by all this, but I was his prisoner.[w]It seemed I had no choice but to keep quiet and listen to his story.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1525,8 +1525,8 @@
   ],
   "max": null,
   "jp": "「ところで、キミはこんな話を聞いたことはあるか？[w]これは友人の友人から聞いた話なのだが㊤㊥㊦」[p][c:01f7:00000000b4008500][c:0193:00000000b4000000][c:00d8:00000000b4000000][wait:240]",
-  "en": "",
-  "status": "new",
+  "en": "\"Incidentally, have you ever heard this story?[w]This is a story I heard from a friend of a friend...\"[p][c:01f7:00000000b4008500][c:0193:00000000b4000000][c:00d8:00000000b4000000][wait:240]",
+  "status": "translated",
   "notes": ""
  }
 ]

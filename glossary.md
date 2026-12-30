@@ -255,7 +255,7 @@ Names and terms that the sequel shares are the same in its glossary.
 | キャトルミューティレーション | cattle mutilation | | | |
 | 臓器売買 | organ trafficking / organ trade | | | |
 | さとるくん | Satoru-kun | | | |
-| 忌み名 | true name | | first time: "imina, a true name" | |
+| 忌み名 | true name / imina | | keyword "true name", running text "imina"; first time: "imina, a true name" | |
 | 言霊 | kotodama | | power of words | |
 | 電話ボックス | phone booth | | | |
 | 見ないで | Don't look / Don't you look / not look | | flyer, message and scream: "Don't look" | |

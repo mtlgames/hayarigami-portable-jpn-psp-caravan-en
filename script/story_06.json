@@ -63,8 +63,8 @@
   ],
   "max": null,
   "jp": "あのときもこんな肌寒い日で、そしてあの[c:00cf:0800]・・・・・・[c:00cf:0200][rb:いまいま]忌々[/rb]しい[n]事件は起こったんだっけ・・・・・・[w]そう、今から数年前、[pause:1e000400]あの日もタンクにイタズラ書きが[n]あった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That had been a chilly day like this one, too, and that was when that[c:00cf:0800]...[c:00cf:0200] hateful case began...[w]Yes. Several years ago now. [pause:1e000400]That day, too, there had been graffiti on the tank.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   ],
   "max": null,
   "jp": "しかし、あのイタズラ書きは・・・あの人が最後に残した[n]メッセージだ。[pause:00000000][c:01f7:808080801e002900]それは今もタンクの側面に刻まれている。[w]そして、あの人は[c:00cf:0800]・・・・・・[c:00cf:0200]未だに行方がわからない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That graffiti, though... was the last message that person left behind. [pause:00000000][c:01f7:808080801e002900]It is still carved into the side of the tank today.[w]And that person[c:00cf:0800]...[c:00cf:0200] is still missing.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   ],
   "max": null,
   "jp": "「急患です！[pause:1e000400] 先生、お願いします！」[w][c:00cf:0200]院内は突如として火事場のような慌ただしさになった。[w]看護士たちが救急車から[var:1f10]を降ろし、[n]すぐに院内へと[rb:はんそう]搬送[/rb]していく。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Emergency patient! [pause:1e000400]Doctor, please, hurry!\"[w][c:00cf:0200]All at once the hospital was as frantic as the scene of a fire.[w]The nurses lowered the [var:1f10] from the ambulance and rushed him straight inside.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   ],
   "max": null,
   "jp": "あらゆるオペを、その利き腕で簡単にこなし、そして、[n]いつも余裕を持って患者と接する。[pause:14000400]彼からは[n]学ぶべき事が多い。[pause:00000000]いつかはこうなりたいと思う、[n]そんな人物だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "With his dominant hand, he made light work of every kind of surgery, and he was always calm and unhurried with his patients. [pause:14000400]There was a great deal I could learn from him. [pause:00000000]He was the sort of doctor I hoped to become someday.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   ],
   "max": null,
   "jp": "このうろたえている青年は、[var:0510]。[w]最近、この病院にやってきた、インターンの看護士だ。[c:0321:01006e04][w]ちょっと頼りないところは仕方ないが[c:00cf:0800]・・・・・・[c:00cf:0200][n]しかし、今回はいつも以上に落ち着きがない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The flustered young man was [var:0510].[w]He was a trainee nurse who had come to this hospital only recently.[c:0321:01006e04][w]That he wasn't terribly reliable yet couldn't be helped, but[c:00cf:0800]...[c:00cf:0200] this time he was even jumpier than usual.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   ],
   "max": null,
   "jp": "それなのに、このうろたえようは[c:00cf:0800]・・・・・・[c:00cf:0200][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000000][wait:20]高田先生は[n]津積くんの顔をキッと睨み付け、的確な指示を出す。[w]「すぐにオペの準備だ！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "And yet, to be this flustered[c:00cf:0800]...[c:00cf:0200][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000000][wait:20] Dr. Takada shot Tsutsumi-kun a sharp glare and gave precise instructions.[w]\"Prepare for surgery at once!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   ],
   "max": null,
   "jp": "この緊張感。[pause:00000000]不謹慎だと言われるかもしれないが、[n]これはバイクに乗っているときの感覚に似ている。[w]ギリギリのスピードでカーブを曲がる瞬間・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "That tension. [pause:00000000]People may call me callous for saying so, but it resembles the feeling I get on my bike.[w]The instant you take a curve at the very limit of your speed...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -335,8 +335,8 @@
   ],
   "max": null,
   "jp": "その緊張感に、医療現場のそれは非常に似ていると[n]いつも思う。[pause:00000000]そんなことを思うのは私だけだろうか？[n][c:00cf:0800]・・・・・・[c:00cf:0200]おそらく私だけだろう・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "I've always thought the tension of a medical emergency felt remarkably similar. [pause:00000000]Am I the only one who thinks so?[c:00cf:0800]...[c:00cf:0200] Probably...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   ],
   "max": null,
   "jp": "「は、はいっ！！」[w][c:01f7:0000000014000100][wait:20]津積くんは、この人を知っているのだろうか？[w]「・・・・・・津積くん・・・・・・急ぎながら聞いて」[w][c:01f7:8080808014000100][wait:20]「な、何ですか、式部先生？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Y-Yes, Doctor!!\"[w][c:01f7:0000000014000100][wait:20]Did Tsutsumi-kun know this man?[w]\"...Tsutsumi-kun... Keep moving, but listen.\"[w][c:01f7:8080808014000100][wait:20]\"Wh-What is it, Dr. Shikibu?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   ],
   "max": null,
   "jp": "「先生！ 輝充は[c:00cf:0800]・・・・・・[c:00cf:0200]助かるんですか！？」[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]「・・・・・・・・・」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000200][wait:20]「先生[c:00cf:0800][c:00cf:0200]！ 彼を助けて下さい！」[n]隣にいる女性が涙ながらに訴える。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Doctor! Is Terumitsu[c:00cf:0800]...[c:00cf:0200] Is he going to live!?\"[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]\"...\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000200][wait:20]\"Doctor[c:00cf:0800][c:00cf:0200]! Please, save him!\"[n]The woman beside him pleaded through her tears.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   ],
   "max": null,
   "jp": "この女性、[pause:1e000400]鏑木の恋人だろうか？[n]目に涙を溜めて、心配そうな顔をしている。[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]「大丈夫[c:00cf:0800]・・・・・・[c:00cf:0200]きっと、何とかします」[w][c:01f7:0000000014000000][wait:20]高田先生はそう言って、手術室に入った。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Was this woman [pause:1e000400]Kaburagi's girlfriend? Her eyes were brimming, her face full of worry.[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]\"It's all right[c:00cf:0800]...[c:00cf:0200] I'm sure we can do something for him.\"[w][c:01f7:0000000014000000][wait:20]With that, Dr. Takada went into the operating room.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -522,8 +522,8 @@
   ],
   "max": null,
   "jp": "「津積くん[c:00cf:0800]・・・・・・[c:00cf:0200]右手の布を取ってくれ」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]「は、はい・・・・・・」[w][c:01f7:0000000014000100]津積くんが、まるで腫れ物にでも触るように鏑木の右手[n]の部分に掛けられた布を捲る。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Tsutsumi-kun[c:00cf:0800]...[c:00cf:0200] Take the cloth off his right hand.\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]\"Y-Yes, Doctor...\"[w][c:01f7:0000000014000100]Gingerly, as if he were touching an open sore, Tsutsumi-kun turned back the cloth laid over Kaburagi's right hand.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -573,8 +573,8 @@
   ],
   "max": null,
   "jp": "「津積くん、[pause:1e000400]キミは外にいなさい」[w][c:01f7:0000000014000000][wait:20]高田先生に言われ、津積くんは口を押さえながら[n]手術室から出て行く。[w][c:01f7:8080808014000100][wait:20]「す、すいません・・・・・・すいません・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Tsutsumi-kun, [pause:1e000400]wait outside.\"[w][c:01f7:0000000014000000][wait:20]At Dr. Takada's word, Tsutsumi-kun left the operating room with a hand over his mouth.[w][c:01f7:8080808014000100][wait:20]\"I-I'm sorry... I'm so sorry...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -641,8 +641,8 @@
   ],
   "max": null,
   "jp": "「この傷・・・・・・どう思うね？[pause:14000400] 式部くん」[w]「おそらく高濃度の酸に焼かれたのではないでしょうか？[w]高田先生はどう思われます？」[w]「そうだな。[pause:14000400]それによるショック症状だろう・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"This wound... What do you make of it, [pause:14000400]Shikibu-kun?\"[w]\"I'd say it was burned by a highly concentrated acid.[w]What do you think, Dr. Takada?\"[w]\"I agree. [pause:14000400]And that sent him into shock, I expect...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -692,8 +692,8 @@
   ],
   "max": null,
   "jp": "「何とかするんだ！ まだ可能性はある！」[w]「はい・・・・・・」[w]再び蘇生処置が施されるが[c:00cf:0800]・・・・・・[c:00cf:0200]しかし[c:00cf:0800]・・・・・・[n][c:00cf:0200]彼は還っては来なかった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"We have to do something! There's still a chance!\"[w]\"Yes, Doctor...\"[w]We tried once more to revive him[c:00cf:0800]...[c:00cf:0200] but[c:00cf:0800]...[c:00cf:0200] he did not come back.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -726,8 +726,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600][c:00d8:8080808032000000][c:00d6:6000]鏑木輝充。世界を舞台に活躍する[n][c:00d6:2800]カリスマモデルの死[c:00cf:0800]・・・・・・[c:00cf:0200][c:00cf:0600]全てはここから始まる[c:00cf:0800]・・・[wait:50][n][c:00d6:4700][c:00cf:0600]認めたくはないオカルトじみた事件[c:00cf:0800]・・・・・・[c:00cf:0200][pause:32000400][n][n][c:00cf:0200][c:00d6:4300]「１９時ジャスト。死亡を確認しました・・・・・・」[wait:250][c:00d8:8080800064000000][wait:100][c:0321:01006904]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600][c:00d8:8080808032000000][c:00d6:6000]Terumitsu Kaburagi. The death of a[n][c:00d6:2800]world-famous charismatic model[c:00cf:0800]...[c:00cf:0200][c:00cf:0600][n]This is where it all begins[c:00cf:0800]...[wait:50][n][c:00d6:4700][c:00cf:0600]A case with a whiff of the occult[n]that I do not want to acknowledge[c:00cf:0800]...[c:00cf:0200][pause:32000400][n][n][c:00cf:0200][c:00d6:4300]\"7 PM exactly. Death confirmed...\"[wait:250][c:00d8:8080800064000000][wait:100][c:0321:01006904]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   ],
   "max": null,
   "jp": "「ああ、失礼。ご挨拶がまだでしたね。[pause:00000000]私、こういう者[n]です・・・・・・」[w]その男が差し出した名刺には、[n]東東スポーツ編集部 [var:0910]と書かれている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ah, pardon me. I haven't introduced myself, have I? [pause:00000000]This is who I am...\"[w]The business card he held out read: Toto Sports, Editorial Department, [var:0910].[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -828,8 +828,8 @@
   ],
   "max": null,
   "jp": "東東スポーツ？[pause:1e000400] 確か[c:00cf:0800]・・・・・・[c:00cf:0200]世間的にはＢ級スポーツ紙と[n]して知られている夕刊紙だ。[pause:00000000]その記者が、どうしてここに？[w]「あの、あなた・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "Toto Sports? [pause:1e000400]If I remembered right[c:00cf:0800]...[c:00cf:0200] it was an evening paper, generally known as a second-rate sports rag. [pause:00000000]What was one of its reporters doing here?[w]\"Excuse me, are you...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -845,8 +845,8 @@
   ],
   "max": null,
   "jp": "落合は私の言葉を[rb:さえぎ]遮[/rb]るように話し始めた。[w]「鏑木さん、ずっと張り付いてたんですよ[c:00cf:0800]・・・・・・[c:00cf:0200][n]ほら[var:0a10]があったでしょう？ それでね、[w]でも、まさかあんな[var:0b10]が・・・・・・」[c:0321:01006504][p]",
-  "en": "",
-  "status": "new",
+  "en": "Ochiai started talking as if to cut me off.[w]\"I've been glued to Kaburagi-san this whole time, see[c:00cf:0800]...[c:00cf:0200] You know, there was that [var:0a10], right? So there I was, and, well,[w]who'd have thought I'd get a [var:0b10] like that...\"[c:0321:01006504][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -862,8 +862,8 @@
   ],
   "max": null,
   "jp": "「スクープだと！？ キミ！ 不謹慎だぞ！」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000300][wait:20]「先ほど検死がどうとかって話をしてましたよねぇ[c:00cf:0800]・・・・・・[c:00cf:0200][n]ということは・・・・・・こいつはビッグなネタだ！」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000][wait:20]「キミ！[wait:20] 人の命を何だと思って・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"A scoop!? You there! Have some respect!\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000300][wait:20]\"You were talking about an autopsy or some such just now, weren't you?[c:00cf:0800]...[c:00cf:0200] Which means... this is one big story!\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000][wait:20]\"You! [wait:20]What do you think a human life is...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   ],
   "max": null,
   "jp": "「まぁ、先生。先生のお怒りはごもっともです。[w]しかし、俺たちはそうやって人の怒りを買ってこその[n]商売をしているわけでしてねぇ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Now, now, Doc. You've got every right to be angry.[w]But making people angry is how fellas like me earn our living, you see.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -930,8 +930,8 @@
   ],
   "max": null,
   "jp": "「まぁ、鏑木さんのことは置いておいて[c:00cf:0800]・・・・・・[c:00cf:0200][n]面会時間はまだ平気ですよね？」[w]この男とは、なるべく口をききたくない[c:00cf:0800]・・・・・・[c:00cf:0200][n]それがこの男に対する正直な印象だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well, let's leave Kaburagi-san aside for now[c:00cf:0800]...[c:00cf:0200] It's still visiting hours, isn't it?\"[w]I wanted to exchange as few words with this man as possible[c:00cf:0800]...[c:00cf:0200] That was my honest impression of him.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -964,8 +964,8 @@
   ],
   "max": null,
   "jp": "「ですよねぇ、よかった。[pause:14000400]スポーツ紙の編集者ってのは、[n]結構幅広く話題を提供しなきゃいけなくてねぇ[c:00cf:0800]・・・・・・[c:00cf:0200][n]６０７号室の[var:0c10]くんに[var:0d10]を・・・・・・」[c:0321:01006704][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Thought so. Good, good. [pause:14000400]See, an editor at a sports paper's gotta cover all kinds of ground[c:00cf:0800]...[c:00cf:0200] So I was hoping to get [var:0c10]-kun in Room 607 to sit down for a little [var:0d10]...\"[c:0321:01006704][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -981,8 +981,8 @@
   ],
   "max": null,
   "jp": "「どうして福岡くんに？[pause:1e000400] 彼はまだ子供なのよ？[pause:14000400][n]何を取材しようっていうんですか！？」[w][c:01f7:8080808014000300][wait:20]「まぁまぁ、そんなに怒らないで下さいよ・・・・・・へへ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Why Fukuoka-kun? [pause:1e000400]He's still a child, you know. [pause:14000400]What could you possibly want to interview him about!?\"[w][c:01f7:8080808014000300][wait:20]\"Now, now, don't get so mad at me... Heh heh.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -998,8 +998,8 @@
   ],
   "max": null,
   "jp": "「彼は自分の病気のことをよく知らない。[w]自分がどんな状態なのか、よくわかっていないんだ！！[pause:14000400][n]だから余計なことは・・・・・・言わないでもらいたい！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"He doesn't know much about his own illness.[w]He doesn't really understand what condition he's in!! [pause:14000400]So I'll thank you... not to tell him anything uncalled for!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1032,8 +1032,8 @@
   ],
   "max": null,
   "jp": "「おーおー[c:00cf:0800]・・・[c:00cf:0200]ずいぶんと嫌われたもんだ。[w]しかしねぇ、大丈夫ですよ。彼には病名を告げる気は[n]ありませんし[c:00cf:0800]・・・[c:00cf:0200]取材と言っても簡単なものです・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"My, my[c:00cf:0800]...[c:00cf:0200] You folks really don't like me, do you?[w]But don't you worry. I've got no intention of telling him what he's got[c:00cf:0800]...[c:00cf:0200] And it's only a simple little interview...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1083,8 +1083,8 @@
   ],
   "max": null,
   "jp": "「彼もまた、いい『素材』なんですからね[c:00cf:0800]・・・[c:00cf:0200]そうでしょ？[n]高田先生・・・」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000][wait:20]「[c:00cf:0600]・・・・・・・・・・・・[c:00cf:0200]」[c:0321:01006604][w][c:01f7:0000000014000000][wait:20]「・・・・・・素材？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"He's fine 'material' too, after all[c:00cf:0800]...[c:00cf:0200] Isn't that right, Dr. Takada...?\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000][wait:20]\"[c:00cf:0600]...[c:00cf:0200]\"[c:0321:01006604][w][c:01f7:0000000014000000][wait:20]\"...Material?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   ],
   "max": null,
   "jp": "「ちょっと話しすぎましたかね・・・では・・・」[w][c:0392:740180800000][c:01f7:0000000014000300][wait:20]「ちょ、ちょっと・・・・・・待ちなさいよ」[w]落合は私の言葉には耳を貸さず、その場から立ち去って[n]いく。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Looks like I've said a bit too much... Well, then...\"[w][c:0392:740180800000][c:01f7:0000000014000300][wait:20]\"W-Wait... Wait just a minute.\"[w]Ochiai turned a deaf ear to me and walked away.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1117,8 +1117,8 @@
   ],
   "max": null,
   "jp": "「あ、そうそう[c:00cf:0800]・・・[c:00cf:0200]鏑木さんのことで何か新しい事実が[n]わかりましたら・・・名刺の電話番号まで連絡下さい。[n]よろしくお願いします」[w]落合は廊下の途中で振り返り、そう言った。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Oh, that's right[c:00cf:0800]...[c:00cf:0200] If anything new turns up about Kaburagi-san... do call the number on my card. Much obliged.\"[w]Ochiai had turned around halfway down the hall to say it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1202,8 +1202,8 @@
   ],
   "max": null,
   "jp": "落合という男が本当は誰を取材したいのか？[pause:14000400][n]それは先程の会話からは読み取れなかった。[w]もしかしたら両方という可能性もあるけれど、[n]でも、福岡くんの事が心配だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Which of them did this Ochiai really want to cover? [pause:14000400]I hadn't been able to tell from that conversation.[w]It might even be both. Still, it was Fukuoka-kun I was worried about.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1270,8 +1270,8 @@
   ],
   "max": null,
   "jp": "実際に発行された新聞と見比べてみると、そこに書かれ[n]ていることは会見で話された事の２割程度[c:00cf:0800]・・・[c:00cf:0200]それ以外[n]は記者の想像が、まるで真実のように書かれていた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "When I compared what I'd heard with what actually appeared in the papers, only about twenty percent of what had been said at the press conference made it into print[c:00cf:0800]...[c:00cf:0200] The rest was the reporter's own speculation, passed off as fact.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1304,8 +1304,8 @@
   ],
   "max": null,
   "jp": "真実が歪曲されて伝わることの気持ち悪さ[c:00cf:0800]・・・[c:00cf:0200]と[n]表現したらいいのだろうか？[w]福岡くんに対して、落合がどんな取材をしようとしている[n]のかはわからないけれど・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "The sick feeling of seeing the truth distorted[c:00cf:0800]...[c:00cf:0200] Was that how I'd put it?[w]I didn't know what sort of interview Ochiai had in mind for Fukuoka-kun...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1355,8 +1355,8 @@
   ],
   "max": null,
   "jp": "うつむいたまま、黙りこくっている・・・[w]「高田先生、どうかしたんですか？」[w][c:01f7:8080808014000000][wait:20]「[c:00cf:0800]・・・・・・・・・・・・[c:00cf:0200]」[w]「何だか・・・顔色が優れないようですが・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "He sat there with his head down, not saying a word...[w]\"Dr. Takada, is something the matter?\"[w][c:01f7:8080808014000000][wait:20]\"[c:00cf:0800]...[c:00cf:0200]\"[w]\"You look... rather pale...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1542,8 +1542,8 @@
   ],
   "max": null,
   "jp": "ナースたちの話を要約すると、どうやら福岡くんの病室[n]では、日常的に怪奇現象が起こっているらしい。[n]物が飛び交ったり、ドアが勝手に開いたり・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "To sum up what the nurses were saying, strange phenomena were apparently an everyday occurrence in Fukuoka-kun's room. Things flying about, the door opening by itself...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1627,8 +1627,8 @@
   ],
   "max": null,
   "jp": "ある意味、焼かれたと表現できる。それは一目瞭然だ。[w]そして職業柄、彼にとっては失ったも同然だ。[w]となると・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "It was, in a sense, burned. That much was obvious at a glance.[w]And given his profession, he had as good as lost it.[w]In which case...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1644,8 +1644,8 @@
   ],
   "max": null,
   "jp": "「福岡くん。入るわよ？」[w][c:0394:5801][c:0390:0000000026020000][c:0391:2602][c:0392:260280800000]ゆっくりとドアを開けると、そこには楽しそうな顔をした[n]福岡くんの姿があった。[pause:00000000]そしてベッドの前には[n]あの男、落合がいる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Fukuoka-kun. I'm coming in, all right?\"[w][c:0394:5801][c:0390:0000000026020000][c:0391:2602][c:0392:260280800000]I opened the door slowly, and there was Fukuoka-kun, looking as if he was having fun. [pause:00000000]And in front of the bed was that man, Ochiai.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1729,8 +1729,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00016a08][slot:1f1a74][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「どうしたの？ こんな遅くに」[w]「ＵＦＯ[c:006a:00016a08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006a08][c:006b]を見ていたんだ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00016a08][slot:1f1a74][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"What are you doing up so late?\"[w]\"I was watching a UFO[c:006a:00016a08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006a08][c:006b].\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1780,8 +1780,8 @@
   ],
   "max": null,
   "jp": "それからしばらくして、高田先生から彼が[var:0f10]に[n]取り憑かれていることを聞いた。[pause:00000000]自分の想像したことを[n]真実だと信じ込んでしまう[c:00cf:0800]・・・[c:00cf:0200][n]彼の心はそんな病に冒されていた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Some time later, I heard from Dr. Takada that the boy was in the grip of a [var:0f10]. [pause:00000000]He came to believe that the things he imagined were true[c:00cf:0800]...[c:00cf:0200] That was the illness eating away at his mind.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1916,8 +1916,8 @@
   ],
   "max": null,
   "jp": "「あのね、このおじちゃんに教えてもらったんだけど[c:00cf:0800]・・・[c:00cf:0200][n]先生、[var:1010]って知ってる？ [n]お化けのカシマレイコ！」[w]「・・・ううん・・・知らないわ・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You know, this mister just told me about it[c:00cf:0800]...[c:00cf:0200] Doctor, do you know [var:1010]? The ghost, Kashima Reiko!\"[w]\"...No... I don't...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2001,8 +2001,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600][c:00d6:8200]「そのときに『いる』って答えないと、[n][c:0392:9a0180800000][c:02bd:8000008000000000][wait:5][c:02bd:0000000014000000][c:01f7:8040408064002400][c:00d6:5000]足を取られちゃうんだって！！[pause:1e000400] [c:00cf:0200]怖いよね～」[pause:00000300][c:00d8:8080800064000000][c:0389:64000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600][c:00d6:8200]\"If you don't say 'I need it' then,[n][c:0392:9a0180800000][c:02bd:8000008000000000][wait:5][c:02bd:0000000014000000][c:01f7:8040408064002400][c:00d6:5000]she takes your leg away!! [pause:1e000400] [c:00cf:0200]Isn't that scary?\"[pause:00000300][c:00d8:8080800064000000][c:0389:64000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2052,8 +2052,8 @@
   ],
   "max": null,
   "jp": "「もう・・・先生はすぐそう言うんだから・・・」[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]「ははっ、たまには夜更かしもいいものだぜ」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000400][wait:20]「ぼく、もう３年生なんだから、[n]ちょっとくらい起きててもいいじゃん」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Aww... You always say stuff like that, Doctor...\"[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]\"Ha ha, it's good to stay up late once in a while.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000400][wait:20]\"I'm in third grade already! I can stay up a little bit, can't I?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2069,8 +2069,8 @@
   ],
   "max": null,
   "jp": "「ははっ、怖くて眠れないんじゃないのか？ 坊や」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000400][wait:20]「怖くないよ！ おじちゃん！」[n]福岡くんは本当に楽しそうな笑顔を見せる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ha ha, sure you're not just too scared to sleep, kiddo?\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000400][wait:20]\"I'm not scared, mister!\"[n]Fukuoka-kun's smile showed how much fun he was having.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2188,8 +2188,8 @@
   ],
   "max": null,
   "jp": "「じゃあ、先生はおじちゃんを送ってくるから。[n]ちゃんと静かに寝ているのよ」[w][c:01f7:8080808014000300][wait:20]「まいったなぁ。先生までおじちゃん扱いですか」[w]「[c:00cf:0800]・・・・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well, I'm going to see the mister out. You lie down quietly and go to sleep, all right?\"[w][c:01f7:8080808014000300][wait:20]\"Ouch. So I'm 'mister' to you too, Doc?\"[w]\"[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2205,8 +2205,8 @@
   ],
   "max": null,
   "jp": "「人見先生！[pause:1e000400] また明日ね！」[w]「ええ、また明日・・・ゆっくりお休みなさい」[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]「じゃあな、坊や。[pause:1e000400]また来るから。そのときはよろしくな」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Dr. Hitomi! [pause:1e000400]See you tomorrow!\"[w]\"Yes, see you tomorrow... Sleep well.\"[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]\"So long, kiddo. [pause:1e000400]I'll come again. Be nice to me when I do, okay?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2222,8 +2222,8 @@
   ],
   "max": null,
   "jp": "「うん！[pause:1e000400] また怖い話してよね。[n]もっともっと怖いヤツがいいな」[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]「はっ、わかったよ。[pause:1e000400]じゃあ、それまでに別の話を仕入れとい[n]てやるよ。楽しみにしてな」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Okay! [pause:1e000400]Tell me another scary story, promise? I want one that's way, way scarier!\"[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]\"Ha, you got it. [pause:1e000400]I'll pick up another story for you by then. Look forward to it.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2324,8 +2324,8 @@
   ],
   "max": null,
   "jp": "「しかし、彼・・・福岡くんはいい子だね。[pause:00000000]実に素直で[c:00cf:0800]・・・[c:00cf:0200][n]物分かりがいい」[w]「・・・・・・！！」[w]「おいおい、そんな顔で睨まないでくれよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"But you know, that boy... Fukuoka-kun, he's a good kid. [pause:00000000]So willing to listen[c:00cf:0800]...[c:00cf:0200] and quick to catch on.\"[w]\"...!!\"[w]\"Hey, hey, don't glare at me like that.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2358,8 +2358,8 @@
   ],
   "max": null,
   "jp": "「・・・もう取材は終わったんですか？」[w]「[c:00cf:0600]・・・・・・・・・・・・[c:00cf:0200]」[w]「何も語らず・・・ですか？[pause:14000400] 許可を受けているなら[|]仕方ない[n]ですが[c:00cf:0800]・・・[c:00cf:0200]福岡くんを傷つけるようなことはやめて下さい」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...Is the interview over already?\"[w]\"[c:00cf:0600]...[c:00cf:0200]\"[w]\"Not saying a word... are we? [pause:14000400]If you have permission, [|]I suppose there's nothing I can do[c:00cf:0800]...[c:00cf:0200] but please don't do anything that would hurt Fukuoka-kun.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2409,8 +2409,8 @@
   ],
   "max": null,
   "jp": "「あなたは違うとでも？」[w]「・・・[rb:あいにく]生憎[/rb]、そういったやり口は嫌いでね。[w]自分のルールに反するようなやり方は[n]しないことにしている」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"And you're saying you're different?\"[w]\"...Sorry to disappoint you, but I don't care for that way of doing things.[w]I make it a point never to work in a way that goes against my own rules.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2460,8 +2460,8 @@
   ],
   "max": null,
   "jp": "「あら？ それがあなたのジャーナリスト魂なんですか？」[w]「ああ、そうとも言うね。[w]ま、これからも、しばしばご厄介になりますんで」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Oh? Is that your journalistic spirit speaking?\"[w]\"Yeah, you could call it that.[w]Anyway, I expect I'll be bothering you pretty often from now on, Doc.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2477,8 +2477,8 @@
   ],
   "max": null,
   "jp": "「・・・わかりました。出口はあちらです・・・」[w]「やれやれ、疑り深い先生だ。また来るよ」[w]「できれば、私のいないときにお願いします」[w]「はっ！ 顔に似合わずキツイね～」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...I see. The exit is that way...\"[w]\"Boy, you don't trust anyone, do you, Doc? I'll be back.\"[w]\"Preferably when I'm not here, please.\"[w]\"Ha! You've got a sharper tongue than you'd think to look at you!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2528,8 +2528,8 @@
   ],
   "max": null,
   "jp": "散歩がてら病院を見回るか？ 高田先生の所に寄る？[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]散歩がてら病院を見回る[c:006a:0100e112][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]高田先生のところへ行く[c:006a:0100e212][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]福岡くんの病室をもう一度見てみる[c:006a:0100e312][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]福岡くんの病室をもう一度見てみる[c:006a:0100e312][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000202000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
-  "en": "",
-  "status": "new",
+  "en": "Take a stroll around the hospital? Drop in on Dr. Takada?[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Take a stroll around the hospital[c:006a:0100e112][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Go to see Dr. Takada[c:006a:0100e212][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Check on Fukuoka-kun once more[c:006a:0100e312][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Check on Fukuoka-kun once more[c:006a:0100e312][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000202000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2630,8 +2630,8 @@
   ],
   "max": null,
   "jp": "何と表現したらいいんだろう？ [c:01f7:6060608032000300]あの落合という男は、[n]完全に信用してしまうことはできないが[c:00cf:0800]・・・[c:00cf:0200]しかし、[n]何らかの真実を突いているような気がする。[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "How should I put it? [c:01f7:6060608032000300]I couldn't bring myself to trust that man Ochiai completely, but[c:00cf:0800]...[c:00cf:0200] I did have the feeling that he had hit on some kind of truth.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2664,8 +2664,8 @@
   ],
   "max": null,
   "jp": "こういったとき、散歩というのは非常に役立つ。[w]人間が歩くという行為を覚えたのは、[rb:ある]或[/rb]いは考えることを[n]覚えたからなのかもしれない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "At times like this, a walk is extremely useful.[w]Perhaps man learned to walk because he had learned to think.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2749,8 +2749,8 @@
   ],
   "max": null,
   "jp": "「カシマレイコさんのお出まし？[pause:1e000400] まさかね」[w]そんなオカルトめいた思想は、私の嫌いなことの[n]ひとつだ。あんな思想は夢想の果てにしか存在しない。[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Has Kashima Reiko-san come to call? [pause:1e000400]Surely not.\"[w]I detest that sort of occult thinking. Ideas like that belong strictly in the realm of fantasy.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2834,8 +2834,8 @@
   ],
   "max": null,
   "jp": "室内を見回してみたが、そこには人らしき姿は見あたら[n]なかった。[w]「何だろう・・・この匂い・・・」[w]鼻を突くこの匂いは[c:00cf:0800]・・・[c:00cf:0200]女性の匂いのようだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I looked around the room, but there was no one to be seen.[w]\"What is that... that smell...?\"[w]The smell that stung my nose[c:00cf:0800]...[c:00cf:0200] was like the scent of a woman.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2868,8 +2868,8 @@
   ],
   "max": null,
   "jp": "[c:00cd:0401][c:00d6:8000]『右足いるか？』[c:00ce][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cd:0401][c:00d6:8000]'Do you need your right leg?'[c:00ce][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3004,8 +3004,8 @@
   ],
   "max": null,
   "jp": "「ちょっと！ まだ中に人がいるのよ！ ねぇ！ 開けなさい！！」[w]「・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・」[w]しかし、返事はない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Excuse me! There's still someone in here! Hey! Open the door!!\"[w]\"...\"[w]But there was no answer.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3123,8 +3123,8 @@
   ],
   "max": null,
   "jp": "それに対して、対処する術が今の私には決定的に[n]欠けている。[pause:00000000]カシマレイコという名前が頭の中に蘇る。[w]『右足いるか？』[pause:1e000400]そう問いかけてくる幽霊・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "And I was utterly lacking in any means of dealing with it. [pause:00000000]The name Kashima Reiko came back to me.[w]'Do you need your right leg?' [pause:1e000400]The ghost who asks you that...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3140,8 +3140,8 @@
   ],
   "max": null,
   "jp": "まさか、そんなことは・・・[w]「あ」[w][c:01f7:8080808000003600][c:01f6:80026400e12e00000000][c:01f7:0000008000000000][c:01f7:0000000032000000][c:01f6:00006400e12e32000000][wait:50][c:01f7:0000000000003600][wait:10][c:01fc:0000e02e0000]窓の外側に、スウッと何かが横切ったように見えた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "No, surely that couldn't be...[w]\"Ah!\"[w][c:01f7:8080808000003600][c:01f6:80026400e12e00000000][c:01f7:0000008000000000][c:01f7:0000000032000000][c:01f6:00006400e12e32000000][wait:50][c:01f7:0000000000003600][wait:10][c:01fc:0000e02e0000]Something seemed to glide past on the other side of the window.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3157,8 +3157,8 @@
   ],
   "max": null,
   "jp": "あれが・・・視線の主なのだろうか？[w]しかし、あれは[c:00cf:0800]・・・[c:00cf:0200]確かに人のように見えた。[w]今、私の身の回りに[c:00cf:0800]・・・[c:00cf:0200]何が起こっていると言うのだろう・・・[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "Was that... what had been watching me?[w]But it had[c:00cf:0800]...[c:00cf:0200] definitely looked like a person.[w]Just what[c:00cf:0800]...[c:00cf:0200] was going on around me...?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3276,8 +3276,8 @@
   ],
   "max": null,
   "jp": "「どうしたんですか？[pause:14000400] こんなところで」[w]「何でもないわ。ところで、いつからそこに？」[w]「え？[pause:14000400] 今通りかかったところですけど・・・それが何か？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Is something wrong? [pause:14000400]What are you doing in here?\"[w]\"It's nothing. More to the point, how long have you been there?\"[w]\"Huh? [pause:14000400]I was only just passing by... Why do you ask?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3310,8 +3310,8 @@
   ],
   "max": null,
   "jp": "「あのぉ・・・[pause:1e000400]いえ・・・何でもないです」[w]「言いたいことがあるなら言いなさい」[w]「いえ！ ホント、いいんです」[w][c:0392:6a0180800000][c:01f7:0000000032000100]そう言って津積くんは走り去ってしまった。[c:0393:6a01c8000000][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ummm... [pause:1e000400]No... it's nothing.\"[w]\"If you have something to say, say it.\"[w]\"No! Really, it's all right!\"[w][c:0392:6a0180800000][c:01f7:0000000032000100]And with that, Tsutsumi-kun ran off.[c:0393:6a01c8000000][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3361,8 +3361,8 @@
   ],
   "max": null,
   "jp": "そう、明日は鏑木の検死があるのだ。[pause:00000000]初めてではない[n]けれど、まだ検死という作業には慣れない。[w][c:00cf:0800]・・・・・・[c:00cf:0200]慣れないほうがいいのかな？[p]",
-  "en": "",
-  "status": "new",
+  "en": "That's right, tomorrow was Kaburagi's autopsy. [pause:00000000]It wasn't my first, but I still wasn't used to the work.[w][c:00cf:0800]...[c:00cf:0200]Or is it better not to get used to it?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3429,8 +3429,8 @@
   ],
   "max": null,
   "jp": "福岡くんはスヤスヤと寝息を立てている。[w]消灯してから、まだそんなに時間は経っていないのに・・・[w]今日は急な来客があったから疲れていたのかしら？[p]",
-  "en": "",
-  "status": "new",
+  "en": "Fukuoka-kun was breathing peacefully in his sleep.[w]And it wasn't even that long since lights-out...[w]Perhaps the unexpected visitor today had tired him out?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3480,8 +3480,8 @@
   ],
   "max": null,
   "jp": "「人魂[c:00cf:0800]・・・[c:00cf:0200]リンが燃えているのかしら？」[w]それならば何も恐れることはない。[pause:00000000]人魂なんていうもの[n]は、科学的に証明され、過去の遺物となっているのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"A will-o'-the-wisp[c:00cf:0800]...[c:00cf:0200] Is it phosphorus burning?\"[w]If so, there was nothing to be afraid of. [pause:00000000]Science has explained the will-o'-the-wisp and made it a relic of the past.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3701,8 +3701,8 @@
   ],
   "max": null,
   "jp": "そして[c:00cf:0800]・・・[c:00cf:0200]浮き上がっていたベッドは、何事もなかったかの[n]ように再び床に足を着けた。[pause:00000000]念のためにベッドの[n]足を見てみるが、そこには何の仕掛けもない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "And then[c:00cf:0800]...[c:00cf:0200] the floating bed set its feet back down on the floor as if nothing had happened. [pause:00000000]I examined the legs of the bed, just to be sure, but there was no trick to them at all.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3786,8 +3786,8 @@
   ],
   "max": null,
   "jp": "あの現象・・・何と表現したらいいんだろう？[w]オカルト的な考え方をしてしまえば楽なのだろうが・・・[n]そうするわけには絶対にいかない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That phenomenon... How should I describe it?[w]Thinking of it in occult terms would be the easy way out, I suppose... but that was something I absolutely could not do.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3854,8 +3854,8 @@
   ],
   "max": null,
   "jp": "こういったとき、散歩というのは非常に役立つ。[w]人間が歩くという行為を覚えたのは、[rb:ある]或[/rb]いは考えることを[n]覚えたからなのかもしれない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "At times like this, a walk is extremely useful.[w]Perhaps man learned to walk because he had learned to think.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3939,8 +3939,8 @@
   ],
   "max": null,
   "jp": "「カシマレイコさんのお出まし？[pause:14000400] まさかね」[w]そんなオカルトめいた思想は、私の嫌いなことの[n]ひとつだ。あんな思想は夢想の果てにしか存在しない。[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Has Kashima Reiko-san come to call? [pause:14000400]Surely not.\"[w]I detest that sort of occult thinking. Ideas like that belong strictly in the realm of fantasy.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4024,8 +4024,8 @@
   ],
   "max": null,
   "jp": "室内を見回してみたが、そこには人らしき姿は見あたら[n]なかった。[w]「何だろう・・・この匂い・・・」[w]鼻を突くこの匂いは[c:00cf:0800]・・・[c:00cf:0200]女性の匂いのようだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I looked around the room, but there was no one to be seen.[w]\"What is that... that smell...?\"[w]The smell that stung my nose[c:00cf:0800]...[c:00cf:0200] was like the scent of a woman.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4058,8 +4058,8 @@
   ],
   "max": null,
   "jp": "[c:00cd:0401][c:00d6:8000]『右足いるか？』[c:00ce][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cd:0401][c:00d6:8000]'Do you need your right leg?'[c:00ce][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4075,8 +4075,8 @@
   ],
   "max": null,
   "jp": "そう書かれている。[pause:1e000400]ここから見ると、真紅の絵の具で[n]書かれているようにも見える。[w]どうせイタズラだろうが、一応調べてみようか・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "That was what was written there. [pause:1e000400]From where I stood, it might have been done in crimson paint.[w]It was bound to be a prank, but I might as well take a look...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4194,8 +4194,8 @@
   ],
   "max": null,
   "jp": "「ちょっと！ まだ中に人がいるのよ！ ねぇ！ 開けなさい！！」[w]「・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・」[w]しかし、返事はない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Excuse me! There's still someone in here! Hey! Open the door!!\"[w]\"...\"[w]But there was no answer.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4313,8 +4313,8 @@
   ],
   "max": null,
   "jp": "それに対して、対処する術が今の私には決定的に[n]欠けている。[pause:00000000]カシマレイコという名前が頭の中に蘇る。[w]『右足いるか？』[pause:1e000400]そう問いかけてくる幽霊・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "And I was utterly lacking in any means of dealing with it. [pause:00000000]The name Kashima Reiko came back to me.[w]'Do you need your right leg?' [pause:1e000400]The ghost who asks you that...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4330,8 +4330,8 @@
   ],
   "max": null,
   "jp": "まさか、そんなことは・・・[w]「あ」[w][c:01f7:8080808000003600][c:01f6:e0013700e12e00000000][c:01f7:0000008000000000][c:01f7:0000000032000000][c:01f6:00003700e12e32000000][wait:50][c:01f7:0000000000003600][wait:10][c:01fc:0000e02e0000]窓の外側に、スウッと何かが横切ったように見えた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "No, surely that couldn't be...[w]\"Ah!\"[w][c:01f7:8080808000003600][c:01f6:e0013700e12e00000000][c:01f7:0000008000000000][c:01f7:0000000032000000][c:01f6:00003700e12e32000000][wait:50][c:01f7:0000000000003600][wait:10][c:01fc:0000e02e0000]Something seemed to glide past on the other side of the window.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4347,8 +4347,8 @@
   ],
   "max": null,
   "jp": "あれが・・・視線の主なのだろうか？[w]しかし、あれは[c:00cf:0800]・・・[c:00cf:0200]確かに人のように見えた。[w]今、私の身の回りに[c:00cf:0800]・・・[c:00cf:0200]何が起こっていると言うのだろう・・・[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "Was that... what had been watching me?[w]But it had[c:00cf:0800]...[c:00cf:0200] definitely looked like a person.[w]Just what[c:00cf:0800]...[c:00cf:0200] was going on around me...?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4466,8 +4466,8 @@
   ],
   "max": null,
   "jp": "「どうしたんですか？[pause:14000400] こんなところで」[w]「何でもないわ。ところで、いつからそこに？」[w]「え？[pause:14000400] 今通りかかったところですけど・・・それが何か？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Is something wrong? [pause:14000400]What are you doing in here?\"[w]\"It's nothing. More to the point, how long have you been there?\"[w]\"Huh? [pause:14000400]I was only just passing by... Why do you ask?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4500,8 +4500,8 @@
   ],
   "max": null,
   "jp": "「あのぉ・・・[pause:1e000400]いえ・・・何でもないです」[w]「言いたいことがあるなら言いなさい」[w]「いえ！ ホント、いいんです」[w][c:0392:6a0180800000][c:01f7:0000000032000100]そう言って津積くんは走り去ってしまった。[c:0393:6a01c8000000][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ummm... [pause:1e000400]No... it's nothing.\"[w]\"If you have something to say, say it.\"[w]\"No! Really, it's all right!\"[w][c:0392:6a0180800000][c:01f7:0000000032000100]And with that, Tsutsumi-kun ran off.[c:0393:6a01c8000000][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4585,8 +4585,8 @@
   ],
   "max": null,
   "jp": "鏑木がうわ言で残した『カシマレイコ』・・・。[w]この都市伝説と関係があると考えるのは、どうだろう？[w]私らしくない考え方だとは承知しているが・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "The words Kaburagi had left behind in his delirium: 'Kashima Reiko'...[w]What if I were to assume a connection with that urban legend?[w]It wasn't like me to think this way. I was well aware of that, but...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4619,8 +4619,8 @@
   ],
   "max": null,
   "jp": "「[c:00cd:feff]先生[c:00ce][c:00cf:0800]・・・[c:00cf:0200]高田先生」[w][c:0394:8703][c:01f7:8080808014000000][wait:20][c:02be:1400010a0400][c:044e:14000001c800][c:00cd:03ff]「わぁ！[c:00ce][wait:20][c:02be:0000010a0000] び、びっくりしたなぁ・・・いきなり声をかけるなよ」[w]「すみません・・・それ、今日のレポートですか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cd:feff]Doctor[c:00ce][c:00cf:0800]...[c:00cf:0200] Dr. Takada.\"[w][c:0394:8703][c:01f7:8080808014000000][wait:20][c:02be:1400010a0400][c:044e:14000001c800][c:00cd:03ff]\"Whoa! [c:00ce][wait:20][c:02be:0000010a0000]Y-You startled me... Don't just speak up out of nowhere like that.\"[w]\"I'm sorry... Is that today's report?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4636,8 +4636,8 @@
   ],
   "max": null,
   "jp": "「え？ ああ、いや、何でもないんだ」[w]そう言いながら、高田先生はパソコンのファイルを閉じる。[c:0392:e30080800000][w]「あの、先生。さっきの落合っていう・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hm? Oh, no, it's nothing.\"[w]As he said it, Dr. Takada closed the file on his computer.[c:0392:e30080800000][w]\"Um, Doctor. About that man Ochiai from before...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4653,8 +4653,8 @@
   ],
   "max": null,
   "jp": "「ああ、あの男か。どうした？ 何かあったか？」[w]「いえ、福岡くんとは仲良く話していただけなんですけど。[w]一体、何が目的で彼に取材しようとしているのかと・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ah, him. What about him? Did something happen?\"[w]\"No, all he did was have a friendly chat with Fukuoka-kun.[w]I just wonder what he could be after, wanting to interview him...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4670,8 +4670,8 @@
   ],
   "max": null,
   "jp": "「まぁ、三流スポーツ紙だからなぁ[c:00cf:0800]・・・[c:00cf:0200][n]面白おかしく書くようなことだけはやめてほしいものだ。[n]福岡くんが傷つくからな」[w]「そうですね・・・それだけは・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well, it is a third-rate sports paper[c:00cf:0800]...[c:00cf:0200] I only hope they don't write it up as some sort of amusing story. It would hurt Fukuoka-kun.\"[w]\"Yes... Anything but that...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4806,8 +4806,8 @@
   ],
   "max": null,
   "jp": "「わかりました。[wait:20]ところで先生、鏑木さんの件なんですが[c:00cf:0800]・・・[c:00cf:0200][n]やはりショック死なのでしょうか？」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]「[c:00cf:0600]・・・・・・・・・[c:00cf:0200]あの、先生[c:00cf:0600]・・・・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I will. [wait:20]By the way, Doctor, about Kaburagi-san[c:00cf:0800]...[c:00cf:0200] Was it death from shock after all?\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]\"[c:00cf:0600]...[c:00cf:0200]Um, Doctor[c:00cf:0600]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4823,8 +4823,8 @@
   ],
   "max": null,
   "jp": "「何だね？ 津積くん」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]「あ、いえ・・・何でもないです[c:00cf:0800]・・・[c:00cf:0200]すいません」[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000000][wait:20]「・・・何だか、みんな煮え切らないな」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]「・・・・・・すいません、どうぞ続けて下さい」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"What is it, Tsutsumi-kun?\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]\"Oh, no... it's nothing[c:00cf:0800]...[c:00cf:0200] I'm sorry.\"[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000000][wait:20]\"...Everybody seems to be holding something back today.\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]\"...I'm sorry. Please, go on.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4874,8 +4874,8 @@
   ],
   "max": null,
   "jp": "「・・・そうですね。詳しくは明日の検死で・・・」[w][c:01f7:8080808014000000][wait:20]「そうだ。キミの腕にかかってるんだよ、式部くん。[w]今日はもう、ゆっくり休みなさい」[w]「はい、わかりました。それではお先に・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...That's true. We'll know more after tomorrow's autopsy...\"[w][c:01f7:8080808014000000][wait:20]\"Indeed. It all rests on your skill, Shikibu-kun.[w]Now, go home and get a good rest.\"[w]\"Yes, Doctor. I'll be going, then...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5010,8 +5010,8 @@
   ],
   "max": null,
   "jp": "「ええ、ぼく、もうすぐあがれますから・・・[n]そしたら、どうでしょう？[pause:1e000400]あの、フレンチなんか[n]いいかなぁと思いまして・・・」[w]「・・・そうねぇ・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes, I'm off duty soon... So, after that, how about it? [pause:1e000400]Um, I was thinking French food might be nice...\"[w]\"...Let me see...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5078,8 +5078,8 @@
   ],
   "max": null,
   "jp": "「そうね。[pause:1e000400]今日は疲れたし、美味しいものでも食べたいわ。[w]・・・行きましょう」[w][c:0393:b40364000000][c:0386:0400000000000000][c:0387][c:0388:04006400][c:01f7:8080808014000100][wait:20]「ほ、本当ですか！？[pause:1e000400] やった！！」[w]「そんなに嬉しいこと？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"All right. [pause:1e000400]I'm tired today, and I'd like to eat something good.[w]...Let's go.\"[w][c:0393:b40364000000][c:0386:0400000000000000][c:0387][c:0388:04006400][c:01f7:8080808014000100][wait:20]\"R-Really!? [pause:1e000400]Yes!!\"[w]\"Is it such a thrill?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5163,8 +5163,8 @@
   ],
   "max": null,
   "jp": "「式部先生！[pause:1e000400] とりあえずシャンパンですか？」[w]「そうね・・・そうしましょうか」[w]「すいません！[pause:1e000400] シャンパンをグラスで二つ！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Dr. Shikibu! [pause:1e000400]Shall we start with champagne?\"[w]\"Let me see... Yes, let's.\"[w]\"Excuse me! [pause:1e000400]Two glasses of champagne, please!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5180,8 +5180,8 @@
   ],
   "max": null,
   "jp": "「かしこまりました」[w]上品そうな店員が、カウンターから答える。[n]すぐにシャンパンは運ばれてきた。[w]津積くんは珍しく真剣な表情をしている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Certainly, sir.\"[w]The refined-looking bartender answered from behind the counter. The champagne arrived in no time.[w]Tsutsumi-kun wore an unusually serious expression.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5248,8 +5248,8 @@
   ],
   "max": null,
   "jp": "「ま、任せてくださいよ。それくらいは・・・」[w]そう言いながら、津積くんは自分の財布を取り出して[n]中身を確認し始めた。[w]大人の男なら・・・やらない仕草だな。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"L-Leave it to me. I can manage that much...\"[w]With these words, Tsutsumi-kun took out his wallet and started checking what was in it.[w]Not something a grown man... would do.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5316,8 +5316,8 @@
   ],
   "max": null,
   "jp": "「ち、違いますよ！[pause:14000400] さっきの微笑み方とか・・・ぼくとそれほど[n]歳は変わらないのに・・・・・・[w]大人の女性って感じがします・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"N-No, I'm not! [pause:14000400]It's the way you smiled just now, and... We're practically the same age, but...[w]there's something so mature about you...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5333,8 +5333,8 @@
   ],
   "max": null,
   "jp": "「つまりオバサンってことじゃない」[w]「ですから違いますって。[pause:00000000]いい意味で・・・[n]大人だなぁって[c:00cf:0800]・・・[c:00cf:0200]素直に思ってるんですから」[w]「そう、ありがとう・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"In other words, an old lady.\"[w]\"I'm telling you, that's not it! [pause:00000000]I mean it in a good way... You're so mature[c:00cf:0800]...[c:00cf:0200] That's honestly what I think.\"[w]\"Do you? Thank you...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5350,8 +5350,8 @@
   ],
   "max": null,
   "jp": "「じゃあ、食事を注文しますか」[w]「そうねぇ・・・・・・じゃあ・・・・・・」[w]こうして外で会ってみると、この津積くんという青年は[n]なかなかの好男子のようだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well, shall we order?\"[w]\"Let me see... Then I'll have...\"[w]Seeing Tsutsumi-kun outside of work like this, I realized he was quite a handsome young man.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5435,8 +5435,8 @@
   ],
   "max": null,
   "jp": "それから私たちは色々な話をしながら食事をした。[w]普段は見られない津積くんの表情、日常[c:00cf:0800]・・・[c:00cf:0200]そういったもの[n]に関心を抱き始めていた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "After that, we talked about all sorts of things over dinner.[w]The faces Tsutsumi-kun never showed at work, his everyday life[c:00cf:0800]...[c:00cf:0200] I was beginning to take an interest in such things.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5486,8 +5486,8 @@
   ],
   "max": null,
   "jp": "「あの・・・先生？」[w]「何？」[w]「高田先生とは・・・その[c:00cf:0800]・・・[c:00cf:0200]何かあるんですか？」[w]「何かって、何よ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Um... Doctor?\"[w]\"What?\"[w]\"You and Dr. Takada... Is there, um[c:00cf:0800]...[c:00cf:0200] something between you?\"[w]\"Something? Such as what?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5605,8 +5605,8 @@
   ],
   "max": null,
   "jp": "夢の中に現れるというカシマレイコ・・・[c:01f7:0000000064002b00][c:01f7:8080808064001700][c:00d8:0000000032000000][c:01f7:0000000032008500][wait:150][c:00d8:8080808032000000][c:01f7:8080808032008500][wait:50][w]さっきの『右足いるか？』[pause:1e000400]というイタズラ書き・・・[n]カシマレイコの話を聞いた直後にあれは・・・[n]正直、少々肝を冷やした。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Kashima Reiko, who is said to appear in dreams...[c:01f7:0000000064002b00][c:01f7:8080808064001700][c:00d8:0000000032000000][c:01f7:0000000032008500][wait:150][c:00d8:8080808032000000][c:01f7:8080808032008500][wait:50][w]And the scrawl I had seen, 'Do you need your right leg?'[pause:1e000400]... Coming right after I'd heard the story of Kashima Reiko... Frankly, it had sent a bit of a chill through me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5707,8 +5707,8 @@
   ],
   "max": null,
   "jp": "オカルトという言葉は余り使いたくないが、[n]きっとその言葉が一番しっくりとくるであろうその事件は、[n]大きな傷跡となり、私の背中に残っている。[pause:00000000][n]まるで刻印のように・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "I don't much like to use the word 'occult,' but it is surely the one that fits that case best. And the case remains on my back, in the form of a large scar. [pause:00000000]Like a brand...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5741,8 +5741,8 @@
   ],
   "max": null,
   "jp": "もう・・・あれからどれくらいの月日が流れたのだろう[c:00cf:0800]・・・[c:00cf:0200][n]私は当時まだ学生で・・・付き合っていた男性がいた。[w]その彼が事件に深く関わっているのだが・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "How much time... had gone by since then[c:00cf:0800]...?[c:00cf:0200] I was still a student in those days... and there was a man I was seeing.[w]He was deeply involved in that case...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5758,8 +5758,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600]・・・・・・・・・[c:00cf:0200]もうやめよう[c:00cf:0600]・・・・・・・・・[c:00cf:0200]過去の話を思い出した[n]ところで、何かが変わるわけではない。[w]むしろ、袋小路に迷い込むだけだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600]...[c:00cf:0200]Enough of this[c:00cf:0600]...[c:00cf:0200] Dredging up the past wouldn't change anything.[w]It would only lead me into a blind alley.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5877,8 +5877,8 @@
   ],
   "max": null,
   "jp": "突然、多量の爪が排水溝から溢れてきた。[pause:00000000]それはまるで[n]映像を逆再生しているかのように、排水溝から次々と出て[n]くる[c:00cf:0800]・・・[c:00cf:0200]いつしか足下は爪で一杯になっていた・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "Suddenly, a great mass of nails came welling up out of the drain. [pause:00000000]Like a film played backward, they came out of the drain one after another[c:00cf:0800]...[c:00cf:0200] Before I knew it, the floor around my feet was covered in nails...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5979,8 +5979,8 @@
   ],
   "max": null,
   "jp": "大きさや形状からして・・・それは足の爪[c:00cf:0800]・・・[c:00cf:0200]大小様々な足の[n]爪のように見える。[pause:00000000]シャワーを出しっ放しにしていたせいで[n]バスタブは爪が浮いたお湯で一杯になっている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Judging by the size and shape... it was a toenail[c:00cf:0800]...[c:00cf:0200] They looked like toenails, large ones and small ones. [pause:00000000]I had left the shower running, and the bathtub was now full of hot water with nails floating in it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6064,8 +6064,8 @@
   ],
   "max": null,
   "jp": "しかし、なかなか寝付けない。[pause:00000000]どうしても、今日、病院で[n]起こったことがフラッシュバックしてくる。[w]眠ってしまおうと思っても[c:00cf:0800]・・・・・・[c:00cf:0200]眠れない[c:00cf:0800]・・・[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "But sleep was slow to come. [pause:00000000]Try as I might, the events at the hospital that day kept flashing back.[w]I tried to drop off[c:00cf:0800]...[c:00cf:0200] but I couldn't sleep[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6132,8 +6132,8 @@
   ],
   "max": null,
   "jp": "[c:00d4:aa00][c:00d6:4600]オカルトを・・・[pause:1e000400]認めるわけにはいかない・・・[pause:96000400][c:00d8:0000000064000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d4:aa00][c:00d6:4600]cannot allow myself...[pause:1e000400] to accept the occult...[pause:96000400][c:00d8:0000000064000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6183,8 +6183,8 @@
   ],
   "max": null,
   "jp": "「今日はずいぶんとゆっくりな出勤だな」[w]時計を見ると、すでに昼の１２時を回ったところだった。[w]「すみません・・・ちょっと体調が優れなくて・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You're coming in rather late today.\"[w]I looked at the clock. It was already past 12 noon.[w]\"I'm sorry... I wasn't feeling very well...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6268,8 +6268,8 @@
   ],
   "max": null,
   "jp": "「ああ、そうだな。キミの専門だ」[w]「すみません[c:00cf:0800]・・・[c:00cf:0200]私が遅刻したせいですね」[w]「いや、私も専門外なのに余計なことをした」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes, that's true. It's your specialty.\"[w]\"I'm sorry[c:00cf:0800]...[c:00cf:0200] It's because I was late.\"[w]\"No, I had no business meddling outside my own field.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6302,8 +6302,8 @@
   ],
   "max": null,
   "jp": "「・・・ええ・・・そうですね」[w][c:0392:350180800000][c:01f7:0000000014000000][wait:20][c:01f7:6060608032001f00][wait:50]「やはり鏑木は右手に強力な酸[c:00cf:0800]・・・[c:00cf:0200][var:1110]か何かを[n]浴びせられている。[pause:00000000]それによる[var:1210]というのが[n]結論だな」[c:0321:01006304][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...Yes... It is.\"[w][c:0392:350180800000][c:01f7:0000000014000000][wait:20][c:01f7:6060608032001f00][wait:50]\"As we thought, a powerful acid was thrown on Kaburagi's right hand[c:00cf:0800]...[c:00cf:0200] [var:1110] or something like it. [pause:00000000]The conclusion is [var:1210] as a result of that.\"[c:0321:01006304][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6319,8 +6319,8 @@
   ],
   "max": null,
   "jp": "「警察のほうでは、どう見ているんでしょう？」[w]「さぁ？[pause:14000400] とりあえず[var:1310]の女性は取り調べを[n]受けているみたいだよ」[w]婚約者・・・あの鏑木輝充に付き添っていた女性か。[c:0321:01006104][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"How do the police see it, I wonder?\"[w]\"Who knows? [pause:14000400]For the time being, it seems they're questioning the woman, his [var:1310].\"[w]His fiancee... The woman who had been at Terumitsu Kaburagi's side, then.[c:0321:01006104][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6387,8 +6387,8 @@
   ],
   "max": null,
   "jp": "「あ、もしかして落合って男のことで悩んでるのか？」[w][c:01f7:0000000014000000][c:0193:0000000014000100][wait:20][c:01f7:6060608014000300]「え？[pause:1e000400] ・・・いえ、そういうわけでは・・・」[w]「あの男は信用しないほうがいい」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ah, is it that man Ochiai who's bothering you?\"[w][c:01f7:0000000014000000][c:0193:0000000014000100][wait:20][c:01f7:6060608014000300]\"Hm? [pause:1e000400]...No, it isn't that...\"[w]\"You'd do better not to trust him.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6404,8 +6404,8 @@
   ],
   "max": null,
   "jp": "「ええ。信用するつもりはありません」[w]「どうも言動が怪しいし、何を目的に動いているのか、[n]なかなかつかめないしな」[w][c:01f7:0000000014000300][wait:20][c:0193:8080808014000100][c:01f7:8080808014000000]「・・・そうですね、気をつけます」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Right. I have no intention of trusting him.\"[w]\"The way he talks and acts is suspicious, and it's hard to get a grip on what he's after.\"[w][c:01f7:0000000014000300][wait:20][c:0193:8080808014000100][c:01f7:8080808014000000]\"...That's true. I'll be careful.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6438,8 +6438,8 @@
   ],
   "max": null,
   "jp": "「大丈夫です。落合という男には注意しますから」[w]確かに高田先生の言うとおりだろう。[w]福岡くんにカシマレイコの話なんかして何がしたいのか[n]皆目見当がつかない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Don't worry. I'll keep an eye on that man Ochiai.\"[w]Dr. Takada was surely right.[w]What Ochiai hoped to achieve by telling Fukuoka-kun about Kashima Reiko, I hadn't the faintest idea.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6455,8 +6455,8 @@
   ],
   "max": null,
   "jp": "「私、あとで霊安室を見てきますね」[w]「ああ、[pause:1e000400]警察も本職の意見がほしいだろうからな。[w]よろしく頼むよ」[w]「はい、わかりました」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I'll go and take a look in the morgue later.\"[w]\"Good. [pause:1e000400]I'm sure the police would like a specialist's opinion.[w]I'm counting on you.\"[w]\"Yes, Doctor.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6472,8 +6472,8 @@
   ],
   "max": null,
   "jp": "そのとき、誰かが研究室のドアをノックした。[w]「すいません・・・・・・」[w]今にも消え入りそうな声が、扉の向こうから聞こえてくる。[w]誰だろう？[p]",
-  "en": "",
-  "status": "new",
+  "en": "Just then, someone knocked on the office door.[w]\"Excuse me...\"[w]The voice that came from behind the door was so faint that it seemed about to fade away.[w]Who could it be?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6523,8 +6523,8 @@
   ],
   "max": null,
   "jp": "私は片手で彼女を室内へと促して、扉を閉めた。[w]彼女はスウッと、音も立てずに室内へと入っていく。[w]何だか・・・物静かそうな感じである。[p]",
-  "en": "",
-  "status": "new",
+  "en": "With one hand I ushered her into the room, and then I closed the door.[w]She glided inside without making a sound.[w]She seemed... a quiet sort of person.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6540,8 +6540,8 @@
   ],
   "max": null,
   "jp": "その女性は右手に不釣り合いな手袋をしている。[w]それがまた、彼女の[rb:はかな]儚[/rb]げな印象を強めていたのかも[n]しれない。[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]「あ、どうぞ。そちらへ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "On her right hand she wore a glove that didn't suit her.[w]Perhaps that was what made her seem all the more fragile.[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]\"Please, have a seat over there.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6625,8 +6625,8 @@
   ],
   "max": null,
   "jp": "報告書をゆっくりと眺める彼女の姿は、まるで何かの絵画[n]のようにも見える。[pause:1e000400][c:0392:350180800000]それくらい優雅で[rb:はかな]儚[/rb]げに思えたのだ。[w]「鏑木さんの死因なんだが・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "As she slowly looked over the report, she might have been a figure in a painting. [pause:1e000400][c:0392:350180800000]That was how graceful and fragile she seemed to me.[w]\"About the cause of Kaburagi-san's death...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6659,8 +6659,8 @@
   ],
   "max": null,
   "jp": "「・・・そうですか・・・」[w]比佐子さんは感情のない声で答える。[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]「この検死報告書は警察に提出される。[w]もし当日の様子を知っているなら教えてくれないか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...I see...\"[w]Hisako-san answered in a voice without emotion.[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]\"This autopsy report will be submitted to the police.[w]If you know anything about what happened that day, would you tell us?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6710,8 +6710,8 @@
   ],
   "max": null,
   "jp": "「・・・警察の方には全部話しました・・・。[w]私にアリバイがないということで疑っているようです・・・」[w]薄っすら笑みを浮かべた比佐子さんの表情は、失礼[n]ながらマネキン人形のそれに似ていた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...I have told the police everything...[w]I have no alibi, so they seem to suspect me...\"[w]There was a faint smile on Hisako-san's face. It was rude of me, but it reminded me of a mannequin's.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6778,8 +6778,8 @@
   ],
   "max": null,
   "jp": "「私たち・・・北海道の出身なんです・・・。[w]それで・・・その日は[var:1510]に会うために、[n]一緒に出かける予定でした。[c:00cf:0800]でも・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"We are... from Hokkaido, both of us...[w]And so... that day, we were planning to go together to see a [var:1510]. [c:00cf:0800]But...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6795,8 +6795,8 @@
   ],
   "max": null,
   "jp": "「鏑木さんは行かなかった？」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000200][wait:20]「・・・はい、その日はいつも以上に暗く落ち込んでいて・・・[w]やはり行くのをやめると言い出したんです[c:00cf:0800]・・・[c:00cf:0200][n]だから私は一人で・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Kaburagi-san didn't go?\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000200][wait:20]\"...No. That day he was even more gloomy and depressed than usual...[w]He said that he would not go after all[c:00cf:0800]...[c:00cf:0200] So I went alone...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6863,8 +6863,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600][c:00d6:5800]「・・・・・・・・・『カシマレイコ』・・・・・・・・・と」[wait:200][c:0321:01006a04]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600][c:00d6:5800]\"...'Kashima Reiko'... he said.\"[wait:200][c:0321:01006a04]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6897,8 +6897,8 @@
   ],
   "max": null,
   "jp": "「あの・・・カシマレイコというのは？」[w]高田先生はカシマレイコを知らない様子だ。[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000200][wait:20]「・・・今、流行している都市伝説の[rb:たぐい]類[/rb]みたいです・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Excuse me... Who is this Kashima Reiko?\"[w]Dr. Takada didn't seem to know about Kashima Reiko.[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000200][wait:20]\"...It seems to be some kind of urban legend that is going around now...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6914,8 +6914,8 @@
   ],
   "max": null,
   "jp": "「都市伝説ねぇ[c:00cf:0800]・・・[c:00cf:0200]何だって、そんなことを[n]口走ったんだろう、鏑木さんは・・・？」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000200][wait:20]「・・・さぁ？ そこまでは知りません・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"An urban legend, hm[c:00cf:0800]...[c:00cf:0200] Why would Kaburagi-san blurt out a thing like that, I wonder...?\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000200][wait:20]\"...I'm afraid... I don't know that much...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6931,8 +6931,8 @@
   ],
   "max": null,
   "jp": "さっきから気になっていたのだが、高田先生の[n]比佐子さんに対する話しぶりは、まるで昔から[n]知っている人への話し方のように思える。[w]二人は知り合いなのだろうか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "Something had been bothering me for a while. The way Dr. Takada talked to Hisako-san, it was as though he were speaking to someone he had known for a long time.[w]Did the two of them know each other?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7067,8 +7067,8 @@
   ],
   "max": null,
   "jp": "「津積くん、知り合いなのかね？」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]「ええ・・・・・・小学校の[var:1610]で[c:00cf:0800]・・・・・・[c:00cf:0200][n]鏑木も同じクラスだったんです・・・・・・」[c:0321:01006404][c:0321:01006204][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Tsutsumi-kun, do you know her?\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]\"Yes... She was my [var:1610] in elementary school[c:00cf:0800]...[c:00cf:0200] Kaburagi was in the same class, too...\"[c:0321:01006404][c:0321:01006204][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7118,8 +7118,8 @@
   ],
   "max": null,
   "jp": "「いえ・・・その・・・昨日はホントに慌てていて[c:00cf:0800]・・・[c:00cf:0200]ほら、一刻を[n]争う事態だったでしょ？ だから言い出せなくて・・・」[w][c:01f7:0000000014008400][wait:20][c:01f7:0000000032001e00][c:01f7:8080808014008500][c:01f7:8080808014000200][wait:20][c:0389:64008000]「・・・それは私も同じです・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"No... I mean... I was really flustered yesterday[c:00cf:0800]...[c:00cf:0200] You know, every second counted, right? So I couldn't bring it up...\"[w][c:01f7:0000000014008400][wait:20][c:01f7:0000000032001e00][c:01f7:8080808014008500][c:01f7:8080808014000200][wait:20][c:0389:64008000]\"...It was the same for me...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7169,8 +7169,8 @@
   ],
   "max": null,
   "jp": "「でも、どうして、お前が？」[w]「彼女は鏑木さんの婚約者よ、津積くん」[w]「え！？ 婚約者[c:00cf:0800]・・・・・・[c:00cf:0200]鏑木と？」[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000200][wait:20]「・・・ええ。先日、婚約したばかりだったの・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"But what are you doing here?\"[w]\"She is Kaburagi-san's fiancee, Tsutsumi-kun.\"[w]\"What!? Fiancee[c:00cf:0800]...?[c:00cf:0200] Kaburagi's?\"[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000200][wait:20]\"...Yes. We had only just become engaged, the other day...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7271,8 +7271,8 @@
   ],
   "max": null,
   "jp": "高田先生と知り合いの比佐子さん・・・[w]そして、津積くんと同級生の比佐子さん・・・[pause:1e000400][rb:かぶらぎてるみつ]鏑木輝充[/rb]の[n]死が人を結びつけた。これは偶然だろうか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "Hisako-san, an acquaintance of Dr. Takada's...[w]And Hisako-san, a classmate of Tsutsumi-kun's... [pause:1e000400]The death of Terumitsu Kaburagi had brought these people together. Was it a coincidence?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7322,8 +7322,8 @@
   ],
   "max": null,
   "jp": "「どうしてもっと早く言わないんだ！」[w]「す、すいません・・・彼女がいることに驚いてしまって・・・」[w]「もういい[c:00cf:0800]・・・[c:00cf:0200]すぐに行くと伝えておいてくれ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Why didn't you say so sooner!\"[w]\"I-I'm sorry... I was so surprised to see her here...\"[w]\"Never mind[c:00cf:0800]...[c:00cf:0200] Tell him I'll be right there.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7424,8 +7424,8 @@
   ],
   "max": null,
   "jp": "鏑木輝充も死の間際にその名前を呼んでいたという。[w]そして、昨日、その名前を６０７号室で聞いてから、[n]私の周りでも不可思議な出来事が立て続けに[n]起こっている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "They said that Terumitsu Kaburagi, too, had been calling that name on the verge of death.[w]And ever since I heard it in Room 607 yesterday, one mysterious thing after another had been happening around me as well.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7628,8 +7628,8 @@
   ],
   "max": null,
   "jp": "「ここでもカシマレイコかい？」[w]突然、ドアの方から声がして、私は振り返る。[w]そこには、あの男[c:00cf:0800]・・・[c:00cf:0200]落合が立っていた。[w]「ここは部外者は立ち入り禁止です！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Kashima Reiko here, too, eh?\"[w]A voice came suddenly from the direction of the door, and I turned around.[w]There stood that man[c:00cf:0800]...[c:00cf:0200] Ochiai.[w]\"This area is off-limits to outsiders!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7662,8 +7662,8 @@
   ],
   "max": null,
   "jp": "「そんな・・・６０７号室の福岡くんがうなされてたんで、[n]先生を呼びに来たんだよ[c:00cf:0800]・・・[c:00cf:0200][n]まぁ、帰れって言うなら帰るがね・・・」[w]「え？[pause:1e000400] 福岡くんが？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Aw, come on... Fukuoka-kun in Room 607 was moaning in his sleep, so I came to get you, Doc[c:00cf:0800]...[c:00cf:0200] Well, if you're telling me to go, I'll go...\"[w]\"What? [pause:1e000400]Fukuoka-kun was?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7679,8 +7679,8 @@
   ],
   "max": null,
   "jp": "「あなた！[pause:14000400] 変な取材でもしたんじゃ・・・！」[w]「そいつは言いがかりだ。[pause:14000400]俺は善意の第三者として、[n]先生を呼びに来ただけなんだから」[w]「・・・わかりました。[pause:14000400]あなたは早く帰ってください」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You! [pause:14000400]Don't tell me you did some sort of strange interview with him...!\"[w]\"Now that's a false accusation. [pause:14000400]I only came to get you as a well-meaning third party, Doc.\"[w]\"...I understand. [pause:14000400]Now please go home, and quickly.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7696,8 +7696,8 @@
   ],
   "max": null,
   "jp": "私は６０７号室へ急いだ。[pause:14000400]福岡くんに何があったのだろう？[w]落合も私のあとをつけてきている。[w]一緒に６０７号室へ向かうつもりなのだろう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I hurried to Room 607. [pause:14000400]What could have happened to Fukuoka-kun?[w]Ochiai was following along behind me.[w]He evidently meant to come to Room 607 with me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7713,8 +7713,8 @@
   ],
   "max": null,
   "jp": "「大丈夫！？ 福岡くん！」[w]福岡くんは背を向けたままベッドに腰掛けていた。[w][c:01f7:8080808014000400][wait:20]「[c:00cf:0600]・・・・・・・・・[c:00cf:0200]あ、先生[c:00cf:0600]・・・・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Are you all right!? Fukuoka-kun!\"[w]Fukuoka-kun was sitting on the bed with his back to us.[w][c:01f7:8080808014000400][wait:20]\"[c:00cf:0600]...[c:00cf:0200]Oh, Doctor[c:00cf:0600]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7798,8 +7798,8 @@
   ],
   "max": null,
   "jp": "『右足いるか？』",
-  "en": "",
-  "status": "new",
+  "en": "'Do you need your right leg?'",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7815,8 +7815,8 @@
   ],
   "max": null,
   "jp": "『右足いるか？』",
-  "en": "",
-  "status": "new",
+  "en": "'Do you need your right leg?'",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7832,8 +7832,8 @@
   ],
   "max": null,
   "jp": "『左足いるか？』",
-  "en": "",
-  "status": "new",
+  "en": "'Do you need your left leg?'",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7849,8 +7849,8 @@
   ],
   "max": null,
   "jp": "『左足いるか？』",
-  "en": "",
-  "status": "new",
+  "en": "'Do you need your left leg?'",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7866,8 +7866,8 @@
   ],
   "max": null,
   "jp": "[c:0392:340040800000][c:057b:06011e0012271e000100][c:057a:602020801e000100]「『右足いるか？』 [c:057a:6020208000000000][c:057a:0000000032000000][c:057b:f0001e00112732000000][c:057a:0000000032000100][c:0392:340080400000][c:057b:3c006e0012271e000300][c:057a:602020801e000300]『左足いるか？』[c:057a:6020208000000200][c:057b:52006e00112732000200][c:057a:0000000032000200][c:057a:0000000032000300] って、聞かれて[c:00cf:0800]・・・・・・[c:00cf:0600][n]でも、答える間もなくって・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:0392:340040800000][c:057b:06011e0012271e000100][c:057a:602020801e000100]\"She asked me, 'Do you need your right leg?' [c:057a:6020208000000000][c:057a:0000000032000000][c:057b:f0001e00112732000000][c:057a:0000000032000100][c:0392:340080400000][c:057b:3c006e0012271e000300][c:057a:602020801e000300]'Do you need your left leg?'[c:057a:6020208000000200][c:057b:52006e00112732000200][c:057a:0000000032000200][c:057a:0000000032000300][c:00cf:0800]...[c:00cf:0600] But I didn't even have time to answer...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7900,8 +7900,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0800][c:02bd:8000008000000000][wait:5][c:02bd:0000000002000000][c:01f7:8080808000003700][c:01f8:12012e0250003700][c:01f6:670025ff112750003700][c:01f7:8000000050003700][c:01f7:800000002c012400][c:0392:520080800000][c:044e:64000001ff00][c:00d6:3c00]「カシマレイコに持って行かれちゃったの・・・」[wait:100][c:02bd:0000008064000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0800][c:02bd:8000008000000000][wait:5][c:02bd:0000000002000000][c:01f7:8080808000003700][c:01f8:12012e0250003700][c:01f6:670025ff112750003700][c:01f7:8000000050003700][c:01f7:800000002c012400][c:0392:520080800000][c:044e:64000001ff00][c:00d6:3c00]\"Kashima Reiko took them all away...\"[wait:100][c:02bd:0000008064000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7934,8 +7934,8 @@
   ],
   "max": null,
   "jp": "「・・・・・・うん・・・・・・」[w]福岡くんは何か言いたげな表情をしている。[w]「福岡くん・・・どうしたの？」[w]「[c:00cf:0600]・・・ううん・・・[c:00cf:0200]何でもない・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...Okay...\"[w]Fukuoka-kun looked as if there was something he wanted to say.[w]\"Fukuoka-kun... What is it?\"[w]\"[c:00cf:0600]...Nothing...[c:00cf:0200] It's nothing...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7968,8 +7968,8 @@
   ],
   "max": null,
   "jp": "「あの・・・先生？[pause:1e000400] ちょっとお話が・・・」[w]「何ですか！[pause:1e000400] あなた、まだいたの！？」[w]「大事な話なんでね。[pause:00000000]ちょっと廊下のほうへ・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Uh... Doc? [pause:1e000400]Could I have a word...?\"[w]\"What is it! [pause:1e000400]Are you still here!?\"[w]\"It's important, see. [pause:00000000]Just step out into the hallway for a bit...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8087,8 +8087,8 @@
   ],
   "max": null,
   "jp": "切り落とされなければならなかった[c:00cf:0800]・・・・・・[c:00cf:0200][w]すなわち、切り落とされなければならない理由が[n]そこに存在したということになるのだろうか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "It had to be cut off[c:00cf:0800]...[c:00cf:0200][w]Would that mean there was a reason why it had to be cut off?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8206,8 +8206,8 @@
   ],
   "max": null,
   "jp": "「うん！[pause:1e000400] 今度はもっと怖い話にしてよね」[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]「ははっ、眠れなくなっても知らないぞ」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000400][wait:20]「大丈夫だよ！！」[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]「そうか・・・じゃあ、とっておきの話をな」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Okay! [pause:1e000400]Make it a scarier one this time!\"[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]\"Ha ha, don't blame me if you can't sleep.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000400][wait:20]\"I'll be fine!!\"[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]\"Will you, now... Then I'll give you the best one I've got.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8223,8 +8223,8 @@
   ],
   "max": null,
   "jp": "「どんな話？[pause:1e000400] ちょっとだけ聞かせてよ」[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]「うーん、そうだなぁ[c:00cf:0800]・・・[c:00cf:0200]じゃあ、こういう話はどうだ？[w]香水に[rb:まつ]纏[/rb]わる怖い話・・・」[w][c:0389:64000000]そう言って落合は私を見つめる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"What's it about? [pause:1e000400]Tell me just a little bit!\"[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]\"Hmm, let's see[c:00cf:0800]...[c:00cf:0200] Okay, how about this one?[w]A scary story about perfume...\"[w][c:0389:64000000]As he said this, Ochiai fixed his eyes on me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8257,8 +8257,8 @@
   ],
   "max": null,
   "jp": "「あのな、外国のショッピングセンターでの話だ。[w]香水を格別に安くお譲りします、[n]という看板を掲げて商売をしているヤツらがいた[c:00cf:0800]・・・[c:00cf:0200][n]そいつらは客に近づいてな・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"See, this happened at a shopping center in a foreign country.[w]There were some folks doing business under a sign that said they'd let you have perfume at a special low price[c:00cf:0800]...[c:00cf:0200] They'd come up to a customer, see...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8325,8 +8325,8 @@
   ],
   "max": null,
   "jp": "「ふーん、そんなに怖くないなぁ」[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]「それだけじゃない。中には誘拐された人もいるんだぞ。[w]どうだ？[pause:1e000400] もし君がそんなことになってしまったら・・・？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Huh... That's not very scary.\"[w][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]\"That's not all. Some of 'em even got kidnapped, you know.[w]How about that? [pause:1e000400]What if something like that happened to you...?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8342,8 +8342,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00016d08][slot:20517c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「・・・それは怖いけど[c:00cf:0800]・・・[c:00cf:0200]ぼく、香水なんて買わないもん」[w][c:006a:00016d08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006d08][c:006b][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]「ははっ、そりゃそうだな。ごめん、ごめん。[w]次はもっと怖い話を考えてくるよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00016d08][slot:20517c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"...That is scary, but[c:00cf:0800]...[c:00cf:0200] I don't buy perfume, so I'm okay.\"[w][c:006a:00016d08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006d08][c:006b][c:01f7:0000000014000400][wait:20][c:01f7:8080808014000300][wait:20]\"Ha ha, guess you don't. Sorry, sorry.[w]I'll think up a scarier one for next time.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8410,8 +8410,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00016e08][slot:20544c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]揮発性麻酔剤[c:006a:00016e08][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006e08][c:006b]は、そんなふうには作用してくれないのだ。[w]これはオペの際の麻酔にも同じ事が言える。[w]だから、そんな話は噂にすぎないのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00016e08][slot:20544c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]Volatile anesthetics[c:006a:00016e08][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006e08][c:006b] simply do not work that way.[w]The same can be said of the anesthesia used in surgery.[w]A story like that is nothing more than a rumor.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8546,8 +8546,8 @@
   ],
   "max": null,
   "jp": "「じゃあ、先に出て待ってるよ」[w][c:0392:260280800000]そう言って廊下へと向かっていった。[w][c:01f7:0000000014000300][wait:20]「どうしたの？ 福岡くん[c:00cf:0800]・・・[c:00cf:0200]何かあったのなら先生に話して[n]ちょうだい。ね？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I'll go on ahead and wait outside, then.\"[w][c:0392:260280800000]With that, he headed for the hallway.[w][c:01f7:0000000014000300][wait:20]\"What's wrong, Fukuoka-kun[c:00cf:0800]...?[c:00cf:0200] If something happened, I want you to tell me. All right?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8563,8 +8563,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0400]・・・・・・・・・あのね、先生・・・・・・[c:00cf:0200]」[w]「なに？」[w]福岡くんは布団を半分被りながら、目だけをこちらに[n]向けて[rb:ささや]囁[/rb]く。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0400]...You know what, Doctor...?[c:00cf:0200]\"[w]\"What is it?\"[w]With the covers pulled halfway over his face, Fukuoka-kun turned only his eyes toward me and whispered.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8580,8 +8580,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0600]昨日のこと・・・誰にも言わないでね[c:00cf:0200]」[w]「・・・・・・！！」[w][c:0386:0200000000000000][c:0387][c:0388:02006400]昨日の事[c:00cf:0800]・・・[c:00cf:0200]私の頭の中に、昨日の夜の出来事が[n]フラッシュバックする。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0600]What happened yesterday... Don't tell anybody, okay?[c:00cf:0200]\"[w]\"...!!\"[w][c:0386:0200000000000000][c:0387][c:0388:02006400]What happened yesterday[c:00cf:0800]...[c:00cf:0200] The events of the previous night flashed back through my mind.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8597,8 +8597,8 @@
   ],
   "max": null,
   "jp": "花瓶が飛び交い、福岡くんのベッドが宙に浮いた。[w]あの・・・説明のつかない現象・・・あれは・・・何だったの[n]だろうか[c:00cf:0800]・・・[c:00cf:0200]未だにその正体はわからない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The vases flying about, Fukuoka-kun's bed floating in midair.[w]That... inexplicable phenomenon... What... had it been[c:00cf:0800]...?[c:00cf:0200] I still had no idea what lay behind it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8614,8 +8614,8 @@
   ],
   "max": null,
   "jp": "福岡くんの、その純粋さを[rb:はら]孕[/rb]んだ囁きに、私は思わず[n]背筋に薄ら寒いものを感じずにいられなかった。[w]あのとき・・・福岡くんの意識はあったのか・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "There was such innocence in Fukuoka-kun's whisper that I couldn't help feeling a faint chill run down my spine.[w]Back then... had Fukuoka-kun been conscious...?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8631,8 +8631,8 @@
   ],
   "max": null,
   "jp": "「あの・・・福岡くん？[pause:1e000400] 昨日の夜のことだけど・・・」[w]「・・・・・・・・・」[w]「ねぇ、教えてくれないかな？[n]よくあることなの？[pause:1e000400] ああいう事」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Um... Fukuoka-kun? [pause:1e000400]About last night...\"[w]\"...\"[w]\"Listen, won't you tell me? Does it happen often? [pause:1e000400]That sort of thing.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8648,8 +8648,8 @@
   ],
   "max": null,
   "jp": "「・・・・・・・・・」[w][c:01f7:0000000014000400][wait:20]ダメだ。[n]福岡くんは布団を頭までスッポリと被ってしまっている。[w]もう顔を出してはくれないだろう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...\"[w][c:01f7:0000000014000400][wait:20]It was no use. Fukuoka-kun had pulled the covers right up over his head.[w]I doubted he would show his face again.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8835,8 +8835,8 @@
   ],
   "max": null,
   "jp": "「あの、実はね。取材のことなんだけど・・・」[w]「大事な話って取材のことなの！？」[w]「そう、彼・・・福岡くんはいつ頃この病院へやって来たん[n]だい？ 本人は覚えてないみたいだが・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Uh, the thing is, see, it's about my story...\"[w]\"THIS is your important matter? Your newspaper story!?\"[w]\"Right. That boy... Fukuoka-kun. When was it he came to this hospital? He doesn't seem to remember himself...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8903,8 +8903,8 @@
   ],
   "max": null,
   "jp": "「なぁ、先生。本当は知らないんだろ、福岡くんの病気。[w]こいつは俺が調べたことなんだが、[var:1910]って[n]可能性があるらしいんだ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"C'mon, Doc. Truth is, you don't know, do you? What Fukuoka-kun's got.[w]Now, this is something I dug up myself, but it seems there's a chance it's a [var:1910].\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9005,8 +9005,8 @@
   ],
   "max": null,
   "jp": "「その噂が福岡くんの話と、どうリンクするのか[c:00cf:0800]・・・[c:00cf:0200][n]興味はありませんか、先生？」[w]「ないわ」[w]「はぁ・・・ホントにキツイ先生だなぁ・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"And how does that rumor link up with Fukuoka-kun[c:00cf:0800]...?[c:00cf:0200] Aren't you interested, Doc?\"[w]\"No.\"[w]\"Haah... You really are a tough one, Doc...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9022,8 +9022,8 @@
   ],
   "max": null,
   "jp": "「申し訳ないけど、私もそんなに暇じゃないのよ。[w]用が済んだのでしたら、これで失礼させてもらうわ」[w]「ええ、どうぞどうぞ。[n][pause:1e000400]・・・・・・先生。カシマレイコには、ご用心を」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I'm sorry, but I don't have that much time to spare, either.[w]If you're finished, I'll be excusing myself.\"[w]\"Sure, sure, go right ahead. [pause:1e000400]...Doc. Watch out for Kashima Reiko.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9073,8 +9073,8 @@
   ],
   "max": null,
   "jp": "それには、北海道で起きた[var:1710]で女の子が[n]手に大けがを負ったという話が書かれている。[w]そして、その下には大仰な文字で・・・[n]『カシマレイコの噂が再燃』[pause:1e000400]と書かれている。[w]「これは？」[w]「ウチの新聞。１３年くらい前かな？」[w]「つくづく悪趣味ね・・・」[w]「それはどうも・・・あ、それとこれ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "It told of a [var:1710] in Hokkaido in which a girl had suffered a serious injury to her hand.[w]And below that, in sensational lettering... 'Kashima Reiko Rumors Rekindled.'[pause:1e000400][w]\"What's this?\"[w]\"Our paper. From 13 years ago, or thereabouts.\"[w]\"You people really do have appalling taste...\"[w]\"Why, thank you... Oh, and this, too.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9090,8 +9090,8 @@
   ],
   "max": null,
   "jp": "続けて落合が差し出したのは、何かのリストのようだった。[w]「これは？」[w]「厚生労働省の認可待ち状態の薬品リスト・・・」[w]「どうしてそんなものを！？」[w]「そこはそれ。俺もプロだからねぇ」[n]と、落合はそのリストの中の一つを指さした。[w]「先生。この薬、聞き覚えはないかな？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "What Ochiai handed me next looked like a list of some kind.[w]\"And this?\"[w]\"A list of drugs awaiting approval from the Ministry of Health, Labour and Welfare...\"[w]\"How did you get hold of such a thing!?\"[w]\"Well, now. I'm a professional too, y'know.\"[n]Ochiai pointed to one of the entries on the list.[w]\"Doc. This drug here. Does the name ring a bell?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9107,8 +9107,8 @@
   ],
   "max": null,
   "jp": "「まだ認可されていない薬なんでしょ？ 知るわけないわ」[w]「そうなんだがね。この薬、俺の調べたところによると[n]この院内で処方されているようなんだ・・・」[w]「な！？」[w]驚きのあまり、ほとんど声にならなかった。[w]「しかもね、子供を対象に[n]この[var:1810]しているらしいんだよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"It hasn't been approved yet, has it? How could I possibly know it?\"[w]\"That's just it. According to what I've dug up, this drug's being prescribed right here in this hospital...\"[w]\"Wha--!?\"[w]I was so shocked that hardly any sound came out.[w]\"And get this. It seems the ones they're [var:1810] are children.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9141,8 +9141,8 @@
   ],
   "max": null,
   "jp": "「また来るよ、先生。[w]そのとき、もっと詳しい話をしようか」[w]「ちょ、ちょっと待って！[pause:1e000400] このリスト・・・」[w]「それは先生が持っておくといい」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I'll be back, Doc.[w]We can go into more detail then.\"[w]\"W-Wait a minute! [pause:1e000400]This list...\"[w]\"You'd better hang on to that, Doc.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9209,8 +9209,8 @@
   ],
   "max": null,
   "jp": "「ところで福岡くんの調子はどうだ？」[w]「何だか怖い夢をみたようです。[w]他には・・・特に変わった様子はありません」[w]「そうか。それならいいんだ・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"By the way, how is Fukuoka-kun doing?\"[w]\"It seems he had a scary dream.[w]Other than that... I didn't notice anything unusual.\"[w]\"I see. That's fine, then...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9226,8 +9226,8 @@
   ],
   "max": null,
   "jp": "「せ、先生？ あの・・・これなんですけど・・・」[w]先ほど落合からもらったリスト、高田先生なら何か知って[n]いるかもしれない。[w]「ん？ なんだ？[pause:1e000400] ・・・新薬のリスト？」[w]「あの落合っていう男が・・・この薬はすでに院内で使用され[n]ているって言うんです」[w]「[c:00cf:0600]・・・・・・・・・・・・[c:00cf:0200]」[w]「・・・高田先生？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"D-Doctor? Um... It's about this...\"[w]The list Ochiai had just given me. Dr. Takada might know something about it.[w]\"Hm? What's this? [pause:1e000400]...A list of new drugs?\"[w]\"That man Ochiai... He says this drug is already being used here in the hospital.\"[w]\"[c:00cf:0600]...[c:00cf:0200]\"[w]\"...Dr. Takada?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9243,8 +9243,8 @@
   ],
   "max": null,
   "jp": "高田先生はそのリストを見つめている。[w]「高田先生！？」[w]「・・・・・・ああ、すまん。そんなことはないよ。[pause:00000000]認可されて[n]いない薬品がどうしてここにあるんだ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "Dr. Takada was staring at the list.[w]\"Dr. Takada!?\"[w]\"...Oh, sorry. No, that's not the case. [pause:00000000]Why would a drug that hasn't been approved be here?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9260,8 +9260,8 @@
   ],
   "max": null,
   "jp": "「三流記者の考えそうなことだよ、そんなネタ」[w]「そうですよね」[w]「気にするな。そんな噂・・・ガセネタだから」[w]「ええ、わかってます」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"It's just the sort of story a third-rate reporter would come up with.\"[w]\"Yes, you're right.\"[w]\"Don't let it bother you. A rumor like that... There's nothing to it.\"[w]\"Yes, I know.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9277,8 +9277,8 @@
   ],
   "max": null,
   "jp": "「ところで、福岡くんは・・・その怖い夢・・・」[w]「大丈夫そうでしたよ。話していかれますか？」[w]「いや、大丈夫ならいいんだ。[w]特に興奮したりはしていないんだろう？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"By the way, Fukuoka-kun... This scary dream of his...\"[w]\"He seemed to be all right. Would you like to go in and talk to him?\"[w]\"No, if he's all right, that's fine.[w]He wasn't particularly agitated or anything, was he?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9311,8 +9311,8 @@
   ],
   "max": null,
   "jp": "「早めに行ったほうがいいぞ。暗くなってからだと・・・[w]いや、キミはこの手の話を信じないんだったな」[w]「ええ、まったく信じていません」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You had better go soon. Once it gets dark...[w]No, I forgot. You don't believe in that sort of thing, do you?\"[w]\"No, not in the slightest.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9583,8 +9583,8 @@
   ],
   "max": null,
   "jp": "「ちょ、ちょっと、どういうこと？」[w]何度も何度も確認してみたが、答えは変わらない。[w]鏑木さんの右腕・・・硫酸により損傷した右腕は・・・[n]スッパリと切り落とされている・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"W-Wait, what is this?\"[w]I checked again and again, but the answer stayed the same.[w]Kaburagi-san's right arm... The right arm damaged by sulfuric acid... had been cut clean off...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9685,8 +9685,8 @@
   ],
   "max": null,
   "jp": "両腕で自らの身体を抱え、私はその場にしゃがみ込む。[n][c:00cf:0600]もう[c:00cf:0800]・・・[c:00cf:0600]待つしかないような気がしたから[c:00cf:0800]・・・[w]「・・・・・・・・・さ・・・むい・・・・・・」[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "I wrapped both arms around myself and sank to a crouch right there. [c:00cf:0600]Because I felt[c:00cf:0800]...[c:00cf:0600] there was nothing left to do but wait[c:00cf:0800]...[w]\"...So... cold...\"[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9702,8 +9702,8 @@
   ],
   "max": null,
   "jp": "「て、停電・・・・・・？」[w]しかし、この停電は幸いだったかもしれない。[w]これでエアコンも、しばらくは稼働しないだろう。[w]室温も・・・これで大丈夫だ・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"A b-blackout...?\"[w]And yet, this blackout may have been a stroke of luck.[w]The air conditioning wouldn't be running for a while now.[w]The room temperature... should be all right with this...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9719,8 +9719,8 @@
   ],
   "max": null,
   "jp": "完全な暗闇の中、複数の足音が聞こえてくる。それは・・・[w]私の前を行ったり来たりしている。[w]扉が開いたような音は聞こえなかったが[c:00cf:0800]・・・[c:00cf:0200][n]ということは・・・最初からここに誰かが？[p]",
-  "en": "",
-  "status": "new",
+  "en": "In the pitch darkness, I heard several sets of footsteps. They were...[w]going back and forth in front of me.[w]I hadn't heard anything like a door opening[c:00cf:0800]...[c:00cf:0200] Which meant... someone had been in here from the start?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9736,8 +9736,8 @@
   ],
   "max": null,
   "jp": "足音はずっと左右に動いている。[pause:00000000]こうやって視覚が[n]遮断されると・・・聴覚が非常に敏感になる。[w]聞こうとしなくても、足音は耳から離れない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The footsteps kept moving from left to right and back again. [pause:00000000]Deprived of sight like this... my hearing became extraordinarily acute.[w]I didn't even have to strain to hear them. The footsteps were constantly in my ears.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9753,8 +9753,8 @@
   ],
   "max": null,
   "jp": "突然、灯りを向けられ、私は思わず目を覆った。[w]暗がりの中に人の顔がボウッと浮かんでいる。[w]それは[c:00cf:0800]・・・[c:00cf:0200]心配そうな顔をした高田先生だった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Suddenly a light was turned on me, and I covered my eyes without thinking.[w]A human face hovered dimly in the gloom.[w]It was[c:00cf:0800]...[c:00cf:0200] Dr. Takada, looking worried.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9770,8 +9770,8 @@
   ],
   "max": null,
   "jp": "「高田先生・・・！」[w]「式部くん・・・大丈夫だったか？」[w]「はい・・・何とか・・・」[w]「急に停電になったから・・・大丈夫かと思って」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Dr. Takada...!\"[w]\"Shikibu-kun... Are you all right?\"[w]\"Yes... More or less...\"[w]\"The power went out so suddenly... I was wondering if you were all right.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9821,8 +9821,8 @@
   ],
   "max": null,
   "jp": "「先生は、お一人ですか？」[w]「ん？ ああ、そうだが。どうしてだ？」[w]「いえ・・・何でもありません。ありがとうございます・・・[w]おかげで助かりました」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Are you alone, Doctor?\"[w]\"Hm? Yes, I am. Why?\"[w]\"No... It's nothing. Thank you...[w]You saved me.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9838,8 +9838,8 @@
   ],
   "max": null,
   "jp": "「しかし[c:00cf:0800]・・・[c:00cf:0200]寒いな・・・普段よりも」[w]「ええ・・・段々と[|]室温が下がっていったみたいなんです」[w]「なるほどな。しかし・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"It is cold, though[c:00cf:0800]...[c:00cf:0200] Colder than usual...\"[w]\"Yes... [|]The room temperature seems to have been dropping little by little.\"[w]\"I see. But...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9872,8 +9872,8 @@
   ],
   "max": null,
   "jp": "本当は[c:00cf:0800]・・・[c:00cf:0200]今までに起こったことすべてを先生に話そう[n]かと思ったが[c:00cf:0800]・・・[c:00cf:0200]しかし、それはある側面からオカルトを[n]認めてしまうことになりそうで・・・できなかった。[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "The truth is[c:00cf:0800]...[c:00cf:0200] I had thought of telling him everything that had happened up to now[c:00cf:0800]...[c:00cf:0200] But that, in a sense, would have felt like admitting the occult was real... and I couldn't do it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9957,8 +9957,8 @@
   ],
   "max": null,
   "jp": "警察に証拠を見られたくなかったから[c:00cf:0800]・・・・・・[c:00cf:0200][w]鏑木の右腕消失に事件性があるとしたら、犯人に[n]不利な証拠が残っていたと考えられるのでは・・・・・・？[p]",
-  "en": "",
-  "status": "new",
+  "en": "To hide the evidence from the police[c:00cf:0800]...[c:00cf:0200][w]If there was a crime behind the disappearance of Kaburagi's right arm, could the arm have borne some evidence that would incriminate the culprit...?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10042,8 +10042,8 @@
   ],
   "max": null,
   "jp": "「あの[c:00cf:0800]・・・[c:00cf:0200]停電中のことなんですが・・・」[w]「どうかしたのか？」[w]「高田先生は、そのときすでにいらしてたんですよね？[n]ここに・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Um[c:00cf:0800]...[c:00cf:0200] It's about something during the blackout...\"[w]\"Did something happen?\"[w]\"Dr. Takada, you were already here by then, weren't you? In this room...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10059,8 +10059,8 @@
   ],
   "max": null,
   "jp": "「ああ、そうだが・・・」[w]「[c:00cf:0800]・・・[c:00cf:0200]停電中に足音を聞いたんです」[w]「それは、私の足音じゃないのか？」[w]「いえ、他にも複数の足音を聞いて・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes, I was, but...\"[w]\"[c:00cf:0800]...[c:00cf:0200]During the blackout, I heard footsteps.\"[w]\"Wouldn't those have been mine?\"[w]\"No, I heard others, too, several sets of them...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10297,8 +10297,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00016f08][slot:20b360][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]私は苛立ちを感じていた。 [w]それに由来するものは・・・それに由来する感情は[c:00cf:0800]・・・[c:00cf:0200][n]わかっている。[w]「例えば・・・骨折のバイト[c:006a:00016f08][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006f08][c:006b]の話とか[c:00cf:0800]・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00016f08][slot:20b360][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]I was irritated.[w]And what lay behind it... the feeling that lay behind it[c:00cf:0800]...[c:00cf:0200] I knew perfectly well what it was.[w]\"For example... there's the one about the bone-breaking job[c:006a:00016f08][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006f08][c:006b], and so on[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10331,8 +10331,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00017008][slot:20b4e8][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]「魂の重さ[c:006a:00017008][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01007008][c:006b]は２１グラムだという話とか？」[w]「そうですね。[n]ぼく、ここに来るまで本当に信じてましたもの」[w]「そう・・・そうね・・・私も昔は・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00017008][slot:20b4e8][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]\"And the weight of a soul [c:006a:00017008][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01007008][c:006b]being 21 grams, that sort of story?\"[w]\"That's right. I honestly believed that one until I came here.\"[w]\"Did you... I see... I used to, too, once...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10365,8 +10365,8 @@
   ],
   "max": null,
   "jp": "「人見先生も信じてたんですか？」[w]「ええ、信じてた時期もあったわ。[w]今は・・・完全に否定派だけどね」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You believed it too, Dr. Hitomi?\"[w]\"Yes, there was a time when I did.[w]These days... I'm a complete skeptic, though.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10382,8 +10382,8 @@
   ],
   "max": null,
   "jp": "「そうですか[c:00cf:0800]・・・[c:00cf:0200]あの・・・ところで・・・」[w]「な、何？」[w]「あの・・・この間は楽しかったですね」[w]「そうね・・・久しぶりに[c:00cf:0800]・・・[c:00cf:0200]楽しかったわ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I see[c:00cf:0800]...[c:00cf:0200] Um... By the way...\"[w]\"Y-Yes?\"[w]\"Um... The other day was fun, wasn't it?\"[w]\"Yes, it was... I hadn't had[c:00cf:0800]...[c:00cf:0200] that much fun in a long time.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10399,8 +10399,8 @@
   ],
   "max": null,
   "jp": "「あの、今度・・・またよかったら・・・」[w]「どこかへ遊びにでも行く？」[w]「はい！ 行きましょうよ！」[w]「今度はどんなところへ連れて行ってくれるのかしら？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Um, so, next time... if you'd like to, again...\"[w]\"Shall we go out somewhere?\"[w]\"Yes! Let's!\"[w]\"And what sort of place will you be taking me to this time?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10416,8 +10416,8 @@
   ],
   "max": null,
   "jp": "「そうですね・・・例えば・・・遊園地とか・・・」[w]「[c:00cf:0800]・・・・・・[c:00cf:0200]」[w]「じゃないですよね・・・そうだ、展示会に行きませんか？[w]人見先生、バイク好きでしょ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Let me see... Maybe... an amusement park, or...\"[w]\"[c:00cf:0800]...[c:00cf:0200]\"[w]\"Or maybe not... I know, why don't we go to an exhibition?[w]You like motorcycles, don't you, Dr. Hitomi?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10450,8 +10450,8 @@
   ],
   "max": null,
   "jp": "「そのあとは・・・そうだな・・・[n]また大人な時間を過ごしましょうか？[w]あのバーみたいな所でどうです？」[w]「あなたのお財布とご相談ね」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"After that... let's see... Shall we spend another grown-up evening together?[w]Somewhere like that bar, maybe?\"[w]\"You'd better consult your wallet about that.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10467,8 +10467,8 @@
   ],
   "max": null,
   "jp": "「ははっ、困ったな・・・でも大丈夫です。[w]ぼく、実はお金持ってますから」[w]「そうなの？ そんなふうには・・・」[w]「見えないですか？ 大丈夫。任せてください」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ha ha, that's a tough one... But it's all right.[w]The truth is, I've got money.\"[w]\"Do you? You don't exactly...\"[w]\"Look it? It's all right. Leave it to me.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10484,8 +10484,8 @@
   ],
   "max": null,
   "jp": "彼なりの精一杯の背伸びなのだろう。それはよくわかる。[w]今は、その背伸びに付き合ってみようと思う・・・[w]少なくとも、しばらくの間は・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "He was doing his very best to act the grown man. I could see that perfectly well.[w]For now, I thought, I would play along with him...[w]For a little while, at least...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10501,8 +10501,8 @@
   ],
   "max": null,
   "jp": "私に懐かしい気持ちを思い出させてくれた恩返し・・・[w]というと、ちょっと大げさかな？[w]でも、彼と出かけるのは・・・正直、楽しみだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "My way of repaying him for reminding me of a feeling I'd missed...[w]Or would that be putting it a bit grandly?[w]But going out with him was... to be honest, something to look forward to.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10586,8 +10586,8 @@
   ],
   "max": null,
   "jp": "[c:00d6:1400][c:00cf:0600]これから・・・・・・私のセカンドステージが始まる・・・・・・[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d6:1400][c:00cf:0600]And now... the second act of my life begins...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10637,8 +10637,8 @@
   ],
   "max": null,
   "jp": "「おそらく・・・[n]何か見られたくないものが右腕にあったんじゃ・・・」[w][c:01f7:8080808014000000][wait:20]「しかし、解剖の際には何も見つからなかったぞ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Perhaps... there was something about the right arm they didn't want anyone to see...\"[w][c:01f7:8080808014000000][wait:20]\"But nothing turned up during the autopsy.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10654,8 +10654,8 @@
   ],
   "max": null,
   "jp": "「では・・・どうしてでしょう？」[w]「まぁ、それは後で考えることにしよう。[pause:00000000][n]とりあえずは暖を取ったほうがいい」[w]「ええ、コーヒーでも飲みたいですね」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Then... why, I wonder?\"[w]\"Well, let's think about that later. [pause:00000000]For now, you ought to get warm.\"[w]\"Yes, I could do with a cup of coffee.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10722,8 +10722,8 @@
   ],
   "max": null,
   "jp": "「・・・すみません・・・迷ってしまって・・・」[w]「迷った？」[w]こんな簡単な構造の建物で、[n]果たして迷うものなのだろうか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...I'm sorry... I got lost...\"[w]\"Lost?\"[w]Could anyone really get lost in a building with such a simple layout?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10739,8 +10739,8 @@
   ],
   "max": null,
   "jp": "「・・・高田先生の研究室を出て、帰ろうと思ったんです[c:00cf:0800]・・・[c:00cf:0200][n]そうしたら道に迷ってしまいまして・・・」[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]「そうか・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...I left Dr. Takada's office, and I meant to go home[c:00cf:0800]...[c:00cf:0200] And then I got lost on the way...\"[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]\"I see...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10756,8 +10756,8 @@
   ],
   "max": null,
   "jp": "「・・・そうしたら急に停電でしょ・・・？[w]入り口の自動ドアが開かなくなって[c:00cf:0800]・・・・・・[c:00cf:0200][n]それで、ここにいたんです」[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]「そうだったのか、それは大変だったね」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...And then, all of a sudden, there was the blackout...[w]The automatic door at the entrance wouldn't open[c:00cf:0800]...[c:00cf:0200] So I have been here ever since.\"[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000000][wait:20]\"So that's what happened. That must have been hard on you.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10790,8 +10790,8 @@
   ],
   "max": null,
   "jp": "「もう大丈夫ですよ。電気も復活してますし」[w][c:01f7:8080808014000200][wait:20]「そうですね・・・お邪魔しました」[w][c:01f7:0000000014000200]そう言って、比佐子さんは優雅に振り返ると研究棟から[n]出て行った。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You'll be all right now. The power's back on, too.\"[w][c:01f7:8080808014000200][wait:20]\"Yes, it is... I am sorry to have troubled you.\"[w][c:01f7:0000000014000200]With that, Hisako-san turned gracefully and left the research wing.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10841,8 +10841,8 @@
   ],
   "max": null,
   "jp": "「はい、高田研究室ですが・・・ええ・・・はぁ」[w][wait:20]どこからの電話だろう？ 私はまた一口、コーヒーを[rb:すす]啜[/rb]って、[n]体温を取り戻した。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes, Dr. Takada's office... Yes... Uh-huh.\"[w][wait:20]Who could be calling? I took another sip of coffee and felt my body warm again.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10858,8 +10858,8 @@
   ],
   "max": null,
   "jp": "「停電の原因なんだが・・・」[w]「何かわかったんですか？」[w]「ああ、管理センターからの電話だったんだがな。[w]どうやら地下の冷房が原因らしい」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"About the cause of the blackout...\"[w]\"Have they found something out?\"[w]\"Yes, that was the control center on the phone.[w]Apparently the cause was the cooling system in the basement.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10875,8 +10875,8 @@
   ],
   "max": null,
   "jp": "「地下の冷房？」[w]「地下[c:00cf:0800]・・・[c:00cf:0200]さっきまでいた霊安室付近の空調が全て限界を[n]超える温度に設定されていたようだ。[w]そのため、停電が起きたらしい・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The cooling system in the basement?\"[w]\"In the basement[c:00cf:0800]...[c:00cf:0200] all the air conditioning around the morgue, where we were just now, had been set to temperatures beyond its limits.[w]It seems that's what caused the blackout...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10892,8 +10892,8 @@
   ],
   "max": null,
   "jp": "「それで・・・あんなに冷えていたんですね」[w]「ああ、幸いなことに患者棟の電源は別だったから、大事[n]には至らなかったが・・・」[w]「でも・・・どうしてそんなことを？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"So that's why... it was so cold in there.\"[w]\"Yes. Fortunately, the patients' wing is on a separate power supply, so it didn't turn into anything serious, but...\"[w]\"But... why would anyone do that?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10909,8 +10909,8 @@
   ],
   "max": null,
   "jp": "「それに鏑木の右腕を持って行ったのは・・・[n]一体、誰があんなことを[c:00cf:0800]・・・・・・[c:00cf:0200]」[w]そう・・・あの状況では何もわからなかった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"And Kaburagi's right arm being taken... Who in the world would do such a thing[c:00cf:0800]...?[c:00cf:0200]\"[w]Yes... In those circumstances, I couldn't make sense of anything.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11096,8 +11096,8 @@
   ],
   "max": null,
   "jp": "「ええ、持ってませんけど・・・・・・」[w]「どこに置いたんだろう？ おかしいな」[w]「見つからないんですか？」[w]「ああ、今日中に提出しないといかんのだが」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"No, I don't...\"[w]\"Where did I put it, I wonder? That's strange.\"[w]\"You can't find it?\"[w]\"No, and I have to submit it by the end of the day.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11113,8 +11113,8 @@
   ],
   "max": null,
   "jp": "「高田先生・・・・・・」[w]「ん？」[w]「話は変わりますけど・・・・・・比佐子さんのこと、[n]ご存じだったんですよね？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Dr. Takada...\"[w]\"Hm?\"[w]\"To change the subject... You already knew Hisako-san, didn't you?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11130,8 +11130,8 @@
   ],
   "max": null,
   "jp": "「ああ、彼女はな、昔、酷い事故に遭ったんだ。[w]それで右手に大怪我を負って・・・・・・[n]そのときにオペを担当したのが私というわけだ」[w]「それは、いつ頃なんです？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ah, yes. She was in a terrible accident once, long ago.[w]Her right hand was seriously injured... and I was the one who performed the surgery.\"[w]\"When was that?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11164,8 +11164,8 @@
   ],
   "max": null,
   "jp": "「ところで、福岡くんの病状は[c:00cf:0800]・・・[c:00cf:0200]どうなんですか？」[w]「ずいぶんと急だな。[pause:00000000]うん、悪くはなっていないはずだ[c:00cf:0800]・・・[c:00cf:0200][n]そのかわり・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"By the way, Fukuoka-kun's condition[c:00cf:0800]...[c:00cf:0200] How is he?\"[w]\"That's rather sudden. [pause:00000000]Well, he shouldn't be getting any worse[c:00cf:0800]...[c:00cf:0200] On the other hand...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11198,8 +11198,8 @@
   ],
   "max": null,
   "jp": "「それは[c:00cf:0800]・・・・・・・・・[c:00cf:0200]君は知らなくていい」[w]「そんな・・・福岡くんは回復しないという意味ですか？[w]先生は彼を見捨てるというのですか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"That[c:00cf:0800]...[c:00cf:0200] is something you don't need to know.\"[w]\"But... Do you mean Fukuoka-kun isn't going to recover?[w]Are you saying you'll abandon him, Doctor?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11215,8 +11215,8 @@
   ],
   "max": null,
   "jp": "「もちろん努力はしている、キミに言われなくてもな。[w]しかし[c:00cf:0800]・・・[c:00cf:0200]本人の力が不足しているのだよ・・・」[w]「・・・力？ それは意志の話ですか？」[w]「[c:00cf:0600]・・・・・・・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I'm doing all I can, of course. I don't need you to tell me that.[w]But[c:00cf:0800]...[c:00cf:0200] the boy himself doesn't have enough power...\"[w]\"...Power? Do you mean willpower?\"[w]\"[c:00cf:0600]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11266,8 +11266,8 @@
   ],
   "max": null,
   "jp": "「真実は[c:00cf:0800]・・・・・・[c:00cf:0200]知り過ぎないほうがいい」[w]「先生・・・・・・」[w]急に高田先生を遠くに感じた。[w]いつもの頼れるあの先生はそこにはいない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The truth[c:00cf:0800]...[c:00cf:0200] It's better not to know too much of it.\"[w]\"Doctor...\"[w]All at once, Dr. Takada felt very far away.[w]The doctor I had always relied on wasn't there.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11283,8 +11283,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・・・・[c:00cf:0200]時期が来たら打ち明けよう。[w]だから、それまでは・・・待っていてくれないか？」[w]「それは・・・黙っていろということですか？」[w]「待ってくれと頼んでいるんだ・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0800]...[c:00cf:0200]When the time comes, I'll tell you everything.[w]So until then... will you wait for me?\"[w]\"Does that mean... you want me to keep quiet?\"[w]\"I'm asking you to wait...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11487,8 +11487,8 @@
   ],
   "max": null,
   "jp": "「す、すみません・・・」[w]「とにかく[c:00cf:0800]・・・[c:00cf:0200]今後、そう言った話はここではするな。[w]私はそういう話が大嫌いなんだ」[w]「申し訳・・・ありません」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I-I'm sorry...\"[w]\"In any case[c:00cf:0800]...[c:00cf:0200] don't ever talk about that sort of thing here again.[w]I can't stand such stories.\"[w]\"My... apologies.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11504,8 +11504,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・[c:00cf:0200]いや、私も少しきつく言い過ぎたか」[w]「いえ、悪いのは私ですから」[w]「まぁいい、今のは忘れるとしよう」[w]高田先生はスイッチを切り替えるため深呼吸した。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0800]...[c:00cf:0200]No, perhaps I put it a little too harshly.\"[w]\"Not at all. I'm the one at fault.\"[w]\"Well, never mind. Let's forget about it.\"[w]Dr. Takada took a deep breath, as if to flip a switch inside himself.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11572,8 +11572,8 @@
   ],
   "max": null,
   "jp": "「先生、もしかして[c:00cf:0800]・・・[c:00cf:0200]これ・・・」[w]落合からもらった切り抜きを差し出すと、高田先生は[n]笑いながら言った。[w][c:01f7:8080808014000000][wait:20]「ははっ、こんなのウソっぱちだ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Doctor, could it be[c:00cf:0800]...[c:00cf:0200] that this is...\"[w]When I held out the clipping I had gotten from Ochiai, Dr. Takada laughed.[w][c:01f7:8080808014000000][wait:20]\"Ha ha, this is a pack of lies.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11589,8 +11589,8 @@
   ],
   "max": null,
   "jp": "「ウソ？」[w]「実際はこんなに酷い事故じゃなかったし、[n]それにカシマレイコなんて[c:00cf:0800]・・・[c:00cf:0200]三流のやる事は、[n]やはりこの程度のレベルか」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Lies?\"[w]\"The real accident wasn't nearly as terrible as this. And as for Kashima Reiko[c:00cf:0800]...[c:00cf:0200] I suppose that's the level you can expect from a third-rate paper.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11742,8 +11742,8 @@
   ],
   "max": null,
   "jp": "「比佐子さん・・・かわいそうですね」[w]「ああ、当時はまだ小学生だ。[w]かなり酷い[var:1d10]にも遭っていたようだよ・・・・・・」[w]「そうだったんですか・・・・・・」[c:0321:01006b04][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Poor Hisako-san...\"[w]\"Yes, she was still in elementary school then.[w]It seems she went through some pretty terrible [var:1d10], too...\"[w]\"I had no idea...\"[c:0321:01006b04][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11759,8 +11759,8 @@
   ],
   "max": null,
   "jp": "「ああ、その相談にも乗ったことがある・・・」[w]「・・・・・・・・・」[w]「もしかすると・・・その頃のことなら、[n]津積くんがよく知っているんじゃないか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes, she even came to me for advice about it...\"[w]\"...\"[w]\"Perhaps... Tsutsumi-kun would know a good deal about those days?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11776,8 +11776,8 @@
   ],
   "max": null,
   "jp": "「ああ、そうですね。彼は同級生だって言ってましたし」[w]「まぁしかし改めて調べるようなことでもないだろう？[w]そんな他人の過去を今更掘り返すなんて・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Oh, that's right. He did say they were classmates.\"[w]\"Still, it's hardly something to go looking into now, is it?[w]Digging up someone else's past after all this time...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11963,8 +11963,8 @@
   ],
   "max": null,
   "jp": "「あの、高田先生」[w][c:01f7:8080808014000000][wait:20]「ん？ 何だい？」[w]「すみません・・・あの、その薬は何なんですか？[n]それとあのファイル・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Um, Dr. Takada.\"[w][c:01f7:8080808014000000][wait:20]\"Hm? What is it?\"[w]\"Excuse me, but... what is that medicine? And that file...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11980,8 +11980,8 @@
   ],
   "max": null,
   "jp": "「あ・・・ああ、キミには関係のない患者のものだ」[w]「そう[c:00cf:0800]・・・[c:00cf:0200]ですか」[w]しかし、この薬は見たことがない。今までに一度も・・・・・・[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Oh... Ah, it's for a patient who has nothing to do with you.\"[w]\"Is it[c:00cf:0800]...?[c:00cf:0200] I see.\"[w]But I had never seen this medicine before. Not once, in all this time...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12014,8 +12014,8 @@
   ],
   "max": null,
   "jp": "そこには・・・「[rb:ふくおかあつふみ]福岡篤文[/rb]」・・・[w]福岡くんの名前が記されていた気がした。[w]「せ、先生？ そのファイル・・・」[w]「ん？ 何だ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "There, on the screen... \"Atsufumi Fukuoka\"...[w]I thought I'd caught a glimpse of Fukuoka-kun's name.[w]\"D-Doctor? That file...\"[w]\"Hm? What about it?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12150,8 +12150,8 @@
   ],
   "max": null,
   "jp": "「比佐子さんの住んでいるところはわかりますか？」[w]「確か・・・[rb:かぶらぎ]鏑木[/rb]さんと一緒のところだから・・・」[w][c:01f7:0000000014000000][wait:20]「青山１丁目だよ、先生」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Do you know where Hisako-san lives?\"[w]\"If I remember right... it's the same place as Kaburagi-san, so...\"[w][c:01f7:0000000014000000][wait:20]\"Aoyama 1-chome, Doc.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12167,8 +12167,8 @@
   ],
   "max": null,
   "jp": "突然ドアのほうから声がする。[w]振り返ると、そこには落合が立っている。[w][c:01f7:8080808014000300][wait:20]「あ、あなた・・・・・・」[w]「悪いね。盗み聴きするつもりは・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "A voice came suddenly from the direction of the door.[w]I turned around, and there stood Ochiai.[w][c:01f7:8080808014000300][wait:20]\"Y-You...\"[w]\"Sorry, Doc. I didn't mean to eavesdrop...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12184,8 +12184,8 @@
   ],
   "max": null,
   "jp": "耳まで赤くなるのがわかった。 [n]この男は・・・どこから話を聞いていたのだろう。[w]「失礼します！ 私、比佐子さんのところへ・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "I could feel myself blushing to the tips of my ears. How much of that... had this man heard?[w]\"Excuse me! I'm off to see Hisako-san...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12201,8 +12201,8 @@
   ],
   "max": null,
   "jp": "廊下に出ると、そこには津積くんがいた。[w]「どうしたの？[pause:14000400] そんな暗い顔して」[w][c:01f7:8080808014000100][wait:20]「やっぱり、高田先生がいいんですか？」[w]「え？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "When I went out into the hallway, Tsutsumi-kun was there.[w]\"What's wrong? [pause:14000400]You look so gloomy.\"[w][c:01f7:8080808014000100][wait:20]\"So it's Dr. Takada you like, after all?\"[w]\"What?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12218,8 +12218,8 @@
   ],
   "max": null,
   "jp": "「ぼくも勇気を出して誘ったのに・・・[n]やっぱり[c:00cf:0800]・・・[c:00cf:0200]高田先生がいいんですか・・・」[w]「・・・そ、そんなこと・・・」[w]津積くんは立ち尽くしている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I worked up my courage and asked you out, too... But it's[c:00cf:0800]...[c:00cf:0200] Dr. Takada you like, after all...\"[w]\"...N-No, that's not...\"[w]Tsutsumi-kun just stood there.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12252,8 +12252,8 @@
   ],
   "max": null,
   "jp": "「あなたは知らないんだ！ 高田先生は・・・・・・！！」[w]津積くんの叫びが背中に突き刺さる。[w][c:0322:00000000][c:01f7:8080808014000100][wait:20]振り返ると津積くんはまだ立ち尽くしている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You don't know the truth! Dr. Takada is...!!\"[w]Tsutsumi-kun's cry stabbed into my back.[w][c:0322:00000000][c:01f7:8080808014000100][wait:20]I looked back. Tsutsumi-kun was still standing there.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12371,8 +12371,8 @@
   ],
   "max": null,
   "jp": "「・・・・・・あの先生は[c:00cf:0600]・・・・・・[c:00cf:0200]この病院で[c:00cf:0600]・・・・・・[c:00cf:0200]」[w]「何？ どうしたの、津積くん？」[w]そのときだ。津積くんの目線が一点を見て凝固した。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...That doctor[c:00cf:0600]...[c:00cf:0200] in this hospital, he's[c:00cf:0600]...[c:00cf:0200]\"[w]\"What? What is it, Tsutsumi-kun?\"[w]That was when it happened. Tsutsumi-kun's eyes froze on a single point.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12388,8 +12388,8 @@
   ],
   "max": null,
   "jp": "振り返ると、そこには高田先生の姿があった。[w]先生は[c:00cf:0800]・・・[c:00cf:0200]今までに見た事もないような・・・とても険しい[n]顔つきをしている。[c:00cf:0800]・・・[c:00cf:0200]研究室から身体半分を出して・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "I turned around, and there was Dr. Takada.[w]The doctor[c:00cf:0800]...[c:00cf:0200] wore a terribly grim look... one I had never seen on him before[c:00cf:0800]...[c:00cf:0200] He was leaning halfway out of his office...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12405,8 +12405,8 @@
   ],
   "max": null,
   "jp": "「高田[c:00cf:0800]・・・[c:00cf:0200]先生・・・」[w]「せ、先生！ ぼくは何も言ってません！ 本当です！！[n]ねぇ、式部先生！？」[w]「・・・え、ええ・・・それじゃあ、私は・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Dr.[c:00cf:0800]...[c:00cf:0200] Takada...\"[w]\"D-Doctor! I didn't say anything! Honestly!! Did I, Dr. Shikibu!?\"[w]\"...N-No... Well then, I'll be...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12507,7 +12507,7 @@
   ],
   "max": null,
   "jp": "【世界で２番目・・・】登録",
-  "en": "Added: The Second-Oldest...",
+  "en": "Added: The Second-Oldest Profession",
   "status": "translated",
   "notes": ""
  },
@@ -12524,8 +12524,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00017208][slot:211bc8][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]私は歩みを止めて振り返る。[w]「医者でしょう？[pause:1e000400] 他にも泥棒がそうだという説もあるわ[c:00cf:0800]・・・[c:00cf:0200][n]それが何か？」[w][c:01f7:8080808014000100][wait:20]「じゃあ・・・死後感染[c:006a:00017208][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01007208][c:006b]の話は知ってます？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00017208][slot:211bc8][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]I stopped and turned around.[w]\"Medicine, isn't it? [pause:1e000400]Some say it's theft[c:00cf:0800]...[c:00cf:0200] Why do you ask?\"[w][c:01f7:8080808014000100][wait:20]\"Then... have you heard about infection after death[c:006a:00017208][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01007208][c:006b]?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12558,8 +12558,8 @@
   ],
   "max": null,
   "jp": "「知ってるわ。ある種の感染性疾患などの患者は解剖に[n]注意を払わなければならない。[pause:00000000]それは常識でしょう？」[w]「・・・・・・そうですね・・・・・・常識です」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Of course. With patients who had certain infectious diseases, you have to take care during the autopsy. [pause:00000000]That's common knowledge, isn't it?\"[w]\"...Yes, it is... It's common knowledge.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12575,8 +12575,8 @@
   ],
   "max": null,
   "jp": "「何が言いたいの？ 意味がわからないわ。[w]私、急いでるのよ」[w]「もし、未だに知られていない病気があって、それが死後[n]感染するものだとしたら・・・式部先生はどうします？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"What are you trying to say? You're not making any sense.[w]I'm in a hurry, you know.\"[w]\"Suppose there was a disease that nobody knows about yet, and it could infect people after the patient's death... What would you do, Dr. Shikibu?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12609,8 +12609,8 @@
   ],
   "max": null,
   "jp": "「じゃあ・・・人体実験の話はご存じですか？[pause:14000400][n]昔・・・戦時中におこなわれていたという・・・」[w]「知ってるわよ。だから、それが何なのよ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Then... do you know about the human experiments? [pause:14000400]The ones they say were carried out... long ago, during the war...\"[w]\"Yes, I know. So what about them?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12643,8 +12643,8 @@
   ],
   "max": null,
   "jp": "「はぁ・・・？ あなた、さっぱり意味がわからないわよ」[w]津積くんは私に何を伝えようとしているのだろうか？[w][c:00cf:0600]医者・・・死後感染・・・人体実験・・・[c:00cf:0200]それには何の繋がりが[n]あるというのかしら？[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Excuse me...? You're not making the slightest bit of sense.\"[w]What was Tsutsumi-kun trying to tell me?[w][c:00cf:0600]Doctors... Infection after death... Human experiments... [c:00cf:0200]What connection could there be between them?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12660,8 +12660,8 @@
   ],
   "max": null,
   "jp": "「じゃあ・・・私、急ぐから」[w]「[c:00cf:0600]・・・・・・・・・[c:00cf:0200]」[n][c:01f7:0000000014000100][wait:20]津積くんの発言の真意はわからない。[n]一体、それがどう繋がるというのか・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well... I'm in a hurry, so...\"[w]\"[c:00cf:0600]...[c:00cf:0200]\"[n][c:01f7:0000000014000100][wait:20]I had no idea what Tsutsumi-kun really meant by all that. How in the world did it fit together...?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12711,8 +12711,8 @@
   ],
   "max": null,
   "jp": "さて、何と言って入ったものかな？[n][c:00cf:0800]・・・・・・・・・[c:00cf:0200]ここは、単刀直入に行ってみようか。[w]私はマンションのエレベーターに乗り、[n]目的のフロアへ向かった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Now then, what should I say to get myself in? [c:00cf:0800]...[c:00cf:0200]Perhaps I would just come straight to the point.[w]I got into the elevator and headed for the floor I wanted.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12728,8 +12728,8 @@
   ],
   "max": null,
   "jp": "「はい、鏑木です」[w]「すみません、鴨根大学付属病院の式部と申しますが・・・[n]ちょっとお話をうかがわせていただけませんか？」[w]「[c:00cf:0800]・・・[c:00cf:0200]はい。今、開けます・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes, Kaburagi residence.\"[w]\"Excuse me, my name is Shikibu, from Kamone University Hospital... I wonder if I could have a word with you?\"[w]\"[c:00cf:0800]...[c:00cf:0200]Yes. I will open the door...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12915,8 +12915,8 @@
   ],
   "max": null,
   "jp": "「電力が回復したあとも、あなたはしばらく棟内にいた。[w]出られたはずなのに出なかった。[w]そうでなければ、あそこで・・・・・・エントランスで、[n]あなたに会うはずがない」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Even after the power came back, you stayed in the building for some time.[w]You could have left, but you didn't.[w]Otherwise, there's no way I would have run into you there... in the entrance hall.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13034,8 +13034,8 @@
   ],
   "max": null,
   "jp": "「ええ。では遠慮なく」[w]「・・・よかった。準備をして参りますね・・・」[w][c:01f7:0000000014000200][wait:20]そう言って比佐子さんはキッチンへ向かう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes, thank you. I'd love some.\"[w]\"...I'm glad. I will go and get it ready...\"[w][c:01f7:0000000014000200][wait:20]With that, Hisako-san went off to the kitchen.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13221,8 +13221,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600]もう・・・・・・[c:00cf:0200]神経系をやられてしまったのだろうか？[pause:14000400][n][c:00cf:0600]ダメだ・・・・・・身体が・・・・・・溶けてゆく・・・・・・[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600]Had it already...[c:00cf:0200] destroyed my nervous system? [pause:14000400][c:00cf:0600]It was no use... My body... was melting away...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13238,8 +13238,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400]こんな終わり方があるなんて[c:00cf:0800]・・・・・・[c:00cf:0400][n]思ってもいなかった[c:00cf:0800]・・・・・・[w][c:00cf:0400]刑事のマネごとなんて[c:00cf:0800]・・・・・・[c:00cf:0400]するんじゃなかった[c:00cf:0800]・・・・・・[c:00cf:0400][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0400]I never imagined[c:00cf:0800]...[c:00cf:0400] it would end like this[c:00cf:0800]...[w][c:00cf:0400]I should never have[c:00cf:0800]...[c:00cf:0400] played detective[c:00cf:0800]...[c:00cf:0400][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13255,8 +13255,8 @@
   ],
   "max": null,
   "jp": "後悔しても[c:00cf:0800]・・・[c:00cf:0400]もう遅い[c:00cf:0800]・・・[c:00cf:0400]残った力を振り絞って右腕を[n]見ると[c:00cf:0800]・・・[c:00cf:0400]すでに右腕は骨だけになっている。[w][c:00cf:0400]こうなると痛みを感じる事もないのか・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "Regret it as I might[c:00cf:0800],[c:00cf:0400] it was too late now[c:00cf:0800]...[c:00cf:0400] With the last of my strength I looked at my right arm[c:00cf:0800]...[c:00cf:0400] Already there was nothing left of it but bone.[w][c:00cf:0400]So once it gets to this point, you don't even feel pain...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13306,8 +13306,8 @@
   ],
   "max": null,
   "jp": "[c:00d6:6200][c:00cf:0600]最悪の[c:00cf:0800]・・・[pause:1e000400][c:00cf:0600]最低の[c:00cf:0800]・・・[pause:32000400][c:00cf:0600]人生だった。[c:00cf:0200][wait:150][c:00d8:8080800064000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d6:6200][c:00cf:0600]It was the worst[c:00cf:0800]...[pause:1e000400][c:00cf:0600][n]the most miserable[c:00cf:0800]...[pause:32000400][c:00cf:0600] of lives.[c:00cf:0200][wait:150][c:00d8:8080800064000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13323,8 +13323,8 @@
   ],
   "max": null,
   "jp": "「じゃあ[c:00cf:0800]・・・[c:00cf:0200]ちょっと話の方向性を変えましょうか？[w]まだお互い探り合いの状態でしょう？」[n]「・・・先生のお好きなように[c:00cf:0800]・・・[c:00cf:0200]どんなお話を聞かせて[n]下さるのかしら・・・？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Then[c:00cf:0800]...[c:00cf:0200] shall we take the conversation in a slightly different direction?[w]We're both still feeling each other out, aren't we?\"[n]\"...As you like, Doctor[c:00cf:0800]...[c:00cf:0200] What sort of story are you going to tell me, I wonder...?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13629,8 +13629,8 @@
   ],
   "max": null,
   "jp": "「比佐子さん、これを見てください」[w]落合からもらった新聞の切り抜きを差し出す。[n]比佐子さんの顔色は・・・変わらない。[w]「これ[c:00cf:0800]・・・[c:00cf:0200]私のことですね・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hisako-san, please take a look at this.\"[w]I held out the newspaper clipping I had gotten from Ochiai. Hisako-san's face... showed no change.[w]\"This[c:00cf:0800]...[c:00cf:0200] is about me, isn't it...?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13714,8 +13714,8 @@
   ],
   "max": null,
   "jp": "「津積くんと鏑木はとても仲良しでした。[w]津積くんと鏑木はクラスの中心人物で・・・いつも私たち[n]女の子をイジメていたんですよ[c:00cf:0800]・・・[c:00cf:0200][w]今となってはいい思い出ですけど・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Tsutsumi-kun and Kaburagi were very good friends.[w]The two of them were at the center of the class... and they were always bullying us girls[c:00cf:0800]...[c:00cf:0200][w]Now, of course, it is a fond memory...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13884,8 +13884,8 @@
   ],
   "max": null,
   "jp": "福岡くんに投与された新薬は未承認のものだ[c:00cf:0800]・・・[c:00cf:0200][w]どうしてそんなものが入手できたのかはわからないが・・・・・・[n]少なくともそれが投薬されていた事実がここにある。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The new drug given to Fukuoka-kun was an unapproved one[c:00cf:0800]...[c:00cf:0200][w]I didn't know how anyone had been able to get hold of such a thing... but the fact that it had been administered, at least, was right here in front of me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14003,8 +14003,8 @@
   ],
   "max": null,
   "jp": "福岡くんに投与された新薬は未承認のものだ[c:00cf:0800]・・・・・・[c:00cf:0200][w]どうしてそんなものが入手できたのかはわからないが[n]少なくともそれが投薬されていた事実がここにある。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The new drug given to Fukuoka-kun was an unapproved one[c:00cf:0800]...[c:00cf:0200][w]I didn't know how anyone had been able to get hold of such a thing, but the fact that it had been administered, at least, was right here in front of me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14071,8 +14071,8 @@
   ],
   "max": null,
   "jp": "「比佐子さん[c:00cf:0800]・・・[c:00cf:0200]津積くんと鏑木さんにイジメられたのは[n]カシマレイコの噂が原因なのでは・・・・・・？」[w]「[c:00cf:0600]・・・・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hisako-san[c:00cf:0800]...[c:00cf:0200] When Tsutsumi-kun and Kaburagi-san bullied you, wasn't it because of the Kashima Reiko rumors...?\"[w]\"[c:00cf:0600]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14088,8 +14088,8 @@
   ],
   "max": null,
   "jp": "「だとしたら、相当ひどい仕打ちを受けたんでしょうね・・・」[w]比佐子さんは、初めて私の言葉に反応を見せた。[w]「・・・・・・な、何か[c:00cf:0800]・・・[c:00cf:0200]冷たいものでもいかが・・・？[w]そこの冷蔵庫に・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"If so, they must have treated you very cruelly...\"[w]For the first time, Hisako-san showed a reaction to my words.[w]\"...W-Would you[c:00cf:0800]...[c:00cf:0200] care for something cold...?[w]In the refrigerator there...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14139,8 +14139,8 @@
   ],
   "max": null,
   "jp": "[c:02be:3200010a0400][c:00cd:04ff]「アアアアアアアアア！！！！！」[c:00ce][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:02be:3200010a0400][c:00cd:04ff]\"AAAAAAAAAAH!!!!!\"[c:00ce][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14207,8 +14207,8 @@
   ],
   "max": null,
   "jp": "「ううぅぅううぅ・・・あなたにわかるの？[n]あのイジメのつらさがわかるって言うの！？」[w]比佐子さんは瓶を拾い上げようとしている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Uuugh, uuugh... What would you know? Are you telling me you know how much that bullying hurt!?\"[w]Hisako-san was trying to pick up the bottle.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14241,8 +14241,8 @@
   ],
   "max": null,
   "jp": "「うううぅう・・・本当につらかった[c:00cf:0800]・・・[c:00cf:0200][w]みんなから、カシマレイコだ、カシマレイコだって言われて[n]石を投げつけられたこともあったわ」[w]比佐子さんは床に手をついたまま話を続けた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Uuugh... It hurt so much[c:00cf:0800]...[c:00cf:0200][w]Everyone called me Kashima Reiko, Kashima Reiko. They even threw stones at me.\"[w]Her hands still on the floor, Hisako-san went on talking.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14309,8 +14309,8 @@
   ],
   "max": null,
   "jp": "「アイツにも同じ気持ちを味わわせたかったのよ！[w]好き勝手に書かれることが、どれだけつらい事なのか！[n]それを知らしめてやりたかった！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I wanted him to feel exactly what I felt![w]I wanted to teach him just how much it hurts to have people write whatever the hell they want about you!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14343,8 +14343,8 @@
   ],
   "max": null,
   "jp": "「ええ！ それは誤算だったわ！[n]まさか死ぬとは思わなかった[c:00cf:0800]・・・[c:00cf:0200]悔しいわ！[pause:00000000]だって・・・[n]それじゃあ・・・[var:1e10]が完結しないもの[c:00cf:0800]・・・[c:00cf:0200]それに[c:00cf:0800]・・・[c:00cf:0200][n]お陰でアイツの右腕を持ち帰る羽目になったしね」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes! That was a miscalculation! I never thought he would die[c:00cf:0800]...[c:00cf:0200] It makes me furious! [pause:00000000]Because... that means... my [var:1e10] can never be complete[c:00cf:0800]...[c:00cf:0200] And besides[c:00cf:0800]...[c:00cf:0200] thanks to that, I ended up having to carry his right arm home with me.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14360,8 +14360,8 @@
   ],
   "max": null,
   "jp": "「右腕を？ どうして？」[w]「[c:00cf:0800]・・・・・・[c:00cf:0200]ずっと見ていたかったからよ」[w]「見て[c:00cf:0800]・・・[c:00cf:0200]いたかった？」[w]それは初めて耳にする言葉のようだった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"His right arm? Why?\"[w]\"[c:00cf:0800]...[c:00cf:0200]Because I wanted to look at it, always.\"[w]\"You wanted[c:00cf:0800]...[c:00cf:0200] to look at it?\"[w]The words sounded like something I was hearing for the first time in my life.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14411,8 +14411,8 @@
   ],
   "max": null,
   "jp": "「・・・私に色々と仕掛けてきたのは・・・あなたなの？」[w]「ええ。あなたが津積に疑いの目を向けるようにね。[w]・・・それは津積にとって大きな苦しみ。うふふ・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...All those things that happened to me... Was that your doing?\"[w]\"Yes. I wanted you to suspect Tsutsumi.[w]...Just imagine how much that would hurt him. Hee hee hee...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14496,8 +14496,8 @@
   ],
   "max": null,
   "jp": "何ともやりきれない事件だった。[w]私は、ふと高田先生との約束を思い出した。[w]明日の夜、先生と食事を[c:00cf:0800]・・・・・・[c:00cf:0200][n]この曇った心を洗い流すための逃げ道を[n]無意識に探していたから思い出したのかもしれない。[w]しかし、その前に[c:00cf:0800]・・・・・・[c:00cf:0200][n]最後にもう一度だけ事件の整理をしておこう。[w]そしたら、自分を解放してあげよう[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "It had been an unbearably sad case.[w]Suddenly I remembered my promise to Dr. Takada.[w]Tomorrow night, dinner with the doctor[c:00cf:0800]...[c:00cf:0200] Perhaps I had remembered it because, without knowing it, I was looking for an escape, something to wash this clouded heart of mine clean.[w]But before that[c:00cf:0800]...[c:00cf:0200] I would go over the case in my mind, one last time.[w]And then I would set myself free[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14683,8 +14683,8 @@
   ],
   "max": null,
   "jp": "約束の時間は８時・・・もう３０分も過ぎている。[w]高田先生[c:00cf:0800]・・・[c:00cf:0200]もしかして急患でも入ったのかな？[w]それとも・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "We were supposed to meet at eight... It was already 30 minutes past.[w]Dr. Takada[c:00cf:0800]...[c:00cf:0200] Had an emergency patient come in, perhaps?[w]Or else...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14717,8 +14717,8 @@
   ],
   "max": null,
   "jp": "「・・・・・・張り付くことが仕事なもんでね[c:00cf:0800]・・・[c:00cf:0200]」[n]落合は苦笑まじりに答えた。[w]「そう。結構なお仕事ね」[w]私もこの男の扱いには慣れてきた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...Sticking to people is my job, see[c:00cf:0800]...[c:00cf:0200]\"[n]Ochiai answered with a wry smile.[w]\"I see. What a splendid job.\"[w]I was getting used to handling this man, too.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14768,8 +14768,8 @@
   ],
   "max": null,
   "jp": "お酒が入ったからか、それとも仕事を終えたからか、[n]落合の態度はいつもより砕けてきている。[w]別に非難しているわけではない。[n]むしろ、これが彼の本来の姿のような気がする。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Whether it was the drink in him or the fact that he was done with work, Ochiai's manner was more relaxed than usual.[w]Not that I meant it as a criticism. If anything, I had the feeling that this was what he was really like.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14836,8 +14836,8 @@
   ],
   "max": null,
   "jp": "「先生。このあいだのリスト・・・持ってるかい？」[w]「ええ・・・・・・これね」[w]「この新薬・・・・・・人体実験用のものなんだ。[n]前にも話をしたと思うが・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Doc. That list from the other day... Have you got it on you?\"[w]\"Yes... Here it is.\"[w]\"This new drug here... It's meant for human experiments. I believe I mentioned that before...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14955,8 +14955,8 @@
   ],
   "max": null,
   "jp": "「・・・で、その組織の手先になって、病院を隠れみのに、[n]実験をおこなっていたのが高田先生[c:00cf:0800]・・・[c:00cf:0200][w]さっき彼の研究室に行ったんだが、もぬけのカラだったよ」[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...So, the one who was working for that organization, running the experiments with the hospital as his cover, was Dr. Takada[c:00cf:0800]...[c:00cf:0200][w]I dropped by his office just now, and it was cleaned out.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14972,7 +14972,7 @@
   ],
   "max": null,
   "jp": "「自宅の電話にも出ない。研究資料も消失・・・。[w]おそらく[c:00cf:0800]・・・[c:00cf:0200]何らかの成果が出たのか・・・[n]それとも、その逆か・・・・・・」[p]",
-  "en": "He's not answering his phone at home. His research materials are gone, too...[w]Most likely[c:00cf:0800]...[c:00cf:0200] either they got some kind of result... or else it was the opposite...\"[p]",
+  "en": "\"He's not answering his phone at home. His research materials are gone, too...[w]Most likely[c:00cf:0800]...[c:00cf:0200] either they got some kind of result... or else it was the opposite...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15023,8 +15023,8 @@
   ],
   "max": null,
   "jp": "「ぼくも見ました。高田先生のデスクは・・・すでに[n]もぬけのカラです[c:00cf:0800]・・・[c:00cf:0200]何もかも綺麗さっぱり・・・」[w]「それで？ あなたはそれを私に伝えに来たの？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I saw it, too. Dr. Takada's desk... has already been cleaned out[c:00cf:0800]...[c:00cf:0200] There's nothing left, not a thing...\"[w]\"And? Did you come here to tell me that?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15074,8 +15074,8 @@
   ],
   "max": null,
   "jp": "「すみません、式部先生を裏切るような[c:00cf:0800]・・・[c:00cf:0200]最低ですよね。[n]こんなこと・・・」[w]「ええ、最低よ！！ その薬は何だって言うの！？[n]どんな副作用があるっていうのよ！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I'm sorry, Dr. Shikibu. It's like I betrayed you[c:00cf:0800]...[c:00cf:0200] It's as low as you can get, isn't it? Doing a thing like this...\"[w]\"Yes, it is!! What is this drug!? What side effects are you saying it has!?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15125,8 +15125,8 @@
   ],
   "max": null,
   "jp": "「比佐子さん？ あの人が、どうして・・・」[w]あごひげを撫でながら落合はゆっくり答えた。[w][c:01f7:0000000014003200][wait:20]「彼女ね、被験者だったのさ・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hisako-san? Why would she...\"[w]Stroking his beard, Ochiai answered slowly.[w][c:01f7:0000000014003200][wait:20]\"She was a test subject, see...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15142,8 +15142,8 @@
   ],
   "max": null,
   "jp": "「俺の調べたところじゃ[c:00cf:0800]・・・[c:00cf:0200]希樹比佐子さんも[n]ずっと高田先生のところへ通っていた」[w][c:01f7:8080808014003200][wait:20][c:01f7:0000000001001d00]「ぼくも・・・たまたま高田先生のところへ向かう[n]比佐子を見ました」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"From what I've dug up[c:00cf:0800]...[c:00cf:0200] Hisako Mareki-san had been going to see Dr. Takada all along, too.\"[w][c:01f7:8080808014003200][wait:20][c:01f7:0000000001001d00]\"I happened... to see Hisako on her way to Dr. Takada, too.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15227,8 +15227,8 @@
   ],
   "max": null,
   "jp": "「高田先生！」[w]先生の研究室には・・・誰もいない。 [w]最初から・・・誰もいなかったかのようだ。[w]机の上も、ロッカーも・・・片づいている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Dr. Takada!\"[w]In the doctor's office... there was no one.[w]It was as if... there had never been anyone there at all.[w]The desk, the locker... everything had been cleared away.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15261,8 +15261,8 @@
   ],
   "max": null,
   "jp": "マウスを動かすとモニタが再び動きだし、そこには[n]あのファイルが開いたままになっていた。[w]高田先生が隠していた、あのファイル・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "When I moved the mouse, the monitor came back to life, and there was that file, still open.[w]The file that Dr. Takada had been hiding...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15295,8 +15295,8 @@
   ],
   "max": null,
   "jp": "そこには、そう記されていた。 [w]そして、福岡くんの名前・・・投薬した薬の名前・・・日付・・・[n]その後の経過[c:00cf:0800]・・・[c:00cf:0200][n]それらが詳細に渡って書き込まれている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That was what it said.[w]And then, Fukuoka-kun's name... the name of the drug administered... dates... his subsequent progress[c:00cf:0800]...[c:00cf:0200] All of it had been entered in minute detail.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15329,8 +15329,8 @@
   ],
   "max": null,
   "jp": "約束の時間は８時・・・もう３０分も過ぎている。[w]高田先生[c:00cf:0800]・・・[c:00cf:0200]もしかして急患でも入ったのかな？[w]それとも・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "We were supposed to meet at eight... It was already 30 minutes past.[w]Dr. Takada[c:00cf:0800]...[c:00cf:0200] Had an emergency patient come in, perhaps?[w]Or else...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15363,8 +15363,8 @@
   ],
   "max": null,
   "jp": "「・・・・・・張り付くことが仕事なもんでね[c:00cf:0800]・・・[c:00cf:0200]」[n]落合は苦笑まじりに答えた。[w]「そう。結構なお仕事ね」[w]私もこの男の扱いには慣れてきた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...Sticking to people is my job, see[c:00cf:0800]...[c:00cf:0200]\"[n]Ochiai answered with a wry smile.[w]\"I see. What a splendid job.\"[w]I was getting used to handling this man, too.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15414,8 +15414,8 @@
   ],
   "max": null,
   "jp": "お酒が入ったからか、それとも仕事を終えたからか、[n]落合の態度はいつもより砕けてきている。[w]別に非難しているわけではない。[n]むしろ、これが彼の本来の姿のような気がする。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Whether it was the drink in him or the fact that he was done with work, Ochiai's manner was more relaxed than usual.[w]Not that I meant it as a criticism. If anything, I had the feeling that this was what he was really like.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15482,8 +15482,8 @@
   ],
   "max": null,
   "jp": "「先生。このあいだのリスト・・・持ってるかい？」[w]「ええ・・・・・・これね」[w]「この新薬・・・・・・人体実験用のものなんだ。[n]前にも話をしたと思うが・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Doc. That list from the other day... Have you got it on you?\"[w]\"Yes... Here it is.\"[w]\"This new drug here... It's meant for human experiments. I believe I mentioned that before...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15601,8 +15601,8 @@
   ],
   "max": null,
   "jp": "「・・・で、その組織の手先になって、病院を隠れみのに、[n]実験をおこなっていたのが高田先生[c:00cf:0800]・・・[c:00cf:0200][w]さっき彼の研究室に行ったんだが、もぬけのカラだったよ」[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...So, the one who was working for that organization, running the experiments with the hospital as his cover, was Dr. Takada[c:00cf:0800]...[c:00cf:0200][w]I dropped by his office just now, and it was cleaned out.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15618,7 +15618,7 @@
   ],
   "max": null,
   "jp": "「自宅の電話にも出ない。研究資料も消失・・・。[w]おそらく[c:00cf:0800]・・・[c:00cf:0200]何らかの成果が出たのか・・・[n]それとも、その逆か・・・・・・」[p]",
-  "en": "He's not answering his phone at home. His research materials are gone, too...[w]Most likely[c:00cf:0800]...[c:00cf:0200] either they got some kind of result... or else it was the opposite...\"[p]",
+  "en": "\"He's not answering his phone at home. His research materials are gone, too...[w]Most likely[c:00cf:0800]...[c:00cf:0200] either they got some kind of result... or else it was the opposite...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15788,8 +15788,8 @@
   ],
   "max": null,
   "jp": "あのとき・・・先生が最後に託したファイル[c:00cf:0800]・・・[c:00cf:0200][n]それは今でも大切に保管してある。[w]いつの日か、あのファイルを読める日が来ることを[n]信じて[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "The file that the doctor... entrusted to me at the very end[c:00cf:0800]...[c:00cf:0200] I still keep it safe, even now.[w]Believing that someday, the day will come when I can read it[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15805,8 +15805,8 @@
   ],
   "max": null,
   "jp": "もしかしたら、消えた彼らの存在は[c:00cf:0800]・・・・・・[c:00cf:0200][n][name:9]くんたちが捜査を進めるうちに[n]わかるかもしれない・・・最近はそんな期待もある。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Perhaps what became of those two who vanished[c:00cf:0800]...[c:00cf:0200] will come to light as [name:9]-kun and the others carry on with their investigations... Lately, I have even begun to hope so.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15907,8 +15907,8 @@
   ],
   "max": null,
   "jp": "落合が言っていた厚生労働省が認可していない新薬[n][c:00cf:0800]・・・[c:00cf:0200]それが福岡くんに投与されていた形跡。[w]薬の説明欄には『流感用ワクチン』と書かれていた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The new drug Ochiai had mentioned, the one the Ministry of Health, Labour and Welfare hadn't approved[c:00cf:0800]...[c:00cf:0200] Here was evidence that Fukuoka-kun had been given it.[w]The drug description read 'flu vaccine.'[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15924,8 +15924,8 @@
   ],
   "max": null,
   "jp": "この『流感用ワクチン』[c:00cf:0800]・・・[c:00cf:0200]落合が言っていた精神に[n]影響を及ぼすワクチンだろうか？[pause:00000000] これが比佐子さんにも[n]投与されていた・・・彼女の激しい豹変ぶりは・・・[n]これが原因か？[p]",
-  "en": "",
-  "status": "new",
+  "en": "This 'flu vaccine'[c:00cf:0800]...[c:00cf:0200] Was it the vaccine Ochiai had told me about, the one that affected the mind? [pause:00000000]And it had been given to Hisako-san, too... That violent change in her... Was this the cause?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16077,8 +16077,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400][c:00d6:5f00]何が真実で、何が嘘なのか[c:00cf:0800]・・・・・・[n][c:00d6:3200][c:00cf:0200]残されたのは、虚無のような現実だけだった。[c:00cf:0200][wait:180][c:02bd:0000008064000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0400][c:00d6:5f00]What was the truth, and what was a lie[c:00cf:0800]...[n][c:00d6:3200][c:00cf:0200]All that was left to me[n]was a reality like a void.[c:00cf:0200][wait:180][c:02bd:0000008064000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16128,8 +16128,8 @@
   ],
   "max": null,
   "jp": "「パソコン・・・立ち上げたままだったっけ」[w][c:0193:0000000032000200][c:0193:8080808032000100][wait:50]パソコンの電源を落とそうと、モニタに近づいた[n]そのとき・・・ひとつのファイルが目に飛び込んだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The computer... I left it on, didn't I?\"[w][c:0193:0000000032000200][c:0193:8080808032000100][wait:50]I went up to the monitor to turn the computer off, and at that moment... one file leaped out at me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16230,8 +16230,8 @@
   ],
   "max": null,
   "jp": "バイク置き場に到着して、愛車のエンジンをかけようと[n]キーをまわす。[pause:00000000][c:0392:0f0180800000]しかし、エンジンはかからない・・・[w]よく見ると、タンクの所に何かの跡があった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "When I got to the motorcycle lot, I turned the key to start up my beloved bike. [pause:00000000][c:0392:0f0180800000]But the engine wouldn't start...[w]When I looked closely, there were marks of some kind on the tank.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16247,8 +16247,8 @@
   ],
   "max": null,
   "jp": "「これは・・・」[w]それは、何かでオイルタンクをこじ開けようとした跡のようだ。[w]「どうしてこんなときに・・・ロクでもない日だわ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"This is...\"[w]They looked like the marks of someone trying to pry the fuel tank open with something.[w]\"Why now, of all times...? What a rotten day.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16315,8 +16315,8 @@
   ],
   "max": null,
   "jp": "私は高田先生の研究室に戻り、[n]急いでパソコンを立ち上げた。[w][c:0193:0000000014000200][c:0193:8080808014000100][wait:20][c:0392:e30080800000][wait:10][c:0392:e30080800000]そして、さきほど開けなかった「hitomi.txt」という[n]名前のファイルをダブルクリックする。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I went back to Dr. Takada's office and hurriedly started up the computer.[w][c:0193:0000000014000200][c:0193:8080808014000100][wait:20][c:0392:e30080800000][wait:10][c:0392:e30080800000]Then I double-clicked the file named \"hitomi.txt,\" the one I hadn't been able to open earlier.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16417,8 +16417,8 @@
   ],
   "max": null,
   "jp": "涙が止まらなかった。[w]もう会えない[c:00cf:0800]・・・[c:00cf:0200]そんな悲観的な確信があった。[w]何故だか判らないが・・・そう思った・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "The tears wouldn't stop.[w]I would never see him again[c:00cf:0800]...[c:00cf:0200] I felt a bleak certainty of that.[w]I don't know why... but that was what I felt...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16553,8 +16553,8 @@
   ],
   "max": null,
   "jp": "あのとき・・・先生が最後に託したメッセージ[c:00cf:0800]・・・[c:00cf:0200][n]それは今でも大切に保管してある。[w]いつの日か、あのファイルを読める日が来ることを[n]信じて[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "The message that the doctor... entrusted to me at the very end[c:00cf:0800]...[c:00cf:0200] I still keep it safe, even now.[w]Believing that someday, the day will come when I can read that file[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16570,8 +16570,8 @@
   ],
   "max": null,
   "jp": "もしかしたら、消えた彼らの存在は[c:00cf:0800]・・・・・・[c:00cf:0200][n][name:9]くんたちが捜査を進めるうちに[n]わかるかもしれない・・・最近はそんな期待もある。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Perhaps what became of those two who vanished[c:00cf:0800]...[c:00cf:0200] will come to light as [name:9]-kun and the others carry on with their investigations... Lately, I have even begun to hope so.[p]",
+  "status": "translated",
   "notes": ""
  },
  {

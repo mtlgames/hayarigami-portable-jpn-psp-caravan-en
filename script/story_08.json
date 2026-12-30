@@ -182,8 +182,8 @@
   ],
   "max": null,
   "jp": "このオッサン、ホンマやりにくいわ。[w]昔からの付き合いやから、ウチの行動は丸っとお見通しや[n]もんなぁ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Man, the old man sure ain't easy to deal with.[w]We go way back, so he sees right through every single thing I do.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   ],
   "max": null,
   "jp": "「なら、さっそく仕事の話に入ろうか」[w]ほら、来たで。[pause:00000000]今度はどんな仕事持ってきよったんや。[w]またどうせ阿呆どもの[rb:おもちゃ]玩具[/rb]探しか、尻拭いやろうけどな。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Then let us get right down to business.\"[w]Here it comes. [pause:00000000]What kinda job has he dug up this time?[w]Bet it's huntin' down toys for those idiots again, or else wipin' their butts for 'em.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00018208][slot:27961c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「『プロジェクト・メタモルフォーゼ』[c:006a:00018208][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01008208][c:006b]という研究を知ってるか？[n]ここ数年の間で組織が立ち上げたプロジェクトなんだ[n]が[c:00cf:0600]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00018208][slot:27961c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Have you heard of a study called 'Project Metamorphosis'[c:006a:00018208][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01008208][c:006b]? It is a project the organization launched within the last few years[c:00cf:0600]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   ],
   "max": null,
   "jp": "「[rb:せっしょうせき]殺生石[/rb]やて！？」[c:044e:140000009600][wait:20][w]あかんあかん。[pause:00000000]ウチとしたことが動揺してもうた。[w]心の乱れは氣の乱れ。[pause:00000000][c:00cf:0500]冷静に[wait:20]冷静に[c:00cf:0800]・・・・・・。[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The Killing Stone!?\"[c:044e:140000009600][wait:20][w]Whoa, that's no good. [pause:00000000]Not like me, gettin' rattled like that.[w]If your heart ain't steady, your qi ain't either. [pause:00000000][c:00cf:0500]Stay cool, [wait:20]stay cool[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   ],
   "max": null,
   "jp": "唾[|]と一緒に陰にこもっていた毒気を吐き出さにゃ。[pause:00000000]ぺっ。[w]あ、[wait:30]しもた。[pause:00000000]よう考えたら、ここ寺やった。[w][c:00cf:0800]・・・・・・[c:00cf:0200]まぁええか。[pause:00000000]ウチの唾は特製やさかいな。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Best[|] spit that festerin' poison outta me, along with a good gob of spit. [pause:00000000]Ptoo.[w]Ah, [wait:30]shoot. [pause:00000000]Come to think of it, this was a temple.[w][c:00cf:0800]...[c:00cf:0200]Aw, who cares. [pause:00000000]My spit's extra-special stuff, after all.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -420,8 +420,8 @@
   ],
   "max": null,
   "jp": "「やつらは呪いをウイルスか何かと同列に考えようとして[n]いるらしい。[pause:00000000]発想はユニークだが、呪いの意味を理解でき[n]ない人間が理解するためにこじつけた理論に過ぎない[n][c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"They seem to want to treat curses as something on a par with a virus. [pause:00000000]It is a unique idea, but in the end it is only a theory, forced into shape so that people who cannot grasp what a curse means may feel they do[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -454,8 +454,8 @@
   ],
   "max": null,
   "jp": "「[rb:せっしょうせき]殺生石[/rb]っちゅうたかて、どうせ取るに足らん破片やろ？[n]そんなモン回収するだけやったら、他のやつに頼んだら[n]ええがな」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Killing Stone or no, it's gotta be some piddlin' little fragment, right? If all they want is somebody to go pick it up, get somebody else to do it.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   ],
   "max": null,
   "jp": "「そういうわけにもいかんのだ。[w]２日前、問題の花峯高校で女生徒が自殺した。[w][c:00cf:0800]・・・・・・[c:00cf:0200]おそらく[rb:せっしょうせき]殺生石[/rb]が原因だ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I am afraid it is not that simple.[w]Two days ago, a girl student killed herself at this same Hanamine High School.[w][c:00cf:0800]...[c:00cf:0200]The Killing Stone is most likely the cause.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -539,8 +539,8 @@
   ],
   "max": null,
   "jp": "「２人目の犠牲者が出てもうたか[c:00cf:0800]・・・・・・。[c:00cf:0200][w]暗雲垂れ込めてきとるなぁ」[w]怨み、[wait:30]嫉妬、[wait:30]愛憎。[pause:00000000]人間の負の感情がプンプン[n]臭ってきよるわ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"So now there's a second victim[c:00cf:0800]...[c:00cf:0200][w]Dark clouds are rollin' in, all right.\"[w]Grudges, [wait:30]jealousy, [wait:30]love and hate. [pause:00000000]The place just reeked of people's negative emotions.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -624,8 +624,8 @@
   ],
   "max": null,
   "jp": "説明したところで理解できるはずあらへんから、こうやって[n]コソコソせにゃならんわけやが・・・・・・[w]苦労するで、ホンマ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I could explain it to 'em, and they'd never get it. Which is why I gotta sneak around like this...[w]Ain't an easy life, I tell ya.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -641,8 +641,8 @@
   ],
   "max": null,
   "jp": "「さてと[c:00cf:0800]・・・・・・。[c:00cf:0200][pause:00000000]ほな、ボチボチ行こか。[w]怨念渦巻く学び舎へ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"All righty[c:00cf:0800]...[c:00cf:0200][pause:00000000] Guess I'll get goin'.[w]Into the halls of learnin', where the grudges swirl.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   ],
   "max": null,
   "jp": "ここが現場になるとは[c:00cf:0800]・・・・・・[c:00cf:0200]結構ショックやな。[w]こないだ調査したとき、複数の邪念を感じたさかい、[n]狐封じの札を貼っといたのに[c:00cf:0800]・・・・・・。[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "Never figured this'd be the scene of the next one[c:00cf:0800]...[c:00cf:0200] That came as quite a shock.[w]I'd sensed several wicked thoughts here when I checked the place out the other day, so I'd put up a fox-sealin' charm and all[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -675,8 +675,8 @@
   ],
   "max": null,
   "jp": "敵さん、質のええ触媒を手に入れたみたいやなぁ。[w]こりゃ、一筋縄じゃいかんかもしれん。[w]やれやれやで。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Looked like the other side had gotten hold of a real nice medium.[w]This one might not go down so easy.[w]Oh, brother.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -692,8 +692,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・・・・[c:00cf:0200]自殺だな、これは」[w]お？ [wait:30]あれは捜査一課の佐々木やないか。[w]課長自ら陣頭指揮とは、ご苦労なこっちゃ。[w]それとも楽そうな事件やから出てきたんか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0800]...[c:00cf:0200]Suicide. That's what this is.\"[w]Oh? [wait:30]If it ain't Sasaki from the First Investigation Division.[w]The Chief himself, out leadin' the troops. What a hard worker.[w]Or did he only show up 'cause the case looked nice and easy?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -743,8 +743,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・・・・[c:00cf:0200]誰がどう見たって、ただの自殺じゃないか。[w]どうして我々捜査一課が出動しなくてはならんのだ？[wait:30][n]所轄の連中は何を考えとるんだ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0800]...[c:00cf:0200]Anybody can see it's a plain suicide.[w]Why the hell does the First Investigation Division have to turn out for this? [wait:30]What's the local precinct thinking?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -777,8 +777,8 @@
   ],
   "max": null,
   "jp": "アホか、あのオッサン。[w]それとも考えるのが面倒臭いだけなんか？[wait:30][n]ようそんなんで一課の課長が[rb:つと]務[/rb]まるモンやで。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Is that old guy an idiot?[w]Or is thinkin' just too much trouble for him? [wait:30]How'd a guy like that ever make Chief of the First Investigation Division?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -794,8 +794,8 @@
   ],
   "max": null,
   "jp": "「[name:8]！ こちらは乾署の小暮刑事だ。[w]１人目の自殺者について情報をもらっておけ。[w]それと今後は小暮刑事と組んで捜査にあたれ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[name:8]! This is Detective Kogure, Inui Station.[w]Get what he's got on the first suicide.[w]And from here on, you're working this case with Detective Kogure.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -845,8 +845,8 @@
   ],
   "max": null,
   "jp": "あのデカいのは所轄の刑事か。[w][c:00cf:0800]・・・・・・ん？[c:00cf:0200][wait:30] あいつ、この図書室に立ち籠めとる邪悪な氣に[n]感づいとるみたいやな。[p]",
-  "en": "",
-  "status": "new",
+  "en": "So the big fella's a detective from the local precinct.[w][c:00cf:0800]...Hm? [c:00cf:0200][wait:30]Looked like that one was pickin' up on the wicked qi hangin' over this library.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -862,8 +862,8 @@
   ],
   "max": null,
   "jp": "なかなか鋭い霊感や。[w]本人は気づいとらんみたいやけど、磨けば光るかもしれん。[w]もっとも、それが本人の幸せとは限らんが。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That's a pretty sharp sixth sense he's got.[w]He didn't seem to know it himself, but with some polishin', he just might shine.[w]Not that it'd necessarily make him any happier.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -998,8 +998,8 @@
   ],
   "max": null,
   "jp": "驚いたことにあの娘、[name:8]らと接触する気みたいや。[w]ひょっとしたら、まだ完全に取り憑かれとるわけや[n]ないんかもしれへんなぁ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Believe it or not, that girl looked like she was gonna go make contact with [name:8] and his partner.[w]Maybe that meant she wasn't completely possessed yet.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1032,8 +1032,8 @@
   ],
   "max": null,
   "jp": "けど、せっかくのチャンスや。[pause:00000000]いずれ、あの娘を救うにしろ[n]葬るにしろ、どの程度の霊力を持っとるかテストしとこか。[w]それに、あの坊やたちの腕前も見ときたいしな。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Still, this was too good a chance to miss. [pause:00000000]Whether I ended up savin' that girl or buryin' her, I figured I'd test how much spirit power she had.[w]'Sides, I wanted to see what those boys were made of, too.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1049,8 +1049,8 @@
   ],
   "max": null,
   "jp": "「おっ、[wait:30]ラッキー。[pause:00000000]こんなところに無人の車、発見」[w]しかも運転席の窓が、ちぃとばかし開いとるなんざ、日頃の[n]善行あればこそやな。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ooh, [wait:30]lucky me. [pause:00000000]An empty car, sittin' right here.\"[w]And the driver's window was open just a crack, too. See, that's what ya get for doin' good deeds every day.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1066,8 +1066,8 @@
   ],
   "max": null,
   "jp": "こいつをテストに使わせてもらおか。[w]持ち主には気の毒かもしれんけど、まぁ保険で何とかなる[n]やろ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I'd just go ahead and use this one for my test.[w]Kinda rough on the owner, maybe, but insurance oughta take care of it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1083,8 +1083,8 @@
   ],
   "max": null,
   "jp": "そもそも運なんてモンは幸運と不運とのバランスの上に[n]成り立っとるもんや。[pause:00000000]ウチが得した分、損するやつがおる。[w]人の世の[rb:ことわり]理[/rb]や。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That's how luck works to begin with. It only holds up 'cause the good kind and the bad kind balance out. [pause:00000000]Whatever I gain, somebody else has gotta lose.[w]That's the way of the world.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1253,8 +1253,8 @@
   ],
   "max": null,
   "jp": "目で見て反応したわけやない。[w]ウチが札に込めた念に反応したみたいや。[w]やっぱり[rb:にら]睨[/rb]んだとおり、ええ霊感しとるわ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "He hadn't seen it and then reacted.[w]Looked more like he'd reacted to the will I'd put in the charm.[w]Just like I'd figured, he had himself one fine sixth sense.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1270,8 +1270,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0800]・・・・・・けど。[c:00cf:0200][wait:30]ウチは見逃さんかったで。[w]あの神山っちゅう娘・・・車に衝突する寸前、尻尾を現し[n]よった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0800]...But. [c:00cf:0200][wait:30]It didn't get past me.[w]That Kamiyama girl... The instant before the car would've hit her, she showed her tail.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1338,8 +1338,8 @@
   ],
   "max": null,
   "jp": "「・・・・・・心根の邪念を転じて安穏を得せしむべし、[n]この御経は[rb:さいいしょうみょう]最為照明[/rb]、[rb:のうは]能破[/rb]一切の大光明なり、[n][rb:かいしつだんね]皆悉断壊[/rb]の[rb:だいりけん]大利剣[/rb]なり・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...May the wicked thoughts at the root of the heart be turned, and may peace be granted. This sutra is the most radiant of lights, the great brightness that breaks through all; it is the great sharp sword that severs every ill...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1372,8 +1372,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0200]こんなモンで上等やろ。[w]ここまでやっといたら、[rb:せっしょうせき]殺生石[/rb]の怨念も当面は封じ込める[n]はずや。[pause:00000000]よっぽどのことが起こらんかぎりはな[c:00cf:0a00]・・・・・・。[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0200]That oughta be plenty.[w]With all that done, even the grudge in the Killing Stone should stay bottled up for the time bein'. [pause:00000000]Long as nothin' too crazy happens, that is[c:00cf:0a00]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1474,8 +1474,8 @@
   ],
   "max": null,
   "jp": "とんだ誤算や。[w]まさか、あの経文が破られるとは[c:00cf:0800]・・・・・・。[c:00cf:0200][w]偶然の落雷やて？[wait:30] そんなわけあるかい。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Talk about a miscalculation.[w]Never thought that sutra'd get broken[c:00cf:0800]...[c:00cf:0200][w]Lightnin' just happened to strike it? [wait:30]Yeah, my foot.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1491,8 +1491,8 @@
   ],
   "max": null,
   "jp": "こいつや。[pause:00000000]こいつの仕業や。[w]邪念をほんの少しばかし残した[rb:せっしょうせき]殺生石[/rb]の破片やと思てた[n]が、とんだ見当違いやったで[c:00cf:0800]・・・・・・。[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "This was the one. [pause:00000000]This thing was behind it.[w]I'd taken it for a fragment of the Killing Stone with just a smidge of wicked will left in it, but boy, was I off the mark[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1508,8 +1508,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0800]・・・・・・[c:00cf:0200]いや。[pause:00000000]もしかしたら、初めは他の破片と同じ程度の念[n]しか残っとらんかったかもしれん。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0800]...[c:00cf:0200]No. [pause:00000000]Maybe in the beginnin' it really hadn't had any more will left in it than the other fragments.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1712,8 +1712,8 @@
   ],
   "max": null,
   "jp": "「けど、古代インド・マガダ国は[rb:はんそく]斑足[/rb]王の妃『華陽夫人』や[n][rb:しゅうおうちょう　ゆうおう]周王朝・幽王[/rb]の[rb:ちょう]寵[/rb][rb:き]姫[/rb]『[rb:ほうじ]褒似[/rb]』[|]っちゅうんじゃ、ちょっと知名度[n]が低いしなぁ・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"But if I'd gone with 'Lady Kayo,' wife of King Kalmashapada of Magadha in ancient India, or 'Bao Si,' the favorite of King You of the Zhou dynasty[|]... Nah, those two ain't quite famous enough...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1763,8 +1763,8 @@
   ],
   "max": null,
   "jp": "「かわいそうに石コロになったとこを[rb:げんのう]玄翁[/rb][rb:おしょう]和尚に金槌で[n]打ち砕かれてもうたという悲劇のヒロイン・[rb:たまも]玉藻[/rb]の[rb:まえ]前[/rb][c:00cf:0800]・・・・・・[c:00cf:0200][w]つまりは、[rb:きんもう]金毛[/rb][rb:きゅうび]九尾[/rb]の[rb:きつね]狐[/rb]や！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"And then, poor thing, once you were just a lump of rock, the Priest Genno went and smashed ya up with a hammer. Tamamo-no-Mae, the tragic heroine[c:00cf:0800]...[c:00cf:0200][w]In other words, the golden nine-tailed fox!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1831,8 +1831,8 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0700]おのれ、言わせておけば！[c:00cf:0200][c:044e:14000000c800][c:02be:140001320400] [c:00cd:05ff]人間めぇぇっ！》[c:00ce][p]",
-  "en": "",
-  "status": "new",
+  "en": "<<[c:00cf:0700]Curse you! This one lets you speak, and you dare...! [c:00cf:0200][c:044e:14000000c800][c:02be:140001320400] [c:00cd:05ff]Accursed huuuman!>>[c:00ce][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1848,8 +1848,8 @@
   ],
   "max": null,
   "jp": "「かかって来んかい！[wait:30] ウチが滅ぼしたるわ！ ナウマク・サラ[n]バタターギャテイビヤク・サラバボッケイビヤク・サラバタ・[n]タラタ・センダ・マカロシャダ[c:00cf:0800]・・・・・・！[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Bring it on! [wait:30]I'll wipe ya out for good! Naumaku sarabatatagyateibyaku sarababokkeibyaku sarabatatarata senda makaroshada[c:00cf:0800]...![c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1933,8 +1933,8 @@
   ],
   "max": null,
   "jp": "ボチボチ終わりやな。[w]あと二手もあればチェックメイトや。[w]終わったらメシ食って、サウナ行って、マッサージしてもろて[n]爆睡コースや。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Just about done here.[w]Two more moves and it's checkmate.[w]And after that, I was gonna have me a meal, a sauna, a massage, and then sleep like a log.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2018,8 +2018,8 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0500]どうだ[c:00cf:0800]・・・・・・？[c:00cf:0500] わらわにトドメを刺すなら、それもよかろう。[w]だが断末魔の苦しみをあの者どもにも分かちおうてもらおう[n]ぞ？》[p]",
-  "en": "",
-  "status": "new",
+  "en": "<<[c:00cf:0500]Well[c:00cf:0800]...? [c:00cf:0500]If you would deal this one the final blow, so be it.[w]But shall this one not have those mortals share in her death throes as well?>>[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2069,8 +2069,8 @@
   ],
   "max": null,
   "jp": "あのオッサンの言い草やないけど、やっぱりウチは運の[n]ええほうやないみたいやな。[w]幸運と不運のバランスが、ここまで一方的に悪い人生も[n]珍しいんとちゃうか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "I hate to say the old man was right, but it looks like I really ain't the lucky type.[w]Good luck and bad luck this far outta balance, and all of it on the bad side... Can't be many lives like that around, can there?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2256,8 +2256,8 @@
   ],
   "max": null,
   "jp": "「無理なんぞしとりませんて。[w]この程度の怪我、いつものことですわ」[w]これもホンマや。アバラが折れたから言うて、いちいち[n]寝込んどったら、退魔稼業はやってけん。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I ain't pushin' myself, honest.[w]Gettin' hurt this much is just business as usual for me.\"[w]That was the truth, too. If I took to my bed every time I broke a rib, I'd never make it in the exorcist business.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2273,8 +2273,8 @@
   ],
   "max": null,
   "jp": "「あのとき、お前さんの境遇に同情したのは失敗だったのぅ。[n]いくら怨みを晴らしたとて、それは新たな憎しみを呼ぶだけ[n]じゃぞ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Perhaps it was a mistake, taking pity on your circumstances back then, eh? However many grudges you settle, it only calls forth new hatred, you know.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2443,8 +2443,8 @@
   ],
   "max": null,
   "jp": "「お。毎度」[w][c:00cf:0800]・・・・・・[c:00cf:0200]なんや昨日よりも邪氣が増しとるがな。[w]こっちは病み上がりやのに、えらいハンデやで。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hey. Me again.\"[w][c:00cf:0800]...[c:00cf:0200]Whoa, her wicked qi was even stronger than yesterday.[w]And me barely outta my sickbed. Talk about a handicap.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2494,8 +2494,8 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0500][rb:こ]懲[/rb]りぬ女じゃの[c:00cf:0800]・・・・・・。[wait:50][c:00cf:0500]そんなに死にたいかえ[c:00cf:0800]・・・・・・？[c:00cf:0200]》[p]",
-  "en": "",
-  "status": "new",
+  "en": "<<[c:00cf:0500]You are a woman who never learns[c:00cf:0800]... [wait:50][c:00cf:0500]Do you wish to die so badly[c:00cf:0800]...?[c:00cf:0200]>>[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2545,8 +2545,8 @@
   ],
   "max": null,
   "jp": "こうして話しとるうちにも[rb:たまも]玉藻[/rb]の氣は増幅しとるようや。[w]触媒たる神山の心が負の感情に流されつつあるっちゅう[n]ことか[c:00cf:0800]・・・・・・[c:00cf:0200]急がにゃならんな。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Even while we stood here talkin', Tamamo's qi seemed to be swellin' up.[w]So Kamiyama, her medium, was gettin' swept away by the negative emotions in her heart[c:00cf:0800]...[c:00cf:0200] I had to hurry.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2698,8 +2698,8 @@
   ],
   "max": null,
   "jp": "「そら、おおきに。けど、食い逃げはアカンで。[w]お代はキッチリもらわんとな」[w]あー、しんど[c:00cf:0500]・・・・・・。[c:00cf:0200][pause:00000000]さすがに、この体じゃキツイわ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Aw, ain't that nice of ya. But no dinin' and dashin', ya hear?[w]You're gonna pay your bill in full.\"[w]Man, am I beat[c:00cf:0500]...[c:00cf:0200][pause:00000000] This body of mine really ain't up to it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2766,8 +2766,8 @@
   ],
   "max": null,
   "jp": "「ふふっ。[wait:30]きれいな顔が引きつっているわよ、神山さん。[n]好きな人の前で真実をバラされて、さぞかし動揺している[n]でしょうね」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Heh heh. [wait:30]That pretty face of yours is twitching, Kamiyama-san. The truth laid bare, right in front of the boy you love... You must be just beside yourself.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2834,8 +2834,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]嘘・・・・・・？[c:00cf:0200][wait:30] 嘘ですって・・・・・・！？[w]それじゃ、何のためのコックリさんなの[c:00cf:0500]・・・・・・？[c:00cf:0200][w]何のために香織たちは死んだの！？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0800]A lie...? [c:00cf:0200][wait:30]You're saying it was a lie...!?[w]Then what was Kokkuri-san for[c:00cf:0500]...? [c:00cf:0200][w]What did Kaori and the others die for!?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2902,8 +2902,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400]《どうじゃ[c:00cf:0800]・・・・・・？[c:00cf:0400][wait:30] あれが、そなたの守らんとしているものの[n]本性じゃ[c:00cf:0800]・・・・・・[c:00cf:0400]何百年経とうが人間の本質は何も変わって[n]はおらぬ[c:00cf:0800]・・・・・・[c:00cf:0200]》[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0400]<<Well[c:00cf:0800]...? [c:00cf:0400][wait:30]That is the true nature of those you seek to protect[c:00cf:0800]...[c:00cf:0400] However many hundreds of years may pass, what humans are at heart has not changed in the least[c:00cf:0800]...[c:00cf:0200]>>[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2919,8 +2919,8 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0400]人間の欲望は、わらわの[rb:かて]糧[/rb][c:00cf:0800]・・・・・・[w][c:00cf:0400]人間の憎しみは、わらわの悦び[c:00cf:0800]・・・・・・[w][c:00cf:0400]人間の恐怖は、わらわを癒す[c:00cf:0800]・・・・・・》[p]",
-  "en": "",
-  "status": "new",
+  "en": "<<[c:00cf:0400]Human desire is this one's sustenance[c:00cf:0800]...[w][c:00cf:0400]Human hatred is this one's delight[c:00cf:0800]...[w][c:00cf:0400]Human fear is this one's balm[c:00cf:0800]...>>[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2953,8 +2953,8 @@
   ],
   "max": null,
   "jp": "勝ち誇りくさって、気に入らんなぁ。[w][c:00cf:0600]・・・・・・[c:00cf:0200]とはいえ、今のウチに打つ手は無い。[w]どうしたモンやろ、この状況。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Gloatin' like she'd already won. I didn't like it one bit.[w][c:00cf:0600]...[c:00cf:0200]Trouble was, I didn't have a single move left.[w]What the heck was I supposed to do about this mess?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2970,8 +2970,8 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0400]さぁ、そろそろ幕を引こうぞ[c:00cf:0800]・・・・・・[c:00cf:0400]今度逃げ出せば、あの者[n]たちの命を代わりにいただく[c:00cf:0800]・・・・・・[c:00cf:0400]わかっておろうな？》[p]",
-  "en": "",
-  "status": "new",
+  "en": "<<[c:00cf:0400]Come, let us bring down the curtain[c:00cf:0800]... [c:00cf:0400]Flee this time, and this one shall take the lives of those people in your stead[c:00cf:0800]...[c:00cf:0400] You do understand, yes?>>[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3072,8 +3072,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・・・・[c:00cf:0200][rb:え]会[/rb]すや、去れ！[wait:20] 結句に曰く、[rb:ほうほうじんじんたんてきてい]法々塵々端的底[/rb]！ 本[n]来の[rb:めんもくみぞうぞう]面目未曾蔵[/rb]、[rb:げんじょうこうあんだいなんじ]現成公案大難事[/rb]、[rb:いるいちゅうぎょうどりょう]異類中行度量[/rb]に[n]任ず！[wait:20] 往生せいやっ！！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0800]...[c:00cf:0200]If thou hast understood, begone! [wait:20]Thus runs the closing verse: Each and every thing, each and every mote of dust, is truth laid plain! The original face hath never once been hidden! The riddle before thine eyes is the hardest matter of all! To walk among other kinds is left to thy measure! [wait:20]Now rest in peace already!!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3106,8 +3106,8 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0400]・・・・・・こ、これで終わったと思うでないぞ[c:00cf:0800]・・・・・・！[c:00cf:0400][n]人に欲望ある限り、わらわは[c:00cf:0800]・・・・・・[c:00cf:0400]わらわは[c:00cf:0800]・・・・・・！[c:00cf:0200]》[p]",
-  "en": "",
-  "status": "new",
+  "en": "<<[c:00cf:0400]...D-Do not think that this is the end[c:00cf:0800]...! [c:00cf:0400]So long as there is desire in humankind, this one[c:00cf:0800]...[c:00cf:0400] This one shall[c:00cf:0800]...![c:00cf:0200]>>[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3157,8 +3157,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・・・・[c:00cf:0200]オッサンか？[w]例の件、片付いたで[c:00cf:0800]・・・・・・[c:00cf:0500]ああ、ウチは大丈夫や。[c:00cf:0200][w][rb:せっしょうせき]殺生石[/rb]は使いモンにならんようにしといた。[w]これで組織の手に渡っても安心や」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0800]...[c:00cf:0200]That you, old man?[w]That little matter's all taken care of[c:00cf:0800]...[c:00cf:0500] Yeah, I'm okay. [c:00cf:0200][w]I fixed that Killing Stone so it's no good to anybody.[w]Now we can rest easy, even if it ends up in the organization's hands.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3293,8 +3293,8 @@
   ],
   "max": null,
   "jp": "「まさかとは思たけど、ほんまに来よるとはなぁ。[w]なんぼ人手不足やゆうたかて、こないなガキ二人もよこし[n]て何考えとんねん、あのオッサン」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Didn't think it'd really happen, but ya actually went and showed up, huh.[w]I don't care how short-handed we are, what's that old man thinkin', sendin' me a couple of brats like these?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3310,8 +3310,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0800]・・・・・・[c:00cf:0200]なぁ～[wait:30]んて、口では言うてみたものの、[n]内心では期待しとるんや。[w]この辛気臭い地下も少しは賑やかになるやろ。[w]おもろなってきたで。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0800]...[c:00cf:0200]Thaaat's [wait:30]what I said out loud, anyhow, but deep down I was lookin' forward to it.[w]This gloomy basement was gonna get a little livelier.[w]Things were gettin' interestin'.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3378,7 +3378,7 @@
   ],
   "max": null,
   "jp": "【金毛九尾の狐】登録",
-  "en": "Added: Golden Nine-Tailed Fox",
+  "en": "Added: The Golden Nine-Tailed Fox",
   "status": "translated",
   "notes": ""
  },
@@ -3395,8 +3395,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0300][c:006a:00018408][slot:284ea8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:01f7:80808080b4003200]紀元前１１世紀頃[rb:いん]殷[/rb]王朝は[c:006a:00018408][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01008408][c:006b][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000][n][wait:30][c:006a:00018608][slot:284f8c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018508][slot:284fd4][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00019208][slot:28501c][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b][rb:ちゅうおう]紂王[/rb][c:006a:00018608][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008608][c:006b]の后・[rb:だっき]妲己[/rb]として[c:006a:00018508][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008508][c:006b]酒池肉林[c:006a:00019208][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01009208][c:006b]の[n]狂宴と残虐の悦びに耽る。[wait:180][e]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0300][c:006a:00018408][slot:284ea8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:01f7:80808080b4003200]Around the 11th century BC,[n]in the days of the Shang dynasty,[c:006a:00018408][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01008408][c:006b][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000][n][wait:30][c:006a:00018608][slot:284f8c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018508][slot:284fd4][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00019208][slot:28501c][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b]she was Daji, consort of King Zhou[c:006a:00018608][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008608][c:006b].[n]She gave herself to mad revels of[n][c:006a:00018508][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008508][c:006b]lakes of wine and forests of meat[c:006a:00019208][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01009208][c:006b][n]and to the joys of cruelty.[wait:180][e]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3463,7 +3463,7 @@
   ],
   "max": null,
   "jp": "【酒池肉林】登録",
-  "en": "Added: Lakes of Wine...",
+  "en": "Added: Lakes of Wine, Forests of Meat",
   "status": "translated",
   "notes": ""
  },
@@ -3514,8 +3514,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00018708][slot:285300][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018808][slot:28534c][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00018908][slot:285394][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b][c:006a:00019408][slot:2853e0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:006a:00019508][slot:28542c][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][c:006b][rb:だっき]妲己[/rb]の死後７００年後、古代インドのマガダ国。[c:006a:00018708][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008708][c:006b][wait:60][n][c:01f7:80808080b4003300][rb:はんそく]斑足[/rb]王[c:006a:00018808][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008808][c:006b]の妃・華陽夫人[c:006a:00018908][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01008908][c:006b]となり、悪逆非道に限りを尽くす。[wait:60][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000][wait:120][e]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00018708][slot:285300][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018808][slot:28534c][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00018908][slot:285394][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b][c:006a:00019408][slot:2853e0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:006a:00019508][slot:28542c][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][c:006b]700 years after Daji's death,[n]in ancient India, the land of Magadha.[c:006a:00018708][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008708][c:006b][wait:60][n][c:01f7:80808080b4003300]As wife of King Kalmashapada[c:006a:00018808][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008808][c:006b],[n]Lady Kayo[c:006a:00018908][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01008908][c:006b], she was wicked[n]and cruel beyond measure.[wait:60][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000][wait:120][e]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3633,8 +3633,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00018a08][slot:285720][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018b08][slot:285768][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00018c08][slot:2857b0][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b][c:006a:00019608][slot:2857f8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]舞台は再び中国へ。[wait:60][rb:しゅうおうちょう]周王朝[/rb]、[c:006a:00018a08][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008a08][c:006b][rb:ゆうおう]幽王[/rb][c:006a:00018b08][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008b08][c:006b][c:01f7:80808080b4003400]の[rb:ちょうき]寵姫[/rb]・[rb:ほうじ]褒似[/rb][c:006a:00018c08][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01008c08][c:006b]として[n]諸国の軍隊を戯れに惑わせる。[wait:60][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000][wait:120][e]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00018a08][slot:285720][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018b08][slot:285768][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00018c08][slot:2857b0][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b][c:006a:00019608][slot:2857f8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]The stage moves back to China.[n][wait:60]In the Zhou dynasty, as [c:006a:00018a08][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008a08][c:006b]King You's[c:006a:00018b08][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008b08][c:006b][c:01f7:80808080b4003400][n]favorite, Bao Si[c:006a:00018c08][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01008c08][c:006b], she fooled the armies[n]of many lands for her own amusement.[wait:60][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000][wait:120][e]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3956,8 +3956,8 @@
   ],
   "max": null,
   "jp": "「今回みたいに人間の感情が、ただの破片やった[rb:せっしょうせき]殺生石[/rb]を[n]変えてしまいよることも十分にあり得る。[w]ウチは無数にある破片を一つ[rb:はら]祓[/rb]ったに過ぎんのや[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Human feelin's could easily transform another little fragment of the Killing Stone, just like they did this time.[w]All I did was purify one piece outta more than ya could count[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {

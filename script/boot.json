@@ -131,8 +131,8 @@
   ],
   "max": null,
   "jp": "バックログ",
-  "en": "",
-  "status": "new",
+  "en": "Backlog",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   ],
   "max": null,
   "jp": "キャンセル",
-  "en": "",
-  "status": "new",
+  "en": "Cancel",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   ],
   "max": null,
   "jp": "高速スキップ",
-  "en": "",
-  "status": "new",
+  "en": "Fast Skip",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   ],
   "max": null,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   ],
   "max": null,
   "jp": "　でよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": " -- is this correct?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -459,8 +459,8 @@
   ],
   "max": null,
   "jp": "シナリオ選択画面へ戻ります",
-  "en": "",
-  "status": "new",
+  "en": "Return to scenario select?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -503,8 +503,8 @@
   ],
   "max": null,
   "jp": "シナリオを選択してください。",
-  "en": "",
-  "status": "new",
+  "en": "Please choose a scenario.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   ],
   "max": null,
   "jp": "タイトル",
-  "en": "",
-  "status": "new",
+  "en": "Title",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -591,8 +591,8 @@
   ],
   "max": null,
   "jp": "リードエラー",
-  "en": "",
-  "status": "new",
+  "en": "Read Error",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -634,8 +634,8 @@
   ],
   "max": null,
   "jp": "セーブ",
-  "en": "",
-  "status": "new",
+  "en": "Save",
+  "status": "translated",
   "notes": "Preserve prefix 3e1e"
  },
  {
@@ -655,8 +655,8 @@
   ],
   "max": null,
   "jp": "ロード",
-  "en": "",
-  "status": "new",
+  "en": "Load",
+  "status": "translated",
   "notes": "Preserve prefix 3e1e"
  },
  {
@@ -676,8 +676,8 @@
   ],
   "max": null,
   "jp": "データ削除",
-  "en": "",
-  "status": "new",
+  "en": "Delete Data",
+  "status": "translated",
   "notes": "Preserve prefix 3e12"
  },
  {
@@ -697,8 +697,8 @@
   ],
   "max": null,
   "jp": "データベース",
-  "en": "",
-  "status": "new",
+  "en": "Database",
+  "status": "translated",
   "notes": "Preserve prefix 3e0c"
  },
  {
@@ -718,8 +718,8 @@
   ],
   "max": null,
   "jp": "推理ロジック",
-  "en": "",
-  "status": "new",
+  "en": "Deduction Logic",
+  "status": "translated",
   "notes": "Preserve prefix 3e0c"
  },
  {
@@ -739,8 +739,8 @@
   ],
   "max": null,
   "jp": "高速スキップ",
-  "en": "",
-  "status": "new",
+  "en": "Fast Skip",
+  "status": "translated",
   "notes": "Preserve prefix 3e0a"
  },
  {
@@ -760,8 +760,8 @@
   ],
   "max": null,
   "jp": "オートスキップ",
-  "en": "",
-  "status": "new",
+  "en": "Auto Skip",
+  "status": "translated",
   "notes": "Preserve prefix 3e06"
  },
  {
@@ -781,8 +781,8 @@
   ],
   "max": null,
   "jp": "バックログ",
-  "en": "",
-  "status": "new",
+  "en": "Backlog",
+  "status": "translated",
   "notes": "Preserve prefix 3e14"
  },
  {
@@ -802,8 +802,8 @@
   ],
   "max": null,
   "jp": "メッセージパネル",
-  "en": "",
-  "status": "new",
+  "en": "Text Panel",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   ],
   "max": null,
   "jp": "第一夜　『笑顔の男』",
-  "en": "",
-  "status": "new",
+  "en": "1: The Smiling Man",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -844,8 +844,8 @@
   ],
   "max": null,
   "jp": "第二夜　『残念ながら』",
-  "en": "",
-  "status": "new",
+  "en": "2: Unfortunately",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -865,8 +865,8 @@
   ],
   "max": null,
   "jp": "第三夜　『償いメール』",
-  "en": "",
-  "status": "new",
+  "en": "3: Atonement Mail",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -886,8 +886,8 @@
   ],
   "max": null,
   "jp": "第四夜　『同窓会』",
-  "en": "",
-  "status": "new",
+  "en": "4: Class Reunion",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   ],
   "max": null,
   "jp": "第五夜　『死因』",
-  "en": "",
-  "status": "new",
+  "en": "5: Cause of Death",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -928,8 +928,8 @@
   ],
   "max": null,
   "jp": "第六夜　『肉』",
-  "en": "",
-  "status": "new",
+  "en": "6: Meat",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -949,8 +949,8 @@
   ],
   "max": null,
   "jp": "どこかで見たことあるな、って[0D][0A]人いますよね？　そういう人の[0D][0A]顔とか特徴は、覚えておいた方が[0D][0A]いいそうですよ・・・",
-  "en": "",
-  "status": "new",
+  "en": "You know how you sometimes think, \"I've seen that person before\"? They say it pays to remember that person's face and features...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   ],
   "max": null,
   "jp": "写真を撮ったときに、まったく[0D][0A]違うものが写ってたことってある？[0D][0A]そういう場合は、写真を[0D][0A]早く供養してもらった方がいい[0D][0A]かもしれませんよ・・・",
-  "en": "",
-  "status": "new",
+  "en": "Have you ever taken a photo and found something else entirely in it? If so, you may want to have that photo blessed, and soon...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -991,8 +991,8 @@
   ],
   "max": null,
   "jp": "みんな色々な人と、お互いメール[0D][0A]しあってると思うんだけど、時々[0D][0A]思いませんか？　この返信って、[0D][0A]本当に、本人が書いて送って[0D][0A]いるのかなって・・・",
-  "en": "",
-  "status": "new",
+  "en": "We all swap mails with all sorts of people, but don't you wonder at times? Was this reply really written and sent by the person you think it was...?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1012,8 +1012,8 @@
   ],
   "max": null,
   "jp": "”死体洗い”のバイトを本当に[0D][0A]やったことある人がいるそうです、[0D][0A]ただ・・「死体洗い」って[0D][0A]募集しているのですかね？[0D][0A]アルバイトの情報誌には掲載[0D][0A]されてませんよね・・・",
-  "en": "",
-  "status": "new",
+  "en": "They say some people really have worked part-time \"washing corpses.\" Only... where do you find that job? You never see it in the magazines...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1033,8 +1033,8 @@
   ],
   "max": null,
   "jp": "死亡原因があまりに現実離れし[0D][0A]ている場合、医者は嘘をつくことが[0D][0A]あるって聞いたんだけど・・・",
-  "en": "",
-  "status": "new",
+  "en": "I've heard that when a cause of death is just too far removed from reality, doctors will sometimes lie about it...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1054,8 +1054,8 @@
   ],
   "max": null,
   "jp": "有名すぎて怖くない話ってある[0D][0A]よね？　でも、実際に体験して[0D][0A]しまうと有名な話で聞いたことが[0D][0A]あるからこそ・・・[0D][0A]より怖いらしいんだ・・・",
-  "en": "",
-  "status": "new",
+  "en": "Some stories are too famous to be scary, right? But if one really happens to you, they say it's all the scarier... because you've heard it before...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1075,8 +1075,8 @@
   ],
   "max": null,
   "jp": "　　　　　　　　警告[0A]ワイヤレスＬＡＮスイッチがＯＦＦになっています。[0A]スイッチをＯＮにして、○ボタンを押してください。[0A]　[0A]　　　　　　○進む　　　×戻る ",
-  "en": "",
-  "status": "new",
+  "en": " Warning[n]The WLAN switch is off. Turn it on,[n]then press the ○ button.[n] [n] ○ Continue   × Back ",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1097,8 +1097,8 @@
   ],
   "max": null,
   "jp": "０",
-  "en": "",
-  "status": "new",
+  "en": "0",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1119,8 +1119,8 @@
   ],
   "max": null,
   "jp": "１",
-  "en": "",
-  "status": "new",
+  "en": "1",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1141,8 +1141,8 @@
   ],
   "max": null,
   "jp": "２",
-  "en": "",
-  "status": "new",
+  "en": "2",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1163,8 +1163,8 @@
   ],
   "max": null,
   "jp": "３",
-  "en": "",
-  "status": "new",
+  "en": "3",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1185,8 +1185,8 @@
   ],
   "max": null,
   "jp": "４",
-  "en": "",
-  "status": "new",
+  "en": "4",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1207,8 +1207,8 @@
   ],
   "max": null,
   "jp": "５",
-  "en": "",
-  "status": "new",
+  "en": "5",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1229,8 +1229,8 @@
   ],
   "max": null,
   "jp": "６",
-  "en": "",
-  "status": "new",
+  "en": "6",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1251,8 +1251,8 @@
   ],
   "max": null,
   "jp": "７",
-  "en": "",
-  "status": "new",
+  "en": "7",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1273,8 +1273,8 @@
   ],
   "max": null,
   "jp": "８",
-  "en": "",
-  "status": "new",
+  "en": "8",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1295,8 +1295,8 @@
   ],
   "max": null,
   "jp": "９",
-  "en": "",
-  "status": "new",
+  "en": "9",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1317,8 +1317,8 @@
   ],
   "max": null,
   "jp": "Ｆｉｌｅ",
-  "en": "",
-  "status": "new",
+  "en": "File",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1339,8 +1339,8 @@
   ],
   "max": null,
   "jp": "Ｎｏ．",
-  "en": "",
-  "status": "new",
+  "en": "No.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1361,8 +1361,8 @@
   ],
   "max": null,
   "jp": "不明",
-  "en": "",
-  "status": "new",
+  "en": "Unknown",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1383,8 +1383,8 @@
   ],
   "max": null,
   "jp": "未取得",
-  "en": "",
-  "status": "new",
+  "en": "Not Found",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1404,8 +1404,8 @@
   ],
   "max": null,
   "jp": "かな",
-  "en": "",
-  "status": "new",
+  "en": "Hira",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1425,8 +1425,8 @@
   ],
   "max": null,
   "jp": "カナ",
-  "en": "",
-  "status": "new",
+  "en": "Kata",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1446,8 +1446,8 @@
   ],
   "max": null,
   "jp": "英数",
-  "en": "",
-  "status": "new",
+  "en": "ABC",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1467,8 +1467,8 @@
   ],
   "max": null,
   "jp": "漢字",
-  "en": "",
-  "status": "new",
+  "en": "Kanji",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1515,8 +1515,8 @@
   ],
   "max": null,
   "jp": "中止",
-  "en": "",
-  "status": "new",
+  "en": "Cancel",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1537,8 +1537,8 @@
   ],
   "max": null,
   "jp": "決定",
-  "en": "",
-  "status": "new",
+  "en": "OK",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1559,8 +1559,8 @@
   ],
   "max": null,
   "jp": "削除",
-  "en": "",
-  "status": "new",
+  "en": "Delete",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1581,8 +1581,8 @@
   ],
   "max": null,
   "jp": "入力",
-  "en": "",
-  "status": "new",
+  "en": "Enter",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1663,8 +1663,8 @@
   ],
   "max": null,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1707,8 +1707,8 @@
   ],
   "max": null,
   "jp": "入力を中止しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Stop name entry?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1729,8 +1729,8 @@
   ],
   "max": null,
   "jp": "モード変更",
-  "en": "",
-  "status": "new",
+  "en": "Change Mode",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1751,8 +1751,8 @@
   ],
   "max": null,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1773,8 +1773,8 @@
   ],
   "max": null,
   "jp": "確定",
-  "en": "",
-  "status": "new",
+  "en": "Confirm",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1795,8 +1795,8 @@
   ],
   "max": null,
   "jp": "フリーカーソルモード",
-  "en": "",
-  "status": "new",
+  "en": "Free Cursor Mode",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1821,8 +1821,8 @@
   ],
   "max": null,
   "jp": "キーワード一覧",
-  "en": "",
-  "status": "new",
+  "en": "Keyword List",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1851,8 +1851,8 @@
   ],
   "max": null,
   "jp": "選択",
-  "en": "",
-  "status": "new",
+  "en": "Select",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1873,8 +1873,8 @@
   ],
   "max": null,
   "jp": "ズームアウト",
-  "en": "",
-  "status": "new",
+  "en": "Zoom Out",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1895,8 +1895,8 @@
   ],
   "max": null,
   "jp": "ズームイン",
-  "en": "",
-  "status": "new",
+  "en": "Zoom In",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1917,8 +1917,8 @@
   ],
   "max": null,
   "jp": "キーワードスロット選択モード",
-  "en": "",
-  "status": "new",
+  "en": "Keyword Slot Selection",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1943,8 +1943,8 @@
   ],
   "max": null,
   "jp": "前項目",
-  "en": "",
-  "status": "new",
+  "en": "Previous",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1969,8 +1969,8 @@
   ],
   "max": null,
   "jp": "次項目",
-  "en": "",
-  "status": "new",
+  "en": "Next",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1991,8 +1991,8 @@
   ],
   "max": null,
   "jp": "キーワード選択モード",
-  "en": "",
-  "status": "new",
+  "en": "Keyword Selection",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2013,8 +2013,8 @@
   ],
   "max": null,
   "jp": "解説モード",
-  "en": "",
-  "status": "new",
+  "en": "Commentary Mode",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2035,8 +2035,8 @@
   ],
   "max": null,
   "jp": "検証？",
-  "en": "",
-  "status": "new",
+  "en": "Verify?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2079,8 +2079,8 @@
   ],
   "max": null,
   "jp": "前送り",
-  "en": "",
-  "status": "new",
+  "en": "Previous",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2101,8 +2101,8 @@
   ],
   "max": null,
   "jp": "後送り",
-  "en": "",
-  "status": "new",
+  "en": "Next",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2171,8 +2171,8 @@
   ],
   "max": null,
   "jp": "プレイ時間　%s",
-  "en": "",
-  "status": "new",
+  "en": "Play Time %s",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2219,8 +2219,8 @@
   ],
   "max": null,
   "jp": "既読率 %s　取得率 %s",
-  "en": "",
-  "status": "new",
+  "en": "Read %s  Found %s",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2241,8 +2241,8 @@
   ],
   "max": null,
   "jp": "システムデータに保存される情報は、[0A]オプション設定、データベース取得率、[0A]既読率、その他共通フラグになります。",
-  "en": "",
-  "status": "new",
+  "en": "The system data holds your options, the database completion, the read rate and other shared flags.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2263,8 +2263,8 @@
   ],
   "max": null,
   "jp": "メッセージ既読率",
-  "en": "",
-  "status": "new",
+  "en": "Messages Read",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2285,8 +2285,8 @@
   ],
   "max": null,
   "jp": "データベース取得率",
-  "en": "",
-  "status": "new",
+  "en": "Database Found",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2307,8 +2307,8 @@
   ],
   "max": null,
   "jp": "プレイ時間",
-  "en": "",
-  "status": "new",
+  "en": "Play Time",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2333,8 +2333,8 @@
   ],
   "max": null,
   "jp": "ロードに失敗しました。",
-  "en": "",
-  "status": "new",
+  "en": "The load failed.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2395,8 +2395,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱のアクセスエラーです",
-  "en": "",
-  "status": "new",
+  "en": "Memory Stick Duo™ access error",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2425,8 +2425,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱を入れて",
-  "en": "",
-  "status": "new",
+  "en": "Insert a Memory Stick Duo™,",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2447,8 +2447,8 @@
   ],
   "max": null,
   "jp": "データのロードに失敗しました",
-  "en": "",
-  "status": "new",
+  "en": "The data could not be loaded.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2473,8 +2473,8 @@
   ],
   "max": null,
   "jp": "システムデータをチェック中です",
-  "en": "",
-  "status": "new",
+  "en": "Checking the system data...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2499,8 +2499,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱の抜き差しを行わないで下さい",
-  "en": "",
-  "status": "new",
+  "en": "Do not insert or remove a Memory Stick Duo™.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2521,8 +2521,8 @@
   ],
   "max": null,
   "jp": "ください。",
-  "en": "",
-  "status": "new",
+  "en": "please.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2551,8 +2551,8 @@
   ],
   "max": null,
   "jp": "パラメータが不正",
-  "en": "",
-  "status": "new",
+  "en": "Invalid parameter",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2573,8 +2573,8 @@
   ],
   "max": null,
   "jp": "データが壊れています。",
-  "en": "",
-  "status": "new",
+  "en": "The data is corrupt.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2595,8 +2595,8 @@
   ],
   "max": null,
   "jp": "システムデータがありません。ロードを再実行すると、",
-  "en": "",
-  "status": "new",
+  "en": "There is no system data. If you load again,",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2617,8 +2617,8 @@
   ],
   "max": null,
   "jp": "いいえを選択すると、プレイデータのロードへ移行します。",
-  "en": "",
-  "status": "new",
+  "en": "Choose No to go on to loading play data.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2639,8 +2639,8 @@
   ],
   "max": null,
   "jp": "システムデータの再検索を行います。",
-  "en": "",
-  "status": "new",
+  "en": "the search for system data starts over.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2661,8 +2661,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱が",
-  "en": "",
-  "status": "new",
+  "en": "No Memory Stick Duo™ is inserted",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2683,8 +2683,8 @@
   ],
   "max": null,
   "jp": "”メモリースティック㌻デュオ”スロットに差し込まれていません。",
-  "en": "",
-  "status": "new",
+  "en": "in the \"Memory Stick Duo\" slot.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2705,8 +2705,8 @@
   ],
   "max": null,
   "jp": "本タイトルのシステムデータとプレイデータ１つを保存するには",
-  "en": "",
-  "status": "new",
+  "en": "To save this game's system data and one play data,",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2727,8 +2727,8 @@
   ],
   "max": null,
   "jp": "合計７３６ＫＢ以上の空き容量が必要です。",
-  "en": "",
-  "status": "new",
+  "en": "at least 736 KB of free space is needed.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2753,8 +2753,8 @@
   ],
   "max": null,
   "jp": "このままゲームを開始しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Start the game as is?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2775,8 +2775,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱を認識中です",
-  "en": "",
-  "status": "new",
+  "en": "Recognizing the Memory Stick Duo™...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2801,8 +2801,8 @@
   ],
   "max": null,
   "jp": "”メモリースティック㌻デュオ”スロットの",
-  "en": "",
-  "status": "new",
+  "en": "In the \"Memory Stick Duo\" slot:",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2823,8 +2823,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱のシステムデータは壊れています。",
-  "en": "",
-  "status": "new",
+  "en": "The Memory Stick Duo™ system data is corrupt.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2845,8 +2845,8 @@
   ],
   "max": null,
   "jp": "システムデータを読み込むことができません。",
-  "en": "",
-  "status": "new",
+  "en": "The system data cannot be read.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2867,8 +2867,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱の空き容量が足りません。",
-  "en": "",
-  "status": "new",
+  "en": "The Memory Stick Duo™ has too little free space.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2889,8 +2889,8 @@
   ],
   "max": null,
   "jp": "プレイデータがありません。",
-  "en": "",
-  "status": "new",
+  "en": "There is no play data.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2911,8 +2911,8 @@
   ],
   "max": null,
   "jp": "システムデータを新規作成してよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Create new system data?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2933,8 +2933,8 @@
   ],
   "max": null,
   "jp": "現在のシステムデータを上書きすることになります。",
-  "en": "",
-  "status": "new",
+  "en": "This will overwrite the current system data.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2955,8 +2955,8 @@
   ],
   "max": null,
   "jp": "ロードを行わないとシステムデータの更新が行えません。",
-  "en": "",
-  "status": "new",
+  "en": "Without loading, the system data cannot be updated.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2977,8 +2977,8 @@
   ],
   "max": null,
   "jp": "システムデータが存在しません。",
-  "en": "",
-  "status": "new",
+  "en": "There is no system data.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2999,8 +2999,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱に『流行り神ＰＯＲＴＡＢＬＥ』の",
-  "en": "",
-  "status": "new",
+  "en": "Hayarigami Portable, Memory Stick Duo™:",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3021,8 +3021,8 @@
   ],
   "max": null,
   "jp": "『流行り神ＰＯＲＴＡＢＬＥ』のシステムデータがセーブされた",
-  "en": "",
-  "status": "new",
+  "en": "For your saved Hayarigami Portable system data,",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3043,8 +3043,8 @@
   ],
   "max": null,
   "jp": "システムデータがありません。",
-  "en": "",
-  "status": "new",
+  "en": "There is no system data.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3065,8 +3065,8 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱を差し込んで下さい。",
-  "en": "",
-  "status": "new",
+  "en": "please insert the Memory Stick Duo™.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3091,8 +3091,8 @@
   ],
   "max": null,
   "jp": "データのセーブに失敗しました",
-  "en": "",
-  "status": "new",
+  "en": "The data could not be saved.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3113,8 +3113,8 @@
   ],
   "max": null,
   "jp": "セーブの前に、一時的にロードを行います",
-  "en": "",
-  "status": "new",
+  "en": "Before saving, the data is loaded once.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3135,8 +3135,8 @@
   ],
   "max": null,
   "jp": "流行り神ＰＯＲＴＡＢＬＥ システムデータ",
-  "en": "",
-  "status": "new",
+  "en": "Hayarigami Portable System Data",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3157,8 +3157,8 @@
   ],
   "max": null,
   "jp": "データを削除しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Delete the data?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3183,8 +3183,8 @@
   ],
   "max": null,
   "jp": "ロードを再実行しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Load again?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3205,8 +3205,8 @@
   ],
   "max": null,
   "jp": "システムデータの新規作成",
-  "en": "",
-  "status": "new",
+  "en": "Create New System Data",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3227,8 +3227,8 @@
   ],
   "max": null,
   "jp": "流行り神ＰＯＲＴＡＢＬＥ",
-  "en": "",
-  "status": "new",
+  "en": "Hayarigami Portable",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3249,8 +3249,8 @@
   ],
   "max": null,
   "jp": "ロードを終了しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Stop loading?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3271,8 +3271,8 @@
   ],
   "max": null,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3293,8 +3293,8 @@
   ],
   "max": null,
   "jp": "ゲームを開始しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Start the game?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3315,8 +3315,8 @@
   ],
   "max": null,
   "jp": "システムデータをロードせずにゲームを開始しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Start without loading system data?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3336,8 +3336,8 @@
   ],
   "max": null,
   "jp": "新規作成データ",
-  "en": "",
-  "status": "new",
+  "en": "New Data",
+  "status": "translated",
   "notes": "PSP savedata UTF-8"
  },
  {
@@ -3357,8 +3357,8 @@
   ],
   "max": null,
   "jp": "セーブが完了しました",
-  "en": "",
-  "status": "new",
+  "en": "The save is complete.",
+  "status": "translated",
   "notes": "PSP savedata UTF-8"
  },
  {
@@ -3378,8 +3378,8 @@
   ],
   "max": null,
   "jp": "処理が中断されました。",
-  "en": "",
-  "status": "new",
+  "en": "The process was interrupted.",
+  "status": "translated",
   "notes": "PSP savedata UTF-8"
  },
  {
@@ -3400,8 +3400,8 @@
   ],
   "max": null,
   "jp": "空き容量が不足しています。セーブするには空き容量があと %s以上必要です。",
-  "en": "",
-  "status": "new",
+  "en": "There is not enough free space. To save, at least %s more is needed.",
+  "status": "translated",
   "notes": "PSP savedata UTF-8"
  },
  {
@@ -3505,8 +3505,8 @@
   ],
   "max": null,
   "jp": "新規に作成します。よろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Create new data?",
+  "status": "translated",
   "notes": "PSP savedata UTF-8"
  },
  {
@@ -3526,8 +3526,8 @@
   ],
   "max": null,
   "jp": "データを上書きします。よろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Overwrite the data?",
+  "status": "translated",
   "notes": "PSP savedata UTF-8"
  },
  {
@@ -3548,8 +3548,8 @@
   ],
   "max": null,
   "jp": "シェアリングが中断されました。",
-  "en": "",
-  "status": "new",
+  "en": "Sharing was interrupted.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3574,8 +3574,8 @@
   ],
   "max": 15,
   "jp": "セーブ",
-  "en": "",
-  "status": "new",
+  "en": "Save",
+  "status": "translated",
   "notes": "Table index 0"
  },
  {
@@ -3600,8 +3600,8 @@
   ],
   "max": 15,
   "jp": "ロード",
-  "en": "",
-  "status": "new",
+  "en": "Load",
+  "status": "translated",
   "notes": "Table index 1"
  },
  {
@@ -3626,8 +3626,8 @@
   ],
   "max": 15,
   "jp": "データ削除",
-  "en": "",
-  "status": "new",
+  "en": "Delete Data",
+  "status": "translated",
   "notes": "Table index 2"
  },
  {
@@ -3652,8 +3652,8 @@
   ],
   "max": 15,
   "jp": "オプション",
-  "en": "",
-  "status": "new",
+  "en": "Options",
+  "status": "translated",
   "notes": "Table index 3"
  },
  {
@@ -3678,8 +3678,8 @@
   ],
   "max": 15,
   "jp": "データベース",
-  "en": "",
-  "status": "new",
+  "en": "Database",
+  "status": "translated",
   "notes": "Table index 4"
  },
  {
@@ -3704,8 +3704,8 @@
   ],
   "max": 15,
   "jp": "氏名変更",
-  "en": "",
-  "status": "new",
+  "en": "Change Name",
+  "status": "translated",
   "notes": "Table index 5"
  },
  {
@@ -3730,8 +3730,8 @@
   ],
   "max": 15,
   "jp": "推理ロジック",
-  "en": "",
-  "status": "new",
+  "en": "Deduction Logic",
+  "status": "translated",
   "notes": "Table index 6"
  },
  {
@@ -3756,8 +3756,8 @@
   ],
   "max": 15,
   "jp": "シナリオ選択",
-  "en": "",
-  "status": "new",
+  "en": "Scenario Select",
+  "status": "translated",
   "notes": "Table index 7"
  },
  {
@@ -3782,8 +3782,8 @@
   ],
   "max": 15,
   "jp": "タイトルへ戻る",
-  "en": "",
-  "status": "new",
+  "en": "Return to Title",
+  "status": "translated",
   "notes": "Table index 8"
  },
  {
@@ -3808,8 +3808,8 @@
   ],
   "max": 15,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "translated",
   "notes": "Table index 9"
  }
 ]

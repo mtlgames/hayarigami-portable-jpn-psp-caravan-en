@@ -15818,8 +15818,8 @@ boot:06979c	0	digit	-	-
 boot:0697a0	0	digit	-	-
 boot:0697cc	0	database	-	-
 boot:0697d8	0	database	-	-
-boot:0697e0	0	database	-	-
-boot:0697e8	0	database	-	-
+boot:0697e0	0	occult_title	-	-
+boot:0697e8	0	occult_title	-	-
 boot:0697f0	0	name_tab	-	-
 boot:0697f8	0	name_tab	-	-
 boot:069800	0	name_tab	-	-

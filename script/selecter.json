@@ -71,8 +71,8 @@
   ],
   "max": 15,
   "jp": "第零話",
-  "en": "",
-  "status": "new",
+  "en": "Episode 0",
+  "status": "translated",
   "notes": "Save header"
  },
  {
@@ -109,8 +109,8 @@
   ],
   "max": 15,
   "jp": "第一話",
-  "en": "",
-  "status": "new",
+  "en": "Episode 1",
+  "status": "translated",
   "notes": "Save header"
  },
  {
@@ -147,8 +147,8 @@
   ],
   "max": 15,
   "jp": "第二話",
-  "en": "",
-  "status": "new",
+  "en": "Episode 2",
+  "status": "translated",
   "notes": "Save header"
  },
  {
@@ -185,8 +185,8 @@
   ],
   "max": 15,
   "jp": "最終話",
-  "en": "",
-  "status": "new",
+  "en": "Finale",
+  "status": "translated",
   "notes": "Save header"
  },
  {
@@ -223,8 +223,8 @@
   ],
   "max": 15,
   "jp": "霧崎編",
-  "en": "",
-  "status": "new",
+  "en": "Kirisaki",
+  "status": "translated",
   "notes": "Save header"
  },
  {
@@ -261,8 +261,8 @@
   ],
   "max": 15,
   "jp": "人見編",
-  "en": "",
-  "status": "new",
+  "en": "Hitomi",
+  "status": "translated",
   "notes": "Save header"
  },
  {
@@ -299,8 +299,8 @@
   ],
   "max": 15,
   "jp": "ゆうか編",
-  "en": "",
-  "status": "new",
+  "en": "Yuuka",
+  "status": "translated",
   "notes": "Save header"
  },
  {
@@ -337,8 +337,8 @@
   ],
   "max": 15,
   "jp": "退魔編",
-  "en": "",
-  "status": "new",
+  "en": "Exorcist",
+  "status": "translated",
   "notes": "Save header"
  }
 ]

@@ -46,8 +46,8 @@
   ],
   "max": null,
   "jp": "                      友達の友達[c:00d8:808080805a000000][wait:300][c:0228:0100][c:00d8:8080800064000000][c:01f5:88131e00][c:01f9:00000000b9012d0000001e00][c:01f8:b9012d0000001e00][c:01f6:14006e00c83200001e00][c:01f7:0000000000001e00][c:01f7:8080808064001e00][wait:280][c:01f7:000000002c011e00][wait:300]",
-  "en": "",
-  "status": "new",
+  "en": "                A Friend of a Friend[c:00d8:808080805a000000][wait:300][c:0228:0100][c:00d8:8080800064000000][c:01f5:88131e00][c:01f9:00000000b9012d0000001e00][c:01f8:b9012d0000001e00][c:01f6:14006e00c83200001e00][c:01f7:0000000000001e00][c:01f7:8080808064001e00][wait:280][c:01f7:000000002c011e00][wait:300]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   ],
   "max": null,
   "jp": " 「[c:00cf:0800]コックリさん、[wait:50]コックリさん、[wait:50]おいでくださいませ。[wait:100][n]　　　コックリさん、[wait:50]コックリさん、[wait:50]おいでくださいませ[c:00cf:0800]・・・・・・[c:00cf:0200]」[wait:100]",
-  "en": "",
-  "status": "new",
+  "en": " \"[c:00cf:0800]Kokkuri-san, [wait:50]Kokkuri-san, [wait:50]please come to us. [wait:100]Kokkuri-san, [wait:50]Kokkuri-san, [wait:50]please come to us[c:00cf:0800]...[c:00cf:0200]\"[wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   ],
   "max": null,
   "jp": " 「[c:00cf:0800]コックリさん、[wait:50]コックリさん、[wait:50]おいでくださいませ。[wait:100][n]　　　コックリさん、[wait:50]コックリさん、[wait:50]おいでくださいませ[c:00cf:0800]・・・・・・[c:00cf:0200]」[wait:100]",
-  "en": "",
-  "status": "new",
+  "en": " \"[c:00cf:0800]Kokkuri-san, [wait:50]Kokkuri-san, [wait:50]please come to us. [wait:100]Kokkuri-san, [wait:50]Kokkuri-san, [wait:50]please come to us[c:00cf:0800]...[c:00cf:0200]\"[wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   ],
   "max": null,
   "jp": "刑事になると宣言したとき、両親には大反対された。[w]一人息子に危険な仕事をさせたくない気持ちはわかるが、[n]何もあそこまで反対しなくてもいいだろうに・・・・・・。[p]",
-  "en": "",
-  "status": "new",
+  "en": "When I announced that I was going to be a detective, my parents were dead set against it.[w]I could understand them not wanting their only son in a dangerous job, but did they really have to object that much...?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -913,7 +913,7 @@
   ],
   "max": null,
   "jp": "【本庁と所轄】登録",
-  "en": "Added: HQ and Precincts",
+  "en": "Added: Headquarters and Precincts",
   "status": "translated",
   "notes": ""
  },
@@ -947,8 +947,8 @@
   ],
   "max": null,
   "jp": "課長の言葉をより正確に翻訳するなら、こうだ。[w]ついでにその真意まで想像すると[n]「お前も邪魔だから一緒にどこか遠くへ行ってくれ」[n]になる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That would be the more accurate translation of the chief's words.[w]And if I went on to imagine what he really meant, it would be:[n]\"You're in the way too, so take him and go somewhere far, far away.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1134,8 +1134,8 @@
   ],
   "max": null,
   "jp": "「あの、小暮さん。[w]その先輩っていうのはやめてもらえませんか？[w]あなたのほうが、ずっと年上なわけですし」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Um, Kogure-san.[w]Could you please not call me 'Senpai'?[w]I mean, you're much older than I am.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1151,8 +1151,8 @@
   ],
   "max": null,
   "jp": "[c:006a:0001f607][slot:546cc][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「[c:00cd:01ff]いえ！[c:00ce] 自分は巡査部長で、先輩は警部補であります。[c:006a:0001f607][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100f607][c:006b][w]階級は絶対でありますから」[w]そう言って、ぐぐいと大きな顔を近づけてきた。[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:0001f607][slot:546cc][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"[c:00cd:01ff]No, sir! [c:00ce]I am a sergeant, and you are a lieutenant, Senpai.[c:006a:0001f607][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100f607][c:006b][w]Rank is absolute, sir.\"[w]With that, he pushed his big face right up to mine.[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1576,8 +1576,8 @@
   ],
   "max": null,
   "jp": "「あのときは[c:00cf:0800]・・・・・・？[wait:30][c:00cf:0200] すると、そのあと小暮さんの意見は[n]変わったわけですね？」[w]尋ねると、小暮さんの顔は[n]見る見るうちに青くなっていった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"At the time[c:00cf:0800]...? [wait:30][c:00cf:0200]So you changed your mind afterward, Kogure-san?\"[w]When I asked, Kogure-san's face turned paler and paler before my eyes.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1610,8 +1610,8 @@
   ],
   "max": null,
   "jp": "先週の木曜日といえば大雨の日だ。[pause:00000000]血液は雨に流された。[w]それが検死を担当した鴨根大学付属病院の松浦教授の[n]判断だった。[pause:00000000]小暮さんは上司にさらなる調査を訴えたが[n]却下されたという。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Last Thursday had been a day of heavy rain. [pause:00000000]The blood had been washed away.[w]Such was the judgment of Professor Matsuura of Kamone University Hospital, who had conducted the postmortem. [pause:00000000]Kogure-san had appealed to his superiors for further investigation, but they had turned him down.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1950,8 +1950,8 @@
   ],
   "max": null,
   "jp": "邪魔者扱いされているとはいえ、初めて関わる事件だ。[w]何としても解決したい。[w]そして何より、２名もの女生徒が自殺した原因を知りたい。[p]",
-  "en": "",
-  "status": "new",
+  "en": "They might treat me as a nuisance, but this was the first case I had ever worked on.[w]I wanted to solve it, whatever it took.[w]And more than anything, I wanted to know what had made two schoolgirls take their own lives.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2443,8 +2443,8 @@
   ],
   "max": null,
   "jp": "「腹部の裂傷[c:00cf:0800]・・・・・・[c:00cf:0200]？」[w]「押忍[c:00cf:0800]・・・・・・[c:00cf:0200]。[c:01f6:780026fffffff0002800][wait:40]伊藤香織の手には包丁が握り締められて[n]おりました。[pause:00000000]鑑識が引き離すのに苦労してました……」[c:0321:0100d402][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"A laceration to her abdomen[c:00cf:0800]...[c:00cf:0200]?\"[w]\"Osu[c:00cf:0800]...[c:00cf:0200] [c:01f6:780026fffffff0002800][wait:40]Kaori Ito was clutching a kitchen knife in her hand. [pause:00000000]The forensics team had a hard time prying it loose, sir...\"[c:0321:0100d402][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2749,8 +2749,8 @@
   ],
   "max": null,
   "jp": "邪魔者扱いされているとはいえ、初めて関わる事件だ。[w]何としても解決したい。[w]そして何より、２名もの女生徒が自殺した原因を知りたい。[p]",
-  "en": "",
-  "status": "new",
+  "en": "They might treat me as a nuisance, but this was the first case I had ever worked on.[w]I wanted to solve it, whatever it took.[w]And more than anything, I wanted to know what had made two schoolgirls take their own lives.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3344,8 +3344,8 @@
   ],
   "max": null,
   "jp": "そんなことはわかっている。[w]ぼくには上司たる課長に報告する義務がある。[w]だが話したところでゴミ箱行きになることは[n]目に見えていた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I knew that perfectly well.[w]I had a duty to report to my superior, the chief.[w]But if I told him, it was plain to see that the thing would end up in the trash.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -3769,8 +3769,8 @@
   ],
   "max": null,
   "jp": "・・・・・・[wait:30]もう一度考え直してみよう。[w]彼女たちにリアクションを起こさせるために核心を突く[n]質問をしなければ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "...[wait:30]I had better think it over once more.[w]To get a reaction out of the girls, I needed a question that cut to the heart of the matter.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4024,8 +4024,8 @@
   ],
   "max": null,
   "jp": "烈火の如く怒り猛っていた課長が、[n]突然鎮火の兆しを見せた。[w][c:00cf:0c00]「犬・・・・・・犬だと・・・・・・？」[c:00cf:0200][wait:40][p][c:0193:8080808014000100]",
-  "en": "",
-  "status": "new",
+  "en": "The chief had been raging like a wildfire, but all at once the blaze showed signs of dying down.[w][c:00cf:0c00]\"A dog... A dog, huh...?\"[c:00cf:0200][wait:40][p][c:0193:8080808014000100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4126,8 +4126,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0800]・・・・・・[c:00cf:0200]なんだか頭が痛くなってきたぞ。[w]もう一度、最初から考え直してみよう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0800]...[c:00cf:0200]My head was starting to hurt.[w]I decided to think it through again from the beginning.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4466,8 +4466,8 @@
   ],
   "max": null,
   "jp": "[c:006a:0001fb07][slot:5d9e0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]テレビドラマのように警察手帳[c:006a:0001fb07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100fb07][c:006b]をちらつかせれば[n]好き放題捜査できるというものではない。[w]警察官は捜査令状なしに動けないのが現実だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:0001fb07][slot:5d9e0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]It isn't like the TV dramas, where you flash your police ID[c:006a:0001fb07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100fb07][c:006b] and get to investigate however you please.[w]The reality is that police officers can't make a move without a search warrant.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4534,8 +4534,8 @@
   ],
   "max": null,
   "jp": "例えば、警察官が生徒に質問したとする。[w]別にその生徒に容疑をかけているわけではなく、[n]ただ質問をしただけだったとしても、[n]周囲は果たしてどう思うだろうか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "Say a police officer asks a student some questions.[w]He doesn't suspect the student of anything. He is only asking questions. But what will the people around them think?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4602,8 +4602,8 @@
   ],
   "max": null,
   "jp": "それにしても㊤㊥㊦[w]まだ昼前とはいえ誰もいない校舎は不気味だ。[w]学校というのは、否応無しに不気味なものを連想させる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "And yet--[w]Even if it wasn't quite noon, a school building without a soul in it was eerie.[w]Schools bring eerie things to mind whether you like it or not.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4619,8 +4619,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600][c:00d6:2800]学校の怪談で一躍スターダムにのし上がった[n][c:00d6:9b00]トイレの花子さん。[wait:100][n][c:00d6:2300]音楽室から独りでに流れるショパンの『雨だれ』。[wait:100][n][c:00d6:4600]夜な夜な徘徊する理科室の人体模型。[wait:100][n][c:00d6:5500]トラックを駆け回る二ノ宮金次郎像。[wait:200][c:00d8:8080800096000000][wait:150][c:00cf:0200]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600][c:00d6:2800]Shot to stardom by school ghost stories:[n][c:00d6:9b00]Hanako-san of the Toilet.[wait:100][n][c:00d6:2300]Chopin's 'Raindrop' prelude, playing[n]all by itself in the music room.[wait:100][n][c:00d6:4600]The lab's anatomy model, prowling nightly.[wait:100][n][c:00d6:5500]Kinjiro Ninomiya's statue, running laps.[wait:200][c:00d8:8080800096000000][wait:150][c:00cf:0200]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4636,8 +4636,8 @@
   ],
   "max": null,
   "jp": "[c:006a:0001fa07][slot:5e1f8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]どこの学校にも七不思議[c:006a:0001fa07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100fa07][c:006b]や怪談の類いは存在するものだ。[w][c:01f7:8080808014000600][wait:30]「あのー、先輩[c:00cf:0800]・・・・・・。[c:00cf:0200]もう戻りませんか？」[w]小暮さんは青い顔でそわそわと周囲を見まわしている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:0001fa07][slot:5e1f8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]Every school has its seven wonders[c:006a:0001fa07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100fa07][c:006b] and its ghost stories.[w][c:01f7:8080808014000600][wait:30]\"Um, Senpai[c:00cf:0800]... [c:00cf:0200]Should we not be heading back, sir?\"[w]Pale-faced, Kogure-san was glancing nervously all around him.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4653,7 +4653,7 @@
   ],
   "max": null,
   "jp": "【学校の七不思議】登録",
-  "en": "Added: School's Seven Wonders",
+  "en": "Added: The School's Seven Wonders",
   "status": "translated",
   "notes": ""
  },
@@ -4704,8 +4704,8 @@
   ],
   "max": null,
   "jp": "「とっ、[wait:20]とんでもありません！[wait:30] 自分はちっとも怖くなど！」[w]わかりやすい反応だ。[w]これでは自分は怖がりだと宣言しているようなものだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"C-[wait:20]Certainly not, sir! [wait:30]I am not the least bit scared!\"[w]He was easy to read.[w]He might as well have declared himself a coward.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4925,8 +4925,8 @@
   ],
   "max": null,
   "jp": "「珍しい本を読むんだね」[w]「ええ、まぁ[c:00cf:0800]・・・・・・。[c:00cf:0200][wait:10]あの、あなたたちは？」[w]彼女はぼくたちを不審に思っている様子だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"That's an unusual book to be reading.\"[w]\"Yes, I suppose[c:00cf:0800]... [c:00cf:0200][wait:10]Um, and you are?\"[w]She seemed suspicious of us.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4942,8 +4942,8 @@
   ],
   "max": null,
   "jp": "校内に見知らぬ男（うち１名はイカツイ大男）が[n]入り込んでいるのだから無理もない。[w]しかも、あんな事件があったあとなら、なおのことだろう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That was only natural, with strange men (one of them a fearsome giant) wandering around her school.[w]All the more so after an incident like that.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5435,8 +5435,8 @@
   ],
   "max": null,
   "jp": "彼の指差す「あれ」の方角を見ると、そこには人影があった。[w]ショートヘアなので私服なら困難だったが、[n]セーラー服のおかげで女生徒だと判別できた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I looked where he was pointing and saw a figure.[w]With hair that short, I'd have had trouble telling if she'd been in street clothes, but the sailor uniform marked her as a schoolgirl.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5860,8 +5860,8 @@
   ],
   "max": null,
   "jp": "「いやー、懐かしいですな。[w]自分も小学生のときによく遊んだものであります。[w]好きな女子と指が触れ合うのが嬉しかったり[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ahh, this takes me back.[w]I, too, often played it in elementary school, sir.[w]How happy I was when my fingers touched those of the girl I liked[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5996,8 +5996,8 @@
   ],
   "max": null,
   "jp": "「押忍。[wait:30]それならば、自分にお任せください。[w]自分は武術の心得がありますので、気配を悟られずに[n]忍び寄ってご覧に入れましょう」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Osu. [wait:30]In that case, please leave it to me, sir.[w]I am trained in the martial arts. I shall creep up on her without giving away my presence. Please watch, sir.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6285,8 +6285,8 @@
   ],
   "max": null,
   "jp": "そこにはクシャクシャに丸められた紙が落ちていた。[w]彼女はこれを燃やそうとしていたらしい。[w]落した本人は痴漢騒ぎに乗じて姿をくらませていた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "A sheet of paper lay there, crumpled into a ball.[w]This, apparently, was what she had been trying to burn.[w]The one who had dropped it had taken advantage of the pervert scare to disappear.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6472,8 +6472,8 @@
   ],
   "max": null,
   "jp": "「いやー、懐かしいですな。[w]自分も小学生のときによく遊んだものであります。[w]好きな女子と指が触れ合うのが嬉しかったり[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ahh, this takes me back.[w]I, too, often played it in elementary school, sir.[w]How happy I was when my fingers touched those of the girl I liked[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6659,8 +6659,8 @@
   ],
   "max": null,
   "jp": "ただならぬ気配を感じ、その目標たる女生徒は[n]「イヤッ」という悲鳴を上げて逃げ出した。[c:01f7:0000000014000f00][w]「キャッ」ならまだしも、[n]「イヤッ」は小暮さんに対して失礼だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Sensing that something was very wrong, the girl who was his target shrieked \"Get away!\" and took to her heels.[c:01f7:0000000014000f00][w]\"Eek!\" I could have understood, but \"Get away!\" was just rude to Kogure-san.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7186,8 +7186,8 @@
   ],
   "max": null,
   "jp": "[c:01f5:e90c0f00][c:01f6:ffffffff102700000f00][c:01f7:0000000000000f00][c:01f7:8080808014000f00][wait:20]連続自殺。[wait:120][n][c:01f7:0000000014000f00][c:01f5:d1101000][c:01f8:e001700000001000][c:01f6:ffff0f00742700001000][c:01f7:0000000000001000][c:01f7:8080808014001000]消えた血液。[wait:120][n][c:01f7:0000000014001000][c:01f5:cf100f00][c:01f7:0000000000000f00][c:01f7:8080808014000f00]奇妙な紙切れ。[wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:01f5:e90c0f00][c:01f6:ffffffff102700000f00][c:01f7:0000000000000f00][c:01f7:8080808014000f00][wait:20]Serial suicides. [wait:120][c:01f7:0000000014000f00][c:01f5:d1101000][c:01f8:e001700000001000][c:01f6:ffff0f00742700001000][c:01f7:0000000000001000][c:01f7:8080808014001000]Vanished blood. [wait:120][c:01f7:0000000014001000][c:01f5:cf100f00][c:01f7:0000000000000f00][c:01f7:8080808014000f00]A strange scrap of paper.[wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7305,8 +7305,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:0000000000000000][c:00d6:4600]愛。嫉妬。友情。怨み。哀しみ。憎しみ。[n][c:00d6:0a00]黒い蛇が身体の中を這いずり回っているような感覚。[c:00cb][c:00d8:808080801e000000][wait:30][p][c:00d8:000000001e000000][wait:30]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:0000000000000000][c:00d6:4600]Love. Jealousy. Friendship.[n]Bitterness. Sorrow. Hatred.[n][c:00d6:0a00]It feels as if a black snake[n]is slithering around inside my body.[c:00cb][c:00d8:808080801e000000][wait:30][p][c:00d8:000000001e000000][wait:30]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7322,8 +7322,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:0000000000000000][c:00d6:5000]蛇は日に日に大きく凶暴になってゆく。[n][c:00d6:0a00]いずれ私の意思を超え、飛び出してゆくに違いない。[c:00cb][c:00d8:808080801e000000][wait:30][p][c:00d8:000000001e000000][wait:30]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:0000000000000000][c:00d6:5000]Day by day the snake grows larger[n]and more savage.[n][c:00d6:0a00]In time it will surely defy my will[n]and come leaping out.[c:00cb][c:00d8:808080801e000000][wait:30][p][c:00d8:000000001e000000][wait:30]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7424,8 +7424,8 @@
   ],
   "max": null,
   "jp": "しかし、どうにも覇気が感じられない。[w]「先輩[c:00cf:0800]・・・・・・[c:00cf:0200]本当に解剖に立ち会うんですか？」[w]明らかに嫌そうな顔で小暮さんが尋ねる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "And yet there was no fire in him at all.[w]\"Senpai[c:00cf:0800]... [c:00cf:0200]are we really going to attend the autopsy, sir?\"[w]Kogure-san asked, with obvious distaste.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8206,8 +8206,8 @@
   ],
   "max": null,
   "jp": "「犯罪に関係している可能性がある遺体・・・・・・[n][wait:100]異状死体って呼んでるんだけど、この東京都２３区だけで[n]毎年どれぐらいの数になるか知ってる？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"When a body turns up and there's reason to suspect a crime... [wait:100]We classify the case as an 'unnatural death.' Do you know roughly how many such cases we see every year in the 23 wards of Tokyo alone?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8274,8 +8274,8 @@
   ],
   "max": null,
   "jp": "毎年２５００回も解剖がおこなわれているというのか。[w]誰もぼくに全部立ち会えと言っているわけではないのだが、[n]数字を聞くと気が遠くなってしまう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "So 2,500 autopsies were being performed every year?[w]It wasn't as if anyone was telling me to attend them all, but the number alone was enough to make me feel faint.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8342,8 +8342,8 @@
   ],
   "max": null,
   "jp": "毎年２５００回も解剖がおこなわれているというのか。[w]誰もぼくに全部立ち会えと言っているわけではないのだが、[n]数字を聞くと気が遠くなってしまう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "So 2,500 autopsies were being performed every year?[w]It wasn't as if anyone was telling me to attend them all, but the number alone was enough to make me feel faint.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8410,8 +8410,8 @@
   ],
   "max": null,
   "jp": "毎年２５００回も解剖がおこなわれているというのか。[w]誰もぼくに全部立ち会えと言っているわけではないのだが、[n]数字を聞くと気が遠くなってしまう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "So 2,500 autopsies were being performed every year?[w]It wasn't as if anyone was telling me to attend them all, but the number alone was enough to make me feel faint.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8818,8 +8818,8 @@
   ],
   "max": null,
   "jp": "時計を見ると、とうにランチタイムは過ぎていたが、[n]昼食どころか夕食も喉を通りそうになかった。[w]これからの刑事生活を想像すると思いやられる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The clock said that lunchtime was long past, but I didn't think I could get dinner down, never mind lunch.[w]I dreaded to think what my life as a detective was going to be like.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8937,8 +8937,8 @@
   ],
   "max": null,
   "jp": "時計を見ると、とうにランチタイムは過ぎていたが、[n]昼食どころか夕食も喉を通りそうになかった。[w]これからの刑事生活を想像すると思いやられる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The clock said that lunchtime was long past, but I didn't think I could get dinner down, never mind lunch.[w]I dreaded to think what my life as a detective was going to be like.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9073,8 +9073,8 @@
   ],
   "max": null,
   "jp": "もし、ぼくが人見さんの立場だったら耐えられない。[w]人見さんは、どうしてこの仕事を選んだのだろう？[w]ふと、そんな疑問が頭に浮かんだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "In Hitomi-san's place, I couldn't have borne it.[w]Why had Hitomi-san chosen this work?[w]The question came to me out of nowhere.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9192,8 +9192,8 @@
   ],
   "max": null,
   "jp": "時計を見ると、とうにランチタイムは過ぎていたが、[n]昼食どころか夕食も喉を通りそうになかった。[w]これからの刑事生活を想像すると思いやられる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The clock said that lunchtime was long past, but I didn't think I could get dinner down, never mind lunch.[w]I dreaded to think what my life as a detective was going to be like.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9447,8 +9447,8 @@
   ],
   "max": null,
   "jp": "「また血でありますか・・・・・・？」[w][c:01f7:0000000014000b00][c:01f7:8080808014001000][wait:20]「どうしたの？ 何か知ってるの？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Blood again, ma'am...?\"[w][c:01f7:0000000014000b00][c:01f7:8080808014001000][wait:20]\"What is it? Do you know something?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9719,8 +9719,8 @@
   ],
   "max": null,
   "jp": "翌日、[wait:30]人見さんから呼び出しの電話がかかってきたのは、[n]正午に差しかかろうかという時間だった。[w]警視庁の近くにあるファミレスで待っていると言う。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The next day, [wait:30]it was close to noon when a call came from Hitomi-san, summoning me.[w]She was waiting, she said, at a family restaurant near Metropolitan Police Headquarters.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9940,8 +9940,8 @@
   ],
   "max": null,
   "jp": "「さて、[wait:10]と・・・・・・。[wait:30][pause:00000000]食事の前がいい？[w]それとも食後のほうがいいかしら？」[w]人見さんが挑発的な眼差しで問いかける。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Now, [wait:10]then... [wait:30][pause:00000000]Would you like it before the meal?[w]Or would after be better?\"[w]Hitomi-san asked with a provocative look.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10246,8 +10246,8 @@
   ],
   "max": null,
   "jp": "「解剖している最中にも気になっていたんだけど、[n]どこを切ってみても、ほとんど血が・・・・・・」[w]「し、[c:02be:1400010a0500][wait:50]失礼します！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"It was bothering me even while I was doing the autopsy. No matter where I cut, there was hardly any blood...\"[w]\"E-[c:02be:1400010a0500][wait:50]Excuse me, ma'am!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10688,8 +10688,8 @@
   ],
   "max": null,
   "jp": "「それじゃ、[wait:30]私はチキンカレーにするわ。[pause:00000000]大盛りで」[w]「じゃ、[wait:10]ぼくもチキンカレー。[pause:00000000]量は普通で。[w]あ、[wait:50]それと生卵をトッピングしてください」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"In that case, [wait:30]I'll have the chicken curry. [pause:00000000]A large.\"[w]\"Then [wait:10]chicken curry for me, too. [pause:00000000]A regular.[w]Oh, [wait:50]and please top it with a raw egg.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10875,8 +10875,8 @@
   ],
   "max": null,
   "jp": "「解剖している最中にも気になっていたんだけど、[n]どこを切ってみても、ほとんど血が・・・・・・」[w][c:0193:4040408014000000][c:01f7:0000000014000800][c:01f7:8080808014000b00][wait:30]「し、[c:02be:1400010a0500][wait:50]失礼します！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"It was bothering me even while I was doing the autopsy. No matter where I cut, there was hardly any blood...\"[w][c:0193:4040408014000000][c:01f7:0000000014000800][c:01f7:8080808014000b00][wait:30]\"E-[c:02be:1400010a0500][wait:50]Excuse me, ma'am!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10960,8 +10960,8 @@
   ],
   "max": null,
   "jp": "小難しい専門用語をまじえた人見さんの説明は右から左へ[n]抜けてゆく。[w][c:0195:e9ffeeff1e000100][c:0195:0000eeff1e000200][c:0196:0e0234011e000100][c:0196:0e0234011e000200][c:02bd:808080501e000000][wait:60][c:02bd:808080001e000000][c:0195:000000001e000100][c:0195:000000001e000200][c:0196:e00110011e000100][c:0196:e00110011e000200][wait:30]ぼくは人見さんとは二度と食事をしまいと心に誓った。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Hitomi-san's explanation, full of difficult jargon, went in one ear and out the other.[w][c:0195:e9ffeeff1e000100][c:0195:0000eeff1e000200][c:0196:0e0234011e000100][c:0196:0e0234011e000200][c:02bd:808080501e000000][wait:60][c:02bd:808080001e000000][c:0195:000000001e000100][c:0195:000000001e000200][c:0196:e00110011e000100][c:0196:e00110011e000200][wait:30]I swore in my heart that I would never share a meal with Hitomi-san again.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11487,8 +11487,8 @@
   ],
   "max": null,
   "jp": "赤黒いシミがついている。[w]勘が外れていなければ、これはおそらく血だ。[w]人見さんに見せれば何かわかるかもしれない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "There was a dark red stain on it.[w]Unless my instincts were off, it was probably blood.[w]If I showed it to Hitomi-san, she might be able to tell me something.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11606,8 +11606,8 @@
   ],
   "max": null,
   "jp": "「まさか、コックリさんの呪いが[n]原因なんて言わないでしょう[|]ね？」[w]人見さんはウイジャ盤が意味するものを[n]知っているようだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You're not going to tell me it was all caused by the curse of Kokkuri-san, [|]are you?\"[w]Hitomi-san seemed to know what a Ouija board meant.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11742,8 +11742,8 @@
   ],
   "max": null,
   "jp": "「すると、コックリさんが現れて質問に答えてくれる。[w]コックリさんの正体を狐の霊だの、低級霊だのという人間が[n]いるけど、そんなバカなことはあり得ない」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Then Kokkuri-san appears and answers their questions.[w]Some people will tell you that Kokkuri-san is really a fox spirit, or some low-grade ghost, but nothing so ridiculous is possible.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11997,8 +11997,8 @@
   ],
   "max": null,
   "jp": "「そして、コックリさんを繰り返すことで、自己暗示はさらに[n]深まってゆき、催眠[|]状態へ陥りやすくなるの。[w]つまり思い込みの力がどんどん強くなっていくわけね」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The more often you play Kokkuri-san, the deeper the autosuggestion becomes and the easier it is to slip into a hypnotic [|]state.[w]In other words, the power of belief gets stronger and stronger.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12048,8 +12048,8 @@
   ],
   "max": null,
   "jp": "「正しく使えば、思い込みの力で人間の体を心の内側から[n]治療することだってできるのよ。[w]ほら、『病は気から』って言葉があるでしょ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Used correctly, the power of belief can even heal the human body from inside the mind.[w]You know the saying, don't you? 'Illness starts in the mind.'\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12082,8 +12082,8 @@
   ],
   "max": null,
   "jp": "「実際２０年ぐらい前に起こったコックリさんブームでは、[n]全国の学校で数件に渡り事故が発生して、[n]新聞沙汰にもなってるくらいよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"In fact, during the Kokkuri-san craze about twenty years ago, there were several accidents at schools around the country, serious enough to make the newspapers.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12388,8 +12388,8 @@
   ],
   "max": null,
   "jp": "「どうやら納得できない様子ね。[w]まさかコックリさんの霊が実在するなんて[n]言わないでしょうけど、納得できないなら[n]霧崎くんのところに行ってみれば？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You don't seem convinced.[w]I trust you're not going to tell me that the spirit of Kokkuri-san really exists, but if you can't accept it, why not go and see Kirisaki-kun?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12592,8 +12592,8 @@
   ],
   "max": null,
   "jp": "「そういう意味じゃ、この手の怪談じみた話は霧崎くんの[n]ところへ持っていくべきかもしれないわね。[w]彼なら[rb:きき]嬉々[/rb]としてキミに協力してくれるんじゃない？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Come to think of it, this sounds so much like a ghost story that you might want to take it to Kirisaki-kun.[w]He'd be only too delighted to help you, don't you think?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12677,8 +12677,8 @@
   ],
   "max": null,
   "jp": "現時点で答えを出すのは性急すぎる気がする。[w]コックリさんという特異なファクターにのみ目を向けて[n]いると、そのうち足元をすくわれることになる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I felt it was too hasty to give an answer at this point.[w]If I kept my eyes only on the peculiar factor of Kokkuri-san, sooner or later I would have the rug pulled out from under me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12728,8 +12728,8 @@
   ],
   "max": null,
   "jp": "「そういう意味じゃ、この手の怪談じみた話は霧崎くんの[n]ところへ持っていくべきかもしれないわね。[w]彼なら[rb:きき]嬉々[/rb]としてキミに協力してくれるんじゃない？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Come to think of it, this sounds so much like a ghost story that you might want to take it to Kirisaki-kun.[w]He'd be only too delighted to help you, don't you think?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13102,8 +13102,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・・・・[c:00cf:0400]というと？」[c:00cf:0200][w]あえてとぼけてみせた。[n][pause:00000000]わざわざ尋ねてくるからには、伊藤香織の死が[n]自殺ではないと考える根拠があるのだろう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0800]...[c:00cf:0400]What do you mean?\"[c:00cf:0200][w]I deliberately played dumb. [pause:00000000]If she had come all this way to ask, she must have had some grounds for thinking that Kaori Ito's death was not a suicide.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13850,7 +13850,7 @@
   ],
   "max": null,
   "jp": "【今度は・・・・・・】登録",
-  "en": "Added: Don't Drop Me...",
+  "en": "Added: Don't Drop Me This Time",
   "status": "translated",
   "notes": ""
  },
@@ -14003,8 +14003,8 @@
   ],
   "max": null,
   "jp": "「うん。[pause:00000000]事件の捜査で、ちょっと」[w]「・・・・・・そうか。[pause:00000000]じゃあ、俺の研究室に行くか」[w]促されて、ぼくたちは兄さんの研究室へ[n]向かうことにした。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I am. [pause:00000000]It's about a case I'm on.\"[w]\"...I see. [pause:00000000]Let's go to my office, then.\"[w]At his prompting, we headed for my brother's office.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14343,8 +14343,8 @@
   ],
   "max": null,
   "jp": "「ところで、[name:9]。[pause:00000000]そこのゴツいのは？」[w]兄さんは遠慮なく見たままの感想を述べた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"By the way, [name:9]. [pause:00000000]Who's the hulk over there?\"[w]My brother gave his impression exactly as he saw it, without the least reserve.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14428,8 +14428,8 @@
   ],
   "max": null,
   "jp": "ブチブチ。[w]小暮さんは、この手の人物がとても苦手なようだ。[w]兄もそれを察知してワザとからかっているのだろう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Snap, snap.[w]Kogure-san evidently had a very hard time with people of this type.[w]My brother had no doubt sensed as much, and was teasing him on purpose.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15244,8 +15244,8 @@
   ],
   "max": null,
   "jp": "「・・・・・・ニ枚目は狐憑き退散に使う札のようだな。[w]どこで見つけた？」[w]ぼくは今朝起こった不可解な事故について説明した。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...The second looks like a charm to free someone from fox possession.[w]Where did you find it?\"[w]I told him about the baffling accident that morning.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15907,8 +15907,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:8700]無邪気に微笑みかける[n][c:00d2:6400]彼女の笑顔はとてもきれいだった。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:8700]She smiled at me so innocently,[n][c:00d2:6400]and her smile was very pretty.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15924,8 +15924,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:9600]「一緒に帰りましょ」[n][c:00d2:5000]彼女はいつの間にか私の近くにいた。[n][c:00d2:5500]高校に入って、初めての友達だった。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:9600]\"Let's go home together.\"[n][c:00d2:5000]Before I knew it, she was close to me.[n][c:00d2:5500]She was my first friend in high school.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15941,8 +15941,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:3200]・・・・・・くんと一緒に帰る日が自然と少なくなった。[n][c:00d2:a000]ごめんね、・・・・・・くん。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:3200]Little by little, I started walking home[n]with ...-kun less often.[n][c:00d2:a000]I'm sorry, ...-kun.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15958,8 +15958,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:4600]ある日、私は彼女に・・・・・・くんを紹介した。[n][c:00d2:9100]「この人が・・・・・・くんよ」[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:4600]One day, I introduced ...-kun to her.[n][c:00d2:9100]\"This is ...-kun.\"[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -15975,8 +15975,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][n][c:00d2:2300]彼女は何も言わずに・・・・・・くんをずっと見ていた。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][n][c:00d2:2300]Silently, she kept looking at ...-kun.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16026,8 +16026,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:8200]「コックリさん、[wait:30]コックリさん。[n][c:00d2:4b00]彼女は・・・・・・くんのことが好きですか？」[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:8200]\"Kokkuri-san, [wait:30]Kokkuri-san.[n][c:00d2:4b00]Is she in love with ...-kun?\"[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16043,8 +16043,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][n][c:00d2:0500]彼女は、コックリさんに私と・・・・・・くんとの関係を聞いた。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][n][c:00d2:0500]She asked Kokkuri-san[n]about me and ...-kun.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16060,8 +16060,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:6400]コックリさんの答えは「はい」だった。[n][c:00d2:5000]美しい彼女の顔が醜くゆがむのを見た。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:6400]Kokkuri-san's answer was \"Yes.\"[n][c:00d2:5000]I saw her beautiful face[n]twist into something ugly.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16077,8 +16077,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:7300]「コックリさん、[wait:30]コックリさん・・・・・・」[n][c:00d2:3200]彼女の質問はどんどんエスカレートしていく。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:7300]\"Kokkuri-san, [wait:30]Kokkuri-san...\"[n][c:00d2:3200]Her questions go further and further.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16094,8 +16094,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:7300]「コックリさん、[wait:30]コックリさん・・・・・・」[n][c:00d2:3700]彼女は引きつった笑いを見せながら質問する。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:7300]\"Kokkuri-san, [wait:30]Kokkuri-san...\"[n][c:00d2:3700]With a strained smile on her face,[n]she asks her questions.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16111,8 +16111,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:2800]もう彼女は初めて私に微笑みかけてくれたときの[n][c:00d2:8200]彼女ではなくなっていた。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:2800]She was no longer the girl[n][c:00d2:8200]who had smiled at me that first time.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16128,8 +16128,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:7300]「コックリさん、[wait:30]コックリさん・・・・・・」[n][c:00d2:7300]「コックリさん、[wait:30]コックリさん・・・・・・」[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:7300]\"Kokkuri-san, [wait:30]Kokkuri-san...\"[n][c:00d2:7300]\"Kokkuri-san, [wait:30]Kokkuri-san...\"[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16145,8 +16145,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:af00]これはイジメだ。[n][c:00d2:a500]そう気づいたとき、[n][c:00d2:4600]私の精神はすでに限界まで来ていた。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:af00]This is bullying.[n][c:00d2:a500]By the time I realized it,[n][c:00d2:4600]my mind had already reached its limit.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16162,8 +16162,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:4100]友達に裏切られたことを知った私の心は[n][c:00d2:5500]ボロ布のように傷つき汚されていた。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:4100]When I learned my friend had betrayed me,[n][c:00d2:5500]my heart was torn and soiled[n]like an old rag.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16179,8 +16179,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:c800]助けて。[n][c:00d2:a000]助けて、・・・・・・くん。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:c800]Help me.[n][c:00d2:a000]Help me, ...-kun.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16196,8 +16196,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:6400]私は最後の安らぎを求めて走った。[n][c:00d2:aa00]一生懸命走った。[n][c:00d2:4100]私を救えるのは彼だけだと知っていたから。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:6400]I ran in search of one last comfort.[n][c:00d2:aa00]I ran with all my might.[n][c:00d2:4100]I knew that only he could save me.[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16213,8 +16213,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:1e00]しかし、私が最後に聞いたのは彼の声ではなく、[n][c:00d2:2800]遠くから聞こえる救急車のサイレンだった[c:00cf:0c00]・・・・・・[c:00cf:0200]。[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:1e00]But the last thing I heard[n]was not his voice.[n][c:00d2:2800]It was the siren of an ambulance,[n]sounding from far away[c:00cf:0c00]...[c:00cf:0200][p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16247,8 +16247,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:7100]《うらめしや、人間ども・・・・・・》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:7100]<<How I loathe you, mortals...>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16264,8 +16264,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:9500]《血が足りぬ・・・・・・》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:9500]<<There is not blood enough...>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16281,8 +16281,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:7a00]《血を与えてたもれ・・・・・・》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:7a00]<<Grant me blood...>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16298,8 +16298,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:7800]《生娘の血がよいな・・・・・・》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:7800]<<A maiden's blood would be best...>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16315,8 +16315,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:1400]「コックリさん、[wait:30]コックリさん、[wait:30]おいでくださいませ・・・・・・」[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:1400]\"Kokkuri-san, [wait:30]Kokkuri-san,[n][wait:30]please come to us...\"[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16332,8 +16332,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:6900]《わらわを呼び給うのは誰ぞ？》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:6900]<<Who is it that calls this one?>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16349,8 +16349,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:6400]《醜き欲望の薫りがするぞ・・・・・・》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:6400]<<There is a scent of ugly desire...>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16366,8 +16366,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:1400]「コックリさん、[wait:30]コックリさん、[wait:30]おいでくださいませ・・・・・・」[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:1400]\"Kokkuri-san, [wait:30]Kokkuri-san,[n][wait:30]please come to us...\"[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16383,8 +16383,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:5500]《心地良いな、人間の欲望は・・・・・・》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:5500]<<How pleasant it is,[n]the desire of mortals...>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16400,8 +16400,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:6e00]《永き惰眠も貪り飽きたところ。[n][c:00d2:5000]久しく戯れ事に耽ってみようか・・・・・・》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:6e00]<<This one has had its fill[n]of long and idle slumber.[n][c:00d2:5000]After so great a while, shall we[n]indulge in a little sport...?>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16502,8 +16502,8 @@
   ],
   "max": null,
   "jp": "犯罪を解決するヒントは現場に残されている。[w]だから、捜査に行き詰まったときは何度でも現場を[n]調べ直せという先人たちの教訓からきた言葉だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The hints for solving a crime are left at the scene.[w]So whenever an investigation hits a wall, go back and examine the scene again, as many times as it takes. The saying comes from that lesson, handed down by those who went before us.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16706,8 +16706,8 @@
   ],
   "max": null,
   "jp": "しぶしぶ受け取った受話器から[n]懐かしくすらある声が聞こえた。[w]「押忍、[wait:30]先輩。[w]今日はどこを捜査する予定でありますか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "Reluctantly I took the receiver, and from it came a voice I had almost begun to miss.[w]\"Osu, [wait:30]Senpai.[w]Where do you plan to investigate today, sir?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16893,8 +16893,8 @@
   ],
   "max": null,
   "jp": "事件のことは上層部の決定でマスコミに公表されて[n]いない。[w]おかげで生徒たちはハイエナのような記者に追いまわ[n]されもせず、平穏な学校生活を送っているわけだが。[p]",
-  "en": "",
-  "status": "new",
+  "en": "By a decision from the top, the case had not been made public to the media.[w]Thanks to that, the students could lead a peaceful school life, without being chased around by hyena-like reporters.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -16995,8 +16995,8 @@
   ],
   "max": null,
   "jp": "ぼくが無言で手を差し出すと、小暮さんは一瞬戸惑いを見[n]せたが、しっかりと大きな手で包み込んでくれた。[c:0193:4040408014000100][c:01f5:e3100f00][c:01f6:ffff0f00832700000f00][c:01f7:0000000000000f00][c:01f9:00000000e001700000000f00][c:01f8:e001700000000f00][c:01f7:8080808014000f00][p]",
-  "en": "",
-  "status": "new",
+  "en": "When I held out my hand without a word, Kogure-san looked puzzled for an instant, but then wrapped it firmly in his own big one.[c:0193:4040408014000100][c:01f5:e3100f00][c:01f6:ffff0f00832700000f00][c:01f7:0000000000000f00][c:01f9:00000000e001700000000f00][c:01f8:e001700000000f00][c:01f7:8080808014000f00][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -17114,8 +17114,8 @@
   ],
   "max": null,
   "jp": "民間の施設を捜査するときは警察もデリケートになる。[w]ましてや学校ともなれば無関係の子供を[n]巻き込みかねない。[n][pause:00000000]当然慎重な捜査が要求される。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Even the police have to tread delicately when they investigate a private facility.[w]All the more so with a school, where children who have nothing to do with the matter may be dragged into it. [pause:00000000]Naturally, a cautious investigation is called for.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -17284,8 +17284,8 @@
   ],
   "max": null,
   "jp": "「彼女たちの死は私も大変残念に思っています。[w]ですが[c:00cf:0800]・・・・・・[c:00cf:0200]」[w]校長が定型文を読み上げるように淡々と話す。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I, too, find their deaths most regrettable.[w]However[c:00cf:0800]...[c:00cf:0200]\"[w]The principal spoke on in a flat voice, as if he were reading out a form letter.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -17488,8 +17488,8 @@
   ],
   "max": null,
   "jp": "民間の施設を捜査するときは警察もデリケートになる。[w]ましてや学校ともなれば無関係の子供を[n]巻き込みかねない。[n][pause:00000000]当然慎重な捜査が要求される。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Even the police have to tread delicately when they investigate a private facility.[w]All the more so with a school, where children who have nothing to do with the matter may be dragged into it. [pause:00000000]Naturally, a cautious investigation is called for.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -17658,8 +17658,8 @@
   ],
   "max": null,
   "jp": "「彼女たちの死は私も大変残念に思っています。[w]ですが[c:00cf:0800]・・・・・・[c:00cf:0200]」[w]校長が定型文を読み上げるように淡々と話す。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I, too, find their deaths most regrettable.[w]However[c:00cf:0800]...[c:00cf:0200]\"[w]The principal spoke on in a flat voice, as if he were reading out a form letter.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -17811,8 +17811,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0600]神山由佳・・・・・・？[c:00cf:0200]」[w]校長はあごをなでながら記憶の糸を手繰り始めた。[w]・・・・・・が、[wait:10]期待した答えは得られなかった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0600]Yuka Kamiyama...?[c:00cf:0200]\"[w]Stroking his chin, the principal began to search back through his memory.[w]...But [wait:10]we didn't get the answer we had hoped for.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -18032,8 +18032,8 @@
   ],
   "max": null,
   "jp": "「手術後も勉強を続けていたようで、学力についてはまった[n]く問題ありませんでしたし、当人の強い希望もありました[n]ので特例として年齢どおり、３年生に編入することになった[n]のです」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"It appears that she kept up her studies after the surgery, and there was no problem whatsoever with her academic ability. It was also her own strong wish, and so, as a special exception, she was admitted to the third year, in keeping with her age.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -18814,8 +18814,8 @@
   ],
   "max": null,
   "jp": "野沢少年は校長にいさめられて、しぶしぶ怒りを静めた。[w][c:01f7:8080808014000300][wait:20]「・・・・・・この人たち、誰なんですか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "Admonished by the principal, the Nozawa boy grudgingly swallowed his anger.[w][c:01f7:8080808014000300][wait:20]\"...Who are these people?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -19086,8 +19086,8 @@
   ],
   "max": null,
   "jp": "ぼくたちの他に誰もいないにも関わらず、[n]校長が辺りを見まわしながら声を潜める。[wait:50][w]そして、その口から出た言葉が㊤㊥㊦[wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "Though there was nobody there but us, the principal looked around and lowered his voice.[wait:50][w]And the words that came from his lips were--[wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -19307,8 +19307,8 @@
   ],
   "max": null,
   "jp": "小暮さんの言うとおり死んだ生徒に罪はない。[w]しかし人間は悪い出来事が起きたとき、非現実的な事象[n]との関連性を見つけ、納得したり恐れたりするものだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Just as Kogure-san said, the dead student had done nothing wrong.[w]But when something bad happens, people find a link to some unreal phenomenon, and that is how they come to accept it, or to fear it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -19545,8 +19545,8 @@
   ],
   "max": null,
   "jp": "無理もない。[pause:00000000]校長が案内しようとしているのはおそらく、[n][wait:30]いや、間違いなく呪いの根源だ。[w]ぼく自身、背中に嫌な汗がにじんでいるのを感じていた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I couldn't blame him. [pause:00000000]The place the principal meant to show us was probably--[wait:30]no, was without a doubt--the root of the curse.[w]I could feel an unpleasant sweat breaking out on my own back.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -19868,8 +19868,8 @@
   ],
   "max": null,
   "jp": "野沢少年は校長にいさめられて、しぶしぶ怒りを静めた。[w][c:01f7:8080808014000300][wait:20]「・・・・・・この人たち、誰なんですか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "Admonished by the principal, the Nozawa boy grudgingly swallowed his anger.[w][c:01f7:8080808014000300][wait:20]\"...Who are these people?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -20021,8 +20021,8 @@
   ],
   "max": null,
   "jp": "「はい。[wait:50]この塚は校舎を建てるよりはるか昔㊤㊥㊦[pause:00000000]伝え聞く[n]ところによりますと源平の時代からあったと言われています[n]が、現在は２年前に亡くなった[var:8d0e]という生徒の霊を[n][var:a00e]するための塚になっています」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes. [wait:50]This mound dates from long before the school was built--[pause:00000000]tradition has it that it was here as far back as the age of the Genji and the Heike. At present it is dedicated to the spirit of a student named [var:8d0e], who passed away two years ago, as a place to hold a [var:a00e] for her.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -20140,8 +20140,8 @@
   ],
   "max": null,
   "jp": "ぼくたちの他に誰もいないにも関わらず、[n]校長が辺りを見まわしながら声を潜める。[wait:50][w]そして、その口から出た言葉が㊤㊥㊦[wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "Though there was nobody there but us, the principal looked around and lowered his voice.[wait:50][w]And the words that came from his lips were--[wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -20514,8 +20514,8 @@
   ],
   "max": null,
   "jp": "「ああ、[wait:10]それならさっきの野沢くんでしょうな。[pause:00000000]彼は崎田さん[n]とは[var:900e]でしたから。[pause:00000000]そうでもなければ、誰も近づこ[n]うとしないこの塚に毎日お祈りに来たりはしませんよ」[c:0321:0100d802][c:0321:0100d902][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ah, [wait:10]that would be Nozawa-kun, whom you met just now. [pause:00000000]He was Sakita-san's [var:900e], you see. [pause:00000000]Otherwise he would hardly come every day to pray at this mound, which nobody else will go near.\"[c:0321:0100d802][c:0321:0100d902][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -20769,8 +20769,8 @@
   ],
   "max": null,
   "jp": "その二人の間に立つ女生徒。[w][c:01f7:000000001e000f00][c:01f7:000000001e001000][wait:70][c:01f7:808080801e000f00][c:01f8:9600100100000f00][c:01f9:a50000003b01100100000f00][c:01f6:a500ffffffff00000f00][wait:50]堀川麻里だ。[pause:00000000]捜査の初日に出会った少女。[w]あのときの言葉を忘れることができない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Between the two stood another girl.[w][c:01f7:000000001e000f00][c:01f7:000000001e001000][wait:70][c:01f7:808080801e000f00][c:01f8:9600100100000f00][c:01f9:a50000003b01100100000f00][c:01f6:a500ffffffff00000f00][wait:50]Mari Horikawa. [pause:00000000]The girl we had met on the first day of the investigation.[w]I couldn't forget what she had said to us then.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -20956,8 +20956,8 @@
   ],
   "max": null,
   "jp": "そのとき、とてつもなく大きな雷鳴が響いた。[w]窓の外を見ると、狐塚のある雑木林から煙が出ている。[w][c:0386:0300000000000000][c:0387][c:0388:03006400]落雷したのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "At that moment there was a tremendous crash of thunder.[w]I looked out of the window and saw smoke rising from the thicket where the Fox Mound stood.[w][c:0386:0300000000000000][c:0387][c:0388:03006400]Lightning had struck.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -21041,8 +21041,8 @@
   ],
   "max": null,
   "jp": "「ちょ、[wait:30]ちょっと待ってください、刑事さん！[w]あなたは今回の事件が自殺じゃないと[n]おっしゃるのですか！？」[w]校長が泡を食ったような顔で問いただす。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"W-[wait:30]Wait just a moment, Detective![w]Are you saying that the present case is not suicide!?\"[w]The principal demanded an answer, looking thoroughly flustered.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -21381,8 +21381,8 @@
   ],
   "max": null,
   "jp": "「ああ、[wait:30]それならさっきの野沢くんでしょうな。[pause:00000000]彼は崎田さん[n]とは[var:900e]でしたから。[pause:00000000]そうでもなければ、誰も近づこ[n]うとしないこの塚に毎日お祈りに来たりはしませんよ」[c:0321:0100d802][c:0321:0100d902][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ah, [wait:30]that would be Nozawa-kun, whom you met just now. [pause:00000000]He was Sakita-san's [var:900e], you see. [pause:00000000]Otherwise he would hardly come every day to pray at this mound, which nobody else will go near.\"[c:0321:0100d802][c:0321:0100d902][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -21636,8 +21636,8 @@
   ],
   "max": null,
   "jp": "その二人の間に立つ女生徒。[w][c:01f7:000000001e000f00][c:01f7:000000001e001000][wait:70][c:01f7:808080801e000f00][c:01f8:9600100100000f00][c:01f9:a50000003b01100100000f00][c:01f6:a500ffffffff00000f00][wait:50]堀川麻里だ。[pause:00000000]捜査の初日に出会った少女。[w]あのときの言葉を忘れることができない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Between the two stood another girl.[w][c:01f7:000000001e000f00][c:01f7:000000001e001000][wait:70][c:01f7:808080801e000f00][c:01f8:9600100100000f00][c:01f9:a50000003b01100100000f00][c:01f6:a500ffffffff00000f00][wait:50]Mari Horikawa. [pause:00000000]The girl we had met on the first day of the investigation.[w]I couldn't forget what she had said to us then.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -21823,8 +21823,8 @@
   ],
   "max": null,
   "jp": "そのとき、とてつもなく大きな雷鳴が響いた。[w]窓の外を見ると、狐塚のある雑木林から煙が出ている。[w][c:0386:0300000000000000][c:0387][c:0388:03006400]落雷したのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "At that moment there was a tremendous crash of thunder.[w]I looked out of the window and saw smoke rising from the thicket where the Fox Mound stood.[w][c:0386:0300000000000000][c:0387][c:0388:03006400]Lightning had struck.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -21976,8 +21976,8 @@
   ],
   "max": null,
   "jp": "「ああ、[wait:10]それならさっきの野沢くんでしょうな。[pause:00000000]彼は崎田さん[n]とは[var:900e][c:0321:0100db02]でしたから。[pause:00000000]そうでもなければ、誰も近づこ[n]うとしないこの塚に毎日お祈りに来たりはしませんよ」[c:0321:0100d802][c:0321:0100d902][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Ah, [wait:10]that would be Nozawa-kun, whom you met just now. [pause:00000000]He was Sakita-san's [var:900e][c:0321:0100db02], you see. [pause:00000000]Otherwise he would hardly come every day to pray at this mound, which nobody else will go near.\"[c:0321:0100d802][c:0321:0100d902][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -22027,8 +22027,8 @@
   ],
   "max": null,
   "jp": "「あくまで仮定の話ですが、２年前の事故に誰かしらの作為[n]が含まれていたのなら・・・・・・」[w]それが呪いの原因と考えるのが一番自然だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"This is purely hypothetical, but if somebody had a hand in that accident two years ago...\"[w]The most natural thing was to think that this was the cause of the curse.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -22044,8 +22044,8 @@
   ],
   "max": null,
   "jp": "「ちょ、[wait:30]ちょっと待ってください、刑事さん！[w]あなたは今回の事件が自殺じゃないと[n]おっしゃるのですか！？」[w]校長が泡を食ったような顔で問いただす。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"W-[wait:30]Wait just a moment, Detective![w]Are you saying that the present case is not suicide!?\"[w]The principal demanded an answer, looking thoroughly flustered.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -22401,7 +22401,7 @@
   ],
   "max": null,
   "jp": "【見てんじゃ・・・】登録",
-  "en": "Added: What're You...",
+  "en": "Added: What're You Looking At?",
   "status": "translated",
   "notes": ""
  },
@@ -22724,8 +22724,8 @@
   ],
   "max": null,
   "jp": "特に神山由佳は気になることを言っていた。[w]㊤㊥㊦「香織は本当に自殺したんですか？」と。[w]彼女は伊藤香織の死について何か知っているはずだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Yuka Kamiyama in particular had said something that bothered me.[w]--\"Did Kaori really kill herself?\" she had asked.[w]She had to know something about Kaori Ito's death.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -22979,8 +22979,8 @@
   ],
   "max": null,
   "jp": "その二人の間に立つ女生徒。[w][c:01f7:000000001e000f00][c:01f7:000000001e001000][wait:70][c:01f7:808080801e000f00][c:01f8:9600100100000f00][c:01f9:a50000003b01100100000f00][c:01f6:a500ffffffff00000f00][wait:50]堀川麻里だ。[pause:00000000]捜査の初日に出会った少女。[w]あのときの言葉を忘れることができない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Between the two stood another girl.[w][c:01f7:000000001e000f00][c:01f7:000000001e001000][wait:70][c:01f7:808080801e000f00][c:01f8:9600100100000f00][c:01f9:a50000003b01100100000f00][c:01f6:a500ffffffff00000f00][wait:50]Mari Horikawa. [pause:00000000]The girl we had met on the first day of the investigation.[w]I couldn't forget what she had said to us then.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -23166,8 +23166,8 @@
   ],
   "max": null,
   "jp": "そのとき、とてつもなく大きな雷鳴が響いた。[w]窓の外を見ると、狐塚のある雑木林から煙が出ている。[w][c:0386:0300000000000000][c:0387][c:0388:03006400]落雷したのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "At that moment there was a tremendous crash of thunder.[w]I looked out of the window and saw smoke rising from the thicket where the Fox Mound stood.[w][c:0386:0300000000000000][c:0387][c:0388:03006400]Lightning had struck.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -23472,8 +23472,8 @@
   ],
   "max": null,
   "jp": "「まだ美佐のことが忘れられないの！？」[w]「[c:00cf:0800]・・・・・・[c:00cf:0400]お前には関係ねぇよ」[c:00cf:0200][w]美佐とは、おそらく崎田美佐だろう。[w]神山は彼女のことを知っているのか。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You still can't forget Misa!?\"[w]\"[c:00cf:0800]...[c:00cf:0400]None of your business.\"[c:00cf:0200][w]Misa was most likely Misa Sakita.[w]So Kamiyama knew about her?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -23506,8 +23506,8 @@
   ],
   "max": null,
   "jp": "その二人の間に立つ女生徒。[w][c:01f7:000000001e000f00][c:01f7:000000001e001000][wait:70][c:01f7:808080801e000f00][c:01f8:9600100100000f00][c:01f9:a50000003b01100100000f00][c:01f6:a500ffffffff00000f00][wait:50]堀川麻里だ。[pause:00000000]捜査の初日に出会った少女。[w]あのときの言葉を忘れることができない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Between the two stood another girl.[w][c:01f7:000000001e000f00][c:01f7:000000001e001000][wait:70][c:01f7:808080801e000f00][c:01f8:9600100100000f00][c:01f9:a50000003b01100100000f00][c:01f6:a500ffffffff00000f00][wait:50]Mari Horikawa. [pause:00000000]The girl we had met on the first day of the investigation.[w]I couldn't forget what she had said to us then.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -23693,8 +23693,8 @@
   ],
   "max": null,
   "jp": "そのとき、とてつもなく大きな雷鳴が響いた。[w]窓の外を見ると、狐塚のある雑木林から煙が出ている。[w]落雷したのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "At that moment there was a tremendous crash of thunder.[w]I looked out of the window and saw smoke rising from the thicket where the Fox Mound stood.[w]Lightning had struck.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -23863,8 +23863,8 @@
   ],
   "max": null,
   "jp": "しかし、神山はしきりに何かをつぶやいている。[w]一体何を言っているのだろう？[w]気になって、彼女の口元に耳を近づけてみた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "But Kamiyama kept on muttering something.[w]What on earth was she saying?[w]It bothered me, and I brought my ear close to her lips.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -24118,8 +24118,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0c00]「みない・・・・・・[wait:30]で・・・・・・、[wait:50]み・・・・・・[wait:30]ない・・・・・・[wait:30]で・・・・・・」[w][c:00cf:0200]どうしたことか、急に神山の動きに変化が見られた。[w]それは明らかに動揺だった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0c00]\"Don't... [wait:30]look... [wait:50]Please... [wait:30]don't... [wait:30]look...\"[w][c:00cf:0200]For some reason, there was a sudden change in Kamiyama's movements.[w]She was clearly shaken.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -24713,8 +24713,8 @@
   ],
   "max": null,
   "jp": "「キミはまだ呪いの存在を信じられないのかね？」[w][wait:60]ぼくはまだ夢を見ているのだろうか？[w]この男は、なぜ事件のことを知っているんだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Are you still unable to believe that curses exist?\"[w][wait:60]Was I still dreaming?[w]How did this man know about the case?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -24815,8 +24815,8 @@
   ],
   "max": null,
   "jp": "考えようと努力はしてみたものの、[c:01f9:00002100e0014e0032000f00][c:01f8:e0012d0032000f00][c:01f6:ffff3000832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00000000e001700032000f00][c:01f8:e001700032000f00][c:01f6:ffff0f00832732000f00][c:01f7:4040608032000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:4040608032000f00][wait:50][c:01f9:00002900e001470032000f00][c:01f8:e0011e0032000f00][c:01f6:ffff3800832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00003000e0013f0032000f00][c:01f7:4040604032000f00][c:01f8:e0010f0032000f00][c:01f6:00003f00ffff32000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:0000000032000f00][wait:50]いつの間にか睡魔が[n]ぼくを元の世界へと連れ去っていった[c:00cf:0800]・・・・・・。[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "I did make an effort to think about it, [c:01f9:00002100e0014e0032000f00][c:01f8:e0012d0032000f00][c:01f6:ffff3000832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00000000e001700032000f00][c:01f8:e001700032000f00][c:01f6:ffff0f00832732000f00][c:01f7:4040608032000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:4040608032000f00][wait:50][c:01f9:00002900e001470032000f00][c:01f8:e0011e0032000f00][c:01f6:ffff3800832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00003000e0013f0032000f00][c:01f7:4040604032000f00][c:01f8:e0010f0032000f00][c:01f6:00003f00ffff32000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:0000000032000f00][wait:50]but before I knew it, drowsiness had carried me off, back to the world I had come from[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -25427,8 +25427,8 @@
   ],
   "max": null,
   "jp": "「昨日、警察関係者らしき人物から電話があってな。[w]お前への捜査協力を依頼されて来てみたんだが・・・・・・。[wait:50][n]何かの手違いか・・・・・・？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I got a call yesterday from someone who seemed to have ties to the police.[w]They asked me to help you with your investigation, so here I am... [wait:50]Was there some kind of mix-up...?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -25614,8 +25614,8 @@
   ],
   "max": null,
   "jp": "・・・・・・え？[w]なぜ、校長は捜査協力の人間が来るのを知っているんだ。[w]ぼくたちでさえ、さっき知ったばかりなのに。[p]",
-  "en": "",
-  "status": "new",
+  "en": "...What?[w]How did the principal know that somebody was coming to assist us?[w]Even we had only just found out.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -25818,8 +25818,8 @@
   ],
   "max": null,
   "jp": "４日前といえば伊藤香織の遺体が発見された日だ。[w]すると、その刑事は、ぼくたちが捜査に行き詰るのを４日前か[n]ら予測していて、ご丁寧に令状を取っていてくれたのか。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Four days ago was the day Kaori Ito's body had been found.[w]Then had this detective foreseen four days ago that our investigation would hit a wall, and thoughtfully gotten a warrant for us?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -26124,8 +26124,8 @@
   ],
   "max": null,
   "jp": "考えようと努力はしてみたものの、[c:01f9:00002100e0014e0032000f00][c:01f8:e0012d0032000f00][c:01f6:ffff3000832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00000000e001700032000f00][c:01f8:e001700032000f00][c:01f6:ffff0f00832732000f00][c:01f7:4040608032000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:4040608032000f00][wait:50][c:01f9:00002900e001470032000f00][c:01f8:e0011e0032000f00][c:01f6:ffff3800832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00003000e001390032000f00][c:01f7:4040606032000f00][c:01f8:e0010f0032000f00][c:01f6:00003f00ffff32000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:0000000032000f00][wait:50]いつの間にか睡魔が[n]ぼくを元の世界へと連れ去っていった[c:00cf:0800]・・・・・・。[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "I did make an effort to think about it, [c:01f9:00002100e0014e0032000f00][c:01f8:e0012d0032000f00][c:01f6:ffff3000832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00000000e001700032000f00][c:01f8:e001700032000f00][c:01f6:ffff0f00832732000f00][c:01f7:4040608032000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:4040608032000f00][wait:50][c:01f9:00002900e001470032000f00][c:01f8:e0011e0032000f00][c:01f6:ffff3800832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:4040605032000f00][wait:50][c:01f9:00003000e001390032000f00][c:01f7:4040606032000f00][c:01f8:e0010f0032000f00][c:01f6:00003f00ffff32000f00][wait:50][c:01f9:00003800e001390032000f00][c:01f8:e001010032000f00][c:01f6:ffff4700832732000f00][c:01f7:0000000032000f00][wait:50]but before I knew it, drowsiness had carried me off, back to the world I had come from[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -26277,8 +26277,8 @@
   ],
   "max": null,
   "jp": "「待ってください」[w]不思議そうに拾い上げようとする校長を制止した。[w]開かれた名簿の中に見過ごせない名前を[n]見つけたからだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Please wait.\"[w]The principal was about to pick it up, looking puzzled, but I stopped him.[w]In the open register, I had spotted a name that I couldn't overlook.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -27569,8 +27569,8 @@
   ],
   "max": null,
   "jp": "「先輩。[pause:00000000]よろしいのでありますか？」[w]「この際、なりふりかまっていられませんよ。[w]校長には適当な言い訳をして、ごまかしましょう」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Senpai. [pause:00000000]Is that quite all right, sir?\"[w]\"We can't afford to worry about appearances at this point.[w]Let's give the principal some excuse or other and bluff our way through.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -27620,8 +27620,8 @@
   ],
   "max": null,
   "jp": "「あの、校長先生。[pause:00000000]実はですね[c:00cf:0800]・・・・・・[c:00cf:0200]」[w]「ああ、[wait:30]聞いてますよ。[pause:00000000]捜査協力の方たちですね」[w]「えっ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Um, sir. [pause:00000000]The thing is[c:00cf:0800]...[c:00cf:0200]\"[w]\"Ah, yes, [wait:30]I have been informed. [pause:00000000]These are the people assisting with the investigation, I take it.\"[w]\"What?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -27807,8 +27807,8 @@
   ],
   "max": null,
   "jp": "４日前といえば伊藤香織の遺体が発見された日だ。[w]すると、その刑事は、ぼくたちが捜査に行き詰るのを４日前か[n]ら予測していて、ご丁寧に令状を取っていてくれたのか。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Four days ago was the day Kaori Ito's body had been found.[w]Then had this detective foreseen four days ago that our investigation would hit a wall, and thoughtfully gotten a warrant for us?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -27841,8 +27841,8 @@
   ],
   "max": null,
   "jp": "「[var:930e]者か・・・・・・」[w]兄さんが本気か冗談かわからない口調でつぶやく。[w]その横で人見さんがあきれたようにため息をついた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Somebody with [var:930e], huh...?\"[w]My brother murmured it in a tone that left me unsure whether he was serious or joking.[w]Beside him, Hitomi-san sighed as if in exasperation.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -27909,8 +27909,8 @@
   ],
   "max": null,
   "jp": "[c:00cd:feff]「・・・・・・さん、[wait:50]おいでくださいませ。[wait:100][n]コックリさん、[wait:50]コックリさん、[wait:50]おいでくださいませ・・・・・・」[wait:100][c:00ce]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cd:feff]\"...-san, [wait:50]please come to us. [wait:100]Kokkuri-san, [wait:50]Kokkuri-san, [wait:50]please come to us...\"[wait:100][c:00ce]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -28028,8 +28028,8 @@
   ],
   "max": null,
   "jp": "[c:00cd:feff]「[c:00cf:0800]・・・・・・[c:00cf:0200]さぁ、[wait:50]早く血を[c:00cf:0800]・・・・・・[c:00cf:0200]」[c:00ce][w][c:00cd:ffff]「で、[wait:10]でも、[wait:30]成美や香織だって[c:00cf:0800]・・・・・・[c:00cf:0200]」[c:00ce][w]「[c:00cf:0800]・・・・・・[c:00cf:0200]あの子たちは儀式を拒んだから死んだのよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cd:feff]\"[c:00cf:0800]...[c:00cf:0200]Come on, [wait:50]hurry up with the blood[c:00cf:0800]...[c:00cf:0200]\"[c:00ce][w][c:00cd:ffff]\"B-[wait:10]But [wait:30]Narumi and Kaori[c:00cf:0800]...[c:00cf:0200]\"[c:00ce][w]\"[c:00cf:0800]...[c:00cf:0200]They died because they refused the ritual.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -28351,8 +28351,8 @@
   ],
   "max": null,
   "jp": "[c:0191:26050400][c:0192:0400][c:01f5:e1100f00][c:01f6:ffff0f00832700000f00][c:01f7:8080808000000f00][c:01f9:00000000e001700000000f00][c:01f8:e001700000000f00][c:02bd:8080808000000000][c:0193:8080808000000400][c:01f7:0000000000000600][c:01f7:8080808000000f00][wait:5][c:02bd:0000000000000000]しかし伊藤香織が死んだ日、ウイジャ盤を燃やそうとして[n]いた少女も確かにショートカットだった。[c:02bd:8080808000000000][c:0193:0000000000000400][c:01f7:0000000000000f00][c:01f7:8080808000000600][wait:5][c:02bd:0000000000000000][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:0191:26050400][c:0192:0400][c:01f5:e1100f00][c:01f6:ffff0f00832700000f00][c:01f7:8080808000000f00][c:01f9:00000000e001700000000f00][c:01f8:e001700000000f00][c:02bd:8080808000000000][c:0193:8080808000000400][c:01f7:0000000000000600][c:01f7:8080808000000f00][wait:5][c:02bd:0000000000000000]But it was true that the girl who was trying to burn the Ouija board on the day Kaori Ito died had also had short hair.[c:02bd:8080808000000000][c:0193:0000000000000400][c:01f7:0000000000000f00][c:01f7:8080808000000600][wait:5][c:02bd:0000000000000000][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -28606,8 +28606,8 @@
   ],
   "max": null,
   "jp": "「ふーん。[wait:30]参加者には条件があるのか・・・・・・。[pause:00000000]なるほど。[w]で、[wait:10]誰がコックリさんを始めようって言い出したんだ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hmm. [wait:30]So there are conditions for taking part... [pause:00000000]I see.[w]And [wait:10]which of you was it who suggested playing Kokkuri-san?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -28963,8 +28963,8 @@
   ],
   "max": null,
   "jp": "いつの間にか兄さんが場を支配していた。[w]この手の問題は民俗学者[wait:30]・霧崎水明の独壇場だ。[w]有無を言わせぬ態度で、神山たちを誘導し、[n]巻き込んでしまった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Before anyone knew it, my brother had taken command of the scene.[w]With this kind of problem, the stage belonged to Suimei Kirisaki[wait:30], folklorist, alone.[w]With a manner that brooked no argument, he steered Kamiyama and the others along and drew them in.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -29473,8 +29473,8 @@
   ],
   "max": null,
   "jp": "「熱心なのね。[pause:00000000]それとも他人を信用できないのかしら？」[w]「そ、[wait:30]そんなことはありませんよ。[w]ただ念には念を入れようと思って[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"How diligent of you. [pause:00000000]Or is it that you can't trust other people?\"[w]\"N-[wait:30]No, it's nothing like that.[w]I just thought we should make doubly sure[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -29626,8 +29626,8 @@
   ],
   "max": null,
   "jp": "「そうですね・・・・・・。[w]人見さんはどこか調べる当てはあるんですか？」[w]「まぁね。[wait:30]助手として小暮君を借りるけど、いいわね？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I suppose not...[w]Do you have somewhere in mind to look, Hitomi-san?\"[w]\"You could say that. [wait:30]I'm borrowing Kogure-kun as my assistant. You don't mind, do you?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -30442,8 +30442,8 @@
   ],
   "max": null,
   "jp": "「目の前で起こった出来事がどんなに非現実的なことでも、[n]それに向き合って解決しようとしている。[pause:00000000]頭の固い連中には[n]到底できないことだ。[pause:00000000]俺の助手にしたいくらいさ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"No matter how unreal it all seems, you face what's right in front of you and try to make sense of it. [pause:00000000]That's more than those hardheads could ever manage. [pause:00000000]You're good enough to be my assistant.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -30680,8 +30680,8 @@
   ],
   "max": null,
   "jp": "人見さんに、その手の趣味があったなんて[c:00cf:0800]・・・・・・[c:00cf:0200]。[w]しかし、女性に恥をかかすわけにはいかない。[w]何事も経験だと思い、ぼくは力強く一歩踏み出した。[p]",
-  "en": "",
-  "status": "new",
+  "en": "To think that Hitomi-san had that sort of taste[c:00cf:0800]...[c:00cf:0200][w]But I couldn't very well let a lady be embarrassed.[w]Everything is worth experiencing once, I told myself, and took a bold step forward.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -31190,8 +31190,8 @@
   ],
   "max": null,
   "jp": "人見さんの顔が視界から消えたかと思うと、目の前が[n]真っ白になった。[c:01f7:ffffff003c009f00][p]",
-  "en": "",
-  "status": "new",
+  "en": "Hitomi-san's face vanished from my field of vision, and the next moment, everything before my eyes went white.[c:01f7:ffffff003c009f00][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -31462,8 +31462,8 @@
   ],
   "max": null,
   "jp": "「あら？[wait:30] 伊藤香織って、あの伊藤さんかしら？」[w]人見さんが指差した場所には伊藤香織の名前があった。[w]それだけじゃない。[n]長谷部成美に神山由佳の名前まである。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Oh? [wait:30]This Kaori Ito, would that be our Ito-san?\"[w]Where Hitomi-san was pointing, I saw the name of Kaori Ito.[w]And that wasn't all. Narumi Hasebe's name was there, and even Yuka Kamiyama's.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -32108,8 +32108,8 @@
   ],
   "max": null,
   "jp": "だが、太刀打ちできないと言われて、[wait:10]「はい、そうですか」[wait:10]と[n]諦められるものではない。[w]そこを何とかするのが、ぼくたちの仕事だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "But being told that we were no match for it didn't mean we could say [wait:10]\"Oh, is that so?\" [wait:10]and give up.[w]Finding a way regardless was our job.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -32329,8 +32329,8 @@
   ],
   "max": null,
   "jp": "「小暮さん。[pause:00000000]名簿の中に２年前、[wait:10]１年生だった崎田美佐の[n]名前があったんです。[pause:00000000]そして、そのクラスメートに神山由佳・[n][wait:30]長谷部成美[wait:30]・伊藤香織の３名の名前があったんですよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Kogure-san. [pause:00000000]In the roster we found the name of Misa Sakita, who was a first-year [wait:10]two years ago. [pause:00000000]And among her classmates were the names of Yuka Kamiyama, [wait:30]Narumi Hasebe [wait:30]and Kaori Ito.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -32533,8 +32533,8 @@
   ],
   "max": null,
   "jp": "「まぁ、二人のことはいいとして、小暮さん。[w]この事件と狐は切っても切り離せないようですね」[w]「お、[wait:30]押忍[c:00cf:0800]・・・・・[c:00cf:0200]・！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well, never mind those two, Kogure-san.[w]It looks as if this case and foxes just can't be separated.\"[w]\"O-[wait:30]Osu[c:00cf:0800]...[c:00cf:0200]!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -32567,8 +32567,8 @@
   ],
   "max": null,
   "jp": "「どうだった、[name:9]くん？[pause:00000000] 何か収穫は？」[w]「ええ、少なからず。[pause:00000000]人見さんのほうは？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"How did it go, [name:9]-kun? [pause:00000000]Any luck?\"[w]\"Yes, a fair bit. [pause:00000000]How about you, Hitomi-san?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -32686,8 +32686,8 @@
   ],
   "max": null,
   "jp": "「別に驚くほどのことじゃないわ。[pause:00000000]冷静に考えれば、その[n]可能性はすぐに思いつくはずよ。[pause:00000000]ちょっと不思議な現象[n]が起こったからって、それに囚われていては真実は[n]見つからない」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"There's nothing surprising about it. [pause:00000000]A little calm reflection and you'd have thought of it right away. [pause:00000000]If you get hung up on every little thing you can't explain, you'll never find the truth.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -32839,8 +32839,8 @@
   ],
   "max": null,
   "jp": "「まぁ、二人のことはいいとして、小暮さん。[w]崎田美佐のことをもっと知る必要がありますね」[w]「お、押忍[c:00cf:0800]・・・・・・！[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well, never mind those two, Kogure-san.[w]We need to know more about Misa Sakita.\"[w]\"O-Osu[c:00cf:0800]...![c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -33145,8 +33145,8 @@
   ],
   "max": null,
   "jp": "[c:00cd:feff]「コックリさん、[wait:50]コックリさん、[wait:50]おいでくださいませ・・・・・・」[w][c:00ce]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cd:feff]\"Kokkuri-san, [wait:50]Kokkuri-san, [wait:50]please come to us...\"[w][c:00ce]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -33230,8 +33230,8 @@
   ],
   "max": null,
   "jp": "[c:00cd:feff]「[c:00cf:0800]・・・・・・[c:00cf:0200]あなたも早くやりなさいよ[c:00cf:0800]・・・・・・！[c:00cf:0200]」[c:00ce][w][c:00cd:ffff]「[c:00cf:0800]・・・・・・[c:00cf:0200]で、[wait:20]でも、[wait:20]成美や香織だって[c:00cf:0800]・・・・・・[c:00cf:0200]」[c:00ce][w]「[c:00cf:0800]・・・・・・[c:00cf:0200]まだそんなこと言ってるの[c:00cf:0800]・・・・・・？[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cd:feff]\"[c:00cf:0800]...[c:00cf:0200]Hurry up and do it, you too[c:00cf:0800]...![c:00cf:0200]\"[c:00ce][w][c:00cd:ffff]\"[c:00cf:0800]...[c:00cf:0200]B-[wait:20]But [wait:20]Narumi and Kaori[c:00cf:0800]...[c:00cf:0200]\"[c:00ce][w]\"[c:00cf:0800]...[c:00cf:0200]Are you still going on about that[c:00cf:0800]...?[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -33281,8 +33281,8 @@
   ],
   "max": null,
   "jp": "そして、ぼくたちは声の発信地たる教室にたどり着いた。[w]しばらく様子を見ようかと考えたが、校則違反に[rb:ふんがい]憤慨[/rb]する[n]校長がそれを許さなかった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "And then we came to the classroom that the voices were coming from.[w]I thought of watching them for a while, but the principal, indignant at this breach of the school rules, wouldn't have it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -33570,8 +33570,8 @@
   ],
   "max": null,
   "jp": "[c:0192:0400][c:01f5:e1100f00][c:01f6:ffff0f00832700000f00][c:01f7:8080808000000f00][c:01f9:00000000e001700000000f00][c:01f8:e001700000000f00][c:02bd:8080808000000000][c:0193:8080808000000400][c:01f7:0000000000000600][c:01f7:8080808000000f00][wait:5][c:02bd:0000000000000000]しかし伊藤香織が死んだ日、ウイジャ盤を燃やそうとしてい[n]た少女も確かにショートカットだった。[wait:20][c:02bd:8080808000000000][c:0193:0000000000000400][c:01f7:0000000000000f00][c:01f7:8080808000000600][wait:5][c:02bd:0000000000000000][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:0192:0400][c:01f5:e1100f00][c:01f6:ffff0f00832700000f00][c:01f7:8080808000000f00][c:01f9:00000000e001700000000f00][c:01f8:e001700000000f00][c:02bd:8080808000000000][c:0193:8080808000000400][c:01f7:0000000000000600][c:01f7:8080808000000f00][wait:5][c:02bd:0000000000000000]But it was true that the girl who was trying to burn the Ouija board on the day Kaori Ito died had also had short hair.[wait:20][c:02bd:8080808000000000][c:0193:0000000000000400][c:01f7:0000000000000f00][c:01f7:8080808000000600][wait:5][c:02bd:0000000000000000][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -35117,8 +35117,8 @@
   ],
   "max": null,
   "jp": "１０円玉が「５」「３」「２」を指す。[w]時計見ると、ちょうど５時３２分。[w]これも正解。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The ten-yen coin pointed to '5,' '3' and '2.'[w]I looked at the clock. It was exactly 5:32.[w]Correct once more.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -35474,8 +35474,8 @@
   ],
   "max": null,
   "jp": "崎田美佐は生前コックリさんをしていたという噂。[w]崎田美佐と神山たちがクラスメイトだったという事実。[w]そして今、目の前でおこなわれていたコックリさん。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The rumor that Misa Sakita had played Kokkuri-san while she was alive.[w]The fact that Misa Sakita and Kamiyama's group had been classmates.[w]And now, the game of Kokkuri-san that had been going on before our eyes.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -36341,8 +36341,8 @@
   ],
   "max": null,
   "jp": "１０円玉が「５」「３」「２」を指す。[w]時計見ると、ちょうど５時３２分。[w]これも正解。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The ten-yen coin pointed to '5,' '3' and '2.'[w]I looked at the clock. It was exactly 5:32.[w]Correct once more.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -37463,8 +37463,8 @@
   ],
   "max": null,
   "jp": "１０円玉が「５」「３」「２」を指す。[w]時計見ると、ちょうど５時３２分。[w]これも正解。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The ten-yen coin pointed to '5,' '3' and '2.'[w]I looked at the clock. It was exactly 5:32.[w]Correct once more.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -38075,8 +38075,8 @@
   ],
   "max": null,
   "jp": "令状を請求しようにも、まず課長の許可が降りない。[w]「彼女たちの誰かがコックリさんを使って長谷部成美と[n]伊藤香織を自殺させたんです！」[p]",
-  "en": "",
-  "status": "new",
+  "en": "I could try to request a warrant, but to begin with, the chief would never give his permission.[w]\"One of those girls used Kokkuri-san to make Narumi Hasebe and Kaori Ito commit suicide!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -38381,8 +38381,8 @@
   ],
   "max": null,
   "jp": "いや、[wait:10]それどころか自由に捜査する許可までくれた。[w]もしかして、少しはぼくを認めてくれたのか。[w][c:00cf:0800]・・・・・・[c:00cf:0200]まさかね。[p]",
-  "en": "",
-  "status": "new",
+  "en": "No, [wait:10]more than that: he had even given me permission to investigate as I saw fit.[w]Could it be that he had come to think a little better of me?[w][c:00cf:0800]...[c:00cf:0200]Surely not.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -38721,8 +38721,8 @@
   ],
   "max": null,
   "jp": "「ところで先輩。こんな話をご存知でありますか？[w]先日、[wait:30]派出所勤務の友人の先輩がパトロールに出たときに[n]体験した話らしいのですが・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"By the way, Senpai. Are you acquainted with this story, sir?[w]It is said to have happened the other day [wait:30]to a senior colleague of a friend of mine who works at a police box, while he was out on patrol...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -38755,8 +38755,8 @@
   ],
   "max": null,
   "jp": "「何事もなくパトロールは終わろうとしていました。[w]派出所まで、あと数分というところで突然無線から悲鳴の[n]ような雑音が聞こえ始めたのです」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The patrol was about to end without incident.[w]They were only a few minutes away from the police box when suddenly, a noise like a scream began to come from the radio.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -38772,8 +38772,8 @@
   ],
   "max": null,
   "jp": "「何事かと調べてみても無線に異常はありません。[w]３０秒と経たずに雑音は止みました。[w]派出所に戻ってから古株の先輩に話してみたところ、昔ちょ[n]うどその場所で一家惨殺事件があったそうです・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"They checked to see what was the matter, but there was nothing wrong with the radio.[w]In less than thirty seconds, the noise stopped.[w]When they got back to the police box, they told a veteran officer about it. And he said that long ago, at that very spot, an entire family had been slaughtered, sir...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -38806,7 +38806,7 @@
   ],
   "max": null,
   "jp": "【霊と電波障害】登録",
-  "en": "Added: Ghosts and Radio...",
+  "en": "Added: Ghosts and Radio Interference",
   "status": "translated",
   "notes": ""
  },
@@ -39180,8 +39180,8 @@
   ],
   "max": null,
   "jp": "「野沢くん。[wait:30]こんな時間にどうしたんだい？」[w]一応フレンドリーに尋ねたが、明らかに尋問だ。[w]「[c:00cf:0800]・・・・・・[c:00cf:0200]何でもないよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Nozawa-kun. [wait:30]What brings you here at this hour?\"[w]I made an effort to sound friendly, but it was plainly an interrogation.[w]\"[c:00cf:0800]...[c:00cf:0200]Nothing.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -39418,8 +39418,8 @@
   ],
   "max": null,
   "jp": "「初めは体調が悪いだけだと思ってた。[w]けど、美佐はだんだん思い詰めた表情をするようになった。[w]廊下ですれ違っても俺に気づかないぐらい・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"At first I figured she was just feeling sick.[w]But more and more, Misa had this look on her face like something was eating at her.[w]It got so bad, she didn't even notice me when we passed in the hallway...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -39690,8 +39690,8 @@
   ],
   "max": null,
   "jp": "「ところで先輩。こんな話をご存知でありますか？[w]先日、[wait:30]派出所勤務の友人の先輩がパトロールに出たときに[n]体験した話らしいのですが・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"By the way, Senpai. Are you acquainted with this story, sir?[w]It is said to have happened the other day [wait:30]to a senior colleague of a friend of mine who works at a police box, while he was out on patrol...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -39894,8 +39894,8 @@
   ],
   "max": null,
   "jp": "ぼくは小暮さんを安心させるべく付け加えた。[w]「結構有名な話ですからね。[pause:00000000]たぶん、[n]小暮さんが聞いたのは、そのバージョン違いですよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "I went on, hoping to put Kogure-san's mind at rest.[w]\"It's a pretty famous story, after all. [pause:00000000]What you heard is probably just another version of it, Kogure-san.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -41764,8 +41764,8 @@
   ],
   "max": null,
   "jp": "男はまるで部屋の中を見通しているかのように言う。[w]監視カメラでも付いているのではないかと周囲を[n]確認したが、それらしきものは見当たらない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The man spoke as if he could see right into the room.[w]I checked all around me, wondering if there might be a security camera, but I couldn't see anything of the kind.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -41798,8 +41798,8 @@
   ],
   "max": null,
   "jp": "ぼくは右手をチラリと見た。[pause:00000000]確かにファイルがある。[w]部屋の中で、こいつだけが埃をかぶっていない。[w]つい最近、机に置かれたようだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I glanced to my right. [pause:00000000]Sure enough, there was a file.[w]It was the only thing in the room not covered with dust.[w]It looked to have been placed on the desk just recently.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -41832,8 +41832,8 @@
   ],
   "max": null,
   "jp": "「[name:8]警部補。[pause:00000000]事件を解決したければ、[n]自分にウソをついてはいけない。[pause:00000000]どんなに非現実的な[n]答えでも、自分が弾き出した答えを信じるんだ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Lieutenant [name:8]. [pause:00000000]If you wish to solve this case, you must not lie to yourself. [pause:00000000]However unreal the answer may be, believe in the answer that you yourself have worked out.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -42240,8 +42240,8 @@
   ],
   "max": null,
   "jp": "しかし、迷っているヒマはない。[w]ここまで来てしまったら、もう前に進むしかない。[w]ぼくは男の言葉に従い、ファイルに目を通すことにした。[p]",
-  "en": "",
-  "status": "new",
+  "en": "But there was no time to hesitate.[w]Having come this far, there was nothing for it but to go forward.[w]I did as the man had said and decided to look through the file.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -42444,8 +42444,8 @@
   ],
   "max": null,
   "jp": "「小暮さん。[pause:00000000]この日記を手がかりに、どう事件を紐解いて[n]いくか？[wait:30] そこが肝心です。[w]もう一度事件の全容を整理してみましょう」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Kogure-san. [pause:00000000]How do we unravel the case, with this diary as our clue? [wait:30]That's the crucial thing.[w]Let's go over the whole case once more.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -42682,8 +42682,8 @@
   ],
   "max": null,
   "jp": "いや、それどころか自由に捜査する許可までくれた。[w]もしかして、少しはぼくを認めてくれたのか。[w]・・・・・・まさかね。[p]",
-  "en": "",
-  "status": "new",
+  "en": "No, more than that: he had even given me permission to investigate as I saw fit.[w]Could it be that he had come to think a little better of me?[w]...Surely not.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -42699,8 +42699,8 @@
   ],
   "max": null,
   "jp": "かといって、難事件をぼくに押し付け、早くも保身にまわった[n]と思うのは下衆のかんぐりというものだろう。[w]とにかく、課長の気が変わる前に遺体の検分をしよう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Then again, I suppose only a petty mind would suspect the chief of dumping a tough case on me to cover his own back this early in the game.[w]In any case, we'd better examine the body before he changed his mind.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -42937,8 +42937,8 @@
   ],
   "max": null,
   "jp": "現場の刑事に聞いた話では、山野の遺体を発見したのは[n]部活の早朝練習で登校した生徒だという。[w]学校から知らせを受けるまで、彼女の家族でさえこの異変[n]に気づかなかったのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "According to a detective at the scene, Yamano's body had been found by a student who had come to school for early-morning club practice.[w]Until the school contacted them, not even her family had noticed that anything was wrong.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -43005,8 +43005,8 @@
   ],
   "max": null,
   "jp": "いや、それどころか自由に捜査する許可までくれた。[w]もしかして、少しはぼくを認めてくれたのか。[w]・・・・・・まさかね。[p]",
-  "en": "",
-  "status": "new",
+  "en": "No, more than that: he had even given me permission to investigate as I saw fit.[w]Could it be that he had come to think a little better of me?[w]...Surely not.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -43022,8 +43022,8 @@
   ],
   "max": null,
   "jp": "かといって、難事件をぼくに押し付け、早くも保身にまわった[n]と思うのは下衆のかんぐりというものだろう。[w]とにかく、課長の気が変わる前に遺体の検分をしよう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Then again, I suppose only a petty mind would suspect the chief of dumping a tough case on me to cover his own back this early in the game.[w]In any case, we'd better examine the body before he changed his mind.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -43175,8 +43175,8 @@
   ],
   "max": null,
   "jp": "「長谷部成美、[wait:30]伊藤香織、[wait:30]山野恵子。[w]いずれも血の儀式を拒否した者たちです。[pause:00000000][n]彼女たちはコックリさんの怒りを買ったと[n]思い込まされていたんです」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Narumi Hasebe, [wait:30]Kaori Ito, [wait:30]Keiko Yamano.[w]All of them had refused the blood ritual. [pause:00000000]They'd been led to believe that they had made Kokkuri-san angry.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -43447,8 +43447,8 @@
   ],
   "max": null,
   "jp": "そう。山野恵子の遺体には、ほとんど血痕が残っていない[n]ことだ。[w]遺体の全身を這うミミズのような青黒い傷痕。[w]しかし、そこからほとんど血が流れ出ていないのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That's right. There were hardly any bloodstains left on Keiko Yamano's body.[w]Blue-black wounds crawled like earthworms all over the corpse.[w]And yet hardly any blood had flowed from them.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -43481,8 +43481,8 @@
   ],
   "max": null,
   "jp": "長谷部成美。[pause:00000000]伊藤香織。[pause:00000000]そして山野恵子。[w]いずれも、コックリさんをしていた生徒たちだ。[w]そして、その全員が遺体から血液を失っている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Narumi Hasebe. [pause:00000000]Kaori Ito. [pause:00000000]And now Keiko Yamano.[w]All of them were students who had been playing Kokkuri-san.[w]And the blood was missing from every one of their bodies.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -43702,8 +43702,8 @@
   ],
   "max": null,
   "jp": "そう。山野恵子がパジャマ姿だということだ。[w]パジャマそのものに問題があるわけではない。[w]年頃の少女がパジャマ姿のまま学校に来たことに違和感[n]があるのだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "That's right. Keiko Yamano was in her pajamas.[w]Not that there was anything wrong with the pajamas themselves.[w]What struck me as odd was that a girl of her age had come to school still dressed in them.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -43719,8 +43719,8 @@
   ],
   "max": null,
   "jp": "何者かに呼び出されたにせよ、自分から来たにせよ、[n]普通ならもう少しマシな格好で外出するだろう。[w]つまり、彼女は普通の状態ではなかった可能性がある。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Whether somebody had called her out or she had come of her own accord, she would normally have put on something a little more decent before going out.[w]In other words, it was possible that she hadn't been in a normal state.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -44518,8 +44518,8 @@
   ],
   "max": null,
   "jp": "・・・・・・といっても、何をどこから手をつけたものか、[n]さっぱりわからない状態だった。[w]途方に暮れるとは、今のぼくたちの心境を指すのだろう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "...Or so I say, but I hadn't the faintest idea what to tackle, or where to begin.[w]'At a loss' must be the phrase for how we felt just then.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -45878,8 +45878,8 @@
   ],
   "max": null,
   "jp": "男はまるで部屋の中を見通しているかのように言う。[w]監視カメラでも付いているのではないかと周囲を[n]確認したが、それらしきものは見当たらない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The man spoke as if he could see right into the room.[w]I checked all around me, wondering if there might be a security camera, but I couldn't see anything of the kind.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -45912,8 +45912,8 @@
   ],
   "max": null,
   "jp": "ぼくは右手をチラリと見た。[pause:00000000]確かにファイルがある。[w]部屋の中で、こいつだけが埃をかぶっていない。[w]つい最近、机に置かれたようだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I glanced to my right. [pause:00000000]Sure enough, there was a file.[w]It was the only thing in the room not covered with dust.[w]It looked to have been placed on the desk just recently.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -45997,8 +45997,8 @@
   ],
   "max": null,
   "jp": "「何ですって！？[w]彼は崎田美佐の幼なじみだったのですよ！？」[w]小暮さんが信じられないといった表情でぼくを見る。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"What did you say, sir!?[w]He was Misa Sakita's childhood friend, was he not!?\"[w]Kogure-san looked at me as if he couldn't believe his ears.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -46014,8 +46014,8 @@
   ],
   "max": null,
   "jp": "「次に狙われるのは、どう考えても神山でしょう。[w]彼女は崎田美佐を死に追いやったわけですから」[w]やれやれと、ため息をつく小暮さん。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"However one looks at it, sir, the next target must be Kamiyama.[w]She is the one who drove Misa Sakita to her death, after all.\"[w]Kogure-san heaved a weary sigh.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -46116,8 +46116,8 @@
   ],
   "max": null,
   "jp": "崎田の霊が神山を操って他の生徒たちを殺したのか・・・・・・？[w]それとも、あのとき神山は死んだ生徒たちと同様、自らを[n]傷つけるために変貌したのか・・・・・・？[p]",
-  "en": "",
-  "status": "new",
+  "en": "Had Sakita's spirit manipulated Kamiyama into killing the other students...?[w]Or had Kamiyama transformed that time in order to hurt herself, just like the students who had died...?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -46218,8 +46218,8 @@
   ],
   "max": null,
   "jp": "しかし、迷っているヒマはない。[w]ここまで来てしまったら、もう前に進むしかない。[w]ぼくは男の言葉に従い、ファイルに目を通すことにした。[p]",
-  "en": "",
-  "status": "new",
+  "en": "But there was no time to hesitate.[w]Having come this far, there was nothing for it but to go forward.[w]I did as the man had said and decided to look through the file.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -46422,8 +46422,8 @@
   ],
   "max": null,
   "jp": "「小暮さん。この日記を手がかりに、どう事件を紐解いて[n]いくか？[wait:30] そこが肝心です。[w]もう一度事件の全容を整理してみましょう」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Kogure-san. How do we unravel the case, with this diary as our clue? [wait:30]That's the crucial thing.[w]Let's go over the whole case once more.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -46575,8 +46575,8 @@
   ],
   "max": null,
   "jp": "「は・・・・・・？ 本気ですか、[wait:10]先輩？[wait:40] これは、どう考えても[n]崎田美佐の日記ではありませんか。[pause:00000000]徹夜明けで頭が[n]ボーっとしているのでしょうが、しっかりしてくださいよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Huh...? Are you serious, [wait:10]Senpai? [wait:40]However one looks at it, sir, this is Misa Sakita's diary, is it not? [pause:00000000]I expect your head is in a fog after working through the night, but please pull yourself together, sir.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -46762,8 +46762,8 @@
   ],
   "max": null,
   "jp": "落雷で破壊された狐塚の前で手を合わせている[n]人物がいた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "A figure stood with hands pressed together in front of the Fox Mound, which the lightning strike had destroyed.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -46847,8 +46847,8 @@
   ],
   "max": null,
   "jp": "彼女の安全を考えると、すぐに行動するべきだ。[w]だが、この常識では測れない事件の結末がどこへ向かう[n]のか見届けたいという気持ちが勝った。[p]",
-  "en": "",
-  "status": "new",
+  "en": "With her safety in mind, we should have acted at once.[w]But more than that, I wanted to see for myself where this case, which defied all common sense, would end.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -47374,8 +47374,8 @@
   ],
   "max": null,
   "jp": "「さぁ？ [wait:50][c:01f7:8080808014001000][wait:30]全部あなたのせいなんじゃないの？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Who knows? [wait:50][c:01f7:8080808014001000][wait:30]Isn't it all your fault?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -47595,8 +47595,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:3b00]《なかなか楽しませてもろうたぞ、人間ども》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:3b00]<<You have amused this one well,[n]mortals.>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -47646,8 +47646,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:1e00]《決めた・・・・・・。[wait:60]お前の血をわらわに与えてたもれ》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:8080808000000000][c:00d2:1e00]<<It is decided...[n][wait:60]Grant this one your blood.>>[p][c:00d8:0000000064000000][wait:120]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -47782,8 +47782,8 @@
   ],
   "max": null,
   "jp": "「神山・・・・・・！？」[w]彼女は自分の中にいる『何か』と戦っていた。[w]未知の力に打ち克とうと必死に抵抗していた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Kamiyama...!?\"[w]She was fighting the 'something' inside her.[w]She was resisting with all her might, struggling to overcome that unknown power.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -47986,8 +47986,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0c00][c:0392:6e02a0800000][c:00d2:1400]《おのれぇぇぇいいいっ・・・・・・！ [wait:50]人間めがぁぁぁ・・・・・・！！》[p][c:00d8:0000000064000000][wait:120][c:00cf:0200]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0c00][c:0392:6e02a0800000][c:00d2:1400]<<Curse youuuuu...![n][wait:50]Wretched mortaaaals...!!>>[p][c:00d8:0000000064000000][wait:120][c:00cf:0200]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -48020,8 +48020,8 @@
   ],
   "max": null,
   "jp": "不可解な出来事の連続に、頭が混乱している。[w]だが、このまま混乱してばかりもいられない。[n]事件の全容を整理しなければ・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "With one inexplicable event after another, my head was in turmoil.[w]But I couldn't stay in turmoil forever. I had to put the whole case in order...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -49397,8 +49397,8 @@
   ],
   "max": null,
   "jp": "「それにしても、今回の事件で亡くなった生徒たち[c:00cf:0a00]・・・・・・[c:00cf:0200][n]彼女たちの死は本当に自殺なのでありましょうか？」[w]小暮さんは事件の根幹とも言える質問を[n]投げかけてきた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Even so, the students who have died in this case[c:00cf:0a00]... [c:00cf:0200]Were their deaths truly suicides, sir?\"[w]Kogure-san had put to me what might be called the fundamental question of the case.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -50723,8 +50723,8 @@
   ],
   "max": null,
   "jp": "「ん？ なんや、あんたら？」[w]あんたこそ誰や、と聞き返したかったがやめておく。[w]そんなことをしていたら話が前に進まない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hm? Who're you two?\"[w]I wanted to ask who the heck she was, but thought better of it.[w]If I did that, we'd never get anywhere.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -50842,8 +50842,8 @@
   ],
   "max": null,
   "jp": "「まさかとは思たけど、ほんまに来よるとはなぁ。[w]なんぼ人手不足やゆうたかて、こないなガキ二人も[n]よこして何考えとんねん、あのオッサン」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Didn't think it'd really happen, but ya actually went and showed up, huh.[w]I don't care how short-handed we are, what's that old man thinkin', sendin' me a couple of brats like these?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -52015,8 +52015,8 @@
   ],
   "max": null,
   "jp": "「ん？[wait:50] なんや、あんたら？」[w]あんたこそ誰や、と聞き返したかったがやめておく。[w]そんなことをしていたら話が前に進まない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hm? [wait:50]Who're you two?\"[w]I wanted to ask who the heck she was, but thought better of it.[w]If I did that, we'd never get anywhere.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -52134,8 +52134,8 @@
   ],
   "max": null,
   "jp": "「まさかとは思たけど、ほんまに来よるとはなぁ。[w]なんぼ人手不足やゆうたかて、こないなガキ二人も[n]よこして何考えとんねん、あのオッサン」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Didn't think it'd really happen, but ya actually went and showed up, huh.[w]I don't care how short-handed we are, what's that old man thinkin', sendin' me a couple of brats like these?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -52457,8 +52457,8 @@
   ],
   "max": null,
   "jp": "「・・・・・・けど、犯人が直接手を下したわけじゃありません。[w]おそらくはコックリさんを使った自己暗示で、被害者たちを[n]自殺に追いやったのでしょう・・・・・・[n]そういう意味で他殺と言ったんです」[c:0321:0100df02][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"...But the culprit didn't kill them directly.[w]Most likely, the culprit used Kokkuri-san to put the victims under autosuggestion and drove them to suicide... It's in that sense that I called it murder.\"[c:0321:0100df02][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -52831,8 +52831,8 @@
   ],
   "max": null,
   "jp": "「狐塚は、崎田美佐の死にまつわる噂を鎮めるために存在[n]しています。[pause:00000000]つまり花峯高校の生徒にとってコックリさんは[n]たかが占いではなく、『コックリさん＝崎田美佐』[n]なんですよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The Fox Mound exists to quiet the rumors surrounding Misa Sakita's death. [pause:00000000]In other words, to the students of Hanamine High School, Kokkuri-san isn't just fortune-telling. It's a case of 'Kokkuri-san = Misa Sakita.'\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -52933,8 +52933,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00011b08][slot:d3d24][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「おそらく普通の人間には耐えがたい精神状態に陥るで[n]しょうね・・・・・・そして彼女たちは崎田美佐の呪いという激し[n]い強迫観念[c:006a:00011b08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01001b08][c:006b]に襲われ、ついには自ら死を選んだ・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00011b08][slot:d3d24][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"The strain would probably be more than most people could bear... And the thought that Misa Sakita had cursed them became an all-consuming obsession[c:006a:00011b08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01001b08][c:006b]. In the end, they chose to take their own lives...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -53001,8 +53001,8 @@
   ],
   "max": null,
   "jp": "「しかし、自殺する原因になるとは思えません。[pause:00000000]特に今時の子[n]供たちが呪いだのオバケだのを信じて自殺するとは、とても[n]思えません。[pause:00000000]しかも死んだのは一人じゃないのですよ？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"However, I cannot believe that it would be a cause for suicide, sir. [pause:00000000]Least of all can I believe that the children of today would believe in curses and spooks and kill themselves over them. [pause:00000000]And it was not only one who died, sir!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -53511,8 +53511,8 @@
   ],
   "max": null,
   "jp": "「うーむ・・・・・・にわかには信じがたい話であります」[w]当然だ。[wait:30]ぼくたちは人を自殺に追いやったこともなければ、[n]死者の復讐に怯える必要もない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hmm... That is a difficult story to believe, just like that, sir.\"[w]Naturally. [wait:30]We had never driven anyone to suicide, and we had no need to live in fear of a dead person's revenge.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -53800,8 +53800,8 @@
   ],
   "max": null,
   "jp": "「うーむ・・・・・・にわかには信じがたい話であります」[w]当然だ。ぼくたちは人を自殺に追いやったこともなければ、[n]死者の復讐に怯える必要もない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hmm... That is a difficult story to believe, just like that, sir.\"[w]Naturally. We had never driven anyone to suicide, and we had no need to live in fear of a dead person's revenge.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -53834,8 +53834,8 @@
   ],
   "max": null,
   "jp": "「しかし、先輩の推理に従うなら、犯人の動機は見えてきた[n]のではありませんか？ [wait:30]そこから推測するに犯人は㊤㊥㊦」[w]ぼくは小暮さんの言葉を引き継ぎ、答えた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"But if we follow your reasoning, Senpai, is the culprit's motive not becoming clear, sir? [wait:30]To judge from that, the culprit is--\"[w]I took over from Kogure-san and gave the answer.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -54565,8 +54565,8 @@
   ],
   "max": null,
   "jp": "生徒たちの安全を考えれば、すぐに行動するべきだ。[w]だが、この常識では測れない事件の結末がどこへ向かう[n]のか見届けたいという気持ちが勝った。[p]",
-  "en": "",
-  "status": "new",
+  "en": "With the students' safety in mind, we should have acted at once.[w]But more than that, I wanted to see for myself where this case, which defied all common sense, would end.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -55092,8 +55092,8 @@
   ],
   "max": null,
   "jp": "「さぁ？ [wait:30][c:01f7:8080808014001000][wait:30]全部あなたのせいなんじゃないの？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Who knows? [wait:30][c:01f7:8080808014001000][wait:30]Isn't it all your fault?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -55330,8 +55330,8 @@
   ],
   "max": null,
   "jp": "[c:00cd:02ff]「神山っ！！」[c:00ce][wait:40][c:01f7:000000001e001e00][c:01f7:808080801e001500][wait:30][p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cd:02ff]\"Kamiyama!!\"[c:00ce][wait:40][c:01f7:000000001e001e00][c:01f7:808080801e001500][wait:30][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -55517,8 +55517,8 @@
   ],
   "max": null,
   "jp": "「美佐も神山もお互いに本当の友達だって言ってた。[w]俺さえいなければ美佐が死ぬことは無かった。[w]神山を苦しめることも無かったんだ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Misa and Kamiyama both said it. That they were real friends.[w]If it wasn't for me, Misa would never have died.[w]And I wouldn't have made Kamiyama suffer, either.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -56197,8 +56197,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証２】[n][c:00cf:0200]犯人はどうやって次々と生徒を自殺させたのか？[w]それはおそらくコックリさんによる『自己暗示』、[n]あるいは『催眠』を利用したのだろう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0000]Deduction 2[n][c:00cf:0200]How did the culprit make one student after another commit suicide?[w]Most likely, the culprit made use of 'autosuggestion' by way of Kokkuri-san, or else of 'hypnosis.'[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -56469,8 +56469,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証２】[n][c:00cf:0200]確かに犯人は事前に生徒たちの死を察知していた[n]ようだが、それは予知ではなく、犯人が故意に死へと[n]導いたと考えるべきではないだろうか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0000]Deduction 2[n][c:00cf:0200]It's true that the culprit seems to have known in advance that the students would die. But isn't it more likely that the culprit deliberately led them to their deaths than that they foresaw them?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -56792,8 +56792,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証４】[n][c:00cf:0200]これはまだ推測の域を出ないが、おそらく堀川は崎田美佐[n]と強い絆で結ばれていたのだろう。[w]血縁者か、親友か、それとも・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0000]Deduction 4[n][c:00cf:0200]This is still no more than conjecture, but Horikawa was most likely joined to Misa Sakita by a strong bond.[w]A blood relative, a close friend, or else...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -56809,8 +56809,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証４】[n][c:00cf:0200]いずれにしても、それは今後の調査で[n]明らかになるだろう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0000]Deduction 4[n][c:00cf:0200]Whichever it was, the investigation to come will no doubt bring it to light.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -57166,8 +57166,8 @@
   ],
   "max": null,
   "jp": "野沢翔太は事情聴取ののち、無罪放免となった。[w]学校からも何ら処分は受けなかったが、自室に閉じこもり、[n]ふさぎ込んでしまったという。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Shota Nozawa was questioned, and then released without charge.[w]The school took no action against him either, but I heard that he had shut himself up in his room, sunk in gloom.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -57574,8 +57574,8 @@
   ],
   "max": null,
   "jp": "１９８８年、米国で心肺同時移植をおこなったクレア・シル[n]ヴィアは「レシピエントは臓器移植を受けたことにより、ドナー[n]の魂までも譲り受けたことになる」と著書に記している。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Claire Sylvia, who received a simultaneous heart and lung transplant in the United States in 1988, writes in her book: \"By receiving an organ transplant, the recipient has inherited even the soul of the donor.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -57659,8 +57659,8 @@
   ],
   "max": null,
   "jp": "だけど、ぼくはこの報告書を提出するつもりだった。[w]自分が見聞きしたことを[rb:ね]捻[/rb]じ曲げてまで、[n]今のポジションにすがるつもりは毛頭ない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "All the same, I meant to hand this report in.[w]I didn't have the slightest intention of clinging to my present position, if it meant twisting what I had seen and heard with my own eyes and ears.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -58509,8 +58509,8 @@
   ],
   "max": null,
   "jp": "「ん？[wait:50] なんや、あんたら？」[w]あんたこそ誰や、と聞き返したかったがやめておく。[w]そんなことをしていたら話が前に進まない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hm? [wait:50]Who're you two?\"[w]I wanted to ask who the heck she was, but thought better of it.[w]If I did that, we'd never get anywhere.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -58628,8 +58628,8 @@
   ],
   "max": null,
   "jp": "「まさかとは思たけど、ほんまに来よるとはなぁ。[w]なんぼ人手不足やゆうたかて、こないなガキ二人も[n]よこして何考えとんねん、あのオッサン」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Didn't think it'd really happen, but ya actually went and showed up, huh.[w]I don't care how short-handed we are, what's that old man thinkin', sendin' me a couple of brats like these?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -59835,8 +59835,8 @@
   ],
   "max": null,
   "jp": "「ん？[wait:50] なんや、あんたら？」[w]あんたこそ誰や、と聞き返したかったがやめておく。[w]そんなことをしていたら話が前に進まない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hm? [wait:50]Who're you two?\"[w]I wanted to ask who the heck she was, but thought better of it.[w]If I did that, we'd never get anywhere.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -59954,8 +59954,8 @@
   ],
   "max": null,
   "jp": "「まさかとは思たけど、ほんまに来よるとはなぁ。[w]なんぼ人手不足やゆうたかて、こないなガキ二人も[n]よこして何考えとんねん、あのオッサン」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Didn't think it'd really happen, but ya actually went and showed up, huh.[w]I don't care how short-handed we are, what's that old man thinkin', sendin' me a couple of brats like these?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -60396,8 +60396,8 @@
   ],
   "max": null,
   "jp": "「ところで、キミはこんな話を聞いたことはあるか？[n]これは友人の友人から聞いた話なのだが㊤㊥㊦」[p][c:01f7:00000000b4008500][c:0193:00000000b4000000][c:00d8:00000000b4000000][wait:240]",
-  "en": "",
-  "status": "new",
+  "en": "\"By the way, have you ever heard this one? This is a story I heard from a friend of a friend...\"[p][c:01f7:00000000b4008500][c:0193:00000000b4000000][c:00d8:00000000b4000000][wait:240]",
+  "status": "translated",
   "notes": ""
  }
 ]

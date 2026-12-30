@@ -12,8 +12,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0300]「大変な事件だった[c:00cf:0600]・・[c:0193:000000001e000000][c:0193:808080801e000200]・・・・。[c:00cf:0400][n][wait:50]しかし、[name:8]警部補は小暮刑事とともに、[n]見事、斉藤祐介くんの救出に成功した」[p][wait:30][c:00d8:8080800064000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0300]\"It was a dreadful case[c:00cf:0600]...[c:0193:000000001e000000][c:0193:808080801e000200] [c:00cf:0400][wait:50]But Lieutenant [name:8], together with Detective Kogure, succeeded admirably in rescuing Yusuke Saito-kun.\"[p][wait:30][c:00d8:8080800064000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   ],
   "max": null,
   "jp": "男の話を聞くにつれ、次第に「もしかしたら[c:00cf:0500]・・・・・・」[c:00cf:0200][wait:20][n]「この世界のどこかでは[c:00cf:0500]・・・・・・」[c:00cf:0200][wait:20]と怪異な現象を[n]完全否定できなくなってしまっている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The longer I listened to him, the more I caught myself thinking, \"What if[c:00cf:0500]...\"[c:00cf:0200][wait:20][n]\"Somewhere in this world[c:00cf:0500]...\"[c:00cf:0200][wait:20] I could no longer deny such horrors altogether.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   ],
   "max": null,
   "jp": "「[name:8]刑事。[n]あなたはとても貴重な経験をしておられるようですな。[n][wait:30]ぜひ、じっくり酒でも飲み交わしながら話を[c:00cf:0500]・・・・・・」[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Detective [name:8]. You have had some most valuable experiences, it would appear. [wait:30]I should very much like to share a leisurely drink or two with you and hear all about[c:00cf:0500]...\"[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   ],
   "max": null,
   "jp": "「うん。本当にゴメン[c:00cf:0800]・・・・・・。[c:00cf:0200][n]でも、どうしてこんなことに[c:00cf:0500]・・・・・・？」[c:00cf:0200][w][c:0393:840364000e0e]兄さんの顔が曇っていく。[n]何か悪いことでもあったのだろうか。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yeah. I'm really sorry[c:00cf:0800]... [c:00cf:0200]But how did I end up like this[c:00cf:0500]...?\"[c:00cf:0200][w][c:0393:840364000e0e]My brother's face clouded over. Had something bad happened?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -709,8 +709,8 @@
   ],
   "max": null,
   "jp": "以前、ゆうかさんが噂のバラマキ装置のことを[n]『Ｆ．Ｏ．Ａ．Ｆ．』・・・・・・友達の友達と言っていた。[w]そして、あの閉ざされた意識の中で聞いた言葉だ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Yuuka-san had once called the machine that spreads rumors 'F.O.A.F.'... a friend of a friend.[w]And it was a word I had heard inside that sealed-off consciousness.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -862,8 +862,8 @@
   ],
   "max": null,
   "jp": "「無理に思い出そうとしなくていいのよ。[n][wait:20][c:00cf:0500]・・・・・・[c:00cf:0200][wait:10]最後に覚えているのは、いつのこと？」[n][wait:20]人見さんが、かばうように質問を変えてくれる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You don't have to force yourself to remember. [wait:20][c:00cf:0500]...[c:00cf:0200][wait:10]When was your last clear memory?\"[n][wait:20]Hitomi-san changed the question, as if to shield me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -998,8 +998,8 @@
   ],
   "max": null,
   "jp": "「霧崎先生から非番だって聞いたんだけど、今日ヒマ？ [wait:40][n]ヒマだよね？ [wait:30]絶対ヒマに違いない！」[w]確かにヒマには違いないが、[n]そこまで断言しなくても[c:00cf:0500]・・・・・・[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Professor Kirisaki told me you're off duty. Are you free today? [wait:40]You're free, right? [wait:30]You've totally gotta be free!\"[w]I was free, no doubt about it, but did she have to sound so sure of it[c:00cf:0500]...?[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1066,8 +1066,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0300]急いで仕度を済ませたぼくは地下鉄を乗り継ぎ、[wait:20][n]待ち合わせの場所に到着した。[p][c:00cf:0200][c:00d8:8080800032000000][c:0193:808080801e000000][wait:150]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0300]I got ready in a hurry, changed from one subway line to another, [wait:20]and arrived at our meeting place.[p][c:00cf:0200][c:00d8:8080800032000000][c:0193:808080801e000000][wait:150]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1644,8 +1644,8 @@
   ],
   "max": null,
   "jp": "「やったわ！ 本当にあったのね！」[n][wait:30]ぼくの不安をよそに、ゆうかさんは大喜びだ。[w]宝物を発見した冒険者のように、はしゃいでいる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"We did it! It was really here!\"[n][wait:30]Never mind my unease: Yuuka-san was overjoyed.[w]She romped about like an adventurer who had just discovered a treasure.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1780,8 +1780,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00014b08][slot:196bd0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「[name:9]くんは聞いたことない？ 地下鉄には首都[n]防衛機能が備わってるとか、地下鉄の永田町駅には[n]有事のために戦車が格納されてるって都市伝説[c:006a:00014b08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01004b08][c:006b]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00014b08][slot:196bd0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Haven't you ever heard them, [name:9]-kun? The urban legends that say, like, the subway's equipped to defend the capital, or there are tanks stored at Nagatacho Station in case of an emergency[c:006a:00014b08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01004b08][c:006b]?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1797,7 +1797,7 @@
   ],
   "max": null,
   "jp": "【地下鉄にまつわ・・・】登録",
-  "en": "Added: Urban Legends of...",
+  "en": "Added: Urban Legends of the Subway",
   "status": "translated",
   "notes": ""
  },
@@ -2103,8 +2103,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400]「この先には[c:02bd:ffffff3564000000][c:00d8:8080800064000000][c:0389:64002000][c:00cf:0a00]・・・・・・が・・・・・・[c:02bd:ffffff001e000000][c:00d8:808080801e000000][c:00cf:0600]あるはず・・・・・・」[n][wait:50][c:00cf:0400]ゆうかさんは、この先にあるものを[n][c:02bd:ffffff4032000000][c:00d8:8080800032000000][c:0389:32001800][c:00cf:0a00]『・・・・・・』だと[c:02bd:ffffff001e000000][c:00d8:808080801e000000]言った。[c:00cf:0600][wait:50][c:00d8:8080800064000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0400]\"Up ahead, there's[c:02bd:ffffff3564000000][c:00d8:8080800064000000][c:0389:64002000][c:00cf:0a00]... a...[c:02bd:ffffff001e000000][c:00d8:808080801e000000][c:00cf:0600] There should be...\"[n][wait:50][c:00cf:0400]What lay up ahead was [c:02bd:ffffff4032000000][c:00d8:8080800032000000][c:0389:32001800][c:00cf:0a00]'...,' [c:02bd:ffffff001e000000][c:00d8:808080801e000000]Yuuka-san said.[c:00cf:0600][wait:50][c:00d8:8080800064000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2120,8 +2120,8 @@
   ],
   "max": null,
   "jp": "[c:00d4:6400][c:00d2:6c00]㊤㊥㊦[wait:50]あれ？[n][wait:100][c:00d2:6c00][c:00cf:0700]『・・・・・・』？[n][wait:100][c:00d2:6c00][c:00cf:0a00]『・・・・・・』って何だっけ㊤㊥㊦？[c:00cf:0200][wait:100][c:0389:64000000][c:02bd:ffffff8064000000][c:00d8:8080800064000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d4:6400][c:00d2:6c00]--[wait:50]Huh?[n][wait:100][c:00d2:6c00][c:00cf:0700]'...'?[n][wait:100][c:00d2:6c00][c:00cf:0a00]What was '...' again--?[c:00cf:0200][wait:100][c:0389:64000000][c:02bd:ffffff8064000000][c:00d8:8080800064000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2154,8 +2154,8 @@
   ],
   "max": null,
   "jp": "「で[c:00cf:0500]・・・・・・？[c:00cf:0200] 間宮くんは、どうしたんだ？[n][wait:20]彼女は名前の無い駅の先に何があると言っていた？」[w]兄さんがいつになく焦った様子で問い詰めてくる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"And[c:00cf:0500]...? [c:00cf:0200]What happened to Mamiya-kun? [wait:20]What did she say was beyond the Nameless Station?\"[w]My brother pressed me for answers, more agitated than I had ever seen him.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2205,8 +2205,8 @@
   ],
   "max": null,
   "jp": "「ああ[c:00cf:0800]・・・・・・。[c:00cf:0400]すまない、[name:9]」[c:00cf:0200][w]「どうしたの、兄さん[c:00cf:0500]・・・・・・？[c:00cf:0200][n][wait:20]そんなに知りたいなら、[n]ゆうかさんに聞けばいいじゃないか」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Right[c:00cf:0800]... [c:00cf:0400]Sorry, [name:9].\"[c:00cf:0200][w]\"What's the matter, Nii-san[c:00cf:0500]...? [c:00cf:0200][wait:20]If you want to know that badly, why don't you just ask Yuuka-san?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2290,8 +2290,8 @@
   ],
   "max": null,
   "jp": "「そんな[c:00cf:0500]・・・・・・！[c:00cf:0200][n] ぼくはここにいるのに、何でゆうかさんだけ！？[n][wait:20]一緒に見つかったんじゃなかったんですか！？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"But[c:00cf:0500]...! [c:00cf:0200][n]I'm right here, so why is only Yuuka-san missing!? [wait:20]Weren't we found together!?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2443,8 +2443,8 @@
   ],
   "max": null,
   "jp": "「そうね[c:00cf:0500]・・・・・・。[c:00cf:0300]外傷はないし、精密検査の結果も[n]異常なし。[wait:20][c:00cf:0200]本人の意識もしっかりしている[c:00cf:0700]・・・・・・」[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Let me think[c:00cf:0500]... [c:00cf:0300]He has no external injuries, and the full examination turned up nothing abnormal. [wait:20][c:00cf:0200]He's perfectly lucid[c:00cf:0700]...\"[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2511,8 +2511,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:0000000000000000][c:00d8:80808080c8000000][c:0192:0100][c:0191:47060000][c:0193:50505080c8000100][c:00cf:0000]ゆうかさんと待ち合わせた場所。[wait:310][c:00cf:0200][c:00d8:60606000c8000000][c:0193:00000000c8000100][wait:200]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:0000000000000000][c:00d8:80808080c8000000][c:0192:0100][c:0191:47060000][c:0193:50505080c8000100][c:00cf:0000]The place where I had met Yuuka-san.[wait:310][c:00cf:0200][c:00d8:60606000c8000000][c:0193:00000000c8000100][wait:200]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2528,8 +2528,8 @@
   ],
   "max": null,
   "jp": "[c:00d8:0000000000000000][c:00d8:80808080c8000000][c:0192:0000][c:0193:50505080c8000000][c:00cf:0000]ゆうかさんと乗った地下鉄。[wait:310][c:00cf:0200][c:00d8:60606000c8000000][c:0193:00000000c8000000][wait:200]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d8:0000000000000000][c:00d8:80808080c8000000][c:0192:0000][c:0193:50505080c8000000][c:00cf:0000]The subway I had ridden with Yuuka-san.[wait:310][c:00cf:0200][c:00d8:60606000c8000000][c:0193:00000000c8000000][wait:200]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2732,8 +2732,8 @@
   ],
   "max": null,
   "jp": "名前の無い駅には、文字通り名前が無かった。[w]それに駅員も乗客もいなかった。[w]電車を乗り間違えたわけじゃないのに・・・・・・。[w]あの電車に乗るには他にも条件があるのか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "The Nameless Station quite literally had no name.[w]There were no station staff or passengers there, either.[w]And we hadn't taken the wrong train, so...[w]Was there some other condition for boarding that train?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4194,8 +4194,8 @@
   ],
   "max": null,
   "jp": "「何が異星人よ、くだらない」[w][c:01f7:0000000014000200][wait:20]人見さんが真っ向から兄さんの仮説を否定する。[w][c:01f7:8080808014000100][wait:20]「ほぅ。なら、お前は何だと思うんだ、人見？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Aliens? Oh, please. What nonsense.\"[w][c:01f7:0000000014000200][wait:20]Hitomi-san rejected my brother's hypothesis head-on.[w][c:01f7:8080808014000100][wait:20]\"Oh? Then what do you think it is, Hitomi?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4466,8 +4466,8 @@
   ],
   "max": null,
   "jp": "[var:440f]と、ただ数字が書かれているだけの刺青。[n]この数字に何の意味があるのだろう？[n]まさか誕生日を忘れないためというわけでは[n]なさそうだが・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "It was nothing but a number: [var:440f]. What could it possibly mean? I doubted it was there to keep the owner from forgetting a birthday, but...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4687,8 +4687,8 @@
   ],
   "max": null,
   "jp": "見覚えのある駅だった。[w][c:02bd:ffffff800a000000][c:01f7:8080800000008500][c:00d8:0000000000000000][wait:10][c:02bd:ffffff0000000000][c:0193:0000008000000300][c:0193:c080408014000300][wait:200][c:02bd:ffffff800a000000][wait:10][c:02bd:ffffff0000000000][c:0193:0000008000000300][c:0193:8080808064000300][wait:110][c:01f7:808080801e008500][c:00d8:8080808000000000][c:02bd:0000000000000000][wait:40]間違いない。[pause:00000000]あのときの駅だ。[w][c:00cd:01ff]「兄さん、ここだよ！ [wait:30]ここが名前の無い駅だ！」[c:00ce][p]",
-  "en": "",
-  "status": "new",
+  "en": "A station I recognized.[w][c:02bd:ffffff800a000000][c:01f7:8080800000008500][c:00d8:0000000000000000][wait:10][c:02bd:ffffff0000000000][c:0193:0000008000000300][c:0193:c080408014000300][wait:200][c:02bd:ffffff800a000000][wait:10][c:02bd:ffffff0000000000][c:0193:0000008000000300][c:0193:8080808064000300][wait:110][c:01f7:808080801e008500][c:00d8:8080808000000000][c:02bd:0000000000000000][wait:40]There was no mistake. [pause:00000000]It was the station from that day.[w][c:00cd:01ff]\"Nii-san, this is it! [wait:30]This is the Nameless Station!\"[c:00ce][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4908,8 +4908,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600]それから数十分後のことだった。[n][wait:100]しらみつぶしに駅構内を捜索したおかげで駅の施設とは[n]明らかに違う通路を発見した。[wait:250][c:00cf:0200]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600]Half an hour or so went by. [wait:100]After combing every corner of the station, we found a passage that clearly wasn't part of the station itself.[wait:250][c:00cf:0200]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -4925,8 +4925,8 @@
   ],
   "max": null,
   "jp": "「工事途中のトンネルのようですね[c:00cf:0a00]・・・・・・[c:00cf:0200]。[wait:50]まさか、[n]先輩[c:00cf:0a00]・・・・・・[c:00cf:0200][wait:20]ここに入るとおっしゃるのでは[c:00cf:0a00]・・・・・・[c:00cf:0200]？」[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"It looks like an unfinished tunnel, sir[c:00cf:0a00]...[c:00cf:0200] [wait:50]Senpai, surely[c:00cf:0a00]...[c:00cf:0200][wait:20] you do not mean to say that we are going in there, sir[c:00cf:0a00]...[c:00cf:0200]?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5146,8 +5146,8 @@
   ],
   "max": null,
   "jp": "「なるほど。第二次世界大戦直後か[c:00cf:0a00]・・・・・・[c:00cf:0200]。しかし、なぜ[n]地下に墓場を作る必要がある？ 彼らの死を隠さなければ[n]ならない理由があったというのか[c:00cf:0a00]・・・・・・[c:00cf:0200]？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I see. Right after the Second World War[c:00cf:0a00]...[c:00cf:0200] But why would anyone need to build a graveyard underground? Was there some reason these people's deaths had to be hidden[c:00cf:0a00]...[c:00cf:0200]?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5588,8 +5588,8 @@
   ],
   "max": null,
   "jp": "あの遺体は、ここから掘り起こされたとでもいうのか？[n]まさか・・・・・・そこまで古い遺体ではなかった。[n]もし掘り起こしたものなら、腐食して白骨化しているはずだ。[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "Was I supposed to believe that the body had been dug up from here? It couldn't be... The body hadn't been that old. If it had been dug up, it would have rotted down to a skeleton.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -5843,8 +5843,8 @@
   ],
   "max": null,
   "jp": "[c:044e:0a000000ff00]「動くな」[wait:100][n]低い女の声が、ぼくたちの身体を一瞬にして金縛りにした。[w]まるで女の言葉には魔力が秘められているようだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:044e:0a000000ff00]\"Don't move.\" [wait:100]A woman's low voice froze our bodies in an instant.[w]It was as if some magic power lay hidden in her words.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6166,8 +6166,8 @@
   ],
   "max": null,
   "jp": "この男はぼくが病院にいたことまで知っているらしい。[w]彼は一体何者なんだ？ [w]どうして警部と一緒にいるんだ・・・・・・？[p]",
-  "en": "",
-  "status": "new",
+  "en": "The man even seemed to know that I had been in the hospital.[w]Who on earth was he?[w]And what was he doing with the inspector...?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6217,8 +6217,8 @@
   ],
   "max": null,
   "jp": "「うーん[c:00cf:0a00]・・・・・・[c:00cf:0200]まぁ、そのへんは[n]本人のプライバシーにも関わることやし、[n]ウチの口からは言われへんなぁ・・・・・・」[w]警部の説明はまったく説明になっていない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hmm[c:00cf:0a00]...[c:00cf:0200] Well, that's kinda gettin' into the man's privacy, so ya ain't gonna hear it from me...\"[w]As explanations went, the inspector's explained nothing at all.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6387,8 +6387,8 @@
   ],
   "max": null,
   "jp": "「龍脈っちゅうのは風水の思想で、簡単に言うたら[n]大地のエネルギーの流れのこっちゃ。[n]そして、そのエネルギーが集まる場所は龍穴と[n]呼ばれとる」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Dragon veins, now, that's a feng shui thing. Put it simple, it's the way the earth's energy gets flowin'. And the spots where all that energy gathers, those're called dragon holes.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -6795,8 +6795,8 @@
   ],
   "max": null,
   "jp": "ぼくは兄さんに龍脈のことを話した。[w]あの男の言葉を信じるなら、与えられた猶予は１時間[c:00cf:0400]・・・・・・[c:00cf:0200]。[w]ぼくたちに残された時間は少ない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I told my brother about the dragon vein.[w]If the man was to be believed, we had been granted one hour[c:00cf:0400]...[c:00cf:0200][w]There was little time left to us.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7152,8 +7152,8 @@
   ],
   "max": null,
   "jp": "「よかった[c:00cf:0a00]・・・・・・[c:00cf:0200]。無事だったんだね、ゆうかさん」[w][c:01f7:8080808014003200][wait:20]「・・・・・・うん。こんなこともあろうかと、[n]たっぷりオヤツ持ってきてたからね・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Thank goodness[c:00cf:0a00]...[c:00cf:0200] You're safe, Yuuka-san.\"[w][c:01f7:8080808014003200][wait:20]\"...Yeah. I figured something like this might happen, so I brought, like, tons of snacks...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7339,8 +7339,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00015208][slot:1a5870][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「ラップ音[c:006a:00015208][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01005208][c:006b]・・・・・・。間宮くん。[n]キミは、これを恐れていたのか？」[w]兄さんの問いに、ゆうかさんが何度もうなずく。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00015208][slot:1a5870][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Rapping[c:006a:00015208][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01005208][c:006b]... Mamiya-kun. Is this what you were afraid of?\"[w]Yuuka-san nodded again and again at my brother's question.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7526,8 +7526,8 @@
   ],
   "max": null,
   "jp": "[c:006a:00015708][slot:1a61e8][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]「ドイツ語の『騒がしい』（ｐｏｌｔｅｒｎ）と、『霊』（ｇeｉｓｔ）を組み[n]合わせた造語で宗教改革者のマルティン・ルター[c:006a:00015708][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01005708][c:006b]に[n]よって作られたといわれている」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:006a:00015708][slot:1a61e8][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]\"The word combines the German for 'noisy' (poltern) and 'ghost' (geist). They say it was coined by the religious reformer Martin Luther[c:006a:00015708][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01005708][c:006b].\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -7577,7 +7577,7 @@
   ],
   "max": null,
   "jp": "【イギリス心霊・・・】登録",
-  "en": "Added: Society for Psychical...",
+  "en": "Added: Society for Psychical Research",
   "status": "translated",
   "notes": ""
  },
@@ -8053,8 +8053,8 @@
   ],
   "max": null,
   "jp": "「ホントに大丈夫なの？ 無理してない？」[w]「うん、平気だよ。心配しないで、ゆうかさん」[w][c:01f7:0000000064001500][c:01fa:0000000000000000000000000000000064001400][c:0193:8080808032000000][wait:100][wait:30][c:01f7:8080808032000300][wait:50][wait:20]「そう・・・・・・？ なら、いいんだけど」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Are you really okay? You're not pushing yourself?\"[w]\"No, I'm fine. Don't worry, Yuuka-san.\"[w][c:01f7:0000000064001500][c:01fa:0000000000000000000000000000000064001400][c:0193:8080808032000000][wait:100][wait:30][c:01f7:8080808032000300][wait:50][wait:20]\"You sure...? Well, okay then.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8104,8 +8104,8 @@
   ],
   "max": null,
   "jp": "「また来た[c:00cf:0500]・・・・・・[c:00cf:0200]。[n]このままじゃ、ここもいずれ見つかるな[c:00cf:0500]・・・・・・[c:00cf:0200]」[w]それに龍脈の話が本当なら、[n]もうすぐ地下は崩落してしまう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Here it comes again[c:00cf:0500]...[c:00cf:0200] At this rate, it'll find us in here too, sooner or later[c:00cf:0500]...[c:00cf:0200]\"[w]And if what we'd heard about the dragon vein was true, the whole underground would soon cave in.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8325,8 +8325,8 @@
   ],
   "max": null,
   "jp": "「それに当てはまらない極めて低周波の音波か、２万[n]ヘルツ以上の超音波を使えば、音波の流れで物体を[n]操ることができるかもしれない」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"If you used sound waves outside that range, either super low-frequency ones or ultrasound of 20,000 hertz and up, you might be able to move objects with the flow of the waves.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8427,8 +8427,8 @@
   ],
   "max": null,
   "jp": "「当たり前でしょ。オカルトの存在を証明するのに、非現実[n]的な理論を並べ立てるだけじゃ、ただの変人じゃない。[wait:30][n]そんなの誰も信じちゃくれないわ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Well, of course! If you're trying to prove the occult exists and all you do is reel off a bunch of unrealistic theories, you're just a weirdo. [wait:30]Nobody's ever gonna believe that stuff!\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8512,8 +8512,8 @@
   ],
   "max": null,
   "jp": "「ゆうかさん[c:00cf:0800]・・・・・・。[c:00cf:0200][wait:30]やっぱり、あのポルターガイスト現象[n]は兄さんが言うように悪霊の仕業なのかもしれない」[w]ぼくは自分の考えを正直に伝えた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yuuka-san[c:00cf:0800]... [c:00cf:0200][wait:30]Maybe that poltergeist really is the work of an evil spirit, like my brother said.\"[w]I told her honestly what I thought.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8529,8 +8529,8 @@
   ],
   "max": null,
   "jp": "「ぼくは今まで常に公平なスタンスで超常現象に[n]対峙してきたつもりだけど、心のどこかでは[n]否定していたと思う[c:00cf:0600]・・・・・・。[c:00cf:0200][wait:30]でも、今回は[c:00cf:0600]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I've always tried to take an impartial stance toward the supernatural, but I think that somewhere in my heart I was denying it[c:00cf:0600]... [c:00cf:0200][wait:30]This time, though[c:00cf:0600]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8835,8 +8835,8 @@
   ],
   "max": null,
   "jp": "「もし、あなたに意思があるなら、私たちの質問に答えて[n]ください。[wait:20]『はい』ならノックを一つ、[wait:30]『いいえ』なら[n]ノックを二つ[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"If you have a will of your own, please answer our questions. [wait:20]Knock once for 'yes' [wait:30]and twice for 'no'[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8886,8 +8886,8 @@
   ],
   "max": null,
   "jp": "いきなり振られて戸惑ったが、[n]とりあえず思いつく質問をしてみる。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I was flustered at having it sprung on me, but I tried the first question that came to mind.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -8903,8 +8903,8 @@
   ],
   "max": null,
   "jp": "[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]あなたは幽霊ですか？[c:006a:01008d12][c:00d9:0e00][c:006b][c:00ce][/choice][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]あなたは悪霊ですか？[c:006a:01008e12][c:00d9:0e00][c:006b][c:00ce][/choice][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]あなたは宇宙人ですか？[c:006a:01008f12][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]あなたは幽霊ですか？[c:006a:01008d12][c:00d9:0e00][c:006b][/choice][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]あなたは悪霊ですか？[c:006a:01008e12][c:00d9:0e00][c:006b][/choice][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]あなたは宇宙人ですか？[c:006a:01008f12][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000200000000][c:0322:01000802][c:006d][c:006c:000201000000][c:0322:01000802][c:006d][c:006c:000202000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
-  "en": "",
-  "status": "new",
+  "en": "[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Are you a ghost?[c:006a:01008d12][c:00d9:0e00][c:006b][c:00ce][/choice][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Are you an evil spirit?[c:006a:01008e12][c:00d9:0e00][c:006b][c:00ce][/choice][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Are you an alien?[c:006a:01008f12][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Are you a ghost?[c:006a:01008d12][c:00d9:0e00][c:006b][/choice][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Are you an evil spirit?[c:006a:01008e12][c:00d9:0e00][c:006b][/choice][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Are you an alien?[c:006a:01008f12][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000200000000][c:0322:01000802][c:006d][c:006c:000201000000][c:0322:01000802][c:006d][c:006c:000202000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9158,8 +9158,8 @@
   ],
   "max": null,
   "jp": "[c:00cd:01ff]「逃げるのよ、[name:9]くん！」[c:00ce][wait:80][n][c:01f7:000000000a002800][c:01f7:000000000a002900][c:01f7:000000000a002a00][c:01f7:000000000a002b00][c:01f7:000000000a002c00][c:0193:808080800a000400][c:01f7:808080800a008500][c:0390:000000006a010000][wait:30]ゆうかさんの声がなかったら、そのまま黄泉路へと引き[n]込まれていたかもしれない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cd:01ff]\"Run, [name:9]-kun!\" [c:00ce][wait:80][c:01f7:000000000a002800][c:01f7:000000000a002900][c:01f7:000000000a002a00][c:01f7:000000000a002b00][c:01f7:000000000a002c00][c:0193:808080800a000400][c:01f7:808080800a008500][c:0390:000000006a010000][wait:30]If not for Yuuka-san's voice, I might have been drawn right down the road to the land of the dead.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9294,8 +9294,8 @@
   ],
   "max": null,
   "jp": "ぼくは㊤㊥㊦[n][c:0393:6a0132000000][c:01f5:07009200][c:01f8:4000000100009200][c:01f9:c00000000001000100009200][c:01f6:9801e6fea63600009200][c:01f7:0000000000009200][c:01f5:07009300][c:01f8:1800180000009300][c:01f9:90001800a800300000009300][c:01f6:ab013affa73600009300][c:01f7:0000000000009300][c:01f5:07009400][c:01f8:1800180000009400][c:01f9:780018009000300000009400][c:01f6:ab0151ffa73600009400][c:01f7:0000000000009400][c:01f5:07009500][c:01f8:1800180000009500][c:01f9:600018007800300000009500][c:01f6:ab0168ffa73600009500][c:01f7:0000000000009500][c:01f5:07009600][c:01f8:1800180000009600][c:01f9:480018006000300000009600][c:01f6:ab017fffa73600009600][c:01f7:0000000000009600][c:01f5:07009700][c:01f8:1800180000009700][c:01f9:300018004800300000009700][c:01f6:ab0196ffa73600009700][c:01f7:0000000000009700][c:01f5:07009800][c:01f8:1800180000009800][c:01f9:180018003000300000009800][c:01f6:ab01adffa73600009800][c:01f7:0000000000009800][c:01f5:07009900][c:01f8:1800180000009900][c:01f9:000018001800300000009900][c:01f6:ab01c4ffa73600009900][c:01f7:0000000000009900][c:01f5:07009a00][c:01f8:1800180000009a00][c:01f6:ab011100a73600009a00][c:01f6:a90111ffa73600009a00][c:01f7:0000000000009a00][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]思い切って振り向いた[c:006a:01008b12][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]何とか衝動を抑えた[c:006a:01008c12][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]何とか衝動を抑えた[c:006a:01008c12][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
-  "en": "",
-  "status": "new",
+  "en": "I--[n][c:0393:6a0132000000][c:01f5:07009200][c:01f8:4000000100009200][c:01f9:c00000000001000100009200][c:01f6:9801e6fea63600009200][c:01f7:0000000000009200][c:01f5:07009300][c:01f8:1800180000009300][c:01f9:90001800a800300000009300][c:01f6:ab013affa73600009300][c:01f7:0000000000009300][c:01f5:07009400][c:01f8:1800180000009400][c:01f9:780018009000300000009400][c:01f6:ab0151ffa73600009400][c:01f7:0000000000009400][c:01f5:07009500][c:01f8:1800180000009500][c:01f9:600018007800300000009500][c:01f6:ab0168ffa73600009500][c:01f7:0000000000009500][c:01f5:07009600][c:01f8:1800180000009600][c:01f9:480018006000300000009600][c:01f6:ab017fffa73600009600][c:01f7:0000000000009600][c:01f5:07009700][c:01f8:1800180000009700][c:01f9:300018004800300000009700][c:01f6:ab0196ffa73600009700][c:01f7:0000000000009700][c:01f5:07009800][c:01f8:1800180000009800][c:01f9:180018003000300000009800][c:01f6:ab01adffa73600009800][c:01f7:0000000000009800][c:01f5:07009900][c:01f8:1800180000009900][c:01f9:000018001800300000009900][c:01f6:ab01c4ffa73600009900][c:01f7:0000000000009900][c:01f5:07009a00][c:01f8:1800180000009a00][c:01f6:ab011100a73600009a00][c:01f6:a90111ffa73600009a00][c:01f7:0000000000009a00][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Took the plunge and looked back[c:006a:01008b12][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Somehow fought down the urge[c:006a:01008c12][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Somehow fought down the urge[c:006a:01008c12][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9702,8 +9702,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0400]・・・・・・[c:00cf:0200]はぁ[wait:20]はぁ。[wait:20][n]ここで電気系統を制御しているみたいね。人がいなく[n]なってからも電力だけが供給されてて怪異現象を起こ[n]しているのかも[c:00cf:0400]・・・・・・[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0400]...[c:00cf:0200]Hah, [wait:20]hah. [wait:20]Looks like this is where they control the electrical system. Maybe the power's the only thing that kept running after everyone was gone, and that's what's causing all the weird stuff[c:00cf:0400]...[c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -9889,8 +9889,8 @@
   ],
   "max": null,
   "jp": "「ううん！ これはポルターガイストなんかじゃない[c:00cf:0400]・・・・・・！ [c:00cf:0200][n]ましてや電気なんかじゃ[c:00cf:0400]・・・・・・！ [c:00cf:0200][n]もっと恐ろしくて、おぞましいものよ[c:00cf:0400]・・・・・・！[c:00cf:0200]」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Uh-uh! This is no poltergeist[c:00cf:0400]...! [c:00cf:0200]And it's definitely not electricity[c:00cf:0400]...! [c:00cf:0200]It's something way scarier, something just hideous[c:00cf:0400]...![c:00cf:0200]\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10603,8 +10603,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0500]・・・・・・[name:9]くん。[c:00cf:0300][n]今の[c:00cf:0400]・・・・・・ノック一つじゃなかった[c:00cf:0600]・・・・・・？」[n][wait:30][c:00cf:0200]ゆうかさんが不安な表情で、ぼくの顔色をうかがう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0500]...[name:9]-kun. [c:00cf:0300]Just now[c:00cf:0400]... wasn't that only one knock[c:00cf:0600]...?\"[n][wait:30][c:00cf:0200]Yuuka-san searched my face, looking uneasy.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10637,8 +10637,8 @@
   ],
   "max": null,
   "jp": "「や、やっぱり、一つしか鳴らないじゃない！[wait:20] どうするのよ！」[n][wait:30]そんなこと言われても、[n]この方法を提案したのは、ゆうかさんだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"S-See, it only knocked once! [wait:20]What are we gonna do!?\"[n][wait:30]She could say that all she liked, but the one who had suggested this method was Yuuka-san.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10773,8 +10773,8 @@
   ],
   "max": null,
   "jp": "[wait:100][c:00cf:0000][c:0392:960120200000]１[wait:15]・[wait:15]・[wait:15]・[wait:15][c:0386:18000000ac0d0000][c:0392:96012e2e0000]２[wait:14]・[wait:14]・[wait:14]・[wait:14][c:0392:960139390000]３[wait:13]・[wait:13]・[wait:13]・[wait:13][c:0392:96013f3f0000]４[wait:12]、[wait:12][c:0392:960142420000]５[wait:12]、[wait:12][c:0392:960146460000]６[wait:11]、[wait:11][c:0392:96014a4a0000]７[wait:11]、[wait:11][c:0392:96014e4e0000]８[wait:10]、[wait:10][c:0392:960152520000]９[wait:10]、[wait:10][c:0392:960157570000]１０[wait:9]、[wait:9][c:0392:96015d5d0000]１１[wait:9]、[wait:9][c:0392:960160600000]１２[wait:8]、[wait:8][c:0392:960164640000]１３[wait:8]、[wait:8][c:0392:960168680000]１４[wait:8]、[n][wait:8][c:0392:96016d6d0000]１５[wait:8]、[wait:8][c:0392:960171710000]１６[wait:7]、[wait:7][c:0392:960176760000]１７[wait:7]、[wait:7][c:0392:96017a7a0000]１８[wait:6]、[wait:6][c:0392:96017f7f0000]１９[wait:6]、[wait:6][c:0392:960183830000]２０[wait:5]、[wait:5][c:0392:960188880000]２１[wait:5]、[wait:5][c:0392:96018b8b0000]２２[wait:4]、[wait:4][c:0392:96018f8f0000]２３[wait:4]、[wait:4][c:0392:960194940000]２４[wait:3]、[wait:3][c:0392:960197970000]２５[wait:3]、[wait:3][n][c:0392:96019c9c0000]２６[wait:2]、[wait:2][c:0392:9601a0a00000]２７[wait:2]、[wait:2][c:0392:9601a3a30000]２８[wait:1]㊤㊥㊥㊥㊥㊥[c:0391:2a02][c:0387][c:02bd:ffffff8000000000][c:044e:1e000000ff00][c:0392:91018c8c0000][wait:5][c:0392:2a02a5a50000][c:0388:18008000][c:02bd:0000008000000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[wait:100][c:00cf:0000][c:0392:960120200000]1[wait:15].[wait:15].[wait:15].[wait:15][c:0386:18000000ac0d0000][c:0392:96012e2e0000]2[wait:14].[wait:14].[wait:14].[wait:14][c:0392:960139390000]3[wait:13].[wait:13].[wait:13].[wait:13][c:0392:96013f3f0000]4[wait:12], [wait:12][c:0392:960142420000]5[wait:12], [wait:12][c:0392:960146460000]6[wait:11], [wait:11][c:0392:96014a4a0000]7[wait:11], [wait:11][c:0392:96014e4e0000]8[wait:10], [wait:10][c:0392:960152520000]9[wait:10], [wait:10][c:0392:960157570000]10[wait:9], [wait:9][c:0392:96015d5d0000]11[wait:9], [wait:9][c:0392:960160600000]12[wait:8], [wait:8][c:0392:960164640000]13[wait:8], [wait:8][c:0392:960168680000]14[wait:8], [wait:8][c:0392:96016d6d0000]15[wait:8], [wait:8][c:0392:960171710000]16[wait:7], [wait:7][c:0392:960176760000]17[wait:7], [wait:7][c:0392:96017a7a0000]18[wait:6], [wait:6][c:0392:96017f7f0000]19[wait:6], [wait:6][c:0392:960183830000]20[wait:5], [wait:5][c:0392:960188880000]21[wait:5], [wait:5][c:0392:96018b8b0000]22[wait:4], [wait:4][c:0392:96018f8f0000]23[wait:4], [wait:4][c:0392:960194940000]24[wait:3], [wait:3][c:0392:960197970000]25[wait:3], [wait:3][c:0392:96019c9c0000]26[wait:2], [wait:2][c:0392:9601a0a00000]27[wait:2], [wait:2][c:0392:9601a3a30000]28[wait:1]--[c:0391:2a02][c:0387][c:02bd:ffffff8000000000][c:044e:1e000000ff00][c:0392:91018c8c0000][wait:5][c:0392:2a02a5a50000][c:0388:18008000][c:02bd:0000008000000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10790,8 +10790,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400]ぼくたちは見た[c:00cf:0600]・・・・・・[c:00cf:0400][wait:50][n]突き破られた扉からあふれ返る亡者の群れを[c:00cf:0600]・・・・・・[n][wait:50][c:00cf:0400]憎しみ、[wait:10]恨み、[wait:10]悲しみ、[wait:10]嘆き[c:00cf:0600]・・・・・・[wait:50][c:00cf:0400][n]様々な感情のるつぼが押し寄せてくる[c:00cf:0600]・・・・・・[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0400]We saw them[c:00cf:0600]...[c:00cf:0400][wait:50] the horde of the dead, pouring in through the broken door[c:00cf:0600]...[wait:50][c:00cf:0400] Hatred, [wait:10]resentment, [wait:10]sorrow, [wait:10]grief[c:00cf:0600]...[wait:50][c:00cf:0400] A seething cauldron of emotions came surging toward us[c:00cf:0600]...[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10807,8 +10807,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0300]薄れゆく意識の中で、ぼくは見た[c:00cf:0600]・・・・・・[c:00cf:0400][n][wait:30]今、ぼくの腕を引きちぎらんとしている亡者の腹部に[n]ポッカリとえぐり取られたような穴が開いているのを[c:00cf:0600]・・・・・・[c:00cf:0500][n][p][wait:30][c:00d8:8080800032000000][wait:50]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0300]As my consciousness faded, I saw it[c:00cf:0600]...[c:00cf:0400] [wait:30]The corpse trying to tear my arm off had a gaping hole in its belly, as if something had been gouged out[c:00cf:0600]...[c:00cf:0500][p][wait:30][c:00d8:8080800032000000][wait:50]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10892,8 +10892,8 @@
   ],
   "max": null,
   "jp": "ここは重要な分岐点だ。[n]編纂室の刑事としての存在意義を問われているに等しい。[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "This was a crucial crossroads. It was practically a question of what I was there for as a detective in the Compilation Office.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -10960,8 +10960,8 @@
   ],
   "max": null,
   "jp": "[c:00d6:8400]あとでわかったことだが[wait:20][n][c:00d6:0f00]この地域は郊外にある政府管轄の立ち入り禁止区域で[wait:20][n][c:00d6:7d00]幸いケガ人はいなかった[wait:200][c:02bd:0000008096000000][wait:150]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d6:8400]As we learned later,[wait:20][n][c:00d6:0f00]this area in the suburbs was a zone[n]restricted by the government,[wait:20][n][c:00d6:7d00]and luckily no one was hurt.[wait:200][c:02bd:0000008096000000][wait:150]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11402,8 +11402,8 @@
   ],
   "max": null,
   "jp": "ノックが一つ。[wait:30]・・・・・・ぼくたちを逃がしてくれるらしい。[w]問題は、その答えが本心かどうかだ[c:00cf:0800]・・・・・・。[c:00cf:0200][p]",
-  "en": "",
-  "status": "new",
+  "en": "One knock. [wait:30]...It was going to let us go, apparently.[w]The question was whether it really meant that answer[c:00cf:0800]...[c:00cf:0200][p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11691,8 +11691,8 @@
   ],
   "max": null,
   "jp": "「ぼくたちは、ここから出たいだけなんです。[n]ぼくたちを・・・・・・逃がしてくれますか？」[n][wait:30]懇願に近い声で、ぼくは尋ねた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"All we want is to get out of here. Will you... let us go?\"[n][wait:30]I asked, in a voice that was close to begging.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11725,8 +11725,8 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0500]・・・・・・[name:9]くん。[c:00cf:0300][n]今の[c:00cf:0400]・・・・・・ノック二つじゃなかった[c:00cf:0600]・・・・・・？」[n][wait:30][c:00cf:0200]ゆうかさんが不安な表情で、ぼくの顔色をうかがう。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"[c:00cf:0500]...[name:9]-kun. [c:00cf:0300]Just now[c:00cf:0400]... wasn't that two knocks[c:00cf:0600]...?\"[n][wait:30][c:00cf:0200]Yuuka-san searched my face, looking uneasy.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11895,8 +11895,8 @@
   ],
   "max": null,
   "jp": "[wait:50][c:00cf:0000][c:0392:960120200000]１[wait:15]・[wait:15]・[wait:15]・[wait:15][c:0386:18000000ac0d0000][c:0392:96012e2e0000]２[wait:14]・[wait:14]・[wait:14]・[wait:14][c:0392:960139390000]３[wait:13]・[wait:13]・[wait:13]・[wait:13][c:0392:96013f3f0000]４[wait:12]、[wait:12][c:0392:960142420000]５[wait:12]、[wait:12][c:0392:960146460000]６[wait:11]、[wait:11][c:0392:96014a4a0000]７[wait:11]、[wait:11][c:0392:96014e4e0000]８[wait:10]、[wait:10][c:0392:960152520000]９[wait:10]、[wait:10][c:0392:960157570000]１０[wait:9]、[wait:9][c:0392:96015d5d0000]１１[wait:9]、[wait:9][c:0392:960160600000]１２[wait:8]、[wait:8][c:0392:960164640000]１３[wait:8]、[wait:8][c:0392:960168680000]１４[wait:8]、[n][wait:8][c:0392:96016d6d0000]１５[wait:8]、[wait:8][c:0392:960171710000]１６[wait:7]、[wait:7][c:0392:960176760000]１７[wait:7]、[wait:7][c:0392:96017a7a0000]１８[wait:6]、[wait:6][c:0392:96017f7f0000]１９[wait:6]、[wait:6][c:0392:960183830000]２０[wait:5]、[wait:5][c:0392:960188880000]２１[wait:5]、[wait:5][c:0392:96018b8b0000]２２[wait:4]、[wait:4][c:0392:96018f8f0000]２３[wait:4]、[wait:4][c:0392:960194940000]２４[wait:3]、[wait:3][c:0392:960197970000]２５[wait:3]、[wait:3][n][c:0392:96019c9c0000]２６[wait:2]、[wait:2][c:0392:9601a0a00000]２７[wait:2]、[wait:2][c:0392:9601a3a30000]２８[wait:1]㊤㊥㊥㊥㊥㊥[c:0391:2a02][c:0387][c:02bd:ffffff8000000000][c:044e:1e000000ff00][c:0392:9101a5a50000][wait:5][c:0392:2a02a5a50000][c:0388:18008000][c:02bd:0000008000000000][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[wait:50][c:00cf:0000][c:0392:960120200000]1[wait:15].[wait:15].[wait:15].[wait:15][c:0386:18000000ac0d0000][c:0392:96012e2e0000]2[wait:14].[wait:14].[wait:14].[wait:14][c:0392:960139390000]3[wait:13].[wait:13].[wait:13].[wait:13][c:0392:96013f3f0000]4[wait:12], [wait:12][c:0392:960142420000]5[wait:12], [wait:12][c:0392:960146460000]6[wait:11], [wait:11][c:0392:96014a4a0000]7[wait:11], [wait:11][c:0392:96014e4e0000]8[wait:10], [wait:10][c:0392:960152520000]9[wait:10], [wait:10][c:0392:960157570000]10[wait:9], [wait:9][c:0392:96015d5d0000]11[wait:9], [wait:9][c:0392:960160600000]12[wait:8], [wait:8][c:0392:960164640000]13[wait:8], [wait:8][c:0392:960168680000]14[wait:8], [wait:8][c:0392:96016d6d0000]15[wait:8], [wait:8][c:0392:960171710000]16[wait:7], [wait:7][c:0392:960176760000]17[wait:7], [wait:7][c:0392:96017a7a0000]18[wait:6], [wait:6][c:0392:96017f7f0000]19[wait:6], [wait:6][c:0392:960183830000]20[wait:5], [wait:5][c:0392:960188880000]21[wait:5], [wait:5][c:0392:96018b8b0000]22[wait:4], [wait:4][c:0392:96018f8f0000]23[wait:4], [wait:4][c:0392:960194940000]24[wait:3], [wait:3][c:0392:960197970000]25[wait:3], [wait:3][c:0392:96019c9c0000]26[wait:2], [wait:2][c:0392:9601a0a00000]27[wait:2], [wait:2][c:0392:9601a3a30000]28[wait:1]--[c:0391:2a02][c:0387][c:02bd:ffffff8000000000][c:044e:1e000000ff00][c:0392:9101a5a50000][wait:5][c:0392:2a02a5a50000][c:0388:18008000][c:02bd:0000008000000000][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11912,8 +11912,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400]ぼくたちは見た[c:00cf:0600]・・・・・・[c:00cf:0400][wait:50][n]突き破られた扉からあふれ返る亡者の群れを[c:00cf:0600]・・・・・・[n][wait:50][c:00cf:0400]憎しみ、[wait:10]恨み、[wait:10]悲しみ、[wait:10]嘆き[c:00cf:0600]・・・・・・[wait:50][c:00cf:0400][n]様々な感情のるつぼが押し寄せてくる[c:00cf:0600]・・・・・・[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0400]We saw them[c:00cf:0600]...[c:00cf:0400][wait:50] the horde of the dead, pouring in through the broken door[c:00cf:0600]...[wait:50][c:00cf:0400] Hatred, [wait:10]resentment, [wait:10]sorrow, [wait:10]grief[c:00cf:0600]...[wait:50][c:00cf:0400] A seething cauldron of emotions came surging toward us[c:00cf:0600]...[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -11929,8 +11929,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0300]薄れゆく意識の中で、ぼくは見た[c:00cf:0600]・・・・・・[c:00cf:0400][n][wait:30]今、ぼくの腕を引きちぎらんとしている亡者の腹部に[n]ポッカリとえぐり取られたような穴が開いているのを[c:00cf:0600]・・・・・・[c:00cf:0500][n][p][wait:30][c:00d8:8080800032000000][wait:50]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0300]As my consciousness faded, I saw it[c:00cf:0600]...[c:00cf:0400] [wait:30]The corpse trying to tear my arm off had a gaping hole in its belly, as if something had been gouged out[c:00cf:0600]...[c:00cf:0500][p][wait:30][c:00d8:8080800032000000][wait:50]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -12779,8 +12779,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600]「あ。[c:01f7:808080801e000300]ゴメン。[wait:30]開けちゃった」[c:00cf:0200][n][c:00cf:0800]・[wait:10]・[wait:10]・[wait:10]・[wait:10]・[wait:10]・[wait:10][c:00cf:0200]お願いだから人の話を聞いてください。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600]\"Oh. [c:01f7:808080801e000300]Sorry. [wait:30]I opened it.\"[c:00cf:0200][n][c:00cf:0800].[wait:10].[wait:10].[wait:10][wait:10][wait:10][wait:10][c:00cf:0200] Please, I'm begging you, listen when people talk to you.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13561,8 +13561,8 @@
   ],
   "max": null,
   "jp": "「むむぅ[c:00cf:0800]・・・・・・。[c:00cf:0200][wait:30][n]あまりのことに自分の頭では理解できません」[w]それは当然だ。[w]ぼくだって、人から聞いた話なら信じない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Hrmm[c:00cf:0800]... [c:00cf:0200][wait:30]It is all so extraordinary that my head cannot make sense of it, sir.\"[w]That was only natural.[w]Even I wouldn't have believed it if I'd heard it from someone else.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13731,8 +13731,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000][c:00d8:8080800000000000][c:00d2:3700]これまで、いくつかの怪異に関わってきたが、[n][c:00d2:1e00]結局、いずれも納得のいく解決には至っていない。[c:00d8:8080808064000000][wait:500][c:00d8:00000000c8000000][wait:250]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0000][c:00d8:8080800000000000][c:00d2:3700]Until now,[n]I have dealt with several horrors,[n][c:00d2:1e00]but in the end, not one of them[n]ever reached a satisfying solution.[c:00d8:8080808064000000][wait:500][c:00d8:00000000c8000000][wait:250]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13816,8 +13816,8 @@
   ],
   "max": null,
   "jp": "[c:00d2:8700]今のぼくに言えるのは、[n][c:00d2:3200]真実は必ずしも一つではないということ・・・・・・[c:00d8:8080808064000000][wait:500][c:00d8:00000000c8000000][wait:250]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d2:8700]All that I can say right now[n][c:00d2:3200]is that there is not always[n]only one truth...[c:00d8:8080808064000000][wait:500][c:00d8:00000000c8000000][wait:250]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13867,8 +13867,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000][c:00d2:5f00]そう。あなたのすぐそばにも㊤㊥㊥[c:00d8:80808080c8000000][wait:600][c:02bd:000000802c010000][c:0389:2c010000][wait:300][c:038a]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0000][c:00d2:5f00]Yes. Even right there beside you--[c:00d8:80808080c8000000][wait:600][c:02bd:000000802c010000][c:0389:2c010000][wait:300][c:038a]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -13918,8 +13918,8 @@
   ],
   "max": null,
   "jp": "[c:00d6:8400]あとでわかったことだが[wait:20][n][c:00d6:0f00]この地域は郊外にある政府管轄の立ち入り禁止区域で[wait:20][n][c:00d6:7d00]幸いケガ人はいなかった[wait:200][c:02bd:0000008096000000][wait:150]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d6:8400]As we learned later,[wait:20][n][c:00d6:0f00]this area in the suburbs was a zone[n]restricted by the government,[wait:20][n][c:00d6:7d00]and luckily no one was hurt.[wait:200][c:02bd:0000008096000000][wait:150]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14054,8 +14054,8 @@
   ],
   "max": null,
   "jp": "[c:00d6:6600]シナリオ選択画面へ移行します。[n][wait:20][c:00d6:0500]セーブを実行していない場合、データは保存されません。[n][n][wait:30][c:00d6:9b00]よろしいですか？[n][wait:20][c:0066][c:00d6:e100][c:00d6:0100][choice:0000000000000000]はい[/choice][c:00d6:de00][choice:0000000000000000]いいえ[/choice][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:02000000][c:0073]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d6:6600]Going to the scenario select screen.[n][wait:20][c:00d6:0500]If you have not saved,[n]your data will not be kept.[n][n][wait:30][c:00d6:9b00]Is that all right?[n][wait:20][c:0066][c:00d6:e100][c:00d6:0100][choice:0000000000000000]Yes[/choice][c:00d6:de00][choice:0000000000000000]No[/choice][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:02000000][c:0073]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14377,8 +14377,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000][c:00d8:8080800000000000][c:00d2:3700]これまで、いくつかの怪異に関わってきたが、[n][c:00d2:1e00]結局、いずれも納得のいく解決には至っていない。[c:00d8:8080808064000000][wait:500][c:00d8:00000000c8000000][wait:250]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0000][c:00d8:8080800000000000][c:00d2:3700]Until now,[n]I have dealt with several horrors,[n][c:00d2:1e00]but in the end, not one of them[n]ever reached a satisfying solution.[c:00d8:8080808064000000][wait:500][c:00d8:00000000c8000000][wait:250]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14462,8 +14462,8 @@
   ],
   "max": null,
   "jp": "[c:00d2:8700]今のぼくに言えるのは、[n][c:00d2:3200]真実は必ずしも一つではないということ・・・・・・[c:00d8:8080808064000000][wait:500][c:00d8:00000000c8000000][wait:250]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d2:8700]All that I can say right now[n][c:00d2:3200]is that there is not always[n]only one truth...[c:00d8:8080808064000000][wait:500][c:00d8:00000000c8000000][wait:250]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -14513,8 +14513,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000][c:00d2:5f00]そう。あなたのすぐそばにも㊤㊥㊥[c:00d8:80808080c8000000][wait:600][c:02bd:000000802c010000][c:0389:2c010000][wait:300][c:038a]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0000][c:00d2:5f00]Yes. Even right there beside you--[c:00d8:80808080c8000000][wait:600][c:02bd:000000802c010000][c:0389:2c010000][wait:300][c:038a]",
+  "status": "translated",
   "notes": ""
  }
 ]

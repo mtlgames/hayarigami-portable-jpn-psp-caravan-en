@@ -30,6 +30,8 @@ def group(e):
             return "name_tab"
         if e.pos in (0x68d6c, 0x68d80):
             return "name_prompt"
+    if e.box == "database" and e.pos in (0x697e0, 0x697e8):  # Unknown, Not Found: stand where an entry's title does
+        return "occult_title"
     if e.box == "logic_menu":
         if e.pos in (0x698e8,0x69900,0x69934,0x69964,0x6997c):
             return "logic_mode"
