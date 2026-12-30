@@ -54,7 +54,7 @@ def verify_identity(original, rebuilt):
     print(f"byte-identical: {rebuilt.stat().st_size:,} bytes, SHA-1 {digest.hexdigest()}")
 
 
-def build(output=BUILD, *, marker=False):
+def build(output=BUILD, *, marker=False, identity=False):
     check_rom.check()
     output.parent.mkdir(parents=True, exist_ok=True)
     # Publish the ISO only after comparison. A failed build leaves any previous build intact.
@@ -70,9 +70,12 @@ def build(output=BUILD, *, marker=False):
             if marker:
                 import markers
                 markers.make(files, temp)
+            elif not identity:
+                import english
+                english.make(files, temp)
             rebuild_archives(files)
             iso9660.patch(ROM, rebuilt, files)
-        if not marker:
+        if identity:
             verify_identity(ROM, rebuilt)
         rebuilt.replace(output)
     print(f"built {output}")
@@ -82,6 +85,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--identity", action="store_true",
-                        help="rebuild without edits and compare every byte (currently the default)")
+                        help="rebuild without edits and compare every byte")
     mode.add_argument("--marker", action="store_true", help="insert disposable English ID markers")
-    build(marker=parser.parse_args().marker)
+    args = parser.parse_args()
+    build(marker=args.marker, identity=args.identity)

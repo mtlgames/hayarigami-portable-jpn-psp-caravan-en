@@ -3,7 +3,7 @@ import re
 from struct import pack_into, unpack_from
 from pathlib import Path
 
-from textcodec import ARG_TEXT, INVERT, TOKEN, command, encode_control, pad, u16, u32
+from textcodec import ARG_TEXT, INVERT, LINE, TOKEN, command, encode_control, pad, u16, u32
 from textbanks import sections
 
 
@@ -15,9 +15,24 @@ def alias(c):
     return bytes((0x86, 0x40 + n + (n >= 63)))
 
 
+def symbol(c):
+    """The Japanese font's own glyphs that the English keeps. ™ is the menu font's picture for (株)."""
+    return ("㈱" if c == "™" else c).encode("cp932")
+
+
 def latin(text, *, wide=True, invert=False):
-    raw = b"".join(alias(c) if wide or c == ">" else c.encode("ascii") for c in text)
+    raw = b"".join(symbol(c) if c > "~" else alias(c) if wide or c == ">" else c.encode("ascii") for c in text)
     return raw.translate(INVERT) if invert else raw
+
+
+QUEUE = 63  # bytes of one string in the menu renderer's queue (docs/re/text-engine.md)
+
+
+def stored(text, cap, *, invert=False):
+    """Two bytes a letter, or one (the patched menu readers take both) when that doesn't fit `cap` or the queue."""
+    cap = QUEUE if cap is None else min(cap, QUEUE)
+    raw = latin(text, invert=invert)
+    return raw if len(raw) <= cap else latin(text, wide=False, invert=invert)
 
 
 def fonts(files):
@@ -85,14 +100,40 @@ def message(text, slots, wide=False):
     return bytes(out + run(text[cursor:]))
 
 
-def story(bank, texts):
+BUTTON = re.compile(r"\[[wp]\]|\[choice|\[pause:|\[c:07db")  # a message without any of these plays by itself
+ALONE = 180  # frames a page added to such a message stays before it turns
+LINE_PX = 45  # a line of the window in the y of a 0003 command
+
+
+def choice_lines(text):
+    """Lines the choices of a fitted message take. A condition shows one of two copies of the same choice."""
+    seen = {m[1] for m in re.finditer(r"\[choice:[^\]]*\](.*?)\[/choice\]", text, re.S)}
+    plain = {re.sub(r"\[[^\]]*\]", "", c): 1 + c.count("[n]") for c in seen}
+    return sum(plain.values())
+
+
+def pages(text, head, slots, wide):
+    """A message; [np] ends the page and starts another message with the same head, so it keeps its read flag."""
+    out = bytearray()
+    turn = command(0xCC, LINE["p"])
+    if not BUTTON.search(text):
+        turn = command(0xC9, ALONE.to_bytes(2, "little")) + command(0xCC, LINE["e"])
+    for number, page in enumerate(text.split("[np]")):
+        if number:
+            out += turn + command(4) + head
+        out += message(page, slots, wide)
+    return bytes(out)
+
+
+def story(bank, texts, compact=False):
     slots = {}
     for e in bank.entries:
         if e.box in ("msg", "logic_prompt", "residue"):
             continue
         op = u16(bank.raw, e.pos+2)
         header = bank.raw[e.pos+4:e.pos+4+ARG_TEXT[op][1]]
-        raw = latin(texts[e.id], invert=True) + b"\0"
+        raw = (stored(texts[e.id], None, invert=True) if compact and op == 0x579
+               else latin(texts[e.id], invert=True)) + b"\0"
         slots[e.pos] = command(op, header + (pad(raw, 2) if op == 0x579 else raw))
 
     # Label commands lie between messages. Relocate them as we copy each gap.
@@ -116,6 +157,13 @@ def story(bank, texts):
         gap(e.start)
         if e.pos in slots:
             out.extend(slots[e.pos])
+        elif e.box == "msg":
+            size = e.start - e.pos  # the 0003 command: x, y, number under its label
+            used = choice_lines(texts[e.id])
+            if used > 3:  # as the original does: the window starts a line higher for each choice line past three
+                y = u16(out, len(out)-size+6)
+                pack_into("<H", out, len(out)-size+6, max(0, y - LINE_PX*(used-3)))
+            out.extend(pages(texts[e.id], bytes(out[-size:]), slots, False))
         else:
             out.extend(message(texts[e.id], slots, e.box == "logic_prompt"))
         cursor = e.end
@@ -129,8 +177,10 @@ def fixed(out, offset, size, data):
     out[offset:offset+size] = data.ljust(size, b"\0")
 
 
-def profiles(bank, texts):
+def profiles(bank, texts, compact=False):
     """Relocate both the section index and each diagram's internal pointer array."""
+    def encode(text, cap=None):
+        return stored(text, cap, invert=True) if compact else latin(text, invert=True)
     raw = bank.raw
     entries = {e.start:e for e in bank.entries}
     out = bytearray(raw[:4+8*u32(raw, 0)])
@@ -152,17 +202,19 @@ def profiles(bank, texts):
                 if not 2 <= len(lines) <= 5:
                     raise ValueError(e.id)
                 out += raw[a:a+2] + len(lines).to_bytes(2, "little")
-                out += pad(b"".join(latin(line, invert=True)+b"\0" for line in lines))
+                out += pad(b"".join(encode(line)+b"\0" for line in lines))
             else:
                 offset = len(out)
                 out += raw[a:b]
                 for pos in range(a+6, b, 48):
                     if e := entries.get(pos):
-                        fixed(out, offset+pos-a, 46, latin(texts[e.id], invert=True))
+                        fixed(out, offset+pos-a, 46, encode(texts[e.id], 45))
     return pad(bytes(out), 16)
 
 
-def occult(bank, texts):
+def occult(bank, texts, compact=False):
+    def encode(text, cap=None):
+        return stored(text, cap, invert=True) if compact else latin(text, invert=True)
     raw = bank.raw
     entries = {e.start:e for e in bank.entries}
     out = bytearray(raw[:4+8*u32(raw, 0)])
@@ -170,14 +222,14 @@ def occult(bank, texts):
         base = len(out)
         pack_into("<I", out, ptr, base)
         out += raw[start:start+92]
-        fixed(out, base+8, 70, latin(texts[entries[start+8].id], invert=True))
+        fixed(out, base+8, 70, encode(texts[entries[start+8].id], 69))
         lines = texts[entries[start+92].id].split("[n]")
         pack_into("<H", out, base+6, len(lines))
-        out += pad(b"".join(latin(line, invert=True)+b"\0" for line in lines))
+        out += pad(b"".join(encode(line)+b"\0" for line in lines))
     return pad(bytes(out), 16)
 
 
-def keywords(bank, texts):
+def keywords(bank, texts, compact=False):
     raw = bank.raw
     entries = {e.start:e for e in bank.entries if not e.data}
     out = bytearray(raw[:4+28*u32(raw, 0)])
@@ -186,23 +238,76 @@ def keywords(bank, texts):
             old = u32(raw,p+off)
             data = raw[old:old+u16(raw,p+size)]
             if e := entries.get(old):
-                data = latin(texts[e.id])
+                data = stored(texts[e.id], None) if compact else latin(texts[e.id])
             pack_into("<I", out, p+off, len(out))
             pack_into("<H", out, p+size, len(data))
             out += pad(data+b"\0", 2)
     return pad(bytes(out), 16)
 
 
-def system_text(e, text):
+def system_text(e, text, wide=True):
     if e.box in ("save_utf8", "xmb_title"):
         return text.encode("utf-8")
+    text = text.replace("[0D]", "\r").replace("[0A]", "\n")
     # sprintf and the line splitter operate on bytes before two-byte rendering.
-    return b"".join(s.encode("ascii") if s in ("%s","\n","\r") else latin(s)
+    return b"".join(s.encode("ascii") if s in ("%s","\n","\r") else latin(s, wide=wide)
                     for s in re.split(r"(%s|\n|\r)", text))
 
 
-def fields(bank, texts):
+def references_of(e):
+    """Where BOOT.BIN holds the address of e: words, or (lui, addiu) pairs."""
+    return [tuple(site) if isinstance(site, (list, tuple)) else (site,) for site in e.ptr]
+
+
+def narrow(e, text, slot):
+    """The bytes of a BOOT.BIN string: two a letter where that fits its slot and the queue, else one."""
+    data = system_text(e, text)
+    if e.box == "name_default":  # copied into the name, which the dialogue engine reads in pairs
+        return data
+    line = max(map(len, re.split(rb"[\r\n]", data)))
+    return data if len(data) < slot and line <= QUEUE else system_text(e, text, wide=False)
+
+
+REPACKED = ("drama_title", "drama_body", "save", "sharing")  # long notices, each with its own address: packed anew
+
+
+def relocate(out, homeless, free):
+    """Strings too long for their slots go into what other strings leave over; their addresses follow."""
+    free.sort()
+    merged = []
+    for start, end in free:
+        if merged and start <= merged[-1][1]:
+            merged[-1][1] = max(end, merged[-1][1])
+        else:
+            merged.append([start, end])
+    high = {}
+    for e, data in sorted(homeless, key=lambda pair: -len(pair[1])):
+        size = len(data) + 1
+        fits = [gap for gap in merged if gap[1] - gap[0] >= size]
+        if not fits:
+            raise ValueError(f"{e.id}: no room for {size} bytes in BOOT.BIN, {sum(b - a for a, b in merged)} "
+                             "free in pieces")
+        gap = min(fits, key=lambda g: g[1] - g[0])
+        at = gap[0]
+        out[at:at+size] = data + b"\0"
+        gap[0] += size
+        address = at - 0x80  # segment 0; the loader adds the module's base
+        for site in references_of(e):
+            if len(site) == 1:
+                pack_into("<I", out, site[0], address)
+            else:
+                hi, lo = site
+                value = (address + 0x8000) >> 16
+                if high.setdefault(hi, value) != value:
+                    raise ValueError(f"{e.id}: two addresses share one lui")
+                pack_into("<H", out, hi, value)
+                pack_into("<H", out, lo, address & 0xFFFF)
+
+
+def fields(bank, texts, compact=False):
+    """compact: the built game, whose menu readers take single bytes (tools/bootpatch.py)."""
     out = bytearray(bank.raw)
+    homeless, free = [], []
     if bank.name == "boot":
         # Name entry is a grid of NUL-terminated pairs. Keep both cases
         # and use the same Latin glyphs that the dialogue renderer measures.
@@ -214,17 +319,29 @@ def fields(bank, texts):
         if e.data:
             continue
         text = texts[e.id]
-        if bank.name == "selecter":
-            data = latin(text, invert=True)
-        else:
-            data = system_text(e, text)
         size = e.limit+1 if e.limit is not None else e.end-e.start+1
         if bank.name == "boot" and e.limit is None:
-            while (e.start + size) % 4 and out[e.start+size] == 0:
+            while (e.start + size) % 4 and bank.raw[e.start+size] == 0:
                 size += 1
+        if bank.name == "selecter":
+            data = stored(text, e.limit, invert=True) if compact else latin(text, invert=True)
+        elif compact and bank.name == "boot":
+            data = narrow(e, text, size)
+        else:
+            data = system_text(e, text)
+        if compact and bank.name == "boot" and e.limit is None:
+            prefix = e.start - e.pos  # '>' and the pixels the line skips; the address points at it
+            if len(data) < size and e.box not in REPACKED:
+                free.append((e.start+len(data)+1, e.start+size))
+            else:
+                head = bytes(bank.raw[e.start-prefix:e.start])
+                homeless.append((e, head + data))
+                free.append((e.start-prefix, e.start+size))
+                continue
         fixed(out, e.start, size, data)
         if bank.name == "sfo":
             pack_into("<I", out, e.ptr[0]-8, len(data)+1)
+    relocate(out, homeless, free)
     return bytes(out)
 
 

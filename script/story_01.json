@@ -46,7 +46,7 @@
   ],
   "max": null,
   "jp": "時代は移り変わり、コミュニケーション手段も[n]劇的に変化した。[pause:00000000]今や多くの人々が携帯電話を持ち、[n]メールで意思疎通を図る時代となった。[p]",
-  "en": "Times changed, and the ways people communicate changed dramatically with them. [pause:00000000]Now nearly everyone carries a cell phone, and we live in an age of making ourselves understood by e-mail.[p]",
+  "en": "Times changed, and the ways people communicated changed dramatically with them. [pause:00000000]Now many people carry cell phones and keep in touch by e-mail.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1763,7 +1763,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001d807][slot:da3c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]「押忍。[pause:00000000]いわゆる『不幸の手紙』[c:006a:0001d807][c:0515:5e1f000003000000000000000000000000000000][c:0321:0100d807][c:006b]であります。[w]ただのイタズラですよ」[p]",
-  "en": "[c:006a:0001d807][slot:da3c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]\"Osu! [pause:00000000]It is what they call a 'letter of misfortune'[c:006a:0001d807][c:0515:5e1f000003000000000000000000000000000000][c:0321:0100d807][c:006b], sir.[w]Nothing but a prank.\"[p]",
+  "en": "[c:006a:0001d807][slot:da3c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]\"Osu! [pause:00000000]It is what they call a 'letter of misfortune,'[c:006a:0001d807][c:0515:5e1f000003000000000000000000000000000000][c:0321:0100d807][c:006b] sir.[w]Nothing but a prank.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1882,7 +1882,7 @@
   ],
   "max": null,
   "jp": "なぜ告発者は電話をかけてきたのか？[n]彼女にとってリスクの高い行動だと思うが・・・・・・[n][c:0066][c:00d6:3e00][choice:0000000000000000]危険を楽しんでいる[c:006a:0100e210][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]それだけ信じてほしがっている[c:006a:0100e310][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "Why did the accuser call me? For her, I'd think it was a very risky thing to do...[n][c:0066][c:00d6:3e00][choice:0000000000000000]She's enjoying the danger[c:006a:0100e210][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]She wants that badly to be believed[c:006a:0100e310][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "Why did the accuser call me? For her, I'd think it was a very risky thing to do...[n][c:0066][c:00d6:3e00][choice:0000000000000000]She's enjoying the danger[c:006a:0100e210][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]She wants me to believe her that badly[c:006a:0100e310][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -2528,7 +2528,7 @@
   ],
   "max": null,
   "jp": "『はっとりえりさ』と川原ミユキは別人だとして、[n]肝心なのは殺人犯の目撃を信じるかどうかだ。[n][c:0066][c:00d6:3e00][choice:0000000000000000]信じてみようと思う[c:006a:0100e410][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]信じられない[c:006a:0100e510][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "Supposing that \"Erisa Hattori\" and Miyuki Kawahara are different people, what matters is whether I believe she really saw the killer.[n][c:0066][c:00d6:3e00][choice:0000000000000000]I'll try believing it[c:006a:0100e410][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]I can't believe it[c:006a:0100e510][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "Supposing that \"Erisa Hattori\" and Miyuki Kawahara are different people, what matters is whether I believe the caller really saw the killer.[n][c:0066][c:00d6:3e00][choice:0000000000000000]I'll try believing it[c:006a:0100e410][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]I can't believe it[c:006a:0100e510][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -2766,7 +2766,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001e007][slot:11190][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「ああ。[pause:00000000]そりゃ、『[rb:デジャ]ｄｅｊａ[/rb] [rb:ヴ]ｖｕ[/rb]』[c:006a:0001e007][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e007][c:006b]っちゅうやっちゃな」[w]「デジャ・ヴ[c:00cf:0800]・・・・・・[c:00cf:0400]ですか？」[p]",
-  "en": "[c:006a:0001e007][slot:11190][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Ahh. [pause:00000000]That's what ya call 'deja vu'[c:006a:0001e007][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e007][c:006b].\"[w]\"Deja vu[c:00cf:0800]...[c:00cf:0400]?\"[p]",
+  "en": "[c:006a:0001e007][slot:11190][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Ahh. [pause:00000000]That's what ya call 'deja vu.'[c:006a:0001e007][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e007][c:006b]\"[w]\"Deja vu[c:00cf:0800]...[c:00cf:0400]?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -8580,7 +8580,7 @@
   ],
   "max": null,
   "jp": "夢とも幻ともつかぬ[rb:かりそめ]仮初[/rb]の意識の中でぼくは見て[n]しまった。[pause:00000000]決して見てはならぬものを[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "In a fleeting half-consciousness, neither dream nor vision, I saw it. [pause:00000000]The thing I must never, ever see[c:00cf:0800]...[c:00cf:0200][p]",
+  "en": "A dream or a vision? I couldn't tell. But in that fleeting moment of half-consciousness, I saw it. [pause:00000000]The one thing I should never have seen[c:00cf:0800]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -8665,7 +8665,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001e507][slot:211dc][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]２０歳までに[c:006a:0001e507][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e507][c:006b]金縛りに遭わなければ、[n]それ以降、金縛りにはならないという噂。[w]その噂が嘘だということが証明されたわけだ。[p]",
-  "en": "[c:006a:0001e507][slot:211dc][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]Rumor has it that if you don't experience sleep paralysis by the age of twenty[c:006a:0001e507][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e507][c:006b], you never will.[w]Well, that rumor had now been proven false.[p]",
+  "en": "Rumor has it that if you haven't experienced sleep paralysis [c:006a:0001e507][slot:211dc][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]by the age of twenty[c:006a:0001e507][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e507][c:006b], you never will.[w]Well, that rumor had now been proven false.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -13357,7 +13357,7 @@
   ],
   "max": null,
   "jp": "「真夜中の山林に入って肝試しをしたり、廃墟ビルで霊を[n]呼び出す儀式をしたり、本当にくだらない番組だったわ」[p]",
-  "en": "\"They went into the woods in the dead of night to test their courage, they held a ritual to summon spirits in an abandoned building. It was a really stupid show.\"[p]",
+  "en": "\"They went into the woods in the dead of night to test their courage and held a ritual to summon spirits in an abandoned building. It was a really stupid show.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15142,7 +15142,7 @@
   ],
   "max": null,
   "jp": "それに、もし彼女が本当に殺人鬼を目撃したのなら、[n]彼女の命に危険が及ぶ可能性は高い。[p]",
-  "en": "Besides, if she really had witnessed the killer, there was a good chance that her life was in danger.[p]",
+  "en": "Besides, if she really had seen the killer, there was a good chance that her life was in danger.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -17522,7 +17522,7 @@
   ],
   "max": null,
   "jp": "「この国民的人気歌手の突然の死が、[n]熱烈なファンの後追い自殺などを[n]誘引しないか各方面で懸念されています」[p]",
-  "en": "\"There is concern in many quarters that the sudden death of this nationally beloved singer may lead ardent fans to take their own lives after her.\"[p]",
+  "en": "\"There is widespread concern that the sudden death of this nationally beloved singer may drive some of her most devoted fans to take their own lives.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -19409,7 +19409,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証２】[c:00cf:0200][n]川原ミユキが目撃した『はっとりえりさ』・・・・・・[p]",
-  "en": "[c:00cf:0000]Deduction 2: [c:00cf:0200]The 'Erisa Hattori' whom Miyuki Kawahara witnessed...[p]",
+  "en": "[c:00cf:0000]Deduction 2: [c:00cf:0200]The 'Erisa Hattori' Miyuki Kawahara saw...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -19579,7 +19579,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証２】[c:00cf:0200][n]すると川原ミユキは偶然にも同姓同名の殺人鬼を[n]目撃したことになる。[w]そんな偶然がありえるのだろうか？[p]",
-  "en": "[c:00cf:0000]Deduction 2: [c:00cf:0200]In that case, Miyuki Kawahara would have witnessed a killer who just happened to have the very same name.[w]Is a coincidence like that possible?[p]",
+  "en": "[c:00cf:0000]Deduction 2: [c:00cf:0200]In that case, Miyuki Kawahara would have seen a killer who just happened to share her full name.[w]Is a coincidence like that possible?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -20718,7 +20718,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証１】[n][c:00cf:0200]だがそうなると、『なぜ彼女は殺人鬼を目撃したなどと[n]告発してきたか？』という謎が残る。[p]",
-  "en": "[c:00cf:0000]Deduction 1[n][c:00cf:0200]But that leaves one mystery: 'Why did she come forward and say she had witnessed the killer?'[p]",
+  "en": "[c:00cf:0000]Deduction 1[n][c:00cf:0200]But that leaves one mystery: 'Why did she come forward and say she had seen the killer?'[p]",
   "status": "translated",
   "notes": ""
  },
@@ -20803,7 +20803,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証１】[n][c:00cf:0200]問題は、なぜ彼女は殺人鬼を目撃したなどと[n]告発してきたかだ。[p]",
-  "en": "[c:00cf:0000]Deduction 1[n][c:00cf:0200]The question is why she came forward and said she had witnessed the killer.[p]",
+  "en": "[c:00cf:0000]Deduction 1[n][c:00cf:0200]The question is why she came forward and said she had seen the killer.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -20854,7 +20854,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証２】[n][c:00cf:0200]川原ミユキが目撃した『はっとりえりさ』・・・・・・[p]",
-  "en": "[c:00cf:0000]Deduction 2[n][c:00cf:0200]The 'Erisa Hattori' whom Miyuki Kawahara witnessed...[p]",
+  "en": "[c:00cf:0000]Deduction 2[n][c:00cf:0200]The 'Erisa Hattori' Miyuki Kawahara saw...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -21058,7 +21058,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証２】[n][c:00cf:0200]すると川原ミユキは偶然にも同姓同名の殺人鬼を[n]目撃したことになる。[w]そんな偶然がありえるのだろうか？[p]",
-  "en": "[c:00cf:0000]Deduction 2[n][c:00cf:0200]In that case, Miyuki Kawahara would have witnessed a killer who just happened to have the very same name.[w]Is a coincidence like that possible?[p]",
+  "en": "[c:00cf:0000]Deduction 2[n][c:00cf:0200]In that case, Miyuki Kawahara would have seen a killer who just happened to share her full name.[w]Is a coincidence like that possible?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -21908,7 +21908,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001ed07][slot:466e4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「小暮さん。もしかすると、川原ミユキは[n]二重人格者[c:006a:0001ed07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100ed07][c:006b]なのかもしれません」[p]",
-  "en": "[c:006a:0001ed07][slot:466e4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Kogure-san. It's possible that what Miyuki Kawahara has is a split personality[c:006a:0001ed07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100ed07][c:006b].\"[p]",
+  "en": "[c:006a:0001ed07][slot:466e4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Kogure-san. Miyuki Kawahara may have had a split personality[c:006a:0001ed07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100ed07][c:006b].\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -22333,7 +22333,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001ed07][slot:477b8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「小暮さん。もしかすると、川原ミユキは[n]二重人格者[c:006a:0001ed07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100ed07][c:006b]なのかもしれません」[p]",
-  "en": "[c:006a:0001ed07][slot:477b8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Kogure-san. It's possible that what Miyuki Kawahara has is a split personality[c:006a:0001ed07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100ed07][c:006b].\"[p]",
+  "en": "[c:006a:0001ed07][slot:477b8][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Kogure-san. Miyuki Kawahara may have had a split personality[c:006a:0001ed07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100ed07][c:006b].\"[p]",
   "status": "translated",
   "notes": ""
  },

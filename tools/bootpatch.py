@@ -1,0 +1,262 @@
+"""Engine patches to BOOT.BIN (docs/re/text-engine.md). The menu readers take single-byte ASCII beside two-byte SJIS.
+
+Both functions are rewritten in place. The loader relocates single instructions (jal, j, lui/addiu), so their
+entries in .rel.text move with them: an instruction written as `jal:X` keeps a relocation at its new address."""
+from struct import pack_into, unpack_from
+
+from keystone import KS_ARCH_MIPS, KS_MODE_LITTLE_ENDIAN, KS_MODE_MIPS32, Ks
+
+from textcodec import u16, u32
+
+TEXT_OFFSET = 0x80  # file offset of vaddr 0
+
+
+def relocation_sections(raw):
+    for i in range(u16(raw, 48)):
+        sh = u32(raw, 32) + i * u16(raw, 46)
+        if u32(raw, sh + 4) == 0x700000a0:
+            yield unpack_from("<II", raw, sh + 16)
+
+
+def assemble(lines, at):
+    """lines: assembly text; "label:" alone defines a label. Branch targets are labels or 0x vaddr."""
+    ks = Ks(KS_ARCH_MIPS, KS_MODE_MIPS32 | KS_MODE_LITTLE_ENDIAN)
+    labels, code = {}, []
+    for line in lines:
+        if line.endswith(":"):
+            labels[line[:-1]] = at + 4 * len(code)
+        else:
+            code.append(line)
+    out = bytearray()
+    for i, line in enumerate(code):
+        here = at + 4 * i
+        words = line.replace(",", " ").split()
+        if words[0] in ("beq", "bne", "beqz", "bnez", "b"):
+            target = labels[words[-1]] if words[-1] in labels else int(words[-1], 16)
+            offset = (target - here - 4) >> 2
+            regs = {"$zero": 0, "$v0": 2, "$v1": 3, "$a0": 4, "$a1": 5, "$a2": 6, "$a3": 7, "$t0": 8,
+                    "$s0": 16, "$s1": 17, "$s2": 18, "$s3": 19, "$s4": 20}
+            op = words[0]
+            rs = 0 if op == "b" else regs[words[1]]
+            rt = regs[words[2]] if op in ("beq", "bne") else 0
+            major = 5 if op in ("bne", "bnez") else 4
+            out += (major << 26 | rs << 21 | rt << 16 | offset & 0xFFFF).to_bytes(4, "little")
+        elif words[0] == "movn":  # Allegrex has it; keystone's MIPS32 mode may not take it with these names
+            regs = {"$zero": 0, "$v0": 2, "$t0": 8}
+            rd, rs, rt = (regs[w] for w in words[1:])
+            out += (rs << 21 | rt << 16 | rd << 11 | 0x0B).to_bytes(4, "little")
+        else:
+            encoded, _ = ks.asm(line, here)
+            if words[0] == "jr":
+                encoded = encoded[:4]  # keystone adds its own delay slot; the source has one
+            if len(encoded) != 4:
+                raise ValueError(f"{line!r} is {len(encoded)} bytes")
+            out += bytes(encoded)
+    return bytes(out)
+
+
+def replace(raw, start, end, source):
+    """Write `source` over the instructions of [start, end) (vaddr). A source line "keep VADDR" copies that original
+    instruction, with its relocation, to where it now stands."""
+    old = bytes(raw[start + TEXT_OFFSET:end + TEXT_OFFSET])
+    relocated = {}  # vaddr -> file offset of its relocation entry
+    for offset, size in relocation_sections(raw):
+        for p in range(offset, offset + size, 8):
+            at, info = unpack_from("<II", raw, p)
+            if info >> 8 & 255 == 0 and start <= at < end and info & 255:  # segment 0: offsets are vaddr
+                relocated[at] = p
+    lines, kept, at = [], {}, start
+    for line in source:
+        if line.endswith(":"):
+            lines.append(line)
+            continue
+        if line.startswith("keep "):
+            kept[at] = int(line.split()[1], 16)
+            lines.append("nop")
+        else:
+            lines.append(line)
+        at += 4
+    if at > end:
+        raise ValueError(f"patch at {start:x} is {(at - end) // 4} instructions too long")
+    code = bytearray(assemble(lines, start))
+    code += bytes(end - start - len(code))
+    for new, source_at in kept.items():
+        code[new - start:new - start + 4] = old[source_at - start:source_at - start + 4]
+    unused = sorted(set(relocated) - set(kept.values()))
+    entries = [(relocated[a], unpack_from("<II", raw, relocated[a])[1]) for a in unused]
+    moves = [(relocated[src], new) for new, src in kept.items() if src in relocated]
+    for entry, new in moves:
+        pack_into("<I", raw, entry, new)
+    for entry, info in entries:  # a jump or address that is gone: the entry does nothing (R_MIPS_NONE)
+        pack_into("<I", raw, entry + 4, info & ~255)
+    raw[start + TEXT_OFFSET:end + TEXT_OFFSET] = code
+
+
+# draw_str: $s0 the request, $s1 x, $s3 the font manager, $s4 the byte offset in the copy at $sp, $s2 the character.
+DRAW = (0x41E8, 0x431C, [
+    "beqz $v0, done",  # an empty string
+    "lw $s5, 8($s0)",
+    "move $s4, $zero",
+    "addiu $s7, $sp, 0x400",
+    "top:",
+    "addu $v0, $s4, $sp",
+    "lbu $v1, 0($v0)",
+    "addiu $a0, $zero, 0x3e",
+    "beq $v1, $a0, skip",
+    "lbu $a2, 1($v0)",  # delay slot: the pixels to skip, or the second byte
+    "sltiu $a0, $v1, 0x80",
+    "bnez $a0, one",
+    "addiu $s4, $s4, 1",  # delay slot
+    "sll $a2, $a2, 8",
+    "or $v1, $v1, $a2",
+    "addiu $s4, $s4, 1",
+    "one:",
+    "lb $v0, 0x16($s0)",
+    "bnez $v0, fixed",
+    "move $s2, $v1",  # delay slot
+    "move $a0, $s3",
+    "move $a1, $s2",
+    "lhu $a2, 0x10($s0)",
+    "keep 0x42fc",  # jal left_trim
+    "lbu $a3, 0x14($s0)",
+    "subu $s1, $s1, $v0",
+    "fixed:",
+    "lbu $v1, 0x15($s0)",
+    "lbu $t0, 0x14($s0)",
+    "lhu $a2, 0x10($s0)",
+    "lhu $a3, 0x12($s0)",
+    "sb $v1, 0x416($sp)",
+    "move $a0, $s3",
+    "sh $s2, 0x410($sp)",
+    "sh $a2, 0x412($sp)",
+    "sh $a3, 0x414($sp)",
+    "sb $t0, 0x417($sp)",
+    "sw $s1, 0x400($sp)",
+    "sw $s6, 0x404($sp)",
+    "sw $s5, 0x408($sp)",
+    "lwl $v0, 0x1b($s0)",
+    "lwr $v0, 0x18($s0)",
+    "swl $v0, 0x41b($sp)",
+    "swr $v0, 0x418($sp)",
+    "keep 0x426c",  # jal draw_glyph
+    "move $a1, $s7",
+    "move $a0, $s3",
+    "move $a1, $s2",
+    "lhu $a2, 0x10($s0)",
+    "keep 0x4280",  # jal char_w
+    "lbu $a3, 0x14($s0)",
+    "lb $v1, 0x16($s0)",
+    "bnez $v1, next",
+    "addu $s1, $s1, $v0",  # delay slot
+    "move $a0, $s3",
+    "move $a1, $s2",
+    "lhu $a2, 0x10($s0)",
+    "keep 0x42e4",  # jal right_trim
+    "lbu $a3, 0x14($s0)",
+    "subu $s1, $s1, $v0",
+    "next:",
+    "addu $v0, $s4, $sp",
+    "lbu $v0, 0($v0)",
+    "bnez $v0, top",
+    "nop",
+    "b done",
+    "nop",
+    "skip:",
+    "addu $s1, $s1, $a2",
+    "b next",
+    "addiu $s4, $s4, 2",
+    "done:",
+    "lw $ra, 0x440($sp)",
+    "lw $s7, 0x43c($sp)",
+    "lw $s6, 0x438($sp)",
+    "lw $s5, 0x434($sp)",
+    "lw $s4, 0x430($sp)",
+    "lw $s3, 0x42c($sp)",
+    "lw $s2, 0x428($sp)",
+    "lw $s1, 0x424($sp)",
+    "lw $s0, 0x420($sp)",
+    "jr $ra",
+    "addiu $sp, $sp, 0x450",
+])
+
+# str_width(string, percent, font): $s6 string, $s4 byte offset, $s2 scale, $s3 font, $s5 manager, $s1 the sum.
+WIDTH = (0x4BB8, 0x4CCC, [
+    "addiu $sp, $sp, -0x20",
+    "sw $s6, 0x18($sp)",
+    "keep 0x4bc0",  # lui: the table of font scales
+    "keep 0x4bc4",  # addiu
+    "sw $s5, 0x14($sp)",
+    "sll $v1, $a2, 2",
+    "addu $v1, $v1, $v0",
+    "sw $s4, 0x10($sp)",
+    "keep 0x4bd8",  # lui: the font manager
+    "move $s6, $a0",
+    "sw $s3, 0xc($sp)",
+    "keep 0x4be4",  # addiu
+    "andi $s3, $a2, 0xffff",
+    "sw $s2, 8($sp)",
+    "move $s4, $zero",
+    "sw $s1, 4($sp)",
+    "move $s1, $zero",
+    "sw $ra, 0x1c($sp)",
+    "sw $s0, 0($sp)",
+    "lw $a3, 0($v1)",
+    "mult $a1, $a3",
+    "mflo $a3",
+    "addiu $v1, $zero, 100",
+    "divu $zero, $a3, $v1",
+    "mflo $a3",
+    "andi $s2, $a3, 0xffff",
+    "top:",
+    "addu $v1, $s6, $s4",
+    "lbu $s0, 0($v1)",
+    "beqz $s0, done",
+    "sltiu $v0, $s0, 0x80",  # delay slot
+    "lbu $t0, 1($v1)",
+    "movn $t0, $zero, $v0",
+    "sll $t0, $t0, 8",
+    "or $s0, $s0, $t0",
+    "xori $v0, $v0, 1",
+    "addu $s4, $s4, $v0",
+    "addiu $s4, $s4, 1",
+    "move $a0, $s5",
+    "move $a1, $s0",
+    "move $a2, $s2",
+    "keep 0x4c5c",  # jal char_w
+    "move $a3, $s3",
+    "addu $s1, $s1, $v0",
+    "move $a0, $s5",
+    "move $a1, $s0",
+    "move $a2, $s2",
+    "keep 0x4c74",  # jal left_trim
+    "move $a3, $s3",
+    "subu $s1, $s1, $v0",
+    "move $a0, $s5",
+    "move $a1, $s0",
+    "move $a2, $s2",
+    "keep 0x4c8c",  # jal right_trim
+    "move $a3, $s3",
+    "slti $v1, $s4, 0x40",
+    "bnez $v1, top",
+    "subu $s1, $s1, $v0",  # delay slot
+    "done:",
+    "move $v0, $s1",
+    "lw $ra, 0x1c($sp)",
+    "lw $s6, 0x18($sp)",
+    "lw $s5, 0x14($sp)",
+    "lw $s4, 0x10($sp)",
+    "lw $s3, 0xc($sp)",
+    "lw $s2, 8($sp)",
+    "lw $s1, 4($sp)",
+    "lw $s0, 0($sp)",
+    "jr $ra",
+    "addiu $sp, $sp, 0x20",
+])
+
+
+def engine(boot):
+    """BOOT.BIN with the patched readers."""
+    raw = bytearray(boot)
+    for start, end, source in (DRAW, WIDTH):
+        replace(raw, start, end, source)
+    return bytes(raw)

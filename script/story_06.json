@@ -709,7 +709,7 @@
   ],
   "max": null,
   "jp": "高田先生は電極を両手に持ち、呆然と立ちつくしている。[w]患者を救えなかったという残念な結果に、[n]一人いらだっているようにも見えた。[p]",
-  "en": "Dr. Takada stood there in a daze, a paddle in each hand.[w]He seemed to be quietly berating himself for having failed to save his patient.[p]",
+  "en": "Dr. Takada stood there in a daze, a paddle in each hand.[w]He seemed to be seething quietly with frustration at having failed to save his patient.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1270,7 +1270,7 @@
   ],
   "max": null,
   "jp": "実際に発行された新聞と見比べてみると、そこに書かれ[n]ていることは会見で話された事の２割程度[c:00cf:0800]・・・[c:00cf:0200]それ以外[n]は記者の想像が、まるで真実のように書かれていた。[p]",
-  "en": "When I compared what I'd heard with what actually appeared in the papers, only about twenty percent of what was said at the press conference had made it into print[c:00cf:0800]...[c:00cf:0200] The rest was the reporter's own speculation, passed off as fact.[p]",
+  "en": "When I compared what I'd heard with what actually appeared in the papers, only about twenty percent of what was said at the press conference had made it into print[c:00cf:0800]...[c:00cf:0200] The rest of each article was the reporter's own speculation, passed off as fact.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3378,7 +3378,7 @@
   ],
   "max": null,
   "jp": "そう思うこともあるけれど、仕事として一人前にやっていく[n]のならば、慣れておくにこした事はない。[p]",
-  "en": "I do think so at times, but if I mean to do this job properly, there's no harm in getting used to it.[p]",
+  "en": "I do think so at times, but if I mean to become fully competent at my job, I'd be better off getting used to it.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4534,7 +4534,7 @@
   ],
   "max": null,
   "jp": "カシマレイコの話を知っていた[c:00cf:0800]・・・[c:00cf:0200][w]うわ言で繰り返していたくらいだから・・・[n]きっと都市伝説に何か思い入れがあるのだろう・・・[p]",
-  "en": "He knew the story of Kashima Reiko[c:00cf:0800]...[c:00cf:0200][w]He had kept repeating it in his delirium, after all... The urban legend must have meant something special to him...[p]",
+  "en": "He knew the story of Kashima Reiko[c:00cf:0800]...[c:00cf:0200][w]He had kept repeating her name in his delirium, after all... The urban legend must have meant something special to him...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9991,7 +9991,7 @@
   ],
   "max": null,
   "jp": "切り離されただけだったはずの右腕が[n]いずこかへと消え失せてしまっている。[w]「鋭利な刃物で切られたようだな・・・」[p]",
-  "en": "When I'd looked before, the right arm was still there, severed from the body. Now it had vanished altogether.[w]\"It looks as if it was cut with a sharp blade...\"[p]",
+  "en": "The right arm should still have been there, severed from the body. Now it had vanished altogether.[w]\"It looks as if it was cut with a sharp blade...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15040,7 +15040,7 @@
   ],
   "max": null,
   "jp": "「ええ。それに・・・その人が話している新薬の実験も本当[n]です！[pause:00000000] ぼくは高田先生に頼まれて福岡くんに見知らぬ[n]薬を投与していました」[p]",
-  "en": "\"Yes. And also... the drug experiments this man is talking about are real! [pause:00000000]Dr. Takada asked me to do it, and I gave Fukuoka-kun a drug I had never seen before.\"[p]",
+  "en": "\"Yes. And also... the drug experiments this man is talking about are real! [pause:00000000]At Dr. Takada's request, I'd been giving Fukuoka-kun a drug I'd never seen before.\"[p]",
   "status": "translated",
   "notes": ""
  },

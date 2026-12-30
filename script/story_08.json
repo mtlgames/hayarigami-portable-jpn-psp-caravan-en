@@ -335,7 +335,7 @@
   ],
   "max": null,
   "jp": "「組織は[rb:せっしょうせき]殺生石[/rb]に秘められた負のエネルギー、[pause:00000000]つまりは[n]怨念や呪いのことだが、それを解析して軍需産業に利用[n]したいらしい」[p]",
-  "en": "\"The organization wishes to analyze the negative energy locked inside the Killing Stone, [pause:00000000]which is to say its grudges and curses, and put it to use in the arms industry.\"[p]",
+  "en": "\"Apparently, the organization wishes to analyze the negative energy locked inside the Killing Stone, [pause:00000000]which is to say its grudges and curses, and put it to use in the arms industry.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -471,7 +471,7 @@
   ],
   "max": null,
   "jp": "「そういうわけにもいかんのだ。[w]２日前、問題の花峯高校で女生徒が自殺した。[w][c:00cf:0800]・・・・・・[c:00cf:0200]おそらく[rb:せっしょうせき]殺生石[/rb]が原因だ」[p]",
-  "en": "\"I am afraid it is not that simple.[w]Two days ago, a girl student killed herself at this same Hanamine High School.[w][c:00cf:0800]...[c:00cf:0200]The Killing Stone is most likely the cause.\"[p]",
+  "en": "\"I am afraid it is not that simple.[w]Two days ago, a girl at Hanamine High School took her own life.[w][c:00cf:0800]...[c:00cf:0200]The Killing Stone is most likely the cause.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3514,7 +3514,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00018708][slot:285300][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018808][slot:28534c][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00018908][slot:285394][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b][c:006a:00019408][slot:2853e0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:006a:00019508][slot:28542c][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][c:006b][rb:だっき]妲己[/rb]の死後７００年後、古代インドのマガダ国。[c:006a:00018708][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008708][c:006b][wait:60][n][c:01f7:80808080b4003300][rb:はんそく]斑足[/rb]王[c:006a:00018808][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008808][c:006b]の妃・華陽夫人[c:006a:00018908][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01008908][c:006b]となり、悪逆非道に限りを尽くす。[wait:60][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000][wait:120][e]",
-  "en": "[c:006a:00018708][slot:285300][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018808][slot:28534c][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00018908][slot:285394][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b][c:006a:00019408][slot:2853e0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:006a:00019508][slot:28542c][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][c:006b]700 years after Daji's death,[n]in ancient India, the land of Magadha.[c:006a:00018708][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008708][c:006b][wait:60][n][c:01f7:80808080b4003300]As wife of King Kalmashapada[c:006a:00018808][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008808][c:006b],[n]Lady Kayo[c:006a:00018908][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01008908][c:006b], she was wicked[n]and cruel beyond measure.[wait:60][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000][wait:120][e]",
+  "en": "[c:006a:00018708][slot:285300][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b][c:006a:00018808][slot:28534c][c:057b:ea014600a73600000400][c:057a:8080808000000400][c:0322:04000400][c:006b][c:006a:00018908][slot:285394][c:057b:ea017800a73600000500][c:057a:8080808000000500][c:0322:05000500][c:006b][c:006a:00019408][slot:2853e0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:006a:00019508][slot:28542c][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][c:006b]700 years after Daji's death,[n]in ancient India, the land of Magadha.[c:006a:00018708][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01008708][c:006b][wait:60][n][c:01f7:80808080b4003300]She became King Kalmashapada[c:006a:00018808][c:00cb][c:0515:5e1f000004000000000000000000000000000000][c:0321:01008808][c:006b]'s wife,[n]Lady Kayo[c:006a:00018908][c:00cb][c:0515:5e1f000005000000000000000000000000000000][c:0321:01008908][c:006b], and committed acts of[n]unspeakable cruelty.[wait:60][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000][wait:120][e]",
   "status": "translated",
   "notes": ""
  },

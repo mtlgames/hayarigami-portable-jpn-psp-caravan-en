@@ -131,7 +131,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0300]「どうやら、気づいたようだな」[c:00cf:0200][p][wait:30][c:00d8:8080800064000000][wait:100]",
-  "en": "[c:00cf:0300]\"It would seem that you have realized.\"[c:00cf:0200][p][wait:30][c:00d8:8080800064000000][wait:100]",
+  "en": "[c:00cf:0300]\"It seems you have figured it out.\"[c:00cf:0200][p][wait:30][c:00d8:8080800064000000][wait:100]",
   "status": "translated",
   "notes": ""
  },
@@ -369,7 +369,7 @@
   ],
   "max": null,
   "jp": "「どうも」[w]一度見たら忘れられない特徴的な顔がお世辞にも[n]爽やかとは言えない微笑みを見せる。[p]",
-  "en": "\"Good day to you.\"[w]A face so distinctive that no one could forget it gave me a smile that even flattery couldn't have called refreshing.[p]",
+  "en": "\"Good day to you.\"[w]His face was the sort you never forgot, and even at my most charitable, I couldn't have called his smile refreshing.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -845,7 +845,7 @@
   ],
   "max": null,
   "jp": "こうしている間も、ベッドのシーツを握り締める手に[n]冷たい汗が、にじんでいくのがわかる。[p]",
-  "en": "Even as I wondered, I could feel cold sweat seeping into the hands that clutched the bedsheets.[p]",
+  "en": "Even as I wondered, I could feel cold sweat breaking out on my hands as I gripped the bedsheets.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1100,7 +1100,7 @@
   ],
   "max": null,
   "jp": "女の子と待ち合わせなんて久しぶりだ。[w]何だかドキドキするのは緊張のせいか、[n]それとも走ってきたせいなのか[c:00cf:0500]・・・・・・[c:00cf:0200][p]",
-  "en": "It had been ages since I'd arranged to meet a girl.[w]My heart was pounding. Was it nerves, or just because I'd run all the way here[c:00cf:0500]...?[c:00cf:0200][p]",
+  "en": "It had been ages since I'd arranged to meet a girl.[w]My heart was pounding. Was it nerves, or just because I'd been running[c:00cf:0500]...?[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -3174,7 +3174,7 @@
   ],
   "max": null,
   "jp": "「聞こえない、[name:9]くん？」[w][c:0389:64000000][c:0390:00000000b8030000][wait:110][c:038a][wait:30]言われて耳をすませてみるが何も聞こえない。[p]",
-  "en": "\"Can't you hear it, [name:9]-kun?\"[w][c:0389:64000000][c:0390:00000000b8030000][wait:110][c:038a][wait:30]I strained my ears as she said, but I couldn't hear a thing.[p]",
+  "en": "\"Can't you hear it, [name:9]-kun?\"[w][c:0389:64000000][c:0390:00000000b8030000][wait:110][c:038a][wait:30]At her prompting, I strained my ears, but I couldn't hear a thing.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4585,7 +4585,7 @@
   ],
   "max": null,
   "jp": "冷静に判断すれば、一刻も早くゆうかさんを[n]捜索するべきだ。[p]",
-  "en": "Judged coolly, we ought to be searching for Yuuka-san without a moment's delay.[p]",
+  "en": "Looking at it objectively, we ought to be searching for Yuuka-san without a moment's delay.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -6115,7 +6115,7 @@
   ],
   "max": null,
   "jp": "「どうやら気付いたようだな。[n]そう。私があの[var:480f][c:0321:0100480f]だよ」[w]男は自らの正体を告白した。[p]",
-  "en": "\"It would seem that you have realized. Yes. I am that [var:480f][c:0321:0100480f].\"[w]The man confessed his identity.[p]",
+  "en": "\"It seems you have figured it out. Yes. I am that [var:480f][c:0321:0100480f].\"[w]The man revealed his identity.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -6404,7 +6404,7 @@
   ],
   "max": null,
   "jp": "「龍脈を血液・神経の流れ、龍穴をツボやと言い換えたら、[n]アンタらにも、わかりやすいかもしれへんな」[p]",
-  "en": "\"Think of the dragon veins like your blood and nerves flowin', and the dragon holes like pressure points. Might be easier for you folks to get it that way.\"[p]",
+  "en": "\"Think of dragon veins like the blood flowin' through your veins and the signals travelin' along your nerves, and dragon holes like pressure points. Might be easier for ya to get it that way.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9600,7 +9600,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0500]ゆうかさん[c:00cf:0a00]・・・・・・[c:00cf:0500][wait:50]どうか、キミだけでも[c:00cf:0a00]・・・・・・[c:00cf:0200][p]",
-  "en": "[c:00cf:0500]Yuuka-san[c:00cf:0a00]... [c:00cf:0500][wait:50]Please, at least let her get away[c:00cf:0a00]...[c:00cf:0200][p]",
+  "en": "[c:00cf:0500]Yuuka-san[c:00cf:0a00]... [c:00cf:0500][wait:50]Please, at least you have to get away[c:00cf:0a00]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -14139,7 +14139,7 @@
   ],
   "max": null,
   "jp": "「い、[wait:10]いや、[wait:20]嘘とは言ってないが、[n]単なる見間違いということもあるだろうが！」[p]",
-  "en": "\"N-[wait:10]No, [wait:20]I'm not saying you lied, but your eyes could've just been playing tricks on you, couldn't they!?\"[p]",
+  "en": "\"N-[wait:10]No, [wait:20]I never said you lied! Maybe your eyes were just playing tricks on you!\"[p]",
   "status": "translated",
   "notes": ""
  },

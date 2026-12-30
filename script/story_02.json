@@ -454,7 +454,7 @@
   ],
   "max": null,
   "jp": "しかし、それを押し切るように実家を出て、[n]ぼくは警察官になった。[p]",
-  "en": "Still, I overrode them, more or less walked out of the house, and joined the police.[p]",
+  "en": "Still, I went against their wishes, moved out of the family home and joined the police.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -573,7 +573,7 @@
   ],
   "max": null,
   "jp": "それなのに、なぜ？[w]それは先週の木曜日にも、ここ私立花峯高校で[n]女生徒による自殺事件が発生していたからだ。[p]",
-  "en": "So why were we there?[w]Because the previous Thursday, another girl had committed suicide here at Hanamine High.[p]",
+  "en": "So why were we there?[w]Because on Thursday of the week before, another girl had committed suicide here at Hanamine High.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1525,7 +1525,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001f807][slot:55cf0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]小暮さんによると１人目の自殺者は[n][var:780e][c:0321:01000801]。[w]３年３組の生徒で先週木曜日の放課後、[n]校舎屋上から飛び降りた[c:006a:0001f807][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100f807][c:006b]という。[p]",
-  "en": "[c:006a:0001f807][slot:55cf0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]According to Kogure-san, the first suicide was [var:780e][c:0321:01000801].[w]A student in Class 3-3, she had jumped from the roof of the school building after classes last Thursday[c:006a:0001f807][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100f807][c:006b].[p]",
+  "en": "[c:006a:0001f807][slot:55cf0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]According to Kogure-san, the first suicide was [var:780e][c:0321:01000801].[w]A student in Class 3-3, she had jumped from the roof of the school building after classes on Thursday of the previous week[c:006a:0001f807][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100f807][c:006b].[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1610,7 +1610,7 @@
   ],
   "max": null,
   "jp": "先週の木曜日といえば大雨の日だ。[pause:00000000]血液は雨に流された。[w]それが検死を担当した鴨根大学付属病院の松浦教授の[n]判断だった。[pause:00000000]小暮さんは上司にさらなる調査を訴えたが[n]却下されたという。[p]",
-  "en": "Last Thursday had been a day of heavy rain. [pause:00000000]The blood had been washed away.[w]Such was the judgment of Professor Matsuura of Kamone University Hospital, who had conducted the postmortem. [pause:00000000]Kogure-san had appealed to his superiors for further investigation, but they had turned him down.[p]",
+  "en": "Thursday of the previous week had been a day of heavy rain. [pause:00000000]The blood had been washed away.[w]Such was the judgment of Professor Matsuura of Kamone University Hospital, who had conducted the postmortem. [pause:00000000]Kogure-san had appealed to his superiors for further investigation, but they had turned him down.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2409,7 +2409,7 @@
   ],
   "max": null,
   "jp": "まだ生徒たちが登校するには早い時間で、[n]服装も私服であったことから、昨夜あるいは早朝のうちに[n]学校に忍び込み、自らの命を絶ったとの見方が強い。[p]",
-  "en": "It was still too early for students to be arriving, and she was in her own clothes, so the prevailing view was that she had slipped into the school during the night or at dawn and taken her own life.[p]",
+  "en": "It was still too early for students to be arriving, and she was in street clothes, so the prevailing view was that she had slipped into the school during the night or at dawn and taken her own life.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2528,7 +2528,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001f807][slot:58184][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]小暮さんの説明では１人目の[n]犠牲者は、３年３組の[var:780e][c:0321:01000801]。[w]先週木曜日の放課後、校舎屋上から飛び降り、[n]自らの生命を絶った。[c:006a:0001f807][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100f807][c:006b][p]",
-  "en": "[c:006a:0001f807][slot:58184][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]By Kogure-san's account, the first victim was [var:780e] of Class 3-3[c:0321:01000801].[w]After classes last Thursday, she had jumped from the roof of the school building and ended her own life.[c:006a:0001f807][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100f807][c:006b][p]",
+  "en": "[c:006a:0001f807][slot:58184][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]By Kogure-san's account, the first victim was [var:780e] of Class 3-3[c:0321:01000801].[w]After classes on Thursday of the previous week, she had jumped from the roof of the school building and ended her own life.[c:006a:0001f807][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100f807][c:006b][p]",
   "status": "translated",
   "notes": ""
  },
@@ -3565,7 +3565,7 @@
   ],
   "max": null,
   "jp": "このまま引き下がったほうが身のためか・・・・・・？[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]謝って引き下がる[c:006a:01001e11][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]犯人が残した証拠だと断言する[c:006a:01001f11][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]犯人が残した証拠だと断言する[c:006a:01001f11][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
-  "en": "Would it be better for my own sake to back down now...?[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Apologize and back down[c:006a:01001e11][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Declare that the culprit left it[c:006a:01001f11][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Declare that the culprit left it[c:006a:01001f11][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
+  "en": "Would it be better for my own sake to back down now...?[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Apologize and back down[c:006a:01001e11][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Insist it's evidence left by the culprit[c:006a:01001f11][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Insist it's evidence left by the culprit[c:006a:01001f11][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
   "status": "translated",
   "notes": ""
  },
@@ -6013,7 +6013,7 @@
   ],
   "max": null,
   "jp": "そういえば、自己紹介のときに柔道・剣道・空手合わせて[n]何段とか言っていたのを覚えている。[w]ここは小暮さんに任せてみるか。[p]",
-  "en": "Now that he mentioned it, I remembered him listing off his dans in judo, kendo and karate when he introduced himself.[w]Maybe I should leave this one to Kogure-san.[p]",
+  "en": "Now that he mentioned it, I remembered him rattling off his ranks in judo, kendo and karate when he introduced himself.[w]Maybe I should leave this one to Kogure-san.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -8206,7 +8206,7 @@
   ],
   "max": null,
   "jp": "「犯罪に関係している可能性がある遺体・・・・・・[n][wait:100]異状死体って呼んでるんだけど、この東京都２３区だけで[n]毎年どれぐらいの数になるか知ってる？」[p]",
-  "en": "\"When a body turns up and there's reason to suspect a crime... [wait:100]We classify the case as an 'unnatural death.' Do you know roughly how many such cases we see every year in the 23 wards of Tokyo alone?\"[p]",
+  "en": "\"When a body turns up and there's reason to suspect a crime... [wait:100]We classify the case as an 'abnormal death.' Do you know roughly how many such cases we see every year in the 23 wards of Tokyo alone?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14734,7 +14734,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00011508][slot:77b14][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「コックリは『狐狗狸』という当て字が使われていることから[n]稲荷大明神[c:006a:00011508][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01001508][c:006b]を思わせるが、実際には明治初期に生まれた[n]もので歴史は浅く、稲荷とは無関係とされている」[p]",
-  "en": "[c:006a:00011508][slot:77b14][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"'Kokkuri' is written with the characters for fox, dog and raccoon dog, which calls Inari Daimyojin[c:006a:00011508][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01001508][c:006b] to mind. In fact it was born in the early Meiji era, so its history is short, and it's considered to have no connection with Inari.\"[p]",
+  "en": "[c:006a:00011508][slot:77b14][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"'Kokkuri' is written with the characters for fox, dog and raccoon dog, chosen for their sounds. That brings Inari Daimyojin[c:006a:00011508][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01001508][c:006b] to mind, but the game only dates back to the early Meiji era and is thought to have no connection with Inari.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15720,7 +15720,7 @@
   ],
   "max": null,
   "jp": "「小暮さん。この事件にはぼくたちの常識では測れない[n]何かがあります・・・・・・・・・」[p]",
-  "en": "\"Kogure-san. There's something in this case that can't be measured by our common sense...\"[p]",
+  "en": "\"Kogure-san. There's something about this case that common sense alone can't explain...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -18712,7 +18712,7 @@
   ],
   "max": null,
   "jp": "「煙草じゃないぜ」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000600][wait:20]「[c:00cf:0100]あ、[wait:10]いや、[wait:30]断じてキミを疑ったわけでは[c:00cf:0800]・・・・・・[c:00cf:0200][n]自分には青少年を正しく導く義務があり、[n][wait:30]その[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "\"I wasn't smoking.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000600][wait:20]\"[c:00cf:0100]Ah, [wait:10]no, [wait:30]I was by no means suspecting you[c:00cf:0800]...[c:00cf:0200] It is my duty to guide young people onto the right path, [wait:30]and, well[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "en": "\"I wasn't smoking.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000600][wait:20]\"[c:00cf:0100]Ah, [wait:10]no, [wait:30]I never suspected you for a moment[c:00cf:0800]...[c:00cf:0200] It is my duty to guide young people onto the right path, [wait:30]and, well[c:00cf:0800]...[c:00cf:0200]\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -19426,7 +19426,7 @@
   ],
   "max": null,
   "jp": "ぼくは気になっていることを口にした㊤㊥㊦[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]今も生徒がコックリさんをしていること[c:006a:01005711][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]２年前の事故が事故でない可能性[c:006a:01005811][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]２年前の事故が事故でない可能性[c:006a:01005811][c:00d9:0e00][c:006b][/choice][c:006d][c:00d6:4800][choice:0000000000000000]崎田美佐とコックリさんをしていた生徒[c:006a:01005911][c:00d9:0e00][c:006b][/choice][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
-  "en": "I brought up what was on my mind--[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Students still play Kokkuri-san[c:006a:01005711][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Maybe it was no accident[c:006a:01005811][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Maybe it was no accident[c:006a:01005811][c:00d9:0e00][c:006b][/choice][c:006d][c:00d6:4800][choice:0000000000000000]Who played with Misa Sakita[c:006a:01005911][c:00d9:0e00][c:006b][/choice][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
+  "en": "I brought up what was on my mind--[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Students still play Kokkuri-san[c:006a:01005711][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Maybe it was no accident two years ago[c:006a:01005811][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Maybe it was no accident two years ago[c:006a:01005811][c:00d9:0e00][c:006b][/choice][c:006d][c:00d6:4800][choice:0000000000000000]Who played with Misa Sakita[c:006a:01005911][c:00d9:0e00][c:006b][/choice][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
   "status": "translated",
   "notes": ""
  },
@@ -19766,7 +19766,7 @@
   ],
   "max": null,
   "jp": "「煙草じゃないぜ」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000600][wait:20]「[c:00cf:0100]あ、[wait:10]いや、[wait:30]断じてキミを疑ったわけでは[c:00cf:0800]・・・・・・[c:00cf:0200][n]自分には青少年を正しく導く義務があり、[n][wait:30]その[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "\"I wasn't smoking.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000600][wait:20]\"[c:00cf:0100]Ah, [wait:10]no, [wait:30]I was by no means suspecting you[c:00cf:0800]...[c:00cf:0200] It is my duty to guide young people onto the right path, [wait:30]and, well[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "en": "\"I wasn't smoking.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000600][wait:20]\"[c:00cf:0100]Ah, [wait:10]no, [wait:30]I never suspected you for a moment[c:00cf:0800]...[c:00cf:0200] It is my duty to guide young people onto the right path, [wait:30]and, well[c:00cf:0800]...[c:00cf:0200]\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -20395,7 +20395,7 @@
   ],
   "max": null,
   "jp": "ぼくは呪いの正体を知るため口を開いた㊤㊥㊦[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]今も生徒がコックリさんを続けている[c:006a:01008611][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]２年前の事故が事故でない可能性[c:006a:01008711][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]２年前の事故が事故でない可能性[c:006a:01008711][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
-  "en": "To learn what the curse really was, I spoke up--[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Students still play Kokkuri-san[c:006a:01008611][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Maybe it was no accident[c:006a:01008711][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Maybe it was no accident[c:006a:01008711][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
+  "en": "To learn what the curse really was, I spoke up--[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Students still play Kokkuri-san[c:006a:01008611][c:00d9:0e00][c:006b][/choice][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Maybe it was no accident two years ago[c:006a:01008711][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Maybe it was no accident two years ago[c:006a:01008711][c:00d9:0e00][c:006b][/choice][c:006d][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:006c:000201000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
   "status": "translated",
   "notes": ""
  },
@@ -24033,7 +24033,7 @@
   ],
   "max": null,
   "jp": "呪いを安易に信じるつもりはなかったが、[n]この事態を他にどう説明しろというのだ。[p]",
-  "en": "I had no intention of lightly believing in curses, but how else was I supposed to explain this?[p]",
+  "en": "I wasn't about to believe in curses so readily, but how else was I supposed to explain this?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -24356,7 +24356,7 @@
   ],
   "max": null,
   "jp": "狐塚は無残[c:0388:18006400]な姿に変貌していた。[w]「こりゃ、ひどいですな[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "The Fox Mound had been changed into [c:0388:18006400]a pitiful sight.[w]\"This is terrible, sir[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "en": "The Fox Mound was now [c:0388:18006400]a pitiful sight.[w]\"This is terrible, sir[c:00cf:0800]...[c:00cf:0200]\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27195,7 +27195,7 @@
   ],
   "max": null,
   "jp": "「最近になって突然怪異現象が起こるというのはどうも不自[n]然だ。[pause:00000000]呪いを引き起こす何らかのきっかけがあったのなら話[n]は別だが・・・・・・」[p]",
-  "en": "\"It's unnatural for supernatural phenomena to start happening all of a sudden, just recently. [pause:00000000]Unless, of course, there was something that triggered the curse...\"[p]",
+  "en": "\"It's odd that these supernatural phenomena should have started so suddenly after all this time. [pause:00000000]Unless, of course, something triggered the curse...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27994,7 +27994,7 @@
   ],
   "max": null,
   "jp": "いくら校則を作ったところで多感な時期の少年少女を[n]押さえつけることはできない。[p]",
-  "en": "Make as many school rules as you like, you can't hold down boys and girls at such an impressionable age.[p]",
+  "en": "No matter how many school rules you make, you can't keep boys and girls in check at such an impressionable age.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -30442,7 +30442,7 @@
   ],
   "max": null,
   "jp": "「目の前で起こった出来事がどんなに非現実的なことでも、[n]それに向き合って解決しようとしている。[pause:00000000]頭の固い連中には[n]到底できないことだ。[pause:00000000]俺の助手にしたいくらいさ」[p]",
-  "en": "\"No matter how unreal it all seems, you face what's right in front of you and try to make sense of it. [pause:00000000]That's more than those hardheads could ever manage. [pause:00000000]You're good enough to be my assistant.\"[p]",
+  "en": "\"No matter how unreal it all seems, you face what's right in front of you and try to make sense of it. [pause:00000000]That's more than those hardheads could ever manage. [pause:00000000]I'm tempted to take you on as my assistant.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -31683,7 +31683,7 @@
   ],
   "max": null,
   "jp": "「日本語に訳すと『人狼症』。[w]これは獣化妄想とも呼ばれ、自分がケダモノになってしまう[n]という妄想に取りつかれる病だ」[p]",
-  "en": "\"In plain language, 'werewolf syndrome.'[w]It's also called the delusion of turning into an animal: a sickness in which you're gripped by the delusion that you are becoming a beast.\"[p]",
+  "en": "\"In Japanese, the term means 'werewolf syndrome.'[w]It's also known as zoanthropy, a disorder in which you're obsessed with the idea of turning into a beast.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -32040,7 +32040,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00011008][slot:a1734][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:006a:00011108][slot:a1780][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][c:006b]「蘭学者[wait:30]・司馬江漢[c:006a:00011008][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01001008][c:006b]の『春波楼筆記』[c:006a:00011108][c:00cb][c:0515:5e1f000001000000000000000000000000000000][c:0321:01001108][c:006b]には人を操った狐の[n]ことが記されている」[p]",
-  "en": "[c:006a:00011008][slot:a1734][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:006a:00011108][slot:a1780][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][c:006b]\"The 'Shunparo Hikki'[wait:30] by Shiba Kokan[c:006a:00011008][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01001008][c:006b], the scholar of Dutch learning,[c:006a:00011108][c:00cb][c:0515:5e1f000001000000000000000000000000000000][c:0321:01001108][c:006b] tells of a fox that manipulated people.\"[p]",
+  "en": "[c:006a:00011008][slot:a1734][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:006a:00011108][slot:a1780][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][c:006b]\"The scholar of Dutch learning [wait:30]Shiba Kokan[c:006a:00011008][c:00cb][c:0515:5e1f000000000000000000000000000000000000][c:0321:01001008][c:006b] wrote in his 'Shunparo Hikki'[c:006a:00011108][c:00cb][c:0515:5e1f000001000000000000000000000000000000][c:0321:01001108][c:006b] about a fox that controlled people.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -32261,7 +32261,7 @@
   ],
   "max": null,
   "jp": "人見さんの言葉には鋭い[rb:とげ]棘[/rb]があった。[p]",
-  "en": "There was a sharp thorn in Hitomi-san's words.[p]",
+  "en": "There was a sharp edge to Hitomi-san's words.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -33094,7 +33094,7 @@
   ],
   "max": null,
   "jp": "夕日が赤々と校舎を照らす。[w]私立花峯高校の生徒たちは午後の授業を終え、部活の[n]ある生徒以外は下校を始めていた。[p]",
-  "en": "The setting sun lit the school building a deep red.[w]Afternoon classes were over at Hanamine High School, and all but the students with club activities had started for home.[p]",
+  "en": "The setting sun lit the school building a deep red.[w]Afternoon classes were over at Hanamine High School, a private school, and all but the students with club activities had started for home.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -33485,7 +33485,7 @@
   ],
   "max": null,
   "jp": "「け、[wait:10]刑事さん[c:00cf:0800]・・・・・・[c:00cf:0200]？ [pause:00000000]この人たち、警察の人なの[c:00cf:0800]・・・・・・[c:00cf:0200]？」[w]見知らぬ少女が怯えきった表情で、あとずさりする。[p]",
-  "en": "\"D-[wait:10]Detective[c:00cf:0800]...[c:00cf:0200]? [pause:00000000]These people are from the police[c:00cf:0800]...[c:00cf:0200]?\"[w]A girl I had never met backed away, looking utterly terrified.[p]",
+  "en": "\"D-[wait:10]Detective[c:00cf:0800]...[c:00cf:0200]? [pause:00000000]These people are from the police[c:00cf:0800]...[c:00cf:0200]?\"[w]The girl I didn't recognize backed away, looking utterly terrified.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -38143,7 +38143,7 @@
   ],
   "max": null,
   "jp": "手をこまねいて待っているわけにはいかない。[w]次の事件を未然に防ぐためにも護衛と称して彼女たちを[n]見張る必要があった。[p]",
-  "en": "We couldn't just stand by and wait.[w]To prevent the next incident before it happened, we needed to keep watch on them under the name of protection.[p]",
+  "en": "We couldn't just stand by and wait.[w]To prevent another incident, we needed to keep watch on them under the guise of protecting them.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -38670,7 +38670,7 @@
   ],
   "max": null,
   "jp": "それが状況証拠のみでの疑惑に基づく張り込みなら、[n]なおさらのことだ。[p]",
-  "en": "All the more so when it's a stakeout based on nothing but circumstantial suspicion.[p]",
+  "en": "All the more so when your suspicions rest entirely on circumstantial evidence.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39044,7 +39044,7 @@
   ],
   "max": null,
   "jp": "それが状況証拠のみでの疑惑に基づく張り込みなら、[n]なおさらのことだ。[p]",
-  "en": "All the more so when it's a stakeout based on nothing but circumstantial suspicion.[p]",
+  "en": "All the more so when your suspicions rest entirely on circumstantial evidence.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39622,7 +39622,7 @@
   ],
   "max": null,
   "jp": "それが状況証拠のみでの疑惑に基づく張り込みなら、[n]なおさらのことだ。[p]",
-  "en": "All the more so when it's a stakeout based on nothing but circumstantial suspicion.[p]",
+  "en": "All the more so when your suspicions rest entirely on circumstantial evidence.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -40047,7 +40047,7 @@
   ],
   "max": null,
   "jp": "携帯の液晶に表示されたのは『通知不可能』の５文字。[w]通知不可能の電話なんて、そうそうかかってくるものでは[n]ない。[p]",
-  "en": "The words on the cell phone's screen were 'Unavailable.'[w]Calls with an unavailable number don't come in every day.[p]",
+  "en": "My cell phone displayed a single word, 'Unavailable.'[w]Calls with an unavailable number don't come in every day.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -40914,7 +40914,7 @@
   ],
   "max": null,
   "jp": "私立花峯高校は休校になった。[w]３人目の犠牲者が出たのだ。[w]そろそろマスコミを抑えるのも限界かもしれない。[p]",
-  "en": "Hanamine High School was closed until further notice.[w]There had been a third victim.[w]We might soon reach the limit of how long we could keep the media under control.[p]",
+  "en": "Private Hanamine High School was closed until further notice.[w]There had been a third victim.[w]We might not be able to keep the media at bay much longer.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -43158,7 +43158,7 @@
   ],
   "max": null,
   "jp": "「亡くなった女生徒たちはコックリさんに殺されるかもしれ[n]ないという精神的圧力に支配されていました」[c:0321:0100df02][c:0321:0100e602][p]",
-  "en": "\"The girls who died were in the grip of a mental pressure: the fear that they might be killed by Kokkuri-san.\"[c:0321:0100df02][c:0321:0100e602][p]",
+  "en": "\"The girls who died were consumed by the fear that Kokkuri-san might kill them.\"[c:0321:0100df02][c:0321:0100e602][p]",
   "status": "translated",
   "notes": ""
  },
@@ -43311,7 +43311,7 @@
   ],
   "max": null,
   "jp": "「亡くなった女生徒たちはコックリさんに殺されるかもしれ[n]ないという精神的圧力に支配されていました」[c:0321:0100e602][c:0321:0100df02][p]",
-  "en": "\"The girls who died were in the grip of a mental pressure: the fear that they might be killed by Kokkuri-san.\"[c:0321:0100e602][c:0321:0100df02][p]",
+  "en": "\"The girls who died were consumed by the fear that Kokkuri-san might kill them.\"[c:0321:0100e602][c:0321:0100df02][p]",
   "status": "translated",
   "notes": ""
  },
@@ -44552,7 +44552,7 @@
   ],
   "max": null,
   "jp": "携帯の液晶に表示されたのは『通知不可能』の５文字。[w]通知不可能の電話なんて、そうそうかかってくるものでは[n]ない。[p]",
-  "en": "The words on the cell phone's screen were 'Unavailable.'[w]Calls with an unavailable number don't come in every day.[p]",
+  "en": "My cell phone displayed a single word, 'Unavailable.'[w]Calls with an unavailable number don't come in every day.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -45028,7 +45028,7 @@
   ],
   "max": null,
   "jp": "私立花峯高校は休校になった。[w]３人目の犠牲者が出たのだ。[w]そろそろマスコミを抑えるのも限界かもしれない。[p]",
-  "en": "Hanamine High School was closed until further notice.[w]There had been a third victim.[w]We might soon reach the limit of how long we could keep the media under control.[p]",
+  "en": "Private Hanamine High School was closed until further notice.[w]There had been a third victim.[w]We might not be able to keep the media at bay much longer.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -50366,7 +50366,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・埋め立てられたはずの地下５階から、時折、[n]話し声が聞こえたり、電話のベルが聞こえたり[n]するらしい」[p]",
-  "en": "\"...They say that every now and then, you can hear voices, or a telephone ringing, from the basement level 5 that was supposed to have been filled in.\"[p]",
+  "en": "\"...They say that every now and then, you can hear voices or a telephone ringing down on basement level 5, even though it's supposed to have been filled in.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -50519,7 +50519,7 @@
   ],
   "max": null,
   "jp": "競馬中継？[w]警視庁内の一室にはふさわしくないＢＧＭだ。[p]",
-  "en": "A horse race?[w]It was hardly fitting background music for a room inside the Metropolitan Police.[p]",
+  "en": "A horse race?[w]It was hardly fitting background music for a room inside police headquarters.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -50740,7 +50740,7 @@
   ],
   "max": null,
   "jp": "「ここ、警視庁ですよね？」[w]自分でもマヌケな質問だと思ったが確認せずにはいられ[n]なかった。[p]",
-  "en": "\"This is the Metropolitan Police, isn't it?\"[w]It was a stupid question, even to my own ears, but I couldn't help making sure.[p]",
+  "en": "\"This is police headquarters, isn't it?\"[w]It was a stupid question, even to my own ears, but I couldn't help making sure.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -50757,7 +50757,7 @@
   ],
   "max": null,
   "jp": "「一応な」[w]一応、警視庁らしい。[p]",
-  "en": "\"More or less.\"[w]More or less, it seemed, this was the Metropolitan Police.[p]",
+  "en": "\"More or less.\"[w]More or less, it seemed, this was police headquarters.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -51658,7 +51658,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・埋め立てられたはずの地下５階から、[n]時折、話し声が聞こえたり、電話のベルが聞こえたり[n]するらしい」[p]",
-  "en": "\"...They say that every now and then, you can hear voices, or a telephone ringing, from the basement level 5 that was supposed to have been filled in.\"[p]",
+  "en": "\"...They say that every now and then, you can hear voices or a telephone ringing down on basement level 5, even though it's supposed to have been filled in.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -51811,7 +51811,7 @@
   ],
   "max": null,
   "jp": "競馬中継？[w]警視庁内の一室にはふさわしくないＢＧＭだ。[p]",
-  "en": "A horse race?[w]It was hardly fitting background music for a room inside the Metropolitan Police.[p]",
+  "en": "A horse race?[w]It was hardly fitting background music for a room inside police headquarters.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -52032,7 +52032,7 @@
   ],
   "max": null,
   "jp": "「ここ、[wait:30]警視庁ですよね？」[w]自分でもマヌケな質問だと思ったが確認せずにはいられ[n]なかった。[p]",
-  "en": "\"This is [wait:30]the Metropolitan Police, isn't it?\"[w]It was a stupid question, even to my own ears, but I couldn't help making sure.[p]",
+  "en": "\"This is [wait:30]police headquarters, isn't it?\"[w]It was a stupid question, even to my own ears, but I couldn't help making sure.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -52049,7 +52049,7 @@
   ],
   "max": null,
   "jp": "「一応な」[w]一応、[wait:30]警視庁らしい。[p]",
-  "en": "\"More or less.\"[w]More or less, [wait:30]it seemed, this was the Metropolitan Police.[p]",
+  "en": "\"More or less.\"[w]More or less, [wait:30]it seemed, this was police headquarters.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -53239,7 +53239,7 @@
   ],
   "max": null,
   "jp": "「それに崎田美佐の件はどうなるのですか？[wait:40][n]信仰ではなく、崎田を死なせてしまった[var:9e0e]と[n]考えたほうがスムーズではありませんか？」[p]",
-  "en": "\"Besides, where does that leave Misa Sakita, sir? [wait:40]Would it not make more sense to attribute their actions to [var:9e0e] over Sakita's death rather than faith?\"[p]",
+  "en": "\"Besides, where does that leave Misa Sakita, sir? [wait:40]Would it not make more sense to attribute their actions to [var:9e0e] over having caused Sakita's death rather than faith?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -53290,7 +53290,7 @@
   ],
   "max": null,
   "jp": "「押忍。[wait:30]ですが、そこまで追い詰めるには何らかの決定的な[n]『刺激』があったと思われます」[p]",
-  "en": "\"Osu. [wait:30]However, to corner them to that extent, sir, I believe there must have been some decisive 'stimulus.'\"[p]",
+  "en": "\"Osu! [wait:30]However, I believe it would have taken some decisive 'stimulus' to drive them that far, sir.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -53460,7 +53460,7 @@
   ],
   "max": null,
   "jp": "「血の儀式は、死んだ崎田美佐の[var:910e]を信じさせる[n]ための儀式だったんですよ。[w]そして一人目の犠牲者・長谷部成美が[n]飛び降り自殺をした」[p]",
-  "en": "\"The blood ritual was a ritual to make them believe in the [var:910e] of the dead Misa Sakita.[w]And then the first victim, Narumi Hasebe, jumped to her death.\"[p]",
+  "en": "\"The blood ritual was meant to convince them that Misa Sakita was taking her [var:910e] from beyond the grave.[w]And then the first victim, Narumi Hasebe, jumped to her death.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -53681,7 +53681,7 @@
   ],
   "max": null,
   "jp": "「第１の被害者・長谷部成美の自殺は、死んだ崎田美佐の[n][var:910e]を信じさせるための刺激だったんですよ」[p]",
-  "en": "\"The suicide of the first victim, Narumi Hasebe, was a stimulus to make them believe in the [var:910e] of the dead Misa Sakita.\"[p]",
+  "en": "\"The suicide of the first victim, Narumi Hasebe, was the stimulus that made them believe Misa Sakita was taking her [var:910e] from beyond the grave.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -53987,7 +53987,7 @@
   ],
   "max": null,
   "jp": "単純な消去法ではあるが、今回の事件に深く関わり、なお[n]かつ死んだ女生徒たちとコックリさんをしていた堀川麻里[n]が最も犯人に近い。[p]",
-  "en": "It was a simple process of elimination, but the person closest to being the culprit was Mari Horikawa, who was deeply involved in this case and who had, moreover, played Kokkuri-san with the dead girls.[p]",
+  "en": "By a simple process of elimination, the most likely suspect was Mari Horikawa. She was deeply involved in the case and had played Kokkuri-san with the dead girls.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -54106,7 +54106,7 @@
   ],
   "max": null,
   "jp": "「押忍、[wait:10]わかっております！[w]しかし、次に何をするべきかはわかりました。[w]犯人の次の狙いは㊤㊥㊦」[p]",
-  "en": "\"Osu, [wait:10]I understand, sir![w]However, I now know what we must do next.[w]The culprit's next target is--\"[p]",
+  "en": "\"Osu! [wait:10]I understand, sir![w]However, I now know what we must do next.[w]The culprit's next target is--\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -54157,7 +54157,7 @@
   ],
   "max": null,
   "jp": "崎田美佐の死にもっとも心を痛めたのは彼だ。[w]それは今もなお狐塚へと足を運ぶ姿から容易に[n]読み取れる。[p]",
-  "en": "The one whom Misa Sakita's death had hurt the most was him.[w]That was easy to read from the way he still made his visits to the Fox Mound, even now.[p]",
+  "en": "No one had taken Misa Sakita's death harder than he had.[w]I could tell from the way he still visited the Fox Mound even now.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -54225,7 +54225,7 @@
   ],
   "max": null,
   "jp": "「押忍、わかりました。[w]では、野沢翔太の身柄を確保しますか？」[p]",
-  "en": "\"Osu, understood, sir.[w]Then shall we take Shota Nozawa into custody?\"[p]",
+  "en": "\"Osu! Understood, sir.[w]Then shall we take Shota Nozawa into custody?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -56231,7 +56231,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証２】[n][c:00cf:0200]しかし、実際には３人もの女生徒が自殺を遂げた。[p]",
-  "en": "[c:00cf:0000]Deduction 2[n][c:00cf:0200]But in reality, as many as three girls committed suicide.[p]",
+  "en": "[c:00cf:0000]Deduction 2[n][c:00cf:0200]And yet three girls had actually committed suicide.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -56741,7 +56741,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0000]【検証３】[n][c:00cf:0200]だが、その推理はこれまで科学的に捜査を進めて[n]きた自分自身を否定することになってしまう。[p]",
-  "en": "[c:00cf:0000]Deduction 3[n][c:00cf:0200]But that theory would mean denying myself, after I've pursued this investigation scientifically all along.[p]",
+  "en": "[c:00cf:0000]Deduction 3[n][c:00cf:0200]But accepting that theory would mean turning my back on the scientific approach I'd taken throughout the investigation.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -58152,7 +58152,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・埋め立てられたはずの地下５階から、時折、[n]話し声が聞こえたり、電話のベルが聞こえたりするらしい」[p]",
-  "en": "\"...They say that every now and then, you can hear voices, or a telephone ringing, from the basement level 5 that was supposed to have been filled in.\"[p]",
+  "en": "\"...They say that every now and then, you can hear voices or a telephone ringing down on basement level 5, even though it's supposed to have been filled in.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -58305,7 +58305,7 @@
   ],
   "max": null,
   "jp": "競馬中継？[w]警視庁内の一室にはふさわしくないＢＧＭだ。[p]",
-  "en": "A horse race?[w]It was hardly fitting background music for a room inside the Metropolitan Police.[p]",
+  "en": "A horse race?[w]It was hardly fitting background music for a room inside police headquarters.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -58526,7 +58526,7 @@
   ],
   "max": null,
   "jp": "「ここ、[wait:30]警視庁ですよね？」[w]自分でもマヌケな質問だと思ったが確認せずにはいられ[n]なかった。[p]",
-  "en": "\"This is [wait:30]the Metropolitan Police, isn't it?\"[w]It was a stupid question, even to my own ears, but I couldn't help making sure.[p]",
+  "en": "\"This is [wait:30]police headquarters, isn't it?\"[w]It was a stupid question, even to my own ears, but I couldn't help making sure.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -58543,7 +58543,7 @@
   ],
   "max": null,
   "jp": "「一応な」[w]一応、[wait:30]警視庁らしい。[p]",
-  "en": "\"More or less.\"[w]More or less, [wait:30]it seemed, this was the Metropolitan Police.[p]",
+  "en": "\"More or less.\"[w]More or less, [wait:30]it seemed, this was police headquarters.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -59478,7 +59478,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・埋め立てられたはずの地下５階から、時折、[n]話し声が聞こえたり、電話のベルが聞こえたりするらしい」[p]",
-  "en": "\"...They say that every now and then, you can hear voices, or a telephone ringing, from the basement level 5 that was supposed to have been filled in.\"[p]",
+  "en": "\"...They say that every now and then, you can hear voices or a telephone ringing down on basement level 5, even though it's supposed to have been filled in.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -59631,7 +59631,7 @@
   ],
   "max": null,
   "jp": "競馬中継？[w]警視庁内の一室にはふさわしくないＢＧＭだ。[p]",
-  "en": "A horse race?[w]It was hardly fitting background music for a room inside the Metropolitan Police.[p]",
+  "en": "A horse race?[w]It was hardly fitting background music for a room inside police headquarters.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -59852,7 +59852,7 @@
   ],
   "max": null,
   "jp": "「ここ、[wait:30]警視庁ですよね？」[w]自分でもマヌケな質問だと思ったが確認せずにはいられ[n]なかった。[p]",
-  "en": "\"This is [wait:30]the Metropolitan Police, isn't it?\"[w]It was a stupid question, even to my own ears, but I couldn't help making sure.[p]",
+  "en": "\"This is [wait:30]police headquarters, isn't it?\"[w]It was a stupid question, even to my own ears, but I couldn't help making sure.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -59869,7 +59869,7 @@
   ],
   "max": null,
   "jp": "「一応な」[w]一応、[wait:30]警視庁らしい。[p]",
-  "en": "\"More or less.\"[w]More or less, [wait:30]it seemed, this was the Metropolitan Police.[p]",
+  "en": "\"More or less.\"[w]More or less, [wait:30]it seemed, this was police headquarters.[p]",
   "status": "translated",
   "notes": ""
  },

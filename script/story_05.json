@@ -2902,7 +2902,7 @@
   ],
   "max": null,
   "jp": "もう美久のことは、ある程度、吹っ切れたなんてことは[n]ないだろうが・・・・・・[pause:00000000]今は淳子の心境に合わせよう。[w]「・・・そうだな・・・淳子が行きたいなら・・・」[p]",
-  "en": "I doubted she'd gotten over Miku already, not even partly... [pause:00000000]but for now, I'd go along with how Atsuko felt.[w]\"...Okay... If you want to go, Atsuko...\"[p]",
+  "en": "I couldn't imagine she'd even begun to get over losing Miku... [pause:00000000]but for now, I'd go along with how Atsuko felt.[w]\"...Okay... If you want to go, Atsuko...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3038,7 +3038,7 @@
   ],
   "max": null,
   "jp": "そう、確実なことはわからない。[w]大体、さとるくんに何も教えてもらえなかったから美久は[n]死んだという田井野の推論は非科学的すぎる。[p]",
-  "en": "Right, I didn't know anything for certain.[w]Besides, Taino's theory that Miku had died because Satoru-kun wouldn't tell her anything was far too unscientific.[p]",
+  "en": "Right, I didn't know anything for certain.[w]Besides, Taino's theory that Miku had died because Satoru-kun hadn't told her anything was far too unscientific.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4109,7 +4109,7 @@
   ],
   "max": null,
   "jp": "「お前ら・・・余り危険なマネはするなよ」[w][c:01f7:8080800014000300][c:01f7:8080808014000400][wait:20]「そうよ、夏休みだからって羽根を伸ばし過ぎると[n]危険な目に遭いかねないからね」[p]",
-  "en": "\"You kids... Don't you go doing anything too dangerous!\"[w][c:01f7:8080800014000300][c:01f7:8080808014000400][wait:20]\"That's right. Just because it's summer vacation, if you let yourselves go too much, you could end up in danger.\"[p]",
+  "en": "\"You kids... Don't you go doing anything too dangerous!\"[w][c:01f7:8080800014000300][c:01f7:8080808014000400][wait:20]\"That's right. It's summer vacation, but if you get too carried away, you could find yourselves in danger.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7390,7 +7390,7 @@
   ],
   "max": null,
   "jp": "それよりも美久[|]の遺体[|]が無くなったというのは[n]俺の常識からは考えられない出来事だ・・・[p]",
-  "en": "Never mind that. Miku's [|]body[|] going missing was something my common sense couldn't begin to conceive of...[p]",
+  "en": "Never mind that. The very idea that Miku's [|]body[|] could go missing defied everything I knew about the world...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7747,7 +7747,7 @@
   ],
   "max": null,
   "jp": "「じゃあ、気をつけて帰りなさい」[w][c:01f7:8080808014000000][c:01f7:8080800014000500][wait:20]「はい、わっかりました！」[w]田井野は完全に父さんに心酔しているようだ。[p]",
-  "en": "\"Well then, take care on your way home.\"[w][c:01f7:8080808014000000][c:01f7:8080800014000500][wait:20]\"Yes, sir! Will do!\"[w]Taino had apparently become a complete admirer of Dad's.[p]",
+  "en": "\"Well then, take care on your way home.\"[w][c:01f7:8080808014000000][c:01f7:8080800014000500][wait:20]\"Yes, sir! Will do!\"[w]Taino seemed to be completely in awe of Dad.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7985,7 +7985,7 @@
   ],
   "max": null,
   "jp": "俺は㊤㊥㊦[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0322:01000700][c:0324:0709][c:0066][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]父親の仕事について聞く[c:006a:0100b212][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]父親の仕事について聞く[c:006a:0100b212][c:00d9:0e00][c:006b][/choice][c:006d][c:00d6:4800][choice:0000000000000000]今回の事件について聞く[c:006a:0100b312][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]混乱してきたので寝よう・・・・・・[c:006a:0100b412][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "I decided to--[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0322:01000700][c:0324:0709][c:0066][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Ask about Dad's work[c:006a:0100b212][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Ask about Dad's work[c:006a:0100b212][c:00d9:0e00][c:006b][/choice][c:006d][c:00d6:4800][choice:0000000000000000]Ask about this case[c:006a:0100b312][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Get some sleep, I'm confused...[c:006a:0100b412][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "I decided to--[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0322:01000700][c:0324:0709][c:0066][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Ask about Dad's work[c:006a:0100b212][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Ask about Dad's work[c:006a:0100b212][c:00d9:0e00][c:006b][/choice][c:006d][c:00d6:4800][choice:0000000000000000]Ask about this case[c:006a:0100b312][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Get some sleep to clear my head...[c:006a:0100b412][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -8767,7 +8767,7 @@
   ],
   "max": null,
   "jp": "「え？」[w]突然、父さんに呼び止められた。[p][c:01f5:69132800][c:01f9:00000000b000100100002800][c:01f8:b000100100002800][c:01f6:f00000007e2700002800][c:01f7:0000000000002800][c:01f7:8080808032002800][c:01f7:4040408032000a00][wait:100]",
-  "en": "\"Huh?\"[w]Out of nowhere, Dad had called me to a stop.[p][c:01f5:69132800][c:01f9:00000000b000100100002800][c:01f8:b000100100002800][c:01f6:f00000007e2700002800][c:01f7:0000000000002800][c:01f7:8080808032002800][c:01f7:4040408032000a00][wait:100]",
+  "en": "\"Huh?\"[w]Dad had suddenly called out to me, stopping me in my tracks.[p][c:01f5:69132800][c:01f9:00000000b000100100002800][c:01f8:b000100100002800][c:01f6:f00000007e2700002800][c:01f7:0000000000002800][c:01f7:8080808032002800][c:01f7:4040408032000a00][wait:100]",
   "status": "translated",
   "notes": ""
  },
@@ -8937,7 +8937,7 @@
   ],
   "max": null,
   "jp": "「おう！ 集まっているね～！」[w][rb:のんき]暢気[/rb]な声が背中に響いた。[w][c:01f7:0000000014000900][c:01f7:8080808014000000]振り返ると、そこには田井野が立っている。[p]",
-  "en": "\"Hey! The gang's all here, I see!\"[w]a carefree voice rang out behind me.[w][c:01f7:0000000014000900][c:01f7:8080808014000000]When I turned around, there stood Taino.[p]",
+  "en": "\"Hey! The gang's all here, I see!\"[w]A carefree voice rang out behind me.[w][c:01f7:0000000014000900][c:01f7:8080808014000000]When I turned around, there stood Taino.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10705,7 +10705,7 @@
   ],
   "max": null,
   "jp": "それにしては、『さとるくん』に関して、[n]あんなにムキになっていた・・・・・・[p]",
-  "en": "For someone like that, he'd gotten awfully worked up over 'Satoru-kun'...[p]",
+  "en": "For someone who supposedly didn't care, he'd gotten awfully worked up over 'Satoru-kun'...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11181,7 +11181,7 @@
   ],
   "max": null,
   "jp": "田井野が消えたのは確かこの辺りだったな。[p]",
-  "en": "It was somewhere around here that Taino had vanished, I was sure of it.[p]",
+  "en": "I was sure this was somewhere around the spot where Taino had vanished.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11317,7 +11317,7 @@
   ],
   "max": null,
   "jp": "「だから！ 今から蔓を降ろすから・・・・・・[n]それにつかまってみてくれ！」[w]「わ、わかったさ～！！」[p]",
-  "en": "\"I said, I'm going to lower a vine to you now... so try grabbing on to it!\"[w]\"O-Okay, I heee ar you!!\"[p]",
+  "en": "\"I said, I'm going to lower a vine to you now... so try grabbing on to it!\"[w]\"O-Okaaay!!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15006,7 +15006,7 @@
   ],
   "max": null,
   "jp": "森の中・・・・・・？[w]森の中で見たのは美久の無残な姿だ・・・・・・。[p]",
-  "en": "In the woods...?[w]What I'd seen in the woods was Miku, in that cruel state...[p]",
+  "en": "In the woods...?[w]I'd seen Miku's body there. It was a gruesome sight...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16213,7 +16213,7 @@
   ],
   "max": null,
   "jp": "真実は裏返したところにある・・・[w]そう考えると、響子先生が視線の主だったとしても[n]おかしくはない。[p]",
-  "en": "The truth lies on the reverse side...[w]Seen that way, it wouldn't be strange if Ms. Kyoko were the owner of that gaze.[p]",
+  "en": "Sometimes you have to turn things around to see the truth...[w]Seen that way, it wouldn't be strange if Ms. Kyoko were the one behind that gaze.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16536,7 +16536,7 @@
   ],
   "max": null,
   "jp": "あ、そう言えば・・・田井野が言っていたっけ・・・[n]どうして電話番号の主はあんな仕掛けを・・・と？[p]",
-  "en": "Oh, come to think of it... Taino had said something, hadn't he...? Why would the owner of the phone number go to such lengths...?[p]",
+  "en": "Oh, right... What was it Taino had asked...? Why would the owner of that number go to all the trouble of setting that up...?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -17029,7 +17029,7 @@
   ],
   "max": null,
   "jp": "[c:02bd:0000000000000000][c:0193:80808080c8000000][wait:250][c:01f7:8080808032008500][wait:100]それ以来、淳子の意識は回復していない。[p]",
-  "en": "[c:02bd:0000000000000000][c:0193:80808080c8000000][wait:250][c:01f7:8080808032008500][wait:100]Since then, Atsuko has not regained consciousness.[p]",
+  "en": "[c:02bd:0000000000000000][c:0193:80808080c8000000][wait:250][c:01f7:8080808032008500][wait:100]Atsuko hadn't regained consciousness since that night.[p]",
   "status": "translated",
   "notes": ""
  },

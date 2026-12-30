@@ -170,11 +170,73 @@ def frame_count(pmf):
     return sum(not line.startswith(b"#") for line in r.stdout.splitlines())
 
 
-def drop_version(unit):
-    """An access unit without x264's version string (SEI type 5)."""
+def nals(unit):
+    """An access unit split at its start codes."""
     at = [m.start() - (m.start() > 0 and unit[m.start() - 1] == 0) for m in re.finditer(b"\0\0\1", unit)]
-    parts = [unit[a:b] for a, b in zip(at, at[1:] + [len(unit)])]
-    return b"".join(p for p in parts if not (p.lstrip(b"\0")[1] & 31 == 6 and p.lstrip(b"\0")[2] == 5))
+    return [unit[a:b] for a, b in zip(at, at[1:] + [len(unit)])]
+
+
+def kind(nal):
+    return nal.lstrip(b"\0")[1] & 31
+
+
+def sps_bits(nal):
+    """(start code and NAL header, the SPS's bits without the stop bit)."""
+    at = nal.index(b"\1") + 2
+    rbsp = nal[at:].replace(b"\0\0\3", b"\0\0")
+    return nal[:at], "".join(f"{b:08b}" for b in rbsp).rstrip("0")[:-1]
+
+
+def vui_at(bits):
+    """The bit after vui_parameters_present_flag of a Main profile SPS."""
+    pos = 24                                    # profile, constraint flags, level
+
+    def u(n):
+        nonlocal pos
+        pos += n
+        return int(bits[pos - n:pos], 2)
+
+    def ue():
+        n = 0
+        while not u(1):
+            n += 1
+        return (1 << n) - 1 + (u(n) if n else 0)
+    ue(), ue()                                  # sps id, frame number bits
+    if ue() == 0:                               # picture order count type
+        ue()
+    ue(), u(1), ue(), ue()                      # reference frames, gaps, size
+    if not u(1):                                # frames only
+        u(1)
+    u(1)                                        # direct 8x8
+    if u(1):                                    # cropping
+        ue(), ue(), ue(), ue()
+    if u(1) != 1:
+        raise ValueError("SPS without VUI")
+    return pos
+
+
+def graft_vui(sps, model):
+    head, bits = sps_bits(sps)
+    other = sps_bits(model)[1]
+    bits = bits[:vui_at(bits)] + other[vui_at(other):] + "1"
+    bits += "0" * (-len(bits) % 8)
+    raw = int(bits, 2).to_bytes(len(bits) // 8, "big")
+    return head + re.sub(b"\0\0(?=[\0-\3])", b"\0\0\3", raw)
+
+
+def as_original(unit, model):
+    """An access unit of x264's under the original's timing: its VUI in the SPS and its SEIs in place of x264's.
+    PPSSPP stops the movie at a keyframe whose SEIs are written for another VUI than the stream opened with."""
+    theirs, out = nals(model), []
+    for nal in nals(unit):
+        if kind(nal) == 6:
+            continue
+        if kind(nal) == 7:
+            nal = graft_vui(nal, next(x for x in theirs if kind(x) == 7))
+        if kind(nal) in (1, 5):
+            out += [x for x in theirs if kind(x) == 6]
+        out.append(nal)
+    return b"".join(out)
 
 
 def encode(frames, crf, tune=None):
@@ -185,7 +247,7 @@ def encode(frames, crf, tune=None):
                "-preset", "veryslow", *(("-tune", tune) if tune else ()), "-crf", str(crf), "-maxrate", "3000k",
                "-bufsize", "3000k", "-x264-params", X264, "-f", "h264", str(out),
                input=np.ascontiguousarray(frames).tobytes())
-        units = [drop_version(u) for u in access_units(out.read_bytes())]
+        units = access_units(out.read_bytes())
     if len(units) != len(frames):
         raise ValueError(f"{len(units)} access units for {len(frames)} frames")
     return units
@@ -194,9 +256,10 @@ def encode(frames, crf, tune=None):
 def fit(old, frames, tune=None):
     """(new packs of a GOP, crf): the best quality of the CRF range that fits the old packs."""
     low, high, best = *CRF, None
+    models = access_units(video(old))
     while low < high:
         crf = low if best is None and low == CRF[0] else (low + high) // 2      # the best often fits at once
-        data = refill(old, encode(frames, crf, tune))
+        data = refill(old, [as_original(u, m) for u, m in zip(encode(frames, crf, tune), models, strict=True)])
         if data:
             best, high = data, crf
         else:
@@ -252,6 +315,10 @@ def problems(old, new):
         at += n
     if len(units) != at or frame_count(new) != at:
         bad.append("frames are missing")
+    for n, (x, y) in enumerate(zip(access_units(video(a)), units)):
+        if [p for p in nals(x) if kind(p) == 6] != [p for p in nals(y) if kind(p) == 6]:
+            bad.append(f"frame {n}: not the original's SEIs")
+            break
     return bad
 
 

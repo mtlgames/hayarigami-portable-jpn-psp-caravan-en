@@ -16,7 +16,7 @@ from tools import build  # noqa: E402
 @pytest.mark.skipif(not ROM.is_file(), reason="needs the dump in rom/")
 def test_identity(tmp_path):
     output = tmp_path / "identity.iso"
-    build.build(output)
+    build.build(output, identity=True)
     assert output.stat().st_size == ROM.stat().st_size
 
 

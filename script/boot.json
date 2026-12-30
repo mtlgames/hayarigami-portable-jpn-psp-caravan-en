@@ -991,7 +991,7 @@
   ],
   "max": null,
   "jp": "みんな色々な人と、お互いメール[0D][0A]しあってると思うんだけど、時々[0D][0A]思いませんか？　この返信って、[0D][0A]本当に、本人が書いて送って[0D][0A]いるのかなって・・・",
-  "en": "We all trade messages with all sorts of people, but don't you ever wonder? Did the person you think you're talking to really write that reply...?",
+  "en": "We all trade messages with all sorts of people, but don't you ever wonder? Did the person you think you're talking to really write and send that reply...?",
   "status": "translated",
   "notes": ""
  },
@@ -1033,7 +1033,7 @@
   ],
   "max": null,
   "jp": "死亡原因があまりに現実離れし[0D][0A]ている場合、医者は嘘をつくことが[0D][0A]あるって聞いたんだけど・・・",
-  "en": "I've heard that when a cause of death is just too far removed from reality, doctors will sometimes lie about it...",
+  "en": "I've heard that when the real cause of death is just too hard to believe, doctors sometimes lie about it...",
   "status": "translated",
   "notes": ""
  },
@@ -1446,7 +1446,7 @@
   ],
   "max": null,
   "jp": "英数",
-  "en": "ABC",
+  "en": "ABC/123",
   "status": "translated",
   "notes": ""
  },
@@ -2999,7 +2999,7 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱に『流行り神ＰＯＲＴＡＢＬＥ』の",
-  "en": "Hayarigami Portable, Memory Stick Duo™:",
+  "en": "The Memory Stick Duo™ contains no",
   "status": "translated",
   "notes": ""
  },
@@ -3043,7 +3043,7 @@
   ],
   "max": null,
   "jp": "システムデータがありません。",
-  "en": "There is no system data.",
+  "en": "Hayarigami Portable system data.",
   "status": "translated",
   "notes": ""
  },
@@ -3113,7 +3113,7 @@
   ],
   "max": null,
   "jp": "セーブの前に、一時的にロードを行います",
-  "en": "Before saving, the data is loaded once.",
+  "en": "The data will be loaded temporarily before saving.",
   "status": "translated",
   "notes": ""
  },

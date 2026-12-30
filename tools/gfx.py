@@ -80,6 +80,12 @@ def layout(raw):
     return width, height, struct.unpack_from("<H", raw, 8)[0]
 
 
+def swizzled(raw):
+    """The 256-colour palette is stored in the PS2's order, which the game undoes on load unless header byte 15 has
+    bit 1 set (checked against the game's RAM; most pictures have it)."""
+    return layout(raw)[2] == 0x100 and not raw[15] & 2
+
+
 def decode(raw):
     """.TX2 -> RGBA picture."""
     width, height, mode = layout(raw)
@@ -92,7 +98,7 @@ def decode(raw):
         pixels = np.stack([rows & 15, rows >> 4], 2).reshape(height, -1)[:, :width]
     else:
         pixels = data[:width * height].reshape(height, width)
-        if mode == 0x100:
+        if swizzled(raw):
             palette = palette[SWIZZLE]
     return Image.fromarray(palette[pixels])
 
@@ -143,7 +149,7 @@ def encode(picture, raw):
     stored = np.zeros((256, 4), np.uint8)
     stored[:len(palette)] = palette
     stored[:, 3] = (stored[:, 3].astype(int) + 1) // 2
-    if mode == 0x100:
+    if swizzled(raw):
         stored = stored[SWIZZLE]  # its own inverse
     out = bytearray(raw)
     out[HEAD:HEAD + PALETTE] = stored.tobytes()

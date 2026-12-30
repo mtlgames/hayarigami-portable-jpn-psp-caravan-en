@@ -8,10 +8,11 @@ packs), XMB/savedata PNGs, `gim0001.pak`, and all 4 `.pmf` movies (`work/gfx_sur
 
 16-byte header: `u16 width`, `u16 height`, `u16 pal_count` (`256`), `u8 log2_tex_w`, `u8 log2_tex_h`, `u16 color_mode`
 (`0x0100` = 8bpp, `0x0010` = 4bpp, `0x0002` = 2-color), `u16 unk10` (`1`), `u16 unk12` (`0`), `u16 flags` (`0x0000` or
-`0x0200`). Followed by `256 * 4` = 1,024-byte RGBA palette (PS2 0..128 alpha: `255 if a >= 128 else a * 2`) and pixel data:
+`0x0200`). Flag byte 15 bit 1 (`0x0200`): the palette is already in plain order. Without it the game reorders the palette
+on load (it sets bit 0 of the byte in RAM once it has converted a picture). Followed by `256 * 4` = 1,024-byte RGBA palette (PS2 0..128 alpha: `255 if a >= 128 else a * 2`) and pixel data:
 
 - **8bpp (`color_mode == 0x0100`, 1,461 entries):** linear 8bpp (`width * height` bytes), palette uses **PS2 CSM1 CLUT
-  swizzle** (`(i & ~0x18) | ((i & 0x08) << 1) | ((i & 0x10) >> 1)`).
+  swizzle** (`(i & ~0x18) | ((i & 0x08) << 1) | ((i & 0x10) >> 1)`) only when flag bit 1 is clear.
 - **4bpp (`color_mode == 0x0010`, 14 entries: `tex0078`, `tex5102..5105`, `tex6398..6399`):** linear 4bpp (low nibble first),
   16-color unswizzled `pal[0..15]`, **row stride aligned to 32 pixels (16 bytes)** (`stride_px = ((w + 31) // 32) * 32`),
   stored inside an 8bpp-sized buffer.
