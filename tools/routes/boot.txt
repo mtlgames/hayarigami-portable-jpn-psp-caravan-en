@@ -1,0 +1,11 @@
+# cold boot, empty memstick -> "start without system data?" (cursor on No: left, circle) -> disclaimer -> opening movie
+# (circle skips it, Start does not) -> title -> circle -> title menu, cursor on the first item (frame 1980)
+300 -
+6 left
+60 -
+6 circle
+900 -
+6 circle
+300 -
+6 circle
+420 -

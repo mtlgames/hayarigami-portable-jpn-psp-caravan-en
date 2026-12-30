@@ -1,17 +1,17 @@
-# Glossary - <Game title>
+# Glossary - Hayarigami Portable: Keishichou Kaii Jiken File
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+Names and terms shared with the owner's DS patches follow their glossaries (D11); the rows are copied here in phase 1,
+once recon shows which of them this game uses.
 
-## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+## Rulings (options and reasons in docs/decisions.md)
+- Honorifics: kept, hyphenated (Kogure-san). Name order: Western (given name first).
+- Romanisation: official English where it exists, else the DS patches, else Hepburn without macrons.
+- Credits: English.
+- Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
 
 ## Characters
 | JP | EN | max | notes | Avoid |
@@ -26,4 +26,3 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)

@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+160ae0366ad8acecc43bef1b31a4366db9148554  rom/Hayarigami_Portable_JPN_PSP-Caravan.iso
