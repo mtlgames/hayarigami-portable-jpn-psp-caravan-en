@@ -13,3 +13,4 @@ and `file offset = 0xa63c0 + (vaddr - 0xa6340)` in `PH[1]` (`.data`, `vaddr 0xa6
 | [script.md](script.md) | `STORY.DAT`, `STORY.DID`, `LOGIC.DAT`, `OCCULTFILE.DAT`, `KEYWORD.DAT`, `SELECTER.DAT`, `BOOT.BIN` strings, DS overlap | verified |
 | [text-engine.md](text-engine.md) | `FONTA/B/C.{FNT,FTX,FTD}`, `JIS2UCS.BIN`, built-in proportional VWF, menu/dialogue renderers | verified |
 | [graphics.md](graphics.md) | `.TX2` format (8bpp CSM1 & 4bpp), full 1,114-texture survey, XMB/savedata PNGs, 4 `.pmf` movies | verified (static sweep; in-game marker check in phase 5) |
+| [debug.md](debug.md) | `MainMode` table, `NmsCtl` runtime addresses, cold-boot warps, string viewer, save layout | verified (live in PPSSPPHeadless) |

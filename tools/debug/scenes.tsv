@@ -1,0 +1,59 @@
+# scene<TAB>addr[&mask]=val<TAB>frames
+# Proof addresses are live PSP RAM on ULJS00035 v1.01 (base 0x08804000):
+#   0x08916B00 = MainMode (0x0b save/load, 0x65 title, 0xc9 story, 0x12d drama, 0x191 name, 0x1f5 DB,
+#                          0x259 options, 0x2bd logic, 0x321 selecter, 0x385 sharing, 0x461 menu, 0x47f ending)
+#   0x0892B500 = CTX0 + 0x08 (STORY.DAT label_id)
+#   0x0894BC48 = TITLE_CUR (title menu cursor: 5=NewGame sub, 7=Sharing sub, 9=Bonus sub)
+#   0x0892B4F8 = CTX0 + 0x00 (u8 state: 0x0c=auto-skip)
+#
+# Title & Title submenus
+title	0x08916B00=0x65	2400
+title_newgame	0x0894BC48=5	2400
+title_select	0x08916B00=0x321	2400
+title_load	0x08916B00=0x0B	2400
+title_sharing	0x0894BC48=7	2400
+title_bonus	0x0894BC48=9	2400
+title_drama	0x08916B00=0x12D	2400
+title_option	0x08916B00=0x259	2400
+#
+# Story chapters, logic-diagram chapters, and endings across all 9 scenarios
+op_1	0x0892B500=1	3600
+ep0_10001	0x0892B500=10001	3600
+ep0_11001	0x0892B500=11001	3600
+ep0_16001	0x0892B500=16001	3600
+ep0_18001	0x0892B500=18001	3600
+ep1_20001	0x0892B500=20001	3600
+ep1_21001	0x0892B500=21001	3600
+ep1_29000	0x0892B500=29001	3600
+ep2_30001	0x0892B500=30102	3600
+ep2_31001	0x0892B500=31001	3600
+ep2_39000	0x0892B500=39001	3600
+ep3_40001	0x0892B500=40001	3600
+ep3_41001	0x0892B500=41001	3600
+ep3_41052	0x0892B500=41052	3600
+kirisaki_50001	0x0892B500=50001	3600
+kirisaki_51001	0x0892B500=51001	3600
+hitomi_60001	0x0892B500=60011	3600
+hitomi_69902	0x0892B500=69902	3600
+yuka_70001	0x0892B500=70011	3600
+yuka_79902	0x0892B500=79902	3600
+ranko_80001	0x0892B500=80011	3600
+ranko_80091	0x0892B500=80091	3600
+#
+# In-game Pause Menu & every submenu (incl. opened Database entry & populated Logic Board)
+menu_main	0x08916B00=0x461	3600
+menu_save	0x08916B00=0x0B	3600
+menu_load	0x08916B00=0x0B	3600
+menu_delete	0x08916B00=0x0B	3600
+menu_option	0x08916B00=0x259	3600
+menu_db	0x08916B00=0x1F5	3600
+menu_db_entry	0x08916B00=0x1F5	3600
+menu_name	0x08916B00=0x191	3600
+menu_logic	0x08916B00=0x2BD	3600
+menu_select	0x08916B00=0x321	3600
+menu_title_ask	0x08916B00=0x461	3600
+shortcut_menu	0x0892B4F8&0xFF=0x1E	3600
+#
+# Ending / Credits Movies (.pmf)
+ending_ed01	0x08916B00=0x47F	3600
+ending_ed02	0x08916B00=0x47F	3600

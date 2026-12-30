@@ -2,19 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started. Phase 1 (research and recon) passed 2026-12-30. No build yet.
+- **Phase:** 3. Identity build, not started. Phase 2 (debug tool) passed 2026-12-30. No build yet.
 - **Done:**
   - Phase 0: repo wired (hooks, `tools/check.py`, `tools/smoke.py`), dump pinned in `rom.sha1`, PPSSPP v2.0.2 and xdelta3 in `tools/`, headless fork qa-4 boots to title menu (`tools/smoke.py rom`).
-  - Phase 1: full reverse engineering recorded in `docs/re/` (`archives.md`, `script.md`, `text-engine.md`, `graphics.md`):
-    - `BOOT.BIN == pyeboot.decrypt(EBOOT.BIN)` (884,840 B), `pyeboot.sign` roundtrips byte-exact (885,184 B).
-    - `DATA.DAT` (502 entries) is **live** (`vaddr 0x5c38`/`0x5ce0`): supplies file sizes to `malloc`/`read`; must be updated whenever any listed file (`start.dat`, `tp*.dat`, `.tx2`) resizes.
-    - `start.dat` (34 uncompressed entries) holds all scripts (`STORY.DAT` 1,009 labels / 14,228 messages, `STORY.DID`), `LOGIC.DAT` (671), `OCCULTFILE.DAT` (400), `KEYWORD.DAT` (227), `SELECTER.DAT` (9), all 3 fonts (`FONTA` 24×24, `FONTB` 16×16, `FONTC` 10×10 + `JIS2UCS.BIN`), and 19 UI `.TX2` textures.
-    - `FONTA`/`FONTB` already include all 95 halfwidth ASCII glyphs (`0x20..0x7E`) and per-glyph proportional bearings (`.FTD`), used natively by the dialogue engine (`0x14878..0x1491c`, 680-char buffer); menu `draw_str`/`str_width` (`0x4180`/`0x4bb8`) currently step 2 bytes/char and need a 1-byte ASCII hook in Phase 5.
-    - `BOOT.BIN` holds ~135 referenced Shift-JIS UI/system strings (incl. 6 PSP-only Audio Drama intros, Memory Stick Duo™, Game Sharing) + a 10-entry fixed menu table (`0xa8348`, 24-byte stride) + name-entry keyboard (`0xa84e0..0xab400`).
-    - Measured overlap with `../hayarigami-ds-toshi-densetsu-kaii-jiken-en` v1.1: `KEYWORD` 100%, `SELECTER` 100%, `LOGIC` 99.9%, `OCCULTFILE` 93.5%, `STORY` 86.8% raw (mostly line-break/punctuation diffs).
-    - Graphics survey complete across all 1,114 unique `.TX2` textures (8bpp CSM1 + 14 4bpp `u8=0x10` with 32-px row stride), 5 embedded savedata PNGs in `BOOT.BIN`, XMB PNGs, `gim0001.pak`, and all 4 `.pmf` movies (`op01.pmf` holds the boot fiction disclaimer; `hyarigami_ed01/02.pmf` hold scrolling Japanese credits).
-- **Next:** Phase 2 — build the debug tool (scene warp to any `STORY.DAT` label/chapter/ending/logic board/menu/audio drama/movie, save editor, and string viewer) and pass `scene_states.py regen tools/debug/scenes.tsv ...`.
-  - Check `../genso-suikoden-tsumugareshi-hyakunen-no-toki-en/docs/re/debug.md` for PSP debug-tool patterns (PPSSPP has no Lua; use CWCheat/debugger or a debug-patched ISO/EBOOT).
+  - Phase 1: full reverse engineering recorded in `docs/re/` (`archives.md`, `script.md`, `text-engine.md`, `graphics.md`).
+  - Phase 2: debug tool complete and verified (`python -X utf8 tools/debug/verify.py` exited 0; runtime map in `docs/re/debug.md`):
+    - `tools/debug/warp.py` + `tools/debug/scenes.tsv`: 44 cold-boot scenes (all Title submenus, PSP-exclusive Audio Drama, all 9 scenarios + mid-chapter logic diagrams + endings, every in-game pause menu & submenu incl. opened Database entry, populated Logic Board, Name Change, Shortcut menu, and both `.pmf` credits movies `ending_ed01` / `ending_ed02`), plus dynamic `label_<N>` warp to any of the 1,009 `STORY.DAT` labels.
+    - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tools/debug/ppsspp_plain_save.ini` + game-written base fixture `tests/saves/base/` (`ULJS00035HDATA00` `0xA80` B + `ULJS00035HDATA01` `0x2806C` B). Two edited save cases (`test_ep2`, `test_stress`) cold-boot through Continue -> Load and match RAM.
+    - `tools/debug/msgview.py`: renders any `STORY.DAT` `0003` message (`label:idx`, `msg:idx`, `0xHEX`) or synthetic ASCII/Shift-JIS string (`--text`) in the game's own dialogue engine, writes `textcover.log`, builds contact sheets, and passes `--verify-distinct`.
+    - `tests/test_debug.py` added to `tools/check.py` (all tests green).
+- **Next:** Phase 3 — build the identity build (`tools/build.py`): call `tools/check_rom.py` first, unpack & repack `start.dat`, `DATA.DAT`, `tp*.dat`, `EBOOT.BIN` (`pyeboot.decrypt`/`sign`), and the ISO via `iso9660.patch`, proving a byte-identical rebuild (`--identity`) as a test and booting it with `tools/smoke.py`.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the PPSSPP GUI window (`tools/ppsspp/`, unattended run); `emu.py --selfcheck` fails by design on this game (see `AGENTS.md`).
 - **Waiting on the user:** nothing.
