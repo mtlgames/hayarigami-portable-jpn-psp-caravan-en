@@ -1,0 +1,21 @@
+[
+ {
+  "id": "sfo:000158",
+  "box": "xmb_title",
+  "label": null,
+  "ptr": [
+   176
+  ],
+  "slots": [
+   [
+    344,
+    380
+   ]
+  ],
+  "max": 127,
+  "jp": "流行り神ＰＯＲＴＡＢＬＥ",
+  "en": "",
+  "status": "new",
+  "notes": "UTF-8, update length at pointer - 8"
+ }
+]

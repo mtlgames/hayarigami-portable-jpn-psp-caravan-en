@@ -1,0 +1,5911 @@
+[
+ {
+  "id": "keyword:0018f4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   8
+  ],
+  "slots": [
+   [
+    6388,
+    6390
+   ]
+  ],
+  "max": null,
+  "jp": "　",
+  "en": "",
+  "status": "data",
+  "notes": "Blank keyword"
+ },
+ {
+  "id": "keyword:0018fc",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   36
+  ],
+  "slots": [
+   [
+    6396,
+    6406
+   ]
+  ],
+  "max": null,
+  "jp": "小暮宗一郎",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001908",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   48
+  ],
+  "slots": [
+   [
+    6408,
+    6414
+   ]
+  ],
+  "max": null,
+  "jp": "こぐれ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001910",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   52
+  ],
+  "slots": [
+   [
+    6416,
+    6428
+   ]
+  ],
+  "max": null,
+  "jp": "そういちろう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:00191e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   64
+  ],
+  "slots": [
+   [
+    6430,
+    6444
+   ]
+  ],
+  "max": null,
+  "jp": "チェーンメール",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001932",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   92
+  ],
+  "slots": [
+   [
+    6450,
+    6464
+   ]
+  ],
+  "max": null,
+  "jp": "はっとりえりさ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001946",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   120
+  ],
+  "slots": [
+   [
+    6470,
+    6480
+   ]
+  ],
+  "max": null,
+  "jp": "川原ミユキ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001956",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   148
+  ],
+  "slots": [
+   [
+    6486,
+    6492
+   ]
+  ],
+  "max": null,
+  "jp": "ファン",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001962",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   176
+  ],
+  "slots": [
+   [
+    6498,
+    6502
+   ]
+  ],
+  "max": null,
+  "jp": "別人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00196c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   204
+  ],
+  "slots": [
+   [
+    6508,
+    6516
+   ]
+  ],
+  "max": null,
+  "jp": "ライバル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00197a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   232
+  ],
+  "slots": [
+   [
+    6522,
+    6528
+   ]
+  ],
+  "max": null,
+  "jp": "嘘つき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001986",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   260
+  ],
+  "slots": [
+   [
+    6534,
+    6544
+   ]
+  ],
+  "max": null,
+  "jp": "川原ミユキ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001996",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   288
+  ],
+  "slots": [
+   [
+    6550,
+    6556
+   ]
+  ],
+  "max": null,
+  "jp": "殺人鬼",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0019a2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   316
+  ],
+  "slots": [
+   [
+    6562,
+    6570
+   ]
+  ],
+  "max": null,
+  "jp": "二重人格",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0019b0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   344
+  ],
+  "slots": [
+   [
+    6576,
+    6584
+   ]
+  ],
+  "max": null,
+  "jp": "同一人物",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0019be",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   372
+  ],
+  "slots": [
+   [
+    6590,
+    6596
+   ]
+  ],
+  "max": null,
+  "jp": "林奈緒",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0019c6",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   384
+  ],
+  "slots": [
+   [
+    6598,
+    6604
+   ]
+  ],
+  "max": null,
+  "jp": "はやし",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0019ce",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   388
+  ],
+  "slots": [
+   [
+    6606,
+    6610
+   ]
+  ],
+  "max": null,
+  "jp": "なお",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0019d4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   400
+  ],
+  "slots": [
+   [
+    6612,
+    6618
+   ]
+  ],
+  "max": null,
+  "jp": "メイク",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0019e0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   428
+  ],
+  "slots": [
+   [
+    6624,
+    6646
+   ]
+  ],
+  "max": null,
+  "jp": "エリザベート・バートリ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0019fc",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   456
+  ],
+  "slots": [
+   [
+    6652,
+    6660
+   ]
+  ],
+  "max": null,
+  "jp": "犬童蘭子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001a06",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   468
+  ],
+  "slots": [
+   [
+    6662,
+    6670
+   ]
+  ],
+  "max": null,
+  "jp": "いんどう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a10",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   472
+  ],
+  "slots": [
+   [
+    6672,
+    6678
+   ]
+  ],
+  "max": null,
+  "jp": "らんこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a18",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   484
+  ],
+  "slots": [
+   [
+    6680,
+    6688
+   ]
+  ],
+  "max": null,
+  "jp": "伊藤香織",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001a22",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   496
+  ],
+  "slots": [
+   [
+    6690,
+    6696
+   ]
+  ],
+  "max": null,
+  "jp": "いとう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a2a",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   500
+  ],
+  "slots": [
+   [
+    6698,
+    6704
+   ]
+  ],
+  "max": null,
+  "jp": "かおり",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a32",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   512
+  ],
+  "slots": [
+   [
+    6706,
+    6710
+   ]
+  ],
+  "max": null,
+  "jp": "自殺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001a3c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   540
+  ],
+  "slots": [
+   [
+    6716,
+    6726
+   ]
+  ],
+  "max": null,
+  "jp": "佐々木規行",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001a48",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   552
+  ],
+  "slots": [
+   [
+    6728,
+    6734
+   ]
+  ],
+  "max": null,
+  "jp": "ささき",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a50",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   556
+  ],
+  "slots": [
+   [
+    6736,
+    6744
+   ]
+  ],
+  "max": null,
+  "jp": "のりゆき",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a5a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   568
+  ],
+  "slots": [
+   [
+    6746,
+    6756
+   ]
+  ],
+  "max": null,
+  "jp": "小暮宗一郎",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001a66",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   580
+  ],
+  "slots": [
+   [
+    6758,
+    6764
+   ]
+  ],
+  "max": null,
+  "jp": "こぐれ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a6e",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   584
+  ],
+  "slots": [
+   [
+    6766,
+    6778
+   ]
+  ],
+  "max": null,
+  "jp": "そういちろう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a7c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   596
+  ],
+  "slots": [
+   [
+    6780,
+    6790
+   ]
+  ],
+  "max": null,
+  "jp": "長谷部成美",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001a88",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   608
+  ],
+  "slots": [
+   [
+    6792,
+    6798
+   ]
+  ],
+  "max": null,
+  "jp": "はせべ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a90",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   612
+  ],
+  "slots": [
+   [
+    6800,
+    6806
+   ]
+  ],
+  "max": null,
+  "jp": "なるみ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001a98",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   624
+  ],
+  "slots": [
+   [
+    6808,
+    6816
+   ]
+  ],
+  "max": null,
+  "jp": "堀川麻里",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001aa2",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   636
+  ],
+  "slots": [
+   [
+    6818,
+    6826
+   ]
+  ],
+  "max": null,
+  "jp": "ほりかわ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001aac",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   640
+  ],
+  "slots": [
+   [
+    6828,
+    6832
+   ]
+  ],
+  "max": null,
+  "jp": "まり",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001ab2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   652
+  ],
+  "slots": [
+   [
+    6834,
+    6846
+   ]
+  ],
+  "max": null,
+  "jp": "クラスメイト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ac4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   680
+  ],
+  "slots": [
+   [
+    6852,
+    6862
+   ]
+  ],
+  "max": null,
+  "jp": "ウイジャ盤",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ad4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   708
+  ],
+  "slots": [
+   [
+    6868,
+    6880
+   ]
+  ],
+  "max": null,
+  "jp": "コックリさん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ae6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   736
+  ],
+  "slots": [
+   [
+    6886,
+    6894
+   ]
+  ],
+  "max": null,
+  "jp": "式部人見",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001af0",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   748
+  ],
+  "slots": [
+   [
+    6896,
+    6902
+   ]
+  ],
+  "max": null,
+  "jp": "しきぶ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001af8",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   752
+  ],
+  "slots": [
+   [
+    6904,
+    6910
+   ]
+  ],
+  "max": null,
+  "jp": "ひとみ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001b00",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   764
+  ],
+  "slots": [
+   [
+    6912,
+    6916
+   ]
+  ],
+  "max": null,
+  "jp": "友人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b0a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   792
+  ],
+  "slots": [
+   [
+    6922,
+    6926
+   ]
+  ],
+  "max": null,
+  "jp": "血液",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b14",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   820
+  ],
+  "slots": [
+   [
+    6932,
+    6940
+   ]
+  ],
+  "max": null,
+  "jp": "自己暗示",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b22",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   848
+  ],
+  "slots": [
+   [
+    6946,
+    6954
+   ]
+  ],
+  "max": null,
+  "jp": "自殺願望",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b30",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   876
+  ],
+  "slots": [
+   [
+    6960,
+    6964
+   ]
+  ],
+  "max": null,
+  "jp": "呪い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b3a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   904
+  ],
+  "slots": [
+   [
+    6970,
+    6978
+   ]
+  ],
+  "max": null,
+  "jp": "神山由佳",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b44",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   916
+  ],
+  "slots": [
+   [
+    6980,
+    6988
+   ]
+  ],
+  "max": null,
+  "jp": "かみやま",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001b4e",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   920
+  ],
+  "slots": [
+   [
+    6990,
+    6994
+   ]
+  ],
+  "max": null,
+  "jp": "ゆか",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001b54",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   932
+  ],
+  "slots": [
+   [
+    6996,
+    7004
+   ]
+  ],
+  "max": null,
+  "jp": "霧崎水明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b5e",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   944
+  ],
+  "slots": [
+   [
+    7006,
+    7014
+   ]
+  ],
+  "max": null,
+  "jp": "きりさき",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001b68",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   948
+  ],
+  "slots": [
+   [
+    7016,
+    7024
+   ]
+  ],
+  "max": null,
+  "jp": "すいめい",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001b72",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   960
+  ],
+  "slots": [
+   [
+    7026,
+    7032
+   ]
+  ],
+  "max": null,
+  "jp": "狐憑き",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b7e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   988
+  ],
+  "slots": [
+   [
+    7038,
+    7048
+   ]
+  ],
+  "max": null,
+  "jp": "長峯新太郎",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001b8a",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1000
+  ],
+  "slots": [
+   [
+    7050,
+    7058
+   ]
+  ],
+  "max": null,
+  "jp": "ながみね",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001b94",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1004
+  ],
+  "slots": [
+   [
+    7060,
+    7070
+   ]
+  ],
+  "max": null,
+  "jp": "しんたろう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001ba0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1016
+  ],
+  "slots": [
+   [
+    7072,
+    7076
+   ]
+  ],
+  "max": null,
+  "jp": "狐塚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001baa",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1044
+  ],
+  "slots": [
+   [
+    7082,
+    7090
+   ]
+  ],
+  "max": null,
+  "jp": "野沢翔太",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001bb4",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1056
+  ],
+  "slots": [
+   [
+    7092,
+    7098
+   ]
+  ],
+  "max": null,
+  "jp": "のざわ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001bbc",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1060
+  ],
+  "slots": [
+   [
+    7100,
+    7108
+   ]
+  ],
+  "max": null,
+  "jp": "しょうた",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001bc6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1072
+  ],
+  "slots": [
+   [
+    7110,
+    7118
+   ]
+  ],
+  "max": null,
+  "jp": "崎田美佐",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001bd0",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1084
+  ],
+  "slots": [
+   [
+    7120,
+    7126
+   ]
+  ],
+  "max": null,
+  "jp": "さきた",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001bd8",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1088
+  ],
+  "slots": [
+   [
+    7128,
+    7132
+   ]
+  ],
+  "max": null,
+  "jp": "みさ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001bde",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1100
+  ],
+  "slots": [
+   [
+    7134,
+    7142
+   ]
+  ],
+  "max": null,
+  "jp": "交通事故",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001bec",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1128
+  ],
+  "slots": [
+   [
+    7148,
+    7156
+   ]
+  ],
+  "max": null,
+  "jp": "幼なじみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001bfa",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1156
+  ],
+  "slots": [
+   [
+    7162,
+    7166
+   ]
+  ],
+  "max": null,
+  "jp": "復讐",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c04",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1184
+  ],
+  "slots": [
+   [
+    7172,
+    7180
+   ]
+  ],
+  "max": null,
+  "jp": "恋愛感情",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c12",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1212
+  ],
+  "slots": [
+   [
+    7186,
+    7194
+   ]
+  ],
+  "max": null,
+  "jp": "予知能力",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c20",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1240
+  ],
+  "slots": [
+   [
+    7200,
+    7206
+   ]
+  ],
+  "max": null,
+  "jp": "女王様",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c2c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1268
+  ],
+  "slots": [
+   [
+    7212,
+    7220
+   ]
+  ],
+  "max": null,
+  "jp": "山野恵子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c36",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1280
+  ],
+  "slots": [
+   [
+    7222,
+    7228
+   ]
+  ],
+  "max": null,
+  "jp": "やまの",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001c3e",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1284
+  ],
+  "slots": [
+   [
+    7230,
+    7236
+   ]
+  ],
+  "max": null,
+  "jp": "けいこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001c46",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1296
+  ],
+  "slots": [
+   [
+    7238,
+    7246
+   ]
+  ],
+  "max": null,
+  "jp": "血の儀式",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c54",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1324
+  ],
+  "slots": [
+   [
+    7252,
+    7258
+   ]
+  ],
+  "max": null,
+  "jp": "願い事",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c60",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1352
+  ],
+  "slots": [
+   [
+    7264,
+    7272
+   ]
+  ],
+  "max": null,
+  "jp": "オモチャ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c6e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1380
+  ],
+  "slots": [
+   [
+    7278,
+    7284
+   ]
+  ],
+  "max": null,
+  "jp": "陸上部",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c7a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1408
+  ],
+  "slots": [
+   [
+    7290,
+    7296
+   ]
+  ],
+  "max": null,
+  "jp": "イジメ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c86",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1436
+  ],
+  "slots": [
+   [
+    7302,
+    7306
+   ]
+  ],
+  "max": null,
+  "jp": "他殺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c90",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1464
+  ],
+  "slots": [
+   [
+    7312,
+    7318
+   ]
+  ],
+  "max": null,
+  "jp": "罪悪感",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001c9c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1492
+  ],
+  "slots": [
+   [
+    7324,
+    7328
+   ]
+  ],
+  "max": null,
+  "jp": "信仰",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ca6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1520
+  ],
+  "slots": [
+   [
+    7334,
+    7338
+   ]
+  ],
+  "max": null,
+  "jp": "供養",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001cb0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1548
+  ],
+  "slots": [
+   [
+    7344,
+    7352
+   ]
+  ],
+  "max": null,
+  "jp": "魔女狩り",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001cbe",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1576
+  ],
+  "slots": [
+   [
+    7358,
+    7362
+   ]
+  ],
+  "max": null,
+  "jp": "怨霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001cc8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1604
+  ],
+  "slots": [
+   [
+    7368,
+    7374
+   ]
+  ],
+  "max": null,
+  "jp": "超能力",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001cd4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1632
+  ],
+  "slots": [
+   [
+    7380,
+    7384
+   ]
+  ],
+  "max": null,
+  "jp": "生贄",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001cde",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1660
+  ],
+  "slots": [
+   [
+    7390,
+    7394
+   ]
+  ],
+  "max": null,
+  "jp": "小暮",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ce4",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1672
+  ],
+  "slots": [
+   [
+    7396,
+    7402
+   ]
+  ],
+  "max": null,
+  "jp": "こぐれ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001cee",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1688
+  ],
+  "slots": [
+   [
+    7406,
+    7414
+   ]
+  ],
+  "max": null,
+  "jp": "犬童蘭子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001cf8",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1700
+  ],
+  "slots": [
+   [
+    7416,
+    7424
+   ]
+  ],
+  "max": null,
+  "jp": "いんどう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d02",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1704
+  ],
+  "slots": [
+   [
+    7426,
+    7432
+   ]
+  ],
+  "max": null,
+  "jp": "らんこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d0a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1716
+  ],
+  "slots": [
+   [
+    7434,
+    7442
+   ]
+  ],
+  "max": null,
+  "jp": "印南警視",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001d14",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1728
+  ],
+  "slots": [
+   [
+    7444,
+    7452
+   ]
+  ],
+  "max": null,
+  "jp": "いんなみ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d20",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1744
+  ],
+  "slots": [
+   [
+    7456,
+    7466
+   ]
+  ],
+  "max": null,
+  "jp": "道明寺秋彦",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001d2c",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1756
+  ],
+  "slots": [
+   [
+    7468,
+    7480
+   ]
+  ],
+  "max": null,
+  "jp": "どうみょうじ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d3a",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1760
+  ],
+  "slots": [
+   [
+    7482,
+    7490
+   ]
+  ],
+  "max": null,
+  "jp": "あきひこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d44",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1772
+  ],
+  "slots": [
+   [
+    7492,
+    7500
+   ]
+  ],
+  "max": null,
+  "jp": "斉藤祐介",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001d4e",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1784
+  ],
+  "slots": [
+   [
+    7502,
+    7510
+   ]
+  ],
+  "max": null,
+  "jp": "さいとう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d58",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1788
+  ],
+  "slots": [
+   [
+    7512,
+    7520
+   ]
+  ],
+  "max": null,
+  "jp": "ゆうすけ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d62",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1800
+  ],
+  "slots": [
+   [
+    7522,
+    7526
+   ]
+  ],
+  "max": null,
+  "jp": "誘拐",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001d6c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1828
+  ],
+  "slots": [
+   [
+    7532,
+    7542
+   ]
+  ],
+  "max": null,
+  "jp": "斉藤由香利",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001d78",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1840
+  ],
+  "slots": [
+   [
+    7544,
+    7552
+   ]
+  ],
+  "max": null,
+  "jp": "さいとう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d82",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1844
+  ],
+  "slots": [
+   [
+    7554,
+    7560
+   ]
+  ],
+  "max": null,
+  "jp": "ゆかり",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001d8a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1856
+  ],
+  "slots": [
+   [
+    7562,
+    7566
+   ]
+  ],
+  "max": null,
+  "jp": "母子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001d94",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1884
+  ],
+  "slots": [
+   [
+    7572,
+    7578
+   ]
+  ],
+  "max": null,
+  "jp": "誘拐犯",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001da0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1912
+  ],
+  "slots": [
+   [
+    7584,
+    7586
+   ]
+  ],
+  "max": null,
+  "jp": "鬼",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001da8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1940
+  ],
+  "slots": [
+   [
+    7592,
+    7594
+   ]
+  ],
+  "max": null,
+  "jp": "嘘",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001db0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1968
+  ],
+  "slots": [
+   [
+    7600,
+    7606
+   ]
+  ],
+  "max": null,
+  "jp": "小林亮",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001db8",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   1980
+  ],
+  "slots": [
+   [
+    7608,
+    7616
+   ]
+  ],
+  "max": null,
+  "jp": "こばやし",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001dc2",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   1984
+  ],
+  "slots": [
+   [
+    7618,
+    7624
+   ]
+  ],
+  "max": null,
+  "jp": "りょう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001dca",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   1996
+  ],
+  "slots": [
+   [
+    7626,
+    7636
+   ]
+  ],
+  "max": null,
+  "jp": "レストラン",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001dda",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2024
+  ],
+  "slots": [
+   [
+    7642,
+    7648
+   ]
+  ],
+  "max": null,
+  "jp": "身代金",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001de6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2052
+  ],
+  "slots": [
+   [
+    7654,
+    7658
+   ]
+  ],
+  "max": null,
+  "jp": "離婚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001df0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2080
+  ],
+  "slots": [
+   [
+    7664,
+    7668
+   ]
+  ],
+  "max": null,
+  "jp": "火事",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001dfa",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2108
+  ],
+  "slots": [
+   [
+    7674,
+    7682
+   ]
+  ],
+  "max": null,
+  "jp": "柘榴の実",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e04",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   2120
+  ],
+  "slots": [
+   [
+    7684,
+    7690
+   ]
+  ],
+  "max": null,
+  "jp": "ざくろ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001e0e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2136
+  ],
+  "slots": [
+   [
+    7694,
+    7698
+   ]
+  ],
+  "max": null,
+  "jp": "暗号",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e18",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2164
+  ],
+  "slots": [
+   [
+    7704,
+    7712
+   ]
+  ],
+  "max": null,
+  "jp": "安西聡子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e22",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   2176
+  ],
+  "slots": [
+   [
+    7714,
+    7722
+   ]
+  ],
+  "max": null,
+  "jp": "あんざい",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001e2c",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   2180
+  ],
+  "slots": [
+   [
+    7724,
+    7730
+   ]
+  ],
+  "max": null,
+  "jp": "さとこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001e34",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2192
+  ],
+  "slots": [
+   [
+    7732,
+    7752
+   ]
+  ],
+  "max": null,
+  "jp": "ガーデニングサークル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e4e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2220
+  ],
+  "slots": [
+   [
+    7758,
+    7762
+   ]
+  ],
+  "max": null,
+  "jp": "借金",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e58",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2248
+  ],
+  "slots": [
+   [
+    7768,
+    7778
+   ]
+  ],
+  "max": null,
+  "jp": "間宮ゆうか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e64",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   2260
+  ],
+  "slots": [
+   [
+    7780,
+    7786
+   ]
+  ],
+  "max": null,
+  "jp": "まみや",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001e6e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2276
+  ],
+  "slots": [
+   [
+    7790,
+    7798
+   ]
+  ],
+  "max": null,
+  "jp": "霧崎先生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e7c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2304
+  ],
+  "slots": [
+   [
+    7804,
+    7810
+   ]
+  ],
+  "max": null,
+  "jp": "教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e88",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2332
+  ],
+  "slots": [
+   [
+    7816,
+    7822
+   ]
+  ],
+  "max": null,
+  "jp": "目撃者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001e94",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2360
+  ],
+  "slots": [
+   [
+    7828,
+    7838
+   ]
+  ],
+  "max": null,
+  "jp": "タバコの煙",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ea4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2388
+  ],
+  "slots": [
+   [
+    7844,
+    7848
+   ]
+  ],
+  "max": null,
+  "jp": "人間",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001eae",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2416
+  ],
+  "slots": [
+   [
+    7854,
+    7860
+   ]
+  ],
+  "max": null,
+  "jp": "脅迫状",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001eba",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2444
+  ],
+  "slots": [
+   [
+    7866,
+    7874
+   ]
+  ],
+  "max": null,
+  "jp": "イタズラ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ec8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2472
+  ],
+  "slots": [
+   [
+    7880,
+    7890
+   ]
+  ],
+  "max": null,
+  "jp": "相模佐知子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ed4",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   2484
+  ],
+  "slots": [
+   [
+    7892,
+    7898
+   ]
+  ],
+  "max": null,
+  "jp": "さがみ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001edc",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   2488
+  ],
+  "slots": [
+   [
+    7900,
+    7906
+   ]
+  ],
+  "max": null,
+  "jp": "さちこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001ee4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2500
+  ],
+  "slots": [
+   [
+    7908,
+    7912
+   ]
+  ],
+  "max": null,
+  "jp": "鴻池",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001eea",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   2512
+  ],
+  "slots": [
+   [
+    7914,
+    7924
+   ]
+  ],
+  "max": null,
+  "jp": "こうのいけ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001ef8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2528
+  ],
+  "slots": [
+   [
+    7928,
+    7940
+   ]
+  ],
+  "max": null,
+  "jp": "デカおじさん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001f0a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2556
+  ],
+  "slots": [
+   [
+    7946,
+    7952
+   ]
+  ],
+  "max": null,
+  "jp": "母の愛",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001f16",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2584
+  ],
+  "slots": [
+   [
+    7958,
+    7970
+   ]
+  ],
+  "max": null,
+  "jp": "ブレスレット",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001f28",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2612
+  ],
+  "slots": [
+   [
+    7976,
+    7984
+   ]
+  ],
+  "max": null,
+  "jp": "狂言誘拐",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001f36",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2640
+  ],
+  "slots": [
+   [
+    7990,
+    8004
+   ]
+  ],
+  "max": null,
+  "jp": "いき過ぎた教育",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001f4a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2668
+  ],
+  "slots": [
+   [
+    8010,
+    8018
+   ]
+  ],
+  "max": null,
+  "jp": "雪村恭子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001f54",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   2680
+  ],
+  "slots": [
+   [
+    8020,
+    8028
+   ]
+  ],
+  "max": null,
+  "jp": "ゆきむら",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001f5e",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   2684
+  ],
+  "slots": [
+   [
+    8030,
+    8038
+   ]
+  ],
+  "max": null,
+  "jp": "きょうこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001f68",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2696
+  ],
+  "slots": [
+   [
+    8040,
+    8048
+   ]
+  ],
+  "max": null,
+  "jp": "㊨子母神",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001f76",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2724
+  ],
+  "slots": [
+   [
+    8054,
+    8074
+   ]
+  ],
+  "max": null,
+  "jp": "グラナダ・マタニティ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001f90",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2752
+  ],
+  "slots": [
+   [
+    8080,
+    8090
+   ]
+  ],
+  "max": null,
+  "jp": "代理母出産",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001fa0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2780
+  ],
+  "slots": [
+   [
+    8096,
+    8098
+   ]
+  ],
+  "max": null,
+  "jp": "妹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001fa8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2808
+  ],
+  "slots": [
+   [
+    8104,
+    8112
+   ]
+  ],
+  "max": null,
+  "jp": "負の感情",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001fb6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2836
+  ],
+  "slots": [
+   [
+    8118,
+    8124
+   ]
+  ],
+  "max": null,
+  "jp": "羞恥心",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001fc2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2864
+  ],
+  "slots": [
+   [
+    8130,
+    8134
+   ]
+  ],
+  "max": null,
+  "jp": "人見",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001fc8",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   2876
+  ],
+  "slots": [
+   [
+    8136,
+    8142
+   ]
+  ],
+  "max": null,
+  "jp": "ひとみ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001fd2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2892
+  ],
+  "slots": [
+   [
+    8146,
+    8154
+   ]
+  ],
+  "max": null,
+  "jp": "松浦教授",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001fdc",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   2904
+  ],
+  "slots": [
+   [
+    8156,
+    8164
+   ]
+  ],
+  "max": null,
+  "jp": "まつうら",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:001fe8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2920
+  ],
+  "slots": [
+   [
+    8168,
+    8172
+   ]
+  ],
+  "max": null,
+  "jp": "住職",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ff2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2948
+  ],
+  "slots": [
+   [
+    8178,
+    8182
+   ]
+  ],
+  "max": null,
+  "jp": "友人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:001ffc",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   2976
+  ],
+  "slots": [
+   [
+    8188,
+    8196
+   ]
+  ],
+  "max": null,
+  "jp": "逆行催眠",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00200a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3004
+  ],
+  "slots": [
+   [
+    8202,
+    8206
+   ]
+  ],
+  "max": null,
+  "jp": "同期",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002014",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3032
+  ],
+  "slots": [
+   [
+    8212,
+    8216
+   ]
+  ],
+  "max": null,
+  "jp": "隣人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00201e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3060
+  ],
+  "slots": [
+   [
+    8222,
+    8226
+   ]
+  ],
+  "max": null,
+  "jp": "同僚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002028",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3088
+  ],
+  "slots": [
+   [
+    8232,
+    8244
+   ]
+  ],
+  "max": null,
+  "jp": "名前の無い駅",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00203a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3116
+  ],
+  "slots": [
+   [
+    8250,
+    8254
+   ]
+  ],
+  "max": null,
+  "jp": "妄想",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002044",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3144
+  ],
+  "slots": [
+   [
+    8260,
+    8270
+   ]
+  ],
+  "max": null,
+  "jp": "綿密な調査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002054",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3172
+  ],
+  "slots": [
+   [
+    8276,
+    8304
+   ]
+  ],
+  "max": null,
+  "jp": "キャトルミューティレーション",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002076",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3200
+  ],
+  "slots": [
+   [
+    8310,
+    8316
+   ]
+  ],
+  "max": null,
+  "jp": "異星人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002082",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3228
+  ],
+  "slots": [
+   [
+    8322,
+    8330
+   ]
+  ],
+  "max": null,
+  "jp": "解剖実験",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002090",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3256
+  ],
+  "slots": [
+   [
+    8336,
+    8344
+   ]
+  ],
+  "max": null,
+  "jp": "臓器売買",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00209e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3284
+  ],
+  "slots": [
+   [
+    8350,
+    8354
+   ]
+  ],
+  "max": null,
+  "jp": "遺体",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0020a8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3312
+  ],
+  "slots": [
+   [
+    8360,
+    8368
+   ]
+  ],
+  "max": null,
+  "jp": "１１０３",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0020b6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3340
+  ],
+  "slots": [
+   [
+    8374,
+    8382
+   ]
+  ],
+  "max": null,
+  "jp": "地下墓地",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0020c4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3368
+  ],
+  "slots": [
+   [
+    8388,
+    8398
+   ]
+  ],
+  "max": null,
+  "jp": "真相を究明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0020d4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3396
+  ],
+  "slots": [
+   [
+    8404,
+    8412
+   ]
+  ],
+  "max": null,
+  "jp": "犬童蘭子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0020de",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   3408
+  ],
+  "slots": [
+   [
+    8414,
+    8422
+   ]
+  ],
+  "max": null,
+  "jp": "いんどう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0020e8",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   3412
+  ],
+  "slots": [
+   [
+    8424,
+    8430
+   ]
+  ],
+  "max": null,
+  "jp": "らんこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0020f0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3424
+  ],
+  "slots": [
+   [
+    8432,
+    8440
+   ]
+  ],
+  "max": null,
+  "jp": "電話の男",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0020fe",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3452
+  ],
+  "slots": [
+   [
+    8446,
+    8450
+   ]
+  ],
+  "max": null,
+  "jp": "研究",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002108",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3480
+  ],
+  "slots": [
+   [
+    8456,
+    8466
+   ]
+  ],
+  "max": null,
+  "jp": "施設を崩壊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002118",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3508
+  ],
+  "slots": [
+   [
+    8472,
+    8482
+   ]
+  ],
+  "max": null,
+  "jp": "悪魔の実験",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002128",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3536
+  ],
+  "slots": [
+   [
+    8488,
+    8500
+   ]
+  ],
+  "max": null,
+  "jp": "龍脈の再操作",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00213a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3564
+  ],
+  "slots": [
+   [
+    8506,
+    8522
+   ]
+  ],
+  "max": null,
+  "jp": "ポルターガイスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002150",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3592
+  ],
+  "slots": [
+   [
+    8528,
+    8538
+   ]
+  ],
+  "max": null,
+  "jp": "死者の霊魂",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002160",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3620
+  ],
+  "slots": [
+   [
+    8544,
+    8556
+   ]
+  ],
+  "max": null,
+  "jp": "人為的に操作",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002172",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3648
+  ],
+  "slots": [
+   [
+    8562,
+    8566
+   ]
+  ],
+  "max": null,
+  "jp": "悪霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00217c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3676
+  ],
+  "slots": [
+   [
+    8572,
+    8580
+   ]
+  ],
+  "max": null,
+  "jp": "イタズラ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00218a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3704
+  ],
+  "slots": [
+   [
+    8586,
+    8592
+   ]
+  ],
+  "max": null,
+  "jp": "仕掛け",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002196",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3732
+  ],
+  "slots": [
+   [
+    8598,
+    8602
+   ]
+  ],
+  "max": null,
+  "jp": "淳子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00219c",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   3744
+  ],
+  "slots": [
+   [
+    8604,
+    8610
+   ]
+  ],
+  "max": null,
+  "jp": "あつこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0021a6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3760
+  ],
+  "slots": [
+   [
+    8614,
+    8618
+   ]
+  ],
+  "max": null,
+  "jp": "美久",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0021ac",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   3772
+  ],
+  "slots": [
+   [
+    8620,
+    8624
+   ]
+  ],
+  "max": null,
+  "jp": "みく",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0021b4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3788
+  ],
+  "slots": [
+   [
+    8628,
+    8634
+   ]
+  ],
+  "max": null,
+  "jp": "田井野",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0021bc",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   3800
+  ],
+  "slots": [
+   [
+    8636,
+    8642
+   ]
+  ],
+  "max": null,
+  "jp": "たいの",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0021c6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3816
+  ],
+  "slots": [
+   [
+    8646,
+    8658
+   ]
+  ],
+  "max": null,
+  "jp": "電話ボックス",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0021d8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3844
+  ],
+  "slots": [
+   [
+    8664,
+    8674
+   ]
+  ],
+  "max": null,
+  "jp": "さとるくん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0021e8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3872
+  ],
+  "slots": [
+   [
+    8680,
+    8690
+   ]
+  ],
+  "max": null,
+  "jp": "未来の情報",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0021f8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3900
+  ],
+  "slots": [
+   [
+    8696,
+    8710
+   ]
+  ],
+  "max": null,
+  "jp": "オカルトマニア",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00220c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3928
+  ],
+  "slots": [
+   [
+    8716,
+    8720
+   ]
+  ],
+  "max": null,
+  "jp": "親友",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002216",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3956
+  ],
+  "slots": [
+   [
+    8726,
+    8736
+   ]
+  ],
+  "max": null,
+  "jp": "ペンダント",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002226",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   3984
+  ],
+  "slots": [
+   [
+    8742,
+    8746
+   ]
+  ],
+  "max": null,
+  "jp": "殺害",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002230",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4012
+  ],
+  "slots": [
+   [
+    8752,
+    8758
+   ]
+  ],
+  "max": null,
+  "jp": "同級生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00223c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4040
+  ],
+  "slots": [
+   [
+    8764,
+    8774
+   ]
+  ],
+  "max": null,
+  "jp": "美久の母親",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00224c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4068
+  ],
+  "slots": [
+   [
+    8780,
+    8786
+   ]
+  ],
+  "max": null,
+  "jp": "一人娘",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002258",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4096
+  ],
+  "slots": [
+   [
+    8792,
+    8802
+   ]
+  ],
+  "max": null,
+  "jp": "第一発見者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002268",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4124
+  ],
+  "slots": [
+   [
+    8808,
+    8812
+   ]
+  ],
+  "max": null,
+  "jp": "桜井",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00226e",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   4136
+  ],
+  "slots": [
+   [
+    8814,
+    8822
+   ]
+  ],
+  "max": null,
+  "jp": "さくらい",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:00227a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4152
+  ],
+  "slots": [
+   [
+    8826,
+    8834
+   ]
+  ],
+  "max": null,
+  "jp": "響子先生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002284",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   4164
+  ],
+  "slots": [
+   [
+    8836,
+    8844
+   ]
+  ],
+  "max": null,
+  "jp": "きょうこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002290",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4180
+  ],
+  "slots": [
+   [
+    8848,
+    8852
+   ]
+  ],
+  "max": null,
+  "jp": "暴力",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00229a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4208
+  ],
+  "slots": [
+   [
+    8858,
+    8862
+   ]
+  ],
+  "max": null,
+  "jp": "不倫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0022a4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4236
+  ],
+  "slots": [
+   [
+    8868,
+    8872
+   ]
+  ],
+  "max": null,
+  "jp": "視線",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0022ae",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4264
+  ],
+  "slots": [
+   [
+    8878,
+    8882
+   ]
+  ],
+  "max": null,
+  "jp": "天誅",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0022b8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4292
+  ],
+  "slots": [
+   [
+    8888,
+    8896
+   ]
+  ],
+  "max": null,
+  "jp": "霧崎道明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0022c2",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   4304
+  ],
+  "slots": [
+   [
+    8898,
+    8906
+   ]
+  ],
+  "max": null,
+  "jp": "きりさき",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0022cc",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   4308
+  ],
+  "slots": [
+   [
+    8908,
+    8916
+   ]
+  ],
+  "max": null,
+  "jp": "どうめい",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0022d6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4320
+  ],
+  "slots": [
+   [
+    8918,
+    8928
+   ]
+  ],
+  "max": null,
+  "jp": "留守番電話",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0022e6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4348
+  ],
+  "slots": [
+   [
+    8934,
+    8940
+   ]
+  ],
+  "max": null,
+  "jp": "チラシ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0022f2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4376
+  ],
+  "slots": [
+   [
+    8946,
+    8952
+   ]
+  ],
+  "max": null,
+  "jp": "連絡網",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0022fe",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4404
+  ],
+  "slots": [
+   [
+    8958,
+    8970
+   ]
+  ],
+  "max": null,
+  "jp": "イタズラ電話",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002310",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4432
+  ],
+  "slots": [
+   [
+    8976,
+    8986
+   ]
+  ],
+  "max": null,
+  "jp": "チョコバー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002320",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4460
+  ],
+  "slots": [
+   [
+    8992,
+    8998
+   ]
+  ],
+  "max": null,
+  "jp": "共犯者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00232c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4488
+  ],
+  "slots": [
+   [
+    9004,
+    9014
+   ]
+  ],
+  "max": null,
+  "jp": "遺体を盗む",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00233c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4516
+  ],
+  "slots": [
+   [
+    9020,
+    9026
+   ]
+  ],
+  "max": null,
+  "jp": "忌み名",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002348",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4544
+  ],
+  "slots": [
+   [
+    9032,
+    9036
+   ]
+  ],
+  "max": null,
+  "jp": "東子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002352",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4572
+  ],
+  "slots": [
+   [
+    9042,
+    9048
+   ]
+  ],
+  "max": null,
+  "jp": "佳都子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00235e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4600
+  ],
+  "slots": [
+   [
+    9054,
+    9058
+   ]
+  ],
+  "max": null,
+  "jp": "調査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002368",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4628
+  ],
+  "slots": [
+   [
+    9064,
+    9072
+   ]
+  ],
+  "max": null,
+  "jp": "高田幸造",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002372",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   4640
+  ],
+  "slots": [
+   [
+    9074,
+    9080
+   ]
+  ],
+  "max": null,
+  "jp": "たかだ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:00237a",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   4644
+  ],
+  "slots": [
+   [
+    9082,
+    9090
+   ]
+  ],
+  "max": null,
+  "jp": "こうぞう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002384",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4656
+  ],
+  "slots": [
+   [
+    9092,
+    9100
+   ]
+  ],
+  "max": null,
+  "jp": "津積孝平",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00238e",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   4668
+  ],
+  "slots": [
+   [
+    9102,
+    9108
+   ]
+  ],
+  "max": null,
+  "jp": "つつみ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002396",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   4672
+  ],
+  "slots": [
+   [
+    9110,
+    9118
+   ]
+  ],
+  "max": null,
+  "jp": "こうへい",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0023a0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4684
+  ],
+  "slots": [
+   [
+    9120,
+    9128
+   ]
+  ],
+  "max": null,
+  "jp": "鏑木輝充",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0023aa",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   4696
+  ],
+  "slots": [
+   [
+    9130,
+    9138
+   ]
+  ],
+  "max": null,
+  "jp": "かぶらぎ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0023b4",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   4700
+  ],
+  "slots": [
+   [
+    9140,
+    9148
+   ]
+  ],
+  "max": null,
+  "jp": "てるみつ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0023be",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4712
+  ],
+  "slots": [
+   [
+    9150,
+    9164
+   ]
+  ],
+  "max": null,
+  "jp": "カリスマモデル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0023d2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4740
+  ],
+  "slots": [
+   [
+    9170,
+    9186
+   ]
+  ],
+  "max": null,
+  "jp": "人食いバクテリア",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0023e8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4768
+  ],
+  "slots": [
+   [
+    9192,
+    9200
+   ]
+  ],
+  "max": null,
+  "jp": "落合圭三",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0023f2",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   4780
+  ],
+  "slots": [
+   [
+    9202,
+    9210
+   ]
+  ],
+  "max": null,
+  "jp": "おちあい",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0023fc",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   4784
+  ],
+  "slots": [
+   [
+    9212,
+    9220
+   ]
+  ],
+  "max": null,
+  "jp": "けいぞう",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002406",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4796
+  ],
+  "slots": [
+   [
+    9222,
+    9230
+   ]
+  ],
+  "max": null,
+  "jp": "同棲疑惑",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002414",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4824
+  ],
+  "slots": [
+   [
+    9236,
+    9244
+   ]
+  ],
+  "max": null,
+  "jp": "スクープ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002422",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4852
+  ],
+  "slots": [
+   [
+    9250,
+    9258
+   ]
+  ],
+  "max": null,
+  "jp": "福岡篤文",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00242c",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   4864
+  ],
+  "slots": [
+   [
+    9260,
+    9268
+   ]
+  ],
+  "max": null,
+  "jp": "ふくおか",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002436",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   4868
+  ],
+  "slots": [
+   [
+    9270,
+    9278
+   ]
+  ],
+  "max": null,
+  "jp": "あつふみ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002440",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4880
+  ],
+  "slots": [
+   [
+    9280,
+    9284
+   ]
+  ],
+  "max": null,
+  "jp": "取材",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00244a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4908
+  ],
+  "slots": [
+   [
+    9290,
+    9306
+   ]
+  ],
+  "max": null,
+  "jp": "ポルターガイスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002460",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4936
+  ],
+  "slots": [
+   [
+    9312,
+    9316
+   ]
+  ],
+  "max": null,
+  "jp": "妄想",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00246a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4964
+  ],
+  "slots": [
+   [
+    9322,
+    9334
+   ]
+  ],
+  "max": null,
+  "jp": "カシマレイコ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00247c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   4992
+  ],
+  "slots": [
+   [
+    9340,
+    9344
+   ]
+  ],
+  "max": null,
+  "jp": "硫酸",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002486",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5020
+  ],
+  "slots": [
+   [
+    9350,
+    9360
+   ]
+  ],
+  "max": null,
+  "jp": "ショック死",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002496",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5048
+  ],
+  "slots": [
+   [
+    9366,
+    9372
+   ]
+  ],
+  "max": null,
+  "jp": "婚約者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0024a2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5076
+  ],
+  "slots": [
+   [
+    9378,
+    9388
+   ]
+  ],
+  "max": null,
+  "jp": "希樹比佐子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0024ae",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   5088
+  ],
+  "slots": [
+   [
+    9390,
+    9396
+   ]
+  ],
+  "max": null,
+  "jp": "まれき",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0024b6",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   5092
+  ],
+  "slots": [
+   [
+    9398,
+    9404
+   ]
+  ],
+  "max": null,
+  "jp": "ひさこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0024be",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5104
+  ],
+  "slots": [
+   [
+    9406,
+    9416
+   ]
+  ],
+  "max": null,
+  "jp": "地元の友人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0024ce",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5132
+  ],
+  "slots": [
+   [
+    9422,
+    9428
+   ]
+  ],
+  "max": null,
+  "jp": "同級生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0024da",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5160
+  ],
+  "slots": [
+   [
+    9434,
+    9442
+   ]
+  ],
+  "max": null,
+  "jp": "列車事故",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0024e8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5188
+  ],
+  "slots": [
+   [
+    9448,
+    9458
+   ]
+  ],
+  "max": null,
+  "jp": "新薬を投与",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0024f8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5216
+  ],
+  "slots": [
+   [
+    9464,
+    9474
+   ]
+  ],
+  "max": null,
+  "jp": "薬の副作用",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002508",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5244
+  ],
+  "slots": [
+   [
+    9480,
+    9488
+   ]
+  ],
+  "max": null,
+  "jp": "エスパー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002516",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5272
+  ],
+  "slots": [
+   [
+    9494,
+    9502
+   ]
+  ],
+  "max": null,
+  "jp": "人体実験",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002524",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5300
+  ],
+  "slots": [
+   [
+    9508,
+    9518
+   ]
+  ],
+  "max": null,
+  "jp": "右腕を切断",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002534",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5328
+  ],
+  "slots": [
+   [
+    9524,
+    9530
+   ]
+  ],
+  "max": null,
+  "jp": "イジメ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002540",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5356
+  ],
+  "slots": [
+   [
+    9536,
+    9540
+   ]
+  ],
+  "max": null,
+  "jp": "復讐",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00254a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5384
+  ],
+  "slots": [
+   [
+    9546,
+    9550
+   ]
+  ],
+  "max": null,
+  "jp": "患者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002554",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5412
+  ],
+  "slots": [
+   [
+    9556,
+    9560
+   ]
+  ],
+  "max": null,
+  "jp": "秘密",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00255e",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5440
+  ],
+  "slots": [
+   [
+    9566,
+    9572
+   ]
+  ],
+  "max": null,
+  "jp": "羽黒薫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002566",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   5452
+  ],
+  "slots": [
+   [
+    9574,
+    9580
+   ]
+  ],
+  "max": null,
+  "jp": "はぐろ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:00256e",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   5456
+  ],
+  "slots": [
+   [
+    9582,
+    9588
+   ]
+  ],
+  "max": null,
+  "jp": "かおる",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002576",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5468
+  ],
+  "slots": [
+   [
+    9590,
+    9598
+   ]
+  ],
+  "max": null,
+  "jp": "佐倉智子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002580",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   5480
+  ],
+  "slots": [
+   [
+    9600,
+    9606
+   ]
+  ],
+  "max": null,
+  "jp": "さくら",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002588",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   5484
+  ],
+  "slots": [
+   [
+    9608,
+    9614
+   ]
+  ],
+  "max": null,
+  "jp": "ともこ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002590",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5496
+  ],
+  "slots": [
+   [
+    9616,
+    9642
+   ]
+  ],
+  "max": null,
+  "jp": "ホルマリン漬けの女生徒の噂",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0025b0",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5524
+  ],
+  "slots": [
+   [
+    9648,
+    9654
+   ]
+  ],
+  "max": null,
+  "jp": "新聞部",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0025bc",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5552
+  ],
+  "slots": [
+   [
+    9660,
+    9668
+   ]
+  ],
+  "max": null,
+  "jp": "下橋ミキ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0025c6",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   5564
+  ],
+  "slots": [
+   [
+    9670,
+    9678
+   ]
+  ],
+  "max": null,
+  "jp": "しもはし",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:0025d2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5580
+  ],
+  "slots": [
+   [
+    9682,
+    9688
+   ]
+  ],
+  "max": null,
+  "jp": "神隠し",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0025de",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5608
+  ],
+  "slots": [
+   [
+    9694,
+    9702
+   ]
+  ],
+  "max": null,
+  "jp": "お婆さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0025ec",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5636
+  ],
+  "slots": [
+   [
+    9708,
+    9714
+   ]
+  ],
+  "max": null,
+  "jp": "天狗様",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0025f8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5664
+  ],
+  "slots": [
+   [
+    9720,
+    9728
+   ]
+  ],
+  "max": null,
+  "jp": "小杉先生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002602",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   5676
+  ],
+  "slots": [
+   [
+    9730,
+    9736
+   ]
+  ],
+  "max": null,
+  "jp": "こすぎ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:00260c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5692
+  ],
+  "slots": [
+   [
+    9740,
+    9748
+   ]
+  ],
+  "max": null,
+  "jp": "多々良家",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00261a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5720
+  ],
+  "slots": [
+   [
+    9754,
+    9760
+   ]
+  ],
+  "max": null,
+  "jp": "羽黒家",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002626",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5748
+  ],
+  "slots": [
+   [
+    9766,
+    9776
+   ]
+  ],
+  "max": null,
+  "jp": "管理人さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002636",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5776
+  ],
+  "slots": [
+   [
+    9782,
+    9786
+   ]
+  ],
+  "max": null,
+  "jp": "黒猫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002640",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5804
+  ],
+  "slots": [
+   [
+    9792,
+    9804
+   ]
+  ],
+  "max": null,
+  "jp": "多々良イサミ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00264e",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   5816
+  ],
+  "slots": [
+   [
+    9806,
+    9812
+   ]
+  ],
+  "max": null,
+  "jp": "たたら",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002658",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5832
+  ],
+  "slots": [
+   [
+    9816,
+    9824
+   ]
+  ],
+  "max": null,
+  "jp": "本当の愛",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002666",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5860
+  ],
+  "slots": [
+   [
+    9830,
+    9836
+   ]
+  ],
+  "max": null,
+  "jp": "宿直室",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002672",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5888
+  ],
+  "slots": [
+   [
+    9842,
+    9846
+   ]
+  ],
+  "max": null,
+  "jp": "長靴",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00267c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5916
+  ],
+  "slots": [
+   [
+    9852,
+    9860
+   ]
+  ],
+  "max": null,
+  "jp": "絶対服従",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00268a",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5944
+  ],
+  "slots": [
+   [
+    9866,
+    9874
+   ]
+  ],
+  "max": null,
+  "jp": "科学教師",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002698",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   5972
+  ],
+  "slots": [
+   [
+    9880,
+    9892
+   ]
+  ],
+  "max": null,
+  "jp": "イタズラ好き",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0026aa",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6000
+  ],
+  "slots": [
+   [
+    9898,
+    9902
+   ]
+  ],
+  "max": null,
+  "jp": "事故",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0026b4",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6028
+  ],
+  "slots": [
+   [
+    9908,
+    9912
+   ]
+  ],
+  "max": null,
+  "jp": "殺害",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0026be",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6056
+  ],
+  "slots": [
+   [
+    9918,
+    9922
+   ]
+  ],
+  "max": null,
+  "jp": "犯人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0026c8",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6084
+  ],
+  "slots": [
+   [
+    9928,
+    9932
+   ]
+  ],
+  "max": null,
+  "jp": "没落",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0026d2",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6112
+  ],
+  "slots": [
+   [
+    9938,
+    9942
+   ]
+  ],
+  "max": null,
+  "jp": "因縁",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0026dc",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6140
+  ],
+  "slots": [
+   [
+    9948,
+    9956
+   ]
+  ],
+  "max": null,
+  "jp": "駆け落ち",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0026ea",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6168
+  ],
+  "slots": [
+   [
+    9962,
+    9968
+   ]
+  ],
+  "max": null,
+  "jp": "共犯者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0026f6",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6196
+  ],
+  "slots": [
+   [
+    9974,
+    9982
+   ]
+  ],
+  "max": null,
+  "jp": "羽黒亮二",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002700",
+  "box": "family",
+  "label": null,
+  "ptr": [
+   6208
+  ],
+  "slots": [
+   [
+    9984,
+    9990
+   ]
+  ],
+  "max": null,
+  "jp": "はぐろ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002708",
+  "box": "given",
+  "label": null,
+  "ptr": [
+   6212
+  ],
+  "slots": [
+   [
+    9992,
+    10000
+   ]
+  ],
+  "max": null,
+  "jp": "りょうじ",
+  "en": "",
+  "status": "data",
+  "notes": "Name reading"
+ },
+ {
+  "id": "keyword:002712",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6224
+  ],
+  "slots": [
+   [
+    10002,
+    10006
+   ]
+  ],
+  "max": null,
+  "jp": "親子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00271c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6252
+  ],
+  "slots": [
+   [
+    10012,
+    10016
+   ]
+  ],
+  "max": null,
+  "jp": "姉弟",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002726",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6280
+  ],
+  "slots": [
+   [
+    10022,
+    10028
+   ]
+  ],
+  "max": null,
+  "jp": "復讐心",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002732",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6308
+  ],
+  "slots": [
+   [
+    10034,
+    10038
+   ]
+  ],
+  "max": null,
+  "jp": "恋仲",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00273c",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6336
+  ],
+  "slots": [
+   [
+    10044,
+    10050
+   ]
+  ],
+  "max": null,
+  "jp": "実行犯",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002748",
+  "box": "keyword",
+  "label": null,
+  "ptr": [
+   6364
+  ],
+  "slots": [
+   [
+    10056,
+    10060
+   ]
+  ],
+  "max": null,
+  "jp": "親友",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

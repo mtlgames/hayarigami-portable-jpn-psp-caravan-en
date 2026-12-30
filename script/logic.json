@@ -1,0 +1,12751 @@
+[
+ {
+  "id": "logic:0002ec",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   180
+  ],
+  "slots": [
+   [
+    748,
+    916
+   ]
+  ],
+  "max": null,
+  "jp": "【小暮宗一郎（こぐれ　そういちろう）】[n]ベテラン刑事の風貌を持つが、まだ２７歳。階級は巡査[n]部長。柔道三段、剣道三段、空手二段の熱血漢。[n]見かけによらず血や怪談話が苦手。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000398",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   184
+  ],
+  "slots": [
+   [
+    920,
+    1086
+   ]
+  ],
+  "max": null,
+  "jp": "【犬童蘭子（いんどう　らんこ）】[n]ぼくたちの上司。階級は警部。大阪弁をあやつる。[n]ＴＶを観ているか、公営ギャンブルに勤しむ毎日。[n]ほとんど仕事をしている姿を見かけない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000444",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   188
+  ],
+  "slots": [
+   [
+    1092,
+    1148
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]本名・服部江利沙。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000480",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   192
+  ],
+  "slots": [
+   [
+    1152,
+    1230
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]国民的人気を誇る歌手。本名・服部江利沙。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0004d4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   196
+  ],
+  "slots": [
+   [
+    1236,
+    1332
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]国民的人気を誇る歌手。[n]都内で起こった連続殺人事件の目撃者。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000538",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   200
+  ],
+  "slots": [
+   [
+    1336,
+    1372
+   ]
+  ],
+  "max": null,
+  "jp": "【はっとりえりさ】[n]殺人犯・・・？[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000560",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   204
+  ],
+  "slots": [
+   [
+    1376,
+    1436
+   ]
+  ],
+  "max": null,
+  "jp": "【はっとりえりさ】[n]国民的人気を誇る歌手川原ミユキの本名。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0008a6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   212
+  ],
+  "slots": [
+   [
+    2214,
+    2228
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0008d6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   212
+  ],
+  "slots": [
+   [
+    2262,
+    2298
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキと『はっとりえりさ』は別人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000906",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   212
+  ],
+  "slots": [
+   [
+    2310,
+    2350
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキと『はっとりえりさ』はライバル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000936",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   212
+  ],
+  "slots": [
+   [
+    2358,
+    2380
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキは二重人格だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000966",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   212
+  ],
+  "slots": [
+   [
+    2406,
+    2446
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキと『はっとりえりさ』は同一人物",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00099a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   216
+  ],
+  "slots": [
+   [
+    2458,
+    2472
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0009ca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   216
+  ],
+  "slots": [
+   [
+    2506,
+    2532
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキの正体は嘘つきだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0009fa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   216
+  ],
+  "slots": [
+   [
+    2554,
+    2580
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキの正体は殺人鬼だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000a2e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   220
+  ],
+  "slots": [
+   [
+    2606,
+    2620
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000a5e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   220
+  ],
+  "slots": [
+   [
+    2654,
+    2684
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは川原ミユキのファンだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000a8e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   220
+  ],
+  "slots": [
+   [
+    2702,
+    2734
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは川原ミユキのライバルだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000ddc",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2896
+  ],
+  "slots": [
+   [
+    3548,
+    3716
+   ]
+  ],
+  "max": null,
+  "jp": "【小暮宗一郎（こぐれ　そういちろう）】[n]ベテラン刑事の風貌を持つが、まだ２７歳。階級は巡査[n]部長。柔道三段、剣道三段、空手二段の熱血漢。[n]見かけによらず血や怪談話が苦手。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000e88",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2900
+  ],
+  "slots": [
+   [
+    3720,
+    3886
+   ]
+  ],
+  "max": null,
+  "jp": "【犬童蘭子（いんどう　らんこ）】[n]ぼくたちの上司。階級は警部。大阪弁をあやつる。[n]ＴＶを観ているか、公営ギャンブルに勤しむ毎日。[n]ほとんど仕事をしている姿を見かけない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000f34",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2904
+  ],
+  "slots": [
+   [
+    3892,
+    3948
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]本名・服部江利沙。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000f70",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2908
+  ],
+  "slots": [
+   [
+    3952,
+    4030
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]国民的人気を誇る歌手。本名・服部江利沙。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000fc4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2912
+  ],
+  "slots": [
+   [
+    4036,
+    4178
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]国民的人気を誇る歌手。本名・服部江利沙。[n]林奈緒の証言を信じるなら連続殺人事件の[n]犯人になるが・・・・・・。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001058",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2916
+  ],
+  "slots": [
+   [
+    4184,
+    4318
+   ]
+  ],
+  "max": null,
+  "jp": "【林奈緒（はやし　なお）】[n]チェーンメールの差出人で、都内で起こっている[n]連続殺人事件の目撃者。[n]犯人を知っているらしいが・・・・・・。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0010e4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2920
+  ],
+  "slots": [
+   [
+    4324,
+    4454
+   ]
+  ],
+  "max": null,
+  "jp": "【林奈緒（はやし　なお）】[n]チェーンメールの差出人で、都内で起こっている[n]連続殺人事件の目撃者。[n]殺人鬼の正体は川原ミユキだと証言。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00116c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2924
+  ],
+  "slots": [
+   [
+    4460,
+    4582
+   ]
+  ],
+  "max": null,
+  "jp": "【林奈緒（はやし　なお）】[n]殺人鬼・川原ミユキの初期の犠牲者。[n]鉄の処女の中で発見。両目をえぐられていた。[n]４ヶ月前に死亡。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0011ec",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2928
+  ],
+  "slots": [
+   [
+    4588,
+    4624
+   ]
+  ],
+  "max": null,
+  "jp": "【はっとりえりさ】[n]殺人犯・・・？[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001214",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   2932
+  ],
+  "slots": [
+   [
+    4628,
+    4688
+   ]
+  ],
+  "max": null,
+  "jp": "【はっとりえりさ】[n]国民的人気を誇る歌手川原ミユキの本名。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00155a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2940
+  ],
+  "slots": [
+   [
+    5466,
+    5480
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00158a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2940
+  ],
+  "slots": [
+   [
+    5514,
+    5550
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキと『はっとりえりさ』は別人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0015ba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2940
+  ],
+  "slots": [
+   [
+    5562,
+    5584
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキは二重人格だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0015ea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2940
+  ],
+  "slots": [
+   [
+    5610,
+    5650
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキと『はっとりえりさ』は同一人物",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00161e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2944
+  ],
+  "slots": [
+   [
+    5662,
+    5676
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00164e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2944
+  ],
+  "slots": [
+   [
+    5710,
+    5738
+   ]
+  ],
+  "max": 45,
+  "jp": "林奈緒は川原ミユキのファンだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00167e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2944
+  ],
+  "slots": [
+   [
+    5758,
+    5788
+   ]
+  ],
+  "max": 45,
+  "jp": "林奈緒と川原ミユキはライバルだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0016ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2944
+  ],
+  "slots": [
+   [
+    5806,
+    5836
+   ]
+  ],
+  "max": 45,
+  "jp": "林奈緒と川原ミユキは同一人物だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0016de",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2944
+  ],
+  "slots": [
+   [
+    5854,
+    5890
+   ]
+  ],
+  "max": 45,
+  "jp": "林奈緒は川原ミユキのメイク担当だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001712",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2948
+  ],
+  "slots": [
+   [
+    5906,
+    5920
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001742",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2948
+  ],
+  "slots": [
+   [
+    5954,
+    5980
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキの正体は嘘つきだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001772",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2948
+  ],
+  "slots": [
+   [
+    6002,
+    6028
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキの正体は殺人鬼だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0017a2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2948
+  ],
+  "slots": [
+   [
+    6050,
+    6090
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキの正体はエリザベート・バートリ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0017d6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2952
+  ],
+  "slots": [
+   [
+    6102,
+    6116
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001806",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2952
+  ],
+  "slots": [
+   [
+    6150,
+    6180
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは川原ミユキのファンだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001836",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   2952
+  ],
+  "slots": [
+   [
+    6198,
+    6230
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは川原ミユキのライバルだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001b34",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   6396
+  ],
+  "slots": [
+   [
+    6964,
+    7132
+   ]
+  ],
+  "max": null,
+  "jp": "【小暮宗一郎（こぐれ　そういちろう）】[n]ベテラン刑事の風貌を持つが、まだ２７歳。階級は巡査[n]部長。柔道三段、剣道三段、空手二段の熱血漢。[n]見かけによらず血や怪談話が苦手。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001be0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   6400
+  ],
+  "slots": [
+   [
+    7136,
+    7302
+   ]
+  ],
+  "max": null,
+  "jp": "【犬童蘭子（いんどう　らんこ）】[n]ぼくたちの上司。階級は警部。大阪弁をあやつる。[n]ＴＶを観ているか、公営ギャンブルに勤しむ毎日。[n]ほとんど仕事をしている姿を見かけない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001c8c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   6404
+  ],
+  "slots": [
+   [
+    7308,
+    7362
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]本名・服部江利沙。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001cc8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   6408
+  ],
+  "slots": [
+   [
+    7368,
+    7444
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]国民的人気を誇る歌手。本名・服部江利沙。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001d18",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   6412
+  ],
+  "slots": [
+   [
+    7448,
+    7544
+   ]
+  ],
+  "max": null,
+  "jp": "【川原ミユキ（かわはら　みゆき）】[n]国民的人気を誇る歌手。[n]都内で起こった連続殺人事件の目撃者。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001d7c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   6416
+  ],
+  "slots": [
+   [
+    7548,
+    7584
+   ]
+  ],
+  "max": null,
+  "jp": "【はっとりえりさ】[n]殺人犯・・・？[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001da4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   6420
+  ],
+  "slots": [
+   [
+    7588,
+    7648
+   ]
+  ],
+  "max": null,
+  "jp": "【はっとりえりさ】[n]国民的人気を誇る歌手川原ミユキの本名。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0020ea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6428
+  ],
+  "slots": [
+   [
+    8426,
+    8440
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00211a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6428
+  ],
+  "slots": [
+   [
+    8474,
+    8510
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキと『はっとりえりさ』は別人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00214a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6428
+  ],
+  "slots": [
+   [
+    8522,
+    8544
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキは二重人格だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00217a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6428
+  ],
+  "slots": [
+   [
+    8570,
+    8610
+   ]
+  ],
+  "max": 45,
+  "jp": "川原ミユキと『はっとりえりさ』は同一人物",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0021ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6432
+  ],
+  "slots": [
+   [
+    8622,
+    8636
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0021de",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6432
+  ],
+  "slots": [
+   [
+    8670,
+    8710
+   ]
+  ],
+  "max": 45,
+  "jp": "『はっとりえりさ』は川原ミユキのライバル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00220e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6432
+  ],
+  "slots": [
+   [
+    8718,
+    8750
+   ]
+  ],
+  "max": 45,
+  "jp": "『はっとりえりさ』の正体は殺人鬼",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002242",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6436
+  ],
+  "slots": [
+   [
+    8770,
+    8784
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002272",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6436
+  ],
+  "slots": [
+   [
+    8818,
+    8848
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは川原ミユキのファンだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0022a2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   6436
+  ],
+  "slots": [
+   [
+    8866,
+    8898
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは川原ミユキのライバルだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002998",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9164
+  ],
+  "slots": [
+   [
+    10648,
+    10736
+   ]
+  ],
+  "max": null,
+  "jp": "【神山由佳（かみやま　ゆか）】[n]私立花峯高校の生徒。[n]自殺した伊藤香織とはクラスメイト。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0029f4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9168
+  ],
+  "slots": [
+   [
+    10740,
+    10862
+   ]
+  ],
+  "max": null,
+  "jp": "【神山由佳（かみやま　ゆか）】[n]私立花峯高校の生徒。[n]自殺した伊藤香織とはクラスメイト。[n]コックリさんをしている生徒の一人。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002a74",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9172
+  ],
+  "slots": [
+   [
+    10868,
+    10942
+   ]
+  ],
+  "max": null,
+  "jp": "【堀川麻里（ほりかわ　まり）】[n]私立花峯高校の生徒。廊下で偶然出会った。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002ac4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9176
+  ],
+  "slots": [
+   [
+    10948,
+    11106
+   ]
+  ],
+  "max": null,
+  "jp": "【堀川麻里（ほりかわ　まり）】[n]私立花峯高校の３年生。廊下で偶然出会った。[n]自殺した伊藤香織とはクラスメイトだが、[n]その態度は至って冷静。この春、転校してきた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002b68",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9180
+  ],
+  "slots": [
+   [
+    11112,
+    11256
+   ]
+  ],
+  "max": null,
+  "jp": "【堀川麻里（ほりかわ　まり）】[n]私立花峯高校の３年生。廊下で偶然出会った。[n]自殺した伊藤香織とはクラスメイト。[n]コックリさんをしている生徒の一人。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002bfc",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9184
+  ],
+  "slots": [
+   [
+    11260,
+    11352
+   ]
+  ],
+  "max": null,
+  "jp": "【長谷部成美（はせべ　なるみ）】[n]私立花峯高校の３年生。[n]飛び降り自殺をした１人目の自殺者。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002c5c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9188
+  ],
+  "slots": [
+   [
+    11356,
+    11492
+   ]
+  ],
+  "max": null,
+  "jp": "【長谷部成美（はせべ　なるみ）】[n]私立花峯高校の３年生。[n]飛び降り自殺をした１人目の自殺者。[n]遺体に残された血液が異常に少なかったらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002ce8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9192
+  ],
+  "slots": [
+   [
+    11496,
+    11566
+   ]
+  ],
+  "max": null,
+  "jp": "【伊藤香織（いとう　かおり）】[n]自殺した生徒。私立花峯高校の３年生。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002d34",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9196
+  ],
+  "slots": [
+   [
+    11572,
+    11628
+   ]
+  ],
+  "max": null,
+  "jp": "【伊藤香織（いとう　かおり）】[n]私立花峯高校の３年生。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002d70",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9200
+  ],
+  "slots": [
+   [
+    11632,
+    11762
+   ]
+  ],
+  "max": null,
+  "jp": "【伊藤香織（いとう　かおり）】[n]私立花峯高校の３年生。[n]割腹自殺をした２人目の自殺者。[n]遺体に残された血液が異常に少なかったらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002df8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9204
+  ],
+  "slots": [
+   [
+    11768,
+    11894
+   ]
+  ],
+  "max": null,
+  "jp": "【山野恵子（やまの　けいこ）】[n]コックリさんをしている生徒の一人。[n]何かに怯えた様子。[n]事件に関わりがありそうだが・・・・・・。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002e7c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9208
+  ],
+  "slots": [
+   [
+    11900,
+    12004
+   ]
+  ],
+  "max": null,
+  "jp": "【山野恵子（やまの　けいこ）】[n]コックリさんをしている生徒の一人。[n]何かに怯えていたが無残な死を遂げる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002ee8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9212
+  ],
+  "slots": [
+   [
+    12008,
+    12108
+   ]
+  ],
+  "max": null,
+  "jp": "【崎田美佐（さきた　みさ）】[n]２年前に亡くなった女生徒。[n]現在の狐塚は彼女の霊を供養するためにある。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002f50",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9216
+  ],
+  "slots": [
+   [
+    12112,
+    12254
+   ]
+  ],
+  "max": null,
+  "jp": "【崎田美佐（さきた　みさ）】[n]２年前に事故死した女生徒。[n]コックリさんの呪いで死んだとの説もあり、[n]狐塚は彼女の霊を供養するためのものになった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002fe4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9220
+  ],
+  "slots": [
+   [
+    12260,
+    12402
+   ]
+  ],
+  "max": null,
+  "jp": "【崎田美佐（さきた　みさ）】[n]２年前に事故死した女生徒。[n]コックリさんの呪いで死んだとの説もあり、[n]狐塚は彼女の霊を供養するためのものになった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003078",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9224
+  ],
+  "slots": [
+   [
+    12408,
+    12480
+   ]
+  ],
+  "max": null,
+  "jp": "【野沢翔太（のざわ　しょうた）】[n]狐塚で出会った私立花峯高校の３年生。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0030c4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9228
+  ],
+  "slots": [
+   [
+    12484,
+    12614
+   ]
+  ],
+  "max": null,
+  "jp": "【野沢翔太（のざわ　しょうた）】[n]狐塚で出会った私立花峯高校の３年生。[n]２年前に亡くなった幼なじみの崎田美佐を[n]今も想い続けている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00314c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9232
+  ],
+  "slots": [
+   [
+    12620,
+    12718
+   ]
+  ],
+  "max": null,
+  "jp": "【霧崎水明（きりさき　すいめい）】[n]民俗学者。都内の三流大学で講師を務めている。[n]オカルト肯定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0031b4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9236
+  ],
+  "slots": [
+   [
+    12724,
+    12810
+   ]
+  ],
+  "max": null,
+  "jp": "【式部人見（しきぶ　ひとみ）】[n]監察医。法医学のプロフェッショナル。[n]オカルト否定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003210",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9240
+  ],
+  "slots": [
+   [
+    12816,
+    12962
+   ]
+  ],
+  "max": null,
+  "jp": "【小暮宗一郎（こぐれ　そういちろう）】[n]乾署の刑事。階級は巡査部長。[n]ベテラン刑事の風貌を持つが、まだ２７歳。独身。[n]柔道三段、剣道三段、空手二段。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0032a8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9244
+  ],
+  "slots": [
+   [
+    12968,
+    13132
+   ]
+  ],
+  "max": null,
+  "jp": "【佐々木規行（ささき　のりゆき）】[n]警視庁捜査一課課長。階級は警視正。[n]現場からの叩き上げで、昔ながらの刑事気質を持つ。[n]キャリア組のぼくに対し、何かとつらく当たる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003350",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9248
+  ],
+  "slots": [
+   [
+    13136,
+    13240
+   ]
+  ],
+  "max": null,
+  "jp": "【長峯新太郎（ながみね　しんたろう）】[n]私立花峯高校の校長。[n]校内で起こった連続自殺事件に頭を悩ませる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0033bc",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   9252
+  ],
+  "slots": [
+   [
+    13244,
+    13280
+   ]
+  ],
+  "max": null,
+  "jp": "【犯人】[n]連続自殺事件の犯人は！？[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003bfa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9260
+  ],
+  "slots": [
+   [
+    15354,
+    15368
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003c2a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9260
+  ],
+  "slots": [
+   [
+    15402,
+    15430
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式にはウイジャ盤が必要",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003c5a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9260
+  ],
+  "slots": [
+   [
+    15450,
+    15472
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式には血液が必要",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003c8a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9260
+  ],
+  "slots": [
+   [
+    15498,
+    15528
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式で願い事を叶えてもらう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003cba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9260
+  ],
+  "slots": [
+   [
+    15546,
+    15578
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式はコックリさんへの信仰だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003cee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9264
+  ],
+  "slots": [
+   [
+    15598,
+    15612
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003d1e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9264
+  ],
+  "slots": [
+   [
+    15646,
+    15684
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐と野沢翔太はクラスメイトだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003d4e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9264
+  ],
+  "slots": [
+   [
+    15694,
+    15728
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐と野沢翔太は友人同士だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003d7e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9264
+  ],
+  "slots": [
+   [
+    15742,
+    15772
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐と野沢翔太は幼なじみだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003dae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9264
+  ],
+  "slots": [
+   [
+    15790,
+    15824
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐と野沢翔太は愛し合っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003dde",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9264
+  ],
+  "slots": [
+   [
+    15838,
+    15870
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐は野沢翔太の女王様だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003e12",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9268
+  ],
+  "slots": [
+   [
+    15890,
+    15904
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003e42",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9268
+  ],
+  "slots": [
+   [
+    15938,
+    15968
+   ]
+  ],
+  "max": 45,
+  "jp": "神山由佳と野沢翔太は友人同士だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003e72",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9268
+  ],
+  "slots": [
+   [
+    15986,
+    16016
+   ]
+  ],
+  "max": 45,
+  "jp": "神山由佳は野沢翔太を呪っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003ea2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9268
+  ],
+  "slots": [
+   [
+    16034,
+    16064
+   ]
+  ],
+  "max": 45,
+  "jp": "神山由佳と野沢翔太は幼なじみだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003ed2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9268
+  ],
+  "slots": [
+   [
+    16082,
+    16112
+   ]
+  ],
+  "max": 45,
+  "jp": "神山由佳は野沢翔太のことが好き",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003f06",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9272
+  ],
+  "slots": [
+   [
+    16134,
+    16148
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003f36",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9272
+  ],
+  "slots": [
+   [
+    16182,
+    16202
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐の死は自殺だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003f66",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9272
+  ],
+  "slots": [
+   [
+    16230,
+    16252
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐は呪いで死んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003f96",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9272
+  ],
+  "slots": [
+   [
+    16278,
+    16304
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐の死因は交通事故だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003fc6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9272
+  ],
+  "slots": [
+   [
+    16326,
+    16354
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐はイジメに遭っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003ff6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9272
+  ],
+  "slots": [
+   [
+    16374,
+    16394
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐の死は他殺だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00402a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9276
+  ],
+  "slots": [
+   [
+    16426,
+    16440
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00405a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9276
+  ],
+  "slots": [
+   [
+    16474,
+    16510
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は自己暗示で生徒たちを自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00408a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9276
+  ],
+  "slots": [
+   [
+    16522,
+    16554
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は呪いで生徒たちを自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0040ba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9276
+  ],
+  "slots": [
+   [
+    16570,
+    16604
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は復讐心で生徒たちを自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0040ea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9276
+  ],
+  "slots": [
+   [
+    16618,
+    16654
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は予知能力で生徒たちを自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00411a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9276
+  ],
+  "slots": [
+   [
+    16666,
+    16698
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は罪悪感を利用して自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00414e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9280
+  ],
+  "slots": [
+   [
+    16718,
+    16732
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00417e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9280
+  ],
+  "slots": [
+   [
+    16766,
+    16782
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は堀川麻里だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0041ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9280
+  ],
+  "slots": [
+   [
+    16814,
+    16830
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は神山由佳だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0041de",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9280
+  ],
+  "slots": [
+   [
+    16862,
+    16878
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は野沢翔太だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00420e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9280
+  ],
+  "slots": [
+   [
+    16910,
+    16926
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は崎田美佐だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004242",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9284
+  ],
+  "slots": [
+   [
+    16962,
+    16976
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004272",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9284
+  ],
+  "slots": [
+   [
+    17010,
+    17042
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人の動機は友人の仇を討つことだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0042a2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9284
+  ],
+  "slots": [
+   [
+    17058,
+    17094
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は狐憑きで無意識に罪を犯している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0042d2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9284
+  ],
+  "slots": [
+   [
+    17106,
+    17124
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人の動機は復讐だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004302",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9284
+  ],
+  "slots": [
+   [
+    17154,
+    17186
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人の動機は恋愛感情から来ている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004332",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9284
+  ],
+  "slots": [
+   [
+    17202,
+    17234
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人の目的は願い事を叶えることだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004366",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9288
+  ],
+  "slots": [
+   [
+    17254,
+    17268
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004396",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9288
+  ],
+  "slots": [
+   [
+    17302,
+    17338
+   ]
+  ],
+  "max": 45,
+  "jp": "ウイジャ盤を燃やそうとしたのは山野だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0043c6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9288
+  ],
+  "slots": [
+   [
+    17350,
+    17370
+   ]
+  ],
+  "max": 45,
+  "jp": "山野恵子は自殺願望者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0043f6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9288
+  ],
+  "slots": [
+   [
+    17398,
+    17416
+   ]
+  ],
+  "max": 45,
+  "jp": "山野恵子は狐憑きだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004426",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9288
+  ],
+  "slots": [
+   [
+    17446,
+    17476
+   ]
+  ],
+  "max": 45,
+  "jp": "山野恵子は陸上部に所属していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00445a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9292
+  ],
+  "slots": [
+   [
+    17498,
+    17512
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00448a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9292
+  ],
+  "slots": [
+   [
+    17546,
+    17574
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと人見さんは友人同士だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0044ba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9292
+  ],
+  "slots": [
+   [
+    17594,
+    17626
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと人見さんは愛し合っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00451e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9296
+  ],
+  "slots": [
+   [
+    17694,
+    17718
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと小暮さんは友人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00454e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9296
+  ],
+  "slots": [
+   [
+    17742,
+    17770
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんと兄さんは幼なじみだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00457e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9296
+  ],
+  "slots": [
+   [
+    17790,
+    17816
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんの女王様は小暮さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0045ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   9296
+  ],
+  "slots": [
+   [
+    17838,
+    17866
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは兄さんのオモチャだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004ce0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18228
+  ],
+  "slots": [
+   [
+    19680,
+    19768
+   ]
+  ],
+  "max": null,
+  "jp": "【神山由佳（かみやま　ゆか）】[n]私立花峯高校の生徒。[n]自殺した伊藤香織とはクラスメイト。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004d3c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18232
+  ],
+  "slots": [
+   [
+    19772,
+    19902
+   ]
+  ],
+  "max": null,
+  "jp": "【神山由佳（かみやま　ゆか）】[n]私立花峯高校の生徒。[n]自殺した伊藤香織とはクラスメイト。[n]人間離れした変貌ぶりを見せる。原因は不明。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004dc4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18236
+  ],
+  "slots": [
+   [
+    19908,
+    19982
+   ]
+  ],
+  "max": null,
+  "jp": "【堀川麻里（ほりかわ　まり）】[n]私立花峯高校の生徒。廊下で偶然出会った。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004e14",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18240
+  ],
+  "slots": [
+   [
+    19988,
+    20146
+   ]
+  ],
+  "max": null,
+  "jp": "【堀川麻里（ほりかわ　まり）】[n]私立花峯高校の３年生。廊下で偶然出会った。[n]自殺した伊藤香織とはクラスメイトだが、[n]その態度は至って冷静。この春、転校してきた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004eb8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18244
+  ],
+  "slots": [
+   [
+    20152,
+    20296
+   ]
+  ],
+  "max": null,
+  "jp": "【堀川麻里（ほりかわ　まり）】[n]私立花峯高校の３年生。廊下で偶然出会った。[n]自殺した伊藤香織とはクラスメイト。[n]コックリさんをしている生徒の一人。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004f4c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18248
+  ],
+  "slots": [
+   [
+    20300,
+    20392
+   ]
+  ],
+  "max": null,
+  "jp": "【長谷部成美（はせべ　なるみ）】[n]私立花峯高校の３年生。[n]飛び降り自殺をした１人目の自殺者。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004fac",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18252
+  ],
+  "slots": [
+   [
+    20396,
+    20532
+   ]
+  ],
+  "max": null,
+  "jp": "【長谷部成美（はせべ　なるみ）】[n]私立花峯高校の３年生。[n]飛び降り自殺をした１人目の自殺者。[n]遺体に残された血液が異常に少なかったらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005038",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18256
+  ],
+  "slots": [
+   [
+    20536,
+    20606
+   ]
+  ],
+  "max": null,
+  "jp": "【伊藤香織（いとう　かおり）】[n]自殺した生徒。私立花峯高校の３年生。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005084",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18260
+  ],
+  "slots": [
+   [
+    20612,
+    20668
+   ]
+  ],
+  "max": null,
+  "jp": "【伊藤香織（いとう　かおり）】[n]私立花峯高校の３年生。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0050c0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18264
+  ],
+  "slots": [
+   [
+    20672,
+    20802
+   ]
+  ],
+  "max": null,
+  "jp": "【伊藤香織（いとう　かおり）】[n]私立花峯高校の３年生。[n]割腹自殺をした２人目の自殺者。[n]遺体に残された血液が異常に少なかったらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005148",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18268
+  ],
+  "slots": [
+   [
+    20808,
+    20934
+   ]
+  ],
+  "max": null,
+  "jp": "【山野恵子（やまの　けいこ）】[n]コックリさんをしている生徒の一人。[n]何かに怯えた様子。[n]事件に関わりがありそうだが・・・・・・。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0051cc",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18272
+  ],
+  "slots": [
+   [
+    20940,
+    21044
+   ]
+  ],
+  "max": null,
+  "jp": "【山野恵子（やまの　けいこ）】[n]コックリさんをしている生徒の一人。[n]何かに怯えていたが無残な死を遂げる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005238",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18276
+  ],
+  "slots": [
+   [
+    21048,
+    21148
+   ]
+  ],
+  "max": null,
+  "jp": "【崎田美佐（さきた　みさ）】[n]２年前に亡くなった女生徒。[n]現在の狐塚は彼女の霊を供養するためにある。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0052a0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18280
+  ],
+  "slots": [
+   [
+    21152,
+    21294
+   ]
+  ],
+  "max": null,
+  "jp": "【崎田美佐（さきた　みさ）】[n]２年前に事故死した女生徒。[n]コックリさんの呪いで死んだとの説もあり、[n]狐塚は彼女の霊を供養するためのものになった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005334",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18284
+  ],
+  "slots": [
+   [
+    21300,
+    21442
+   ]
+  ],
+  "max": null,
+  "jp": "【崎田美佐（さきた　みさ）】[n]２年前に事故死した女生徒。[n]コックリさんの呪いで死んだとの説もあり、[n]狐塚は彼女の霊を供養するためのものになった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0053c8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18288
+  ],
+  "slots": [
+   [
+    21448,
+    21520
+   ]
+  ],
+  "max": null,
+  "jp": "【野沢翔太（のざわ　しょうた）】[n]狐塚で出会った私立花峯高校の３年生。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005414",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18292
+  ],
+  "slots": [
+   [
+    21524,
+    21654
+   ]
+  ],
+  "max": null,
+  "jp": "【野沢翔太（のざわ　しょうた）】[n]狐塚で出会った私立花峯高校の３年生。[n]２年前に亡くなった幼なじみの崎田美佐を[n]今も想い続けている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00549c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18296
+  ],
+  "slots": [
+   [
+    21660,
+    21758
+   ]
+  ],
+  "max": null,
+  "jp": "【霧崎水明（きりさき　すいめい）】[n]民俗学者。都内の三流大学で講師を務めている。[n]オカルト肯定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005504",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18300
+  ],
+  "slots": [
+   [
+    21764,
+    21850
+   ]
+  ],
+  "max": null,
+  "jp": "【式部人見（しきぶ　ひとみ）】[n]監察医。法医学のプロフェッショナル。[n]オカルト否定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005560",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18304
+  ],
+  "slots": [
+   [
+    21856,
+    22002
+   ]
+  ],
+  "max": null,
+  "jp": "【小暮宗一郎（こぐれ　そういちろう）】[n]乾署の刑事。階級は巡査部長。[n]ベテラン刑事の風貌を持つが、まだ２７歳。独身。[n]柔道三段、剣道三段、空手二段。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0055f8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18308
+  ],
+  "slots": [
+   [
+    22008,
+    22172
+   ]
+  ],
+  "max": null,
+  "jp": "【佐々木規行（ささき　のりゆき）】[n]警視庁捜査一課課長。階級は警視正。[n]現場からの叩き上げで、昔ながらの刑事気質を持つ。[n]キャリア組のぼくに対し、何かとつらく当たる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0056a0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18312
+  ],
+  "slots": [
+   [
+    22176,
+    22280
+   ]
+  ],
+  "max": null,
+  "jp": "【長峯新太郎（ながみね　しんたろう）】[n]私立花峯高校の校長。[n]校内で起こった連続自殺事件に頭を悩ませる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00570c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   18316
+  ],
+  "slots": [
+   [
+    22284,
+    22320
+   ]
+  ],
+  "max": null,
+  "jp": "【犯人】[n]連続自殺事件の犯人は！？[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005f4a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18324
+  ],
+  "slots": [
+   [
+    24394,
+    24408
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005f7a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18324
+  ],
+  "slots": [
+   [
+    24442,
+    24470
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式にはウイジャ盤が必要",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005faa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18324
+  ],
+  "slots": [
+   [
+    24490,
+    24512
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式には血液が必要",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005fda",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18324
+  ],
+  "slots": [
+   [
+    24538,
+    24568
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式で願い事を叶えてもらう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00600a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18324
+  ],
+  "slots": [
+   [
+    24586,
+    24618
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式はコックリさんへの信仰だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00603a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18324
+  ],
+  "slots": [
+   [
+    24634,
+    24668
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式は供養のためにおこなわれた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00606a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18324
+  ],
+  "slots": [
+   [
+    24682,
+    24704
+   ]
+  ],
+  "max": 45,
+  "jp": "血の儀式には生贄が必要",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00609e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18328
+  ],
+  "slots": [
+   [
+    24734,
+    24748
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0060ce",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18328
+  ],
+  "slots": [
+   [
+    24782,
+    24820
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐と野沢翔太はクラスメイトだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0060fe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18328
+  ],
+  "slots": [
+   [
+    24830,
+    24864
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐と野沢翔太は友人同士だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00612e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18328
+  ],
+  "slots": [
+   [
+    24878,
+    24908
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐と野沢翔太は幼なじみだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00615e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18328
+  ],
+  "slots": [
+   [
+    24926,
+    24960
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐と野沢翔太は愛し合っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00618e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18328
+  ],
+  "slots": [
+   [
+    24974,
+    25006
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐は野沢翔太の女王様だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0061c2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18332
+  ],
+  "slots": [
+   [
+    25026,
+    25040
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0061f2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18332
+  ],
+  "slots": [
+   [
+    25074,
+    25100
+   ]
+  ],
+  "max": 45,
+  "jp": "狐塚を介して神山は呪われた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006222",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18332
+  ],
+  "slots": [
+   [
+    25122,
+    25154
+   ]
+  ],
+  "max": 45,
+  "jp": "狐塚を介して神山は狐憑きになった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006252",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18332
+  ],
+  "slots": [
+   [
+    25170,
+    25206
+   ]
+  ],
+  "max": 45,
+  "jp": "狐塚を介して神山は怨霊に取り憑かれた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006286",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18336
+  ],
+  "slots": [
+   [
+    25222,
+    25236
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0062b6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18336
+  ],
+  "slots": [
+   [
+    25270,
+    25300
+   ]
+  ],
+  "max": 45,
+  "jp": "神山由佳と野沢翔太は友人同士だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0062e6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18336
+  ],
+  "slots": [
+   [
+    25318,
+    25348
+   ]
+  ],
+  "max": 45,
+  "jp": "神山由佳は野沢翔太を呪っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006316",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18336
+  ],
+  "slots": [
+   [
+    25366,
+    25396
+   ]
+  ],
+  "max": 45,
+  "jp": "神山由佳と野沢翔太は幼なじみだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006346",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18336
+  ],
+  "slots": [
+   [
+    25414,
+    25444
+   ]
+  ],
+  "max": 45,
+  "jp": "神山由佳は野沢翔太のことが好き",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00637a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18340
+  ],
+  "slots": [
+   [
+    25466,
+    25480
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0063aa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18340
+  ],
+  "slots": [
+   [
+    25514,
+    25534
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐の死は自殺だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0063da",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18340
+  ],
+  "slots": [
+   [
+    25562,
+    25588
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐の死因は交通事故だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00640a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18340
+  ],
+  "slots": [
+   [
+    25610,
+    25638
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐はイジメに遭っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00643a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18340
+  ],
+  "slots": [
+   [
+    25658,
+    25678
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐の死は他殺だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00646a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18340
+  ],
+  "slots": [
+   [
+    25706,
+    25734
+   ]
+  ],
+  "max": 45,
+  "jp": "崎田美佐は魔女狩りで殺された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00649e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18344
+  ],
+  "slots": [
+   [
+    25758,
+    25772
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0064ce",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18344
+  ],
+  "slots": [
+   [
+    25806,
+    25842
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人はコックリさんを使って自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0064fe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18344
+  ],
+  "slots": [
+   [
+    25854,
+    25890
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は自己暗示で生徒たちを自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00652e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18344
+  ],
+  "slots": [
+   [
+    25902,
+    25934
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は呪いで生徒たちを自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00655e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18344
+  ],
+  "slots": [
+   [
+    25950,
+    25984
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は復讐心で生徒たちを自殺させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00658e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18344
+  ],
+  "slots": [
+   [
+    25998,
+    26028
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は超能力で生徒たちを操った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0065c2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18348
+  ],
+  "slots": [
+   [
+    26050,
+    26064
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0065f2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18348
+  ],
+  "slots": [
+   [
+    26098,
+    26114
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は堀川麻里だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006622",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18348
+  ],
+  "slots": [
+   [
+    26146,
+    26162
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は神山由佳だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006652",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18348
+  ],
+  "slots": [
+   [
+    26194,
+    26210
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は野沢翔太だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006682",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18348
+  ],
+  "slots": [
+   [
+    26242,
+    26258
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は崎田美佐だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0066b2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18348
+  ],
+  "slots": [
+   [
+    26290,
+    26302
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は怨霊だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0066e6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18352
+  ],
+  "slots": [
+   [
+    26342,
+    26356
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006716",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18352
+  ],
+  "slots": [
+   [
+    26390,
+    26426
+   ]
+  ],
+  "max": 45,
+  "jp": "ウイジャ盤を燃やそうとしたのは山野だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006746",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18352
+  ],
+  "slots": [
+   [
+    26438,
+    26458
+   ]
+  ],
+  "max": 45,
+  "jp": "山野恵子は自殺願望者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006776",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18352
+  ],
+  "slots": [
+   [
+    26486,
+    26504
+   ]
+  ],
+  "max": 45,
+  "jp": "山野恵子は狐憑きだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0067a6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18352
+  ],
+  "slots": [
+   [
+    26534,
+    26564
+   ]
+  ],
+  "max": 45,
+  "jp": "山野恵子は陸上部に所属していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0067da",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18356
+  ],
+  "slots": [
+   [
+    26586,
+    26600
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00680a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18356
+  ],
+  "slots": [
+   [
+    26634,
+    26662
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと人見さんは友人同士だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00683a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18356
+  ],
+  "slots": [
+   [
+    26682,
+    26714
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと人見さんは愛し合っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00689e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18360
+  ],
+  "slots": [
+   [
+    26782,
+    26806
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと小暮さんは友人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0068ce",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18360
+  ],
+  "slots": [
+   [
+    26830,
+    26858
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんと兄さんは幼なじみだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0068fe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18360
+  ],
+  "slots": [
+   [
+    26878,
+    26904
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんの女王様は小暮さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00692e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   18360
+  ],
+  "slots": [
+   [
+    26926,
+    26954
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは兄さんのオモチャだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007264",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27368
+  ],
+  "slots": [
+   [
+    29284,
+    29340
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤祐介（さいとう　ゆうすけ）】[n]誘拐された男の子。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0072a0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27372
+  ],
+  "slots": [
+   [
+    29344,
+    29418
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤祐介（さいとう　ゆうすけ）】[n]誘拐された男の子。小学二年生。８歳。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0072f0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27376
+  ],
+  "slots": [
+   [
+    29424,
+    29528
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤由香利（さいとう　ゆかり）】[n]誘拐された斉藤祐介くんの母親。[n]母一人子一人の生活をしているらしい。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00735c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27380
+  ],
+  "slots": [
+   [
+    29532,
+    29664
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤由香利（さいとう　ゆかり）】[n]誘拐された斉藤祐介くんの母親。[n]２年前に夫と離婚し、現在は母一人子一人の生活。[n]レストランを経営。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0073e4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27384
+  ],
+  "slots": [
+   [
+    29668,
+    29826
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤由香利（さいとう　ゆかり）】[n]誘拐された斉藤祐介くんの母親。[n]２年前に夫と離婚し、現在は母一人子一人の生活。[n]レストランを経営。２年前、火事に遭っている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007488",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27388
+  ],
+  "slots": [
+   [
+    29832,
+    29972
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤由香利（さいとう　ゆかり）】[n]誘拐された斉藤祐介くんの母親。[n]祐介くんに対し、いきすぎた教育をしていた模様。[n]２年前、火事に遭っている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007518",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27392
+  ],
+  "slots": [
+   [
+    29976,
+    30084
+   ]
+  ],
+  "max": null,
+  "jp": "【小林亮（こばやし　りょう）】[n]誘拐犯の唯一の目撃者。[n]亮くんは犯人を『鬼』だと証言しているが・・・・・・。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007588",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27396
+  ],
+  "slots": [
+   [
+    30088,
+    30156
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]誘拐された斉藤祐介くん宅の隣人。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0075d0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27400
+  ],
+  "slots": [
+   [
+    30160,
+    30290
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]がさつな不平屋で、誘拐された斉藤祐介くん宅の隣人。[n]趣味はガーデニング。いつもガムを噛んでいる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007658",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27404
+  ],
+  "slots": [
+   [
+    30296,
+    30458
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]がさつな不平屋で、誘拐された斉藤祐介くん宅の隣人。[n]趣味はガーデニング。いつもガムを噛んでいる。[n]脅迫状を送った被疑者として浮上。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007700",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27408
+  ],
+  "slots": [
+   [
+    30464,
+    30604
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]斉藤家の隣人。趣味はガーデニング。[n]脅迫状を送った被疑者として浮上。[n]しかし何者かによって襲われ、負傷する。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007790",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27412
+  ],
+  "slots": [
+   [
+    30608,
+    30756
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]斉藤家の隣人。趣味はガーデニング。[n]脅迫状を送った被疑者として浮上。[n]何者かに襲われ負傷するが、なぜか翌日には退院。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007828",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27416
+  ],
+  "slots": [
+   [
+    30760,
+    30826
+   ]
+  ],
+  "max": null,
+  "jp": "【鴻池悦子（こうのいけ　えつこ）】[n]脅迫状を送りつけられた人物。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007870",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27420
+  ],
+  "slots": [
+   [
+    30832,
+    30990
+   ]
+  ],
+  "max": null,
+  "jp": "【鴻池悦子（こうのいけ　えつこ）】[n]『殺ス』と書かれた手紙を送りつけられた人物。[n]ご主人は市会議員。夫人は花をこよなく愛しているが、[n]何者かに花壇を荒らされた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007914",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27424
+  ],
+  "slots": [
+   [
+    30996,
+    31060
+   ]
+  ],
+  "max": null,
+  "jp": "【相模佐知子（さがみ　さちこ）】[n]脅迫状を送りつけられた人物。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007958",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27428
+  ],
+  "slots": [
+   [
+    31064,
+    31178
+   ]
+  ],
+  "max": null,
+  "jp": "【相模佐知子（さがみ　さちこ）】[n]『呪ウ』と書かれた手紙を送りつけられた人物。[n]愛犬のラッキーちゃんが消息不明中。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0079d0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27432
+  ],
+  "slots": [
+   [
+    31184,
+    31262
+   ]
+  ],
+  "max": null,
+  "jp": "【雪村恭子（ゆきむら　きょうこ）】[n]祐介くん誘拐の被疑者として浮上した人物。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007a24",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27436
+  ],
+  "slots": [
+   [
+    31268,
+    31438
+   ]
+  ],
+  "max": null,
+  "jp": "【犬童蘭子（いんどう　らんこ）】[n]警察史編纂室のヌシ。階級は警部。大阪弁をあやつる。[n]ＴＶを観ているか、公営ギャンブルに勤しむ毎日。[n]ほとんど仕事をしている姿を見かけない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007ad4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27440
+  ],
+  "slots": [
+   [
+    31444,
+    31516
+   ]
+  ],
+  "max": null,
+  "jp": "【間宮ゆうか（まみや　ゆうか）】[n]自称『オカルト専門ジャーナリスト』。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007b20",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27444
+  ],
+  "slots": [
+   [
+    31520,
+    31626
+   ]
+  ],
+  "max": null,
+  "jp": "【間宮ゆうか（まみや　ゆうか）】[n]霧崎水明が講師を務める大学の学生。[n]自称『オカルト専門ジャーナリスト』。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007b90",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27448
+  ],
+  "slots": [
+   [
+    31632,
+    31730
+   ]
+  ],
+  "max": null,
+  "jp": "【霧崎水明（きりさき　すいめい）】[n]民俗学者。都内の三流大学で講師を務めている。[n]オカルト肯定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007bf8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27452
+  ],
+  "slots": [
+   [
+    31736,
+    31822
+   ]
+  ],
+  "max": null,
+  "jp": "【式部人見（しきぶ　ひとみ）】[n]監察医。法医学のプロフェッショナル。[n]オカルト否定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007c54",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27456
+  ],
+  "slots": [
+   [
+    31828,
+    31950
+   ]
+  ],
+  "max": null,
+  "jp": "【松浦教授（まつうらきょうじゅ）】[n]式部人見が勤める大学病院の教授。[n]監察医を務める傍ら、催眠の研究などに[n]精を出す変り種。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007cd4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27460
+  ],
+  "slots": [
+   [
+    31956,
+    32108
+   ]
+  ],
+  "max": null,
+  "jp": "【小暮宗一郎（こぐれ　そういちろう）】[n]ベテラン刑事の風貌を持つが、まだ２７歳。[n]柔道三段、剣道三段、空手二段の熱血漢。[n]見かけによらず血や怪談話が苦手。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007d70",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27464
+  ],
+  "slots": [
+   [
+    32112,
+    32264
+   ]
+  ],
+  "max": null,
+  "jp": "【印南政義（いんなみ　まさよし）】[n]誘拐事件を取り仕切る警視庁捜査一課の警視。[n]鋭い眼光を放つ痩せぎすの男で[n]冷たい表情と陰湿な印象は爬虫類を連想させる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007e0c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27468
+  ],
+  "slots": [
+   [
+    32268,
+    32408
+   ]
+  ],
+  "max": null,
+  "jp": "【道明寺秋彦（どうみょうじ　あきひこ）】[n]警視庁捜査一課の刑事。[n]印南の部下で小暮さんとは同期らしいが、[n]小暮さんのほうは覚えていないようだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007e9c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   27472
+  ],
+  "slots": [
+   [
+    32412,
+    32470
+   ]
+  ],
+  "max": null,
+  "jp": "【住職（じゅうしょく）】[n]鬼子母神を祭っている寺の住職。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0088a2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27480
+  ],
+  "slots": [
+   [
+    34978,
+    34992
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0088d2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27480
+  ],
+  "slots": [
+   [
+    35026,
+    35060
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんと祐介くんは母子の関係だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008902",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27480
+  ],
+  "slots": [
+   [
+    35074,
+    35108
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは祐介くんを狂言誘拐した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008932",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27480
+  ],
+  "slots": [
+   [
+    35122,
+    35160
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは、いき過ぎた教育をしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008966",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27484
+  ],
+  "slots": [
+   [
+    35174,
+    35188
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008996",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27484
+  ],
+  "slots": [
+   [
+    35222,
+    35242
+   ]
+  ],
+  "max": 45,
+  "jp": "祐介くんは誘拐された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0089c6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27484
+  ],
+  "slots": [
+   [
+    35270,
+    35296
+   ]
+  ],
+  "max": 45,
+  "jp": "祐介くんは身代金と引き換え",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0089f6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27484
+  ],
+  "slots": [
+   [
+    35318,
+    35336
+   ]
+  ],
+  "max": 45,
+  "jp": "祐介くんは目撃者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008a2a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27488
+  ],
+  "slots": [
+   [
+    35370,
+    35384
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008a5a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27488
+  ],
+  "slots": [
+   [
+    35418,
+    35440
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんの正体は鬼だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008a8a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27488
+  ],
+  "slots": [
+   [
+    35466,
+    35500
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは過去に火事に遭っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008aba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27488
+  ],
+  "slots": [
+   [
+    35514,
+    35544
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんはタバコの煙が嫌いだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008aea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27488
+  ],
+  "slots": [
+   [
+    35562,
+    35584
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは㊨子母神だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008b1e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27492
+  ],
+  "slots": [
+   [
+    35614,
+    35628
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008b4e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27492
+  ],
+  "slots": [
+   [
+    35662,
+    35702
+   ]
+  ],
+  "max": 45,
+  "jp": "グラナダ・マタニティで代理母出産していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008b7e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27492
+  ],
+  "slots": [
+   [
+    35710,
+    35736
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村に代理母出産させていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008bae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27492
+  ],
+  "slots": [
+   [
+    35758,
+    35780
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは雪村の妹だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008bde",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27492
+  ],
+  "slots": [
+   [
+    35806,
+    35834
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村は由香利さんに借金がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008c12",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27496
+  ],
+  "slots": [
+   [
+    35858,
+    35872
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008c42",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27496
+  ],
+  "slots": [
+   [
+    35906,
+    35922
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人の正体は鬼だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008c72",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27496
+  ],
+  "slots": [
+   [
+    35954,
+    35968
+   ]
+  ],
+  "max": 45,
+  "jp": "目撃証言は嘘だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008ca2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27496
+  ],
+  "slots": [
+   [
+    36002,
+    36020
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人の正体は人間だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008cd6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27500
+  ],
+  "slots": [
+   [
+    36054,
+    36068
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008d06",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27500
+  ],
+  "slots": [
+   [
+    36102,
+    36130
+   ]
+  ],
+  "max": 45,
+  "jp": "三者の共通項はレストラン経営",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008d36",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27500
+  ],
+  "slots": [
+   [
+    36150,
+    36184
+   ]
+  ],
+  "max": 45,
+  "jp": "三者の共通項はガーデニングサークル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008d66",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27500
+  ],
+  "slots": [
+   [
+    36198,
+    36232
+   ]
+  ],
+  "max": 45,
+  "jp": "三者の共通項はグラナダ・マタニティ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008d9a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27504
+  ],
+  "slots": [
+   [
+    36250,
+    36264
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008dca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27504
+  ],
+  "slots": [
+   [
+    36298,
+    36320
+   ]
+  ],
+  "max": 45,
+  "jp": "火事を起こした（放火）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008dfa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27504
+  ],
+  "slots": [
+   [
+    36346,
+    36364
+   ]
+  ],
+  "max": 45,
+  "jp": "脅迫状を送りつけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008e2a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27504
+  ],
+  "slots": [
+   [
+    36394,
+    36408
+   ]
+  ],
+  "max": 45,
+  "jp": "イタズラをした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008e5e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27508
+  ],
+  "slots": [
+   [
+    36446,
+    36460
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008e8e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27508
+  ],
+  "slots": [
+   [
+    36494,
+    36516
+   ]
+  ],
+  "max": 45,
+  "jp": "火事を起こした（放火）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008ebe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27508
+  ],
+  "slots": [
+   [
+    36542,
+    36560
+   ]
+  ],
+  "max": 45,
+  "jp": "脅迫状を送りつけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008eee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27508
+  ],
+  "slots": [
+   [
+    36590,
+    36604
+   ]
+  ],
+  "max": 45,
+  "jp": "イタズラをした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008f22",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27512
+  ],
+  "slots": [
+   [
+    36642,
+    36656
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008f52",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27512
+  ],
+  "slots": [
+   [
+    36690,
+    36714
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村は祐介くんを誘拐した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008f82",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27512
+  ],
+  "slots": [
+   [
+    36738,
+    36770
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村は、いきすぎた教育をしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008fb2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27512
+  ],
+  "slots": [
+   [
+    36786,
+    36816
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村は祐介くんを代理母出産した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008fe6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27516
+  ],
+  "slots": [
+   [
+    36838,
+    36852
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009016",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27516
+  ],
+  "slots": [
+   [
+    36886,
+    36906
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村の目的は身代金だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009046",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27516
+  ],
+  "slots": [
+   [
+    36934,
+    36968
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんに母の愛を取り戻させたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00907a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27520
+  ],
+  "slots": [
+   [
+    36986,
+    37000
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0090aa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27520
+  ],
+  "slots": [
+   [
+    37034,
+    37062
+   ]
+  ],
+  "max": 45,
+  "jp": "安西はレストランを経営してる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0090da",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27520
+  ],
+  "slots": [
+   [
+    37082,
+    37102
+   ]
+  ],
+  "max": 45,
+  "jp": "安西には離婚歴がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00910a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27520
+  ],
+  "slots": [
+   [
+    37130,
+    37148
+   ]
+  ],
+  "max": 45,
+  "jp": "安西には借金がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00913a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27520
+  ],
+  "slots": [
+   [
+    37178,
+    37212
+   ]
+  ],
+  "max": 45,
+  "jp": "安西はブレスレットを大切にしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00916e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27524
+  ],
+  "slots": [
+   [
+    37230,
+    37244
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00919e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27524
+  ],
+  "slots": [
+   [
+    37278,
+    37296
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは誘拐犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0091ce",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27524
+  ],
+  "slots": [
+   [
+    37326,
+    37340
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは鬼だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0091fe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27524
+  ],
+  "slots": [
+   [
+    37374,
+    37390
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは人間だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00922e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27524
+  ],
+  "slots": [
+   [
+    37422,
+    37454
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは、怪人・デカおじさんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009262",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27528
+  ],
+  "slots": [
+   [
+    37474,
+    37488
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009292",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27528
+  ],
+  "slots": [
+   [
+    37522,
+    37552
+   ]
+  ],
+  "max": 45,
+  "jp": "ゆうかさんは兄さんに誘拐された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0092c2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27528
+  ],
+  "slots": [
+   [
+    37570,
+    37598
+   ]
+  ],
+  "max": 45,
+  "jp": "ゆうかさんは兄さんの教え子だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0092f2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27528
+  ],
+  "slots": [
+   [
+    37618,
+    37652
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんは、いき過ぎた教育をしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009326",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27532
+  ],
+  "slots": [
+   [
+    37670,
+    37684
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009356",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27532
+  ],
+  "slots": [
+   [
+    37718,
+    37740
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは安西の妹だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009386",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27532
+  ],
+  "slots": [
+   [
+    37766,
+    37790
+   ]
+  ],
+  "max": 45,
+  "jp": "二人の共通点は負の感情だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0093b6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27532
+  ],
+  "slots": [
+   [
+    37814,
+    37838
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんと安西は隣人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0093ea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27536
+  ],
+  "slots": [
+   [
+    37866,
+    37880
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00941a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27536
+  ],
+  "slots": [
+   [
+    37914,
+    37938
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは兄さんの教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00944a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27536
+  ],
+  "slots": [
+   [
+    37962,
+    37994
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんは人見さんにイタズラされる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00947a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27536
+  ],
+  "slots": [
+   [
+    38010,
+    38050
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんは人見さんに行き過ぎた教育を受けた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0094aa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27536
+  ],
+  "slots": [
+   [
+    38058,
+    38078
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは兄さんの妹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0094da",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27536
+  ],
+  "slots": [
+   [
+    38106,
+    38142
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんは人見さんに羞恥心を感じている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00950a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27536
+  ],
+  "slots": [
+   [
+    38154,
+    38176
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと人見さんは友人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00953a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27536
+  ],
+  "slots": [
+   [
+    38202,
+    38224
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと人見さんは同僚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00956e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27540
+  ],
+  "slots": [
+   [
+    38254,
+    38268
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00959e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27540
+  ],
+  "slots": [
+   [
+    38302,
+    38328
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは松浦教授の教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0095ce",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27540
+  ],
+  "slots": [
+   [
+    38350,
+    38384
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは松浦教授にイタズラされる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0095fe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27540
+  ],
+  "slots": [
+   [
+    38398,
+    38436
+   ]
+  ],
+  "max": 45,
+  "jp": "教授は人見さんに行き過ぎた教育を受けた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00962e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27540
+  ],
+  "slots": [
+   [
+    38446,
+    38466
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは教授の妹だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00965e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27540
+  ],
+  "slots": [
+   [
+    38494,
+    38528
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは教授に羞恥心を感じている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00968e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27540
+  ],
+  "slots": [
+   [
+    38542,
+    38566
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんと松浦教授は同僚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0096c2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27544
+  ],
+  "slots": [
+   [
+    38594,
+    38608
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0096f2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27544
+  ],
+  "slots": [
+   [
+    38642,
+    38670
+   ]
+  ],
+  "max": 45,
+  "jp": "小林亮くんは松浦教授の教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009722",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27544
+  ],
+  "slots": [
+   [
+    38690,
+    38710
+   ]
+  ],
+  "max": 45,
+  "jp": "教授の行き過ぎた教育",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009752",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27544
+  ],
+  "slots": [
+   [
+    38738,
+    38774
+   ]
+  ],
+  "max": 45,
+  "jp": "松浦教授が小林亮くんの逆行催眠を担当",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009786",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27548
+  ],
+  "slots": [
+   [
+    38790,
+    38804
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0097b6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27548
+  ],
+  "slots": [
+   [
+    38838,
+    38862
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは道明寺の教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0097e6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27548
+  ],
+  "slots": [
+   [
+    38886,
+    38908
+   ]
+  ],
+  "max": 45,
+  "jp": "道明寺は嘘をついている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009816",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   27548
+  ],
+  "slots": [
+   [
+    38934,
+    38956
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんと道明寺は同期",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a158",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39400
+  ],
+  "slots": [
+   [
+    41304,
+    41360
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤祐介（さいとう　ゆうすけ）】[n]誘拐された男の子。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a194",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39404
+  ],
+  "slots": [
+   [
+    41364,
+    41438
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤祐介（さいとう　ゆうすけ）】[n]誘拐された男の子。小学二年生。８歳。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a1e4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39408
+  ],
+  "slots": [
+   [
+    41444,
+    41548
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤由香利（さいとう　ゆかり）】[n]誘拐された斉藤祐介くんの母親。[n]母一人子一人の生活をしているらしい。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a250",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39412
+  ],
+  "slots": [
+   [
+    41552,
+    41684
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤由香利（さいとう　ゆかり）】[n]誘拐された斉藤祐介くんの母親。[n]２年前に夫と離婚し、現在は母一人子一人の生活。[n]レストランを経営。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a2d8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39416
+  ],
+  "slots": [
+   [
+    41688,
+    41846
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤由香利（さいとう　ゆかり）】[n]誘拐された斉藤祐介くんの母親。[n]２年前に夫と離婚し、現在は母一人子一人の生活。[n]レストランを経営。２年前、火事に遭っている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a37c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39420
+  ],
+  "slots": [
+   [
+    41852,
+    41992
+   ]
+  ],
+  "max": null,
+  "jp": "【斉藤由香利（さいとう　ゆかり）】[n]誘拐された斉藤祐介くんの母親。[n]祐介くんに対し、いきすぎた教育をしていた模様。[n]２年前、火事に遭っている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a40c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39424
+  ],
+  "slots": [
+   [
+    41996,
+    42104
+   ]
+  ],
+  "max": null,
+  "jp": "【小林亮（こばやし　りょう）】[n]誘拐犯の唯一の目撃者。[n]亮くんは犯人を『鬼』だと証言しているが・・・・・・。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a47c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39428
+  ],
+  "slots": [
+   [
+    42108,
+    42176
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]誘拐された斉藤祐介くん宅の隣人。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a4c4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39432
+  ],
+  "slots": [
+   [
+    42180,
+    42310
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]がさつな不平屋で、誘拐された斉藤祐介くん宅の隣人。[n]趣味はガーデニング。いつもガムを噛んでいる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a54c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39436
+  ],
+  "slots": [
+   [
+    42316,
+    42478
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]がさつな不平屋で、誘拐された斉藤祐介くん宅の隣人。[n]趣味はガーデニング。いつもガムを噛んでいる。[n]脅迫状を送った被疑者として浮上。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a5f4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39440
+  ],
+  "slots": [
+   [
+    42484,
+    42624
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]斉藤家の隣人。趣味はガーデニング。[n]脅迫状を送った被疑者として浮上。[n]しかし何者かによって襲われ、負傷する。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a684",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39444
+  ],
+  "slots": [
+   [
+    42628,
+    42776
+   ]
+  ],
+  "max": null,
+  "jp": "【安西聡子（あんざい　さとこ）】[n]斉藤家の隣人。趣味はガーデニング。[n]脅迫状を送った被疑者として浮上。[n]何者かに襲われ負傷するが、なぜか翌日には退院。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a71c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39448
+  ],
+  "slots": [
+   [
+    42780,
+    42846
+   ]
+  ],
+  "max": null,
+  "jp": "【鴻池悦子（こうのいけ　えつこ）】[n]脅迫状を送りつけられた人物。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a764",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39452
+  ],
+  "slots": [
+   [
+    42852,
+    43010
+   ]
+  ],
+  "max": null,
+  "jp": "【鴻池悦子（こうのいけ　えつこ）】[n]『殺ス』と書かれた手紙を送りつけられた人物。[n]ご主人は市会議員。夫人は花をこよなく愛しているが、[n]何者かに花壇を荒らされた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a808",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39456
+  ],
+  "slots": [
+   [
+    43016,
+    43080
+   ]
+  ],
+  "max": null,
+  "jp": "【相模佐知子（さがみ　さちこ）】[n]脅迫状を送りつけられた人物。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a84c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39460
+  ],
+  "slots": [
+   [
+    43084,
+    43198
+   ]
+  ],
+  "max": null,
+  "jp": "【相模佐知子（さがみ　さちこ）】[n]『呪ウ』と書かれた手紙を送りつけられた人物。[n]愛犬のラッキーちゃんが消息不明中。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a8c4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39464
+  ],
+  "slots": [
+   [
+    43204,
+    43294
+   ]
+  ],
+  "max": null,
+  "jp": "【雪村恭子（ゆきむら　きょうこ）】[n]安西聡子の義理の妹。[n]２年前に夫の無理心中により焼死。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a924",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39468
+  ],
+  "slots": [
+   [
+    43300,
+    43470
+   ]
+  ],
+  "max": null,
+  "jp": "【犬童蘭子（いんどう　らんこ）】[n]警察史編纂室のヌシ。階級は警部。大阪弁をあやつる。[n]ＴＶを観ているか、公営ギャンブルに勤しむ毎日。[n]ほとんど仕事をしている姿を見かけない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a9d4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39472
+  ],
+  "slots": [
+   [
+    43476,
+    43548
+   ]
+  ],
+  "max": null,
+  "jp": "【間宮ゆうか（まみや　ゆうか）】[n]自称『オカルト専門ジャーナリスト』。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00aa20",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39476
+  ],
+  "slots": [
+   [
+    43552,
+    43658
+   ]
+  ],
+  "max": null,
+  "jp": "【間宮ゆうか（まみや　ゆうか）】[n]霧崎水明が講師を務める大学の学生。[n]自称『オカルト専門ジャーナリスト』。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00aa90",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39480
+  ],
+  "slots": [
+   [
+    43664,
+    43762
+   ]
+  ],
+  "max": null,
+  "jp": "【霧崎水明（きりさき　すいめい）】[n]民俗学者。都内の三流大学で講師を務めている。[n]オカルト肯定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00aaf8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39484
+  ],
+  "slots": [
+   [
+    43768,
+    43854
+   ]
+  ],
+  "max": null,
+  "jp": "【式部人見（しきぶ　ひとみ）】[n]監察医。法医学のプロフェッショナル。[n]オカルト否定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ab54",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39488
+  ],
+  "slots": [
+   [
+    43860,
+    43982
+   ]
+  ],
+  "max": null,
+  "jp": "【松浦教授（まつうらきょうじゅ）】[n]式部人見が勤める大学病院の教授。[n]監察医を務める傍ら、催眠の研究などに[n]精を出す変り種。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00abd4",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39492
+  ],
+  "slots": [
+   [
+    43988,
+    44140
+   ]
+  ],
+  "max": null,
+  "jp": "【小暮宗一郎（こぐれ　そういちろう）】[n]ベテラン刑事の風貌を持つが、まだ２７歳。[n]柔道三段、剣道三段、空手二段の熱血漢。[n]見かけによらず血や怪談話が苦手。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ac70",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39496
+  ],
+  "slots": [
+   [
+    44144,
+    44296
+   ]
+  ],
+  "max": null,
+  "jp": "【印南政義（いんなみ　まさよし）】[n]誘拐事件を取り仕切る警視庁捜査一課の警視。[n]鋭い眼光を放つ痩せぎすの男で[n]冷たい表情と陰湿な印象は爬虫類を連想させる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ad0c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   39500
+  ],
+  "slots": [
+   [
+    44300,
+    44440
+   ]
+  ],
+  "max": null,
+  "jp": "【道明寺秋彦（どうみょうじ　あきひこ）】[n]警視庁捜査一課の刑事。[n]印南の部下で小暮さんとは同期らしいが、[n]小暮さんのほうは覚えていないようだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b762",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39508
+  ],
+  "slots": [
+   [
+    46946,
+    46960
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b792",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39508
+  ],
+  "slots": [
+   [
+    46994,
+    47024
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは祐介くんを誘拐した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b7c2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39508
+  ],
+  "slots": [
+   [
+    47042,
+    47076
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんと祐介くんは母子の関係だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b7f6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39512
+  ],
+  "slots": [
+   [
+    47094,
+    47108
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b826",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39512
+  ],
+  "slots": [
+   [
+    47142,
+    47162
+   ]
+  ],
+  "max": 45,
+  "jp": "祐介くんは誘拐された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b856",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39512
+  ],
+  "slots": [
+   [
+    47190,
+    47216
+   ]
+  ],
+  "max": 45,
+  "jp": "祐介くんは身代金と引き換え",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b886",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39512
+  ],
+  "slots": [
+   [
+    47238,
+    47256
+   ]
+  ],
+  "max": 45,
+  "jp": "祐介くんは目撃者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b8ba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39516
+  ],
+  "slots": [
+   [
+    47290,
+    47304
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b8ea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39516
+  ],
+  "slots": [
+   [
+    47338,
+    47354
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは鬼だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b91a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39516
+  ],
+  "slots": [
+   [
+    47386,
+    47414
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんには負の感情がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b94a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39516
+  ],
+  "slots": [
+   [
+    47434,
+    47460
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんには羞恥心がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b97e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39520
+  ],
+  "slots": [
+   [
+    47486,
+    47500
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b9ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39520
+  ],
+  "slots": [
+   [
+    47534,
+    47574
+   ]
+  ],
+  "max": 45,
+  "jp": "グラナダ・マタニティで代理母出産していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b9de",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39520
+  ],
+  "slots": [
+   [
+    47582,
+    47608
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村に代理母出産させていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ba0e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39520
+  ],
+  "slots": [
+   [
+    47630,
+    47652
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは雪村の妹だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ba3e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39520
+  ],
+  "slots": [
+   [
+    47678,
+    47706
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村は由香利さんに借金がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ba72",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39524
+  ],
+  "slots": [
+   [
+    47730,
+    47744
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00baa2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39524
+  ],
+  "slots": [
+   [
+    47778,
+    47794
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人の正体は鬼だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bad2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39524
+  ],
+  "slots": [
+   [
+    47826,
+    47844
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人の正体は人間だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bb06",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39528
+  ],
+  "slots": [
+   [
+    47878,
+    47892
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bb36",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39528
+  ],
+  "slots": [
+   [
+    47926,
+    47954
+   ]
+  ],
+  "max": 45,
+  "jp": "三者の共通項はレストラン経営",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bb66",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39528
+  ],
+  "slots": [
+   [
+    47974,
+    48008
+   ]
+  ],
+  "max": 45,
+  "jp": "三者の共通項はガーデニングサークル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bb96",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39528
+  ],
+  "slots": [
+   [
+    48022,
+    48056
+   ]
+  ],
+  "max": 45,
+  "jp": "三者の共通項はグラナダ・マタニティ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bbca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39532
+  ],
+  "slots": [
+   [
+    48074,
+    48088
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bbfa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39532
+  ],
+  "slots": [
+   [
+    48122,
+    48144
+   ]
+  ],
+  "max": 45,
+  "jp": "火事を起こした（放火）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bc2a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39532
+  ],
+  "slots": [
+   [
+    48170,
+    48188
+   ]
+  ],
+  "max": 45,
+  "jp": "脅迫状を送りつけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bc5a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39532
+  ],
+  "slots": [
+   [
+    48218,
+    48232
+   ]
+  ],
+  "max": 45,
+  "jp": "イタズラをした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bc8e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39536
+  ],
+  "slots": [
+   [
+    48270,
+    48284
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bcbe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39536
+  ],
+  "slots": [
+   [
+    48318,
+    48340
+   ]
+  ],
+  "max": 45,
+  "jp": "火事を起こした（放火）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bcee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39536
+  ],
+  "slots": [
+   [
+    48366,
+    48384
+   ]
+  ],
+  "max": 45,
+  "jp": "脅迫状を送りつけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bd1e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39536
+  ],
+  "slots": [
+   [
+    48414,
+    48428
+   ]
+  ],
+  "max": 45,
+  "jp": "イタズラをした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bd52",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39540
+  ],
+  "slots": [
+   [
+    48466,
+    48480
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bd82",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39540
+  ],
+  "slots": [
+   [
+    48514,
+    48540
+   ]
+  ],
+  "max": 45,
+  "jp": "安西聡子の動機は母親の愛だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bdb2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39540
+  ],
+  "slots": [
+   [
+    48562,
+    48588
+   ]
+  ],
+  "max": 45,
+  "jp": "安西聡子の動機は負の感情だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bde2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39540
+  ],
+  "slots": [
+   [
+    48610,
+    48634
+   ]
+  ],
+  "max": 45,
+  "jp": "安西聡子の動機は羞恥心だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00be16",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39544
+  ],
+  "slots": [
+   [
+    48662,
+    48676
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00be46",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39544
+  ],
+  "slots": [
+   [
+    48710,
+    48744
+   ]
+  ],
+  "max": 45,
+  "jp": "安西と雪村は過去に火事に遭っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00be76",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39544
+  ],
+  "slots": [
+   [
+    48758,
+    48784
+   ]
+  ],
+  "max": 45,
+  "jp": "安西は雪村恭子に借金がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bea6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39544
+  ],
+  "slots": [
+   [
+    48806,
+    48836
+   ]
+  ],
+  "max": 45,
+  "jp": "安西は雪村恭子に脅迫状を送った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bed6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39544
+  ],
+  "slots": [
+   [
+    48854,
+    48872
+   ]
+  ],
+  "max": 45,
+  "jp": "雪村恭子は安西の妹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bf0a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39548
+  ],
+  "slots": [
+   [
+    48906,
+    48920
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bf3a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39548
+  ],
+  "slots": [
+   [
+    48954,
+    48982
+   ]
+  ],
+  "max": 45,
+  "jp": "安西はレストランを経営してる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bf6a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39548
+  ],
+  "slots": [
+   [
+    49002,
+    49022
+   ]
+  ],
+  "max": 45,
+  "jp": "安西には離婚歴がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bf9a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39548
+  ],
+  "slots": [
+   [
+    49050,
+    49068
+   ]
+  ],
+  "max": 45,
+  "jp": "安西には借金がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bfca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39548
+  ],
+  "slots": [
+   [
+    49098,
+    49132
+   ]
+  ],
+  "max": 45,
+  "jp": "安西はブレスレットを大切にしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00bffe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39552
+  ],
+  "slots": [
+   [
+    49150,
+    49164
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c02e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39552
+  ],
+  "slots": [
+   [
+    49198,
+    49216
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは誘拐犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c05e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39552
+  ],
+  "slots": [
+   [
+    49246,
+    49260
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは鬼だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c08e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39552
+  ],
+  "slots": [
+   [
+    49294,
+    49310
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは人間だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c0be",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39552
+  ],
+  "slots": [
+   [
+    49342,
+    49374
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは、怪人・デカおじさんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c0f2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39556
+  ],
+  "slots": [
+   [
+    49394,
+    49408
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c122",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39556
+  ],
+  "slots": [
+   [
+    49442,
+    49472
+   ]
+  ],
+  "max": 45,
+  "jp": "ゆうかさんは兄さんに誘拐された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c152",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39556
+  ],
+  "slots": [
+   [
+    49490,
+    49518
+   ]
+  ],
+  "max": 45,
+  "jp": "ゆうかさんは兄さんの教え子だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c182",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39556
+  ],
+  "slots": [
+   [
+    49538,
+    49572
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんは、いき過ぎた教育をしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c1b6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39560
+  ],
+  "slots": [
+   [
+    49590,
+    49604
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c1e6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39560
+  ],
+  "slots": [
+   [
+    49638,
+    49660
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんは安西の妹だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c216",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39560
+  ],
+  "slots": [
+   [
+    49686,
+    49710
+   ]
+  ],
+  "max": 45,
+  "jp": "二人の共通点は負の感情だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c246",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39560
+  ],
+  "slots": [
+   [
+    49734,
+    49758
+   ]
+  ],
+  "max": 45,
+  "jp": "由香利さんと安西は隣人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c27a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39564
+  ],
+  "slots": [
+   [
+    49786,
+    49800
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c2aa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39564
+  ],
+  "slots": [
+   [
+    49834,
+    49858
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは兄さんの教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c2da",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39564
+  ],
+  "slots": [
+   [
+    49882,
+    49914
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんは人見さんにイタズラされる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c30a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39564
+  ],
+  "slots": [
+   [
+    49930,
+    49970
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんは人見さんに行き過ぎた教育を受けた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c33a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39564
+  ],
+  "slots": [
+   [
+    49978,
+    49998
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは兄さんの妹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c36a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39564
+  ],
+  "slots": [
+   [
+    50026,
+    50062
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんは人見さんに羞恥心を感じている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c39a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39564
+  ],
+  "slots": [
+   [
+    50074,
+    50096
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと人見さんは友人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c3ca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39564
+  ],
+  "slots": [
+   [
+    50122,
+    50144
+   ]
+  ],
+  "max": 45,
+  "jp": "兄さんと人見さんは同僚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c3fe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39568
+  ],
+  "slots": [
+   [
+    50174,
+    50188
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c42e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39568
+  ],
+  "slots": [
+   [
+    50222,
+    50248
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは松浦教授の教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c45e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39568
+  ],
+  "slots": [
+   [
+    50270,
+    50304
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは松浦教授にイタズラされる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c48e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39568
+  ],
+  "slots": [
+   [
+    50318,
+    50356
+   ]
+  ],
+  "max": 45,
+  "jp": "教授は人見さんに行き過ぎた教育を受けた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c4be",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39568
+  ],
+  "slots": [
+   [
+    50366,
+    50386
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは教授の妹だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c4ee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39568
+  ],
+  "slots": [
+   [
+    50414,
+    50448
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんは教授に羞恥心を感じている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c51e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39568
+  ],
+  "slots": [
+   [
+    50462,
+    50486
+   ]
+  ],
+  "max": 45,
+  "jp": "人見さんと松浦教授は同僚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c552",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39572
+  ],
+  "slots": [
+   [
+    50514,
+    50528
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c582",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39572
+  ],
+  "slots": [
+   [
+    50562,
+    50590
+   ]
+  ],
+  "max": 45,
+  "jp": "小林亮くんは松浦教授の教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c5b2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39572
+  ],
+  "slots": [
+   [
+    50610,
+    50630
+   ]
+  ],
+  "max": 45,
+  "jp": "教授の行き過ぎた教育",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c5e2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39572
+  ],
+  "slots": [
+   [
+    50658,
+    50694
+   ]
+  ],
+  "max": 45,
+  "jp": "松浦教授が小林亮くんの逆行催眠を担当",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c616",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39576
+  ],
+  "slots": [
+   [
+    50710,
+    50724
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c646",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39576
+  ],
+  "slots": [
+   [
+    50758,
+    50782
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんは道明寺の教え子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c676",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39576
+  ],
+  "slots": [
+   [
+    50806,
+    50828
+   ]
+  ],
+  "max": 45,
+  "jp": "道明寺は嘘をついている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c6a6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   39576
+  ],
+  "slots": [
+   [
+    50854,
+    50876
+   ]
+  ],
+  "max": 45,
+  "jp": "小暮さんと道明寺は同期",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cb98",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   51204
+  ],
+  "slots": [
+   [
+    52120,
+    52258
+   ]
+  ],
+  "max": null,
+  "jp": "【電話の男（でんわのおとこ）】[n]とある組織に所属している謎の男。[n]ぼくと小暮さんが編纂室に配属されたのも、[n]この男の力によるものと思われる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cc28",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   51208
+  ],
+  "slots": [
+   [
+    52264,
+    52396
+   ]
+  ],
+  "max": null,
+  "jp": "【犬童蘭子（いんどう　らんこ）】[n]警察史編纂室のヌシ。階級は警部。大阪弁をあやつる。[n]今回は珍しく仕事をしているようだが・・・・・・[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ccb0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   51212
+  ],
+  "slots": [
+   [
+    52400,
+    52498
+   ]
+  ],
+  "max": null,
+  "jp": "【霧崎水明（きりさき　すいめい）】[n]民俗学者。都内の三流大学で講師を務めている。[n]オカルト肯定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cd18",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   51216
+  ],
+  "slots": [
+   [
+    52504,
+    52590
+   ]
+  ],
+  "max": null,
+  "jp": "【式部人見（しきぶ　ひとみ）】[n]監察医。法医学のプロフェッショナル。[n]オカルト否定派。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cd74",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   51220
+  ],
+  "slots": [
+   [
+    52596,
+    52748
+   ]
+  ],
+  "max": null,
+  "jp": "【小暮宗一郎（こぐれ　そういちろう）】[n]ベテラン刑事の風貌を持つが、まだ２７歳。[n]柔道三段、剣道三段、空手二段の熱血漢。[n]見かけによらず血や怪談話が苦手。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ce10",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   51224
+  ],
+  "slots": [
+   [
+    52752,
+    52882
+   ]
+  ],
+  "max": null,
+  "jp": "【間宮ゆうか（まみや　ゆうか）】[n]霧崎水明が講師を務める大学の学生。[n]自称『オカルト専門ジャーナリスト』。[n]必要以上に行動力がある。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ce98",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   51228
+  ],
+  "slots": [
+   [
+    52888,
+    52954
+   ]
+  ],
+  "max": null,
+  "jp": "【トンネルの遺体】[n]トンネルの途中で発見された遺体。[n]身元は不明。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d366",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51236
+  ],
+  "slots": [
+   [
+    54118,
+    54132
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d396",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51236
+  ],
+  "slots": [
+   [
+    54166,
+    54194
+   ]
+  ],
+  "max": 45,
+  "jp": "名前の無い駅は妄想にすぎない",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d3c6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51236
+  ],
+  "slots": [
+   [
+    54214,
+    54248
+   ]
+  ],
+  "max": 45,
+  "jp": "名前の無い駅は解剖実験のための施設",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d3f6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51236
+  ],
+  "slots": [
+   [
+    54262,
+    54296
+   ]
+  ],
+  "max": 45,
+  "jp": "名前の無い駅は臓器売買のための施設",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d426",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51236
+  ],
+  "slots": [
+   [
+    54310,
+    54344
+   ]
+  ],
+  "max": 45,
+  "jp": "名前の無い駅は地下墓地のための施設",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d456",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51236
+  ],
+  "slots": [
+   [
+    54358,
+    54394
+   ]
+  ],
+  "max": 45,
+  "jp": "名前の無い駅は悪魔の実験のための施設",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d48a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51240
+  ],
+  "slots": [
+   [
+    54410,
+    54424
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d4ba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51240
+  ],
+  "slots": [
+   [
+    54458,
+    54496
+   ]
+  ],
+  "max": 45,
+  "jp": "綿密な調査でポルターガイストが作られた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d4ea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51240
+  ],
+  "slots": [
+   [
+    54506,
+    54546
+   ]
+  ],
+  "max": 45,
+  "jp": "龍脈の再操作でポルターガイストが作られた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d51a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51240
+  ],
+  "slots": [
+   [
+    54554,
+    54590
+   ]
+  ],
+  "max": 45,
+  "jp": "ポルターガイストは人為的に操作された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d54e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51244
+  ],
+  "slots": [
+   [
+    54606,
+    54620
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d57e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51244
+  ],
+  "slots": [
+   [
+    54654,
+    54688
+   ]
+  ],
+  "max": 45,
+  "jp": "ポルターガイストの正体は死者の霊魂",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d5ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51244
+  ],
+  "slots": [
+   [
+    54702,
+    54730
+   ]
+  ],
+  "max": 45,
+  "jp": "ポルターガイストの正体は悪霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d5de",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51244
+  ],
+  "slots": [
+   [
+    54750,
+    54782
+   ]
+  ],
+  "max": 45,
+  "jp": "ポルターガイストの正体はイタズラ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d60e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51244
+  ],
+  "slots": [
+   [
+    54798,
+    54836
+   ]
+  ],
+  "max": 45,
+  "jp": "ポルターガイストの正体は人為的な仕掛け",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d642",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51248
+  ],
+  "slots": [
+   [
+    54850,
+    54864
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d672",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51248
+  ],
+  "slots": [
+   [
+    54898,
+    54924
+   ]
+  ],
+  "max": 45,
+  "jp": "警部たちの目的は綿密な調査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d6a2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51248
+  ],
+  "slots": [
+   [
+    54946,
+    54972
+   ]
+  ],
+  "max": 45,
+  "jp": "警部たちの目的は真相の究明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d6d2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51248
+  ],
+  "slots": [
+   [
+    54994,
+    55020
+   ]
+  ],
+  "max": 45,
+  "jp": "警部たちの目的は施設の崩壊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d702",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51248
+  ],
+  "slots": [
+   [
+    55042,
+    55070
+   ]
+  ],
+  "max": 45,
+  "jp": "警部たちの目的は龍脈の再操作",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d736",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51252
+  ],
+  "slots": [
+   [
+    55094,
+    55108
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d766",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51252
+  ],
+  "slots": [
+   [
+    55142,
+    55174
+   ]
+  ],
+  "max": 45,
+  "jp": "名前の無い駅は、ゆうかさんの妄想",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d796",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51252
+  ],
+  "slots": [
+   [
+    55190,
+    55218
+   ]
+  ],
+  "max": 45,
+  "jp": "ゆうかさんの目的は綿密な調査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d7c6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51252
+  ],
+  "slots": [
+   [
+    55238,
+    55266
+   ]
+  ],
+  "max": 45,
+  "jp": "ゆうかさんの目的は真相の究明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d7f6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51252
+  ],
+  "slots": [
+   [
+    55286,
+    55314
+   ]
+  ],
+  "max": 45,
+  "jp": "ゆうかさんの目的は施設の崩壊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d82a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51256
+  ],
+  "slots": [
+   [
+    55338,
+    55352
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d85a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51256
+  ],
+  "slots": [
+   [
+    55386,
+    55416
+   ]
+  ],
+  "max": 45,
+  "jp": "トンネルの遺体は解剖実験された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d88a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51256
+  ],
+  "slots": [
+   [
+    55434,
+    55466
+   ]
+  ],
+  "max": 45,
+  "jp": "トンネルの遺体は研究の対象だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d8ba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51256
+  ],
+  "slots": [
+   [
+    55482,
+    55516
+   ]
+  ],
+  "max": 45,
+  "jp": "トンネルの遺体は悪魔の実験をされた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d8ea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51256
+  ],
+  "slots": [
+   [
+    55530,
+    55560
+   ]
+  ],
+  "max": 45,
+  "jp": "トンネルの遺体はイタズラされた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d91e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51260
+  ],
+  "slots": [
+   [
+    55582,
+    55596
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d94e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51260
+  ],
+  "slots": [
+   [
+    55630,
+    55664
+   ]
+  ],
+  "max": 45,
+  "jp": "死因はキャトルミューティレーション",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d97e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51260
+  ],
+  "slots": [
+   [
+    55678,
+    55702
+   ]
+  ],
+  "max": 45,
+  "jp": "トンネルの遺体は異星人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d9ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51260
+  ],
+  "slots": [
+   [
+    55726,
+    55758
+   ]
+  ],
+  "max": 45,
+  "jp": "トンネルの遺体には１１０３の刺青",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d9de",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   51260
+  ],
+  "slots": [
+   [
+    55774,
+    55802
+   ]
+  ],
+  "max": 45,
+  "jp": "トンネルの遺体は死者の霊魂だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e438",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57284
+  ],
+  "slots": [
+   [
+    58424,
+    58548
+   ]
+  ],
+  "max": null,
+  "jp": "【田井野賢二郎（たいの　けんじろう）】[n]無類のオカルト好きで夏でも冬服を着る変わり者。[n]『さとるくん』の噂を持ちかけてきた。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e4b8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57288
+  ],
+  "slots": [
+   [
+    58552,
+    58618
+   ]
+  ],
+  "max": null,
+  "jp": "【椎名淳子（しいな　あつこ）】[n]幼なじみで唯一心を許せる同級生。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e500",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57292
+  ],
+  "slots": [
+   [
+    58624,
+    58708
+   ]
+  ],
+  "max": null,
+  "jp": "【原田美久（はらだ　みく）】[n]淳子の親友。[n]家庭の事情から生活態度が荒れてきている。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e558",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57296
+  ],
+  "slots": [
+   [
+    58712,
+    58812
+   ]
+  ],
+  "max": null,
+  "jp": "【原田美久（はらだ　みく）】[n]淳子の親友。『さとるくん』遊びをした当夜、[n]何者かによって殺害される。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e5c0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57300
+  ],
+  "slots": [
+   [
+    58816,
+    58868
+   ]
+  ],
+  "max": null,
+  "jp": "【長崎響子（ながさき　きょうこ）】[n]俺たちの担任。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e5f8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57304
+  ],
+  "slots": [
+   [
+    58872,
+    58982
+   ]
+  ],
+  "max": null,
+  "jp": "【長崎響子（ながさき　きょうこ）】[n]俺たちの担任。生徒から人気がある。[n]桜井との不倫の噂があるが・・・・・・。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e66c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57308
+  ],
+  "slots": [
+   [
+    58988,
+    59036
+   ]
+  ],
+  "max": null,
+  "jp": "【桜井富士雄（さくらい　ふじお）】[n]体育教師。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e6a0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57312
+  ],
+  "slots": [
+   [
+    59040,
+    59170
+   ]
+  ],
+  "max": null,
+  "jp": "【桜井富士雄（さくらい　ふじお）】[n]体育教師。態度の悪い生徒には遠慮なく体罰を振るう。[n]響子先生との不倫の噂があるが・・・・・・。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e728",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57316
+  ],
+  "slots": [
+   [
+    59176,
+    59262
+   ]
+  ],
+  "max": null,
+  "jp": "【霧崎道明（きりさき　どうめい）】[n]父親。いつも『紫煙』というタバコを吹かしている。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e784",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57320
+  ],
+  "slots": [
+   [
+    59268,
+    59352
+   ]
+  ],
+  "max": null,
+  "jp": "【原田朱美（はらだ　あけみ）】[n]原田美久の母親。夫婦仲がうまくいっていないらしい。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e7dc",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   57324
+  ],
+  "slots": [
+   [
+    59356,
+    59450
+   ]
+  ],
+  "max": null,
+  "jp": "【さとるくん】[n]都市伝説『さとるくん』に登場する人物。[n]ただの噂話とされているが・・・・・・。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ee76",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57332
+  ],
+  "slots": [
+   [
+    61046,
+    61060
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00eea6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57332
+  ],
+  "slots": [
+   [
+    61094,
+    61136
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんと響子先生を繋ぐのは電話ボックス",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00eed6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57332
+  ],
+  "slots": [
+   [
+    61142,
+    61182
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんは響子先生に未来の情報を教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ef06",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57332
+  ],
+  "slots": [
+   [
+    61190,
+    61230
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんと響子先生を繋ぐのは留守番電話",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ef36",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57332
+  ],
+  "slots": [
+   [
+    61238,
+    61266
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんと響子先生は共犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ef6a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57336
+  ],
+  "slots": [
+   [
+    61290,
+    61304
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ef9a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57336
+  ],
+  "slots": [
+   [
+    61338,
+    61362
+   ]
+  ],
+  "max": 45,
+  "jp": "田井野はオカルトマニアだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00efca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57336
+  ],
+  "slots": [
+   [
+    61386,
+    61418
+   ]
+  ],
+  "max": 45,
+  "jp": "田井野には大切なペンダントがある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00effa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57336
+  ],
+  "slots": [
+   [
+    61434,
+    61460
+   ]
+  ],
+  "max": 45,
+  "jp": "チラシを貼ったのは田井野だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f02a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57336
+  ],
+  "slots": [
+   [
+    61482,
+    61510
+   ]
+  ],
+  "max": 45,
+  "jp": "田井野の大好物はチョコバーだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f05e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57340
+  ],
+  "slots": [
+   [
+    61534,
+    61548
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f08e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57340
+  ],
+  "slots": [
+   [
+    61582,
+    61602
+   ]
+  ],
+  "max": 45,
+  "jp": "美久と田井野は親友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f0be",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57340
+  ],
+  "slots": [
+   [
+    61630,
+    61652
+   ]
+  ],
+  "max": 45,
+  "jp": "美久と田井野は同級生だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f0ee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57340
+  ],
+  "slots": [
+   [
+    61678,
+    61706
+   ]
+  ],
+  "max": 45,
+  "jp": "田井野は美久に天誅をくわえた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f122",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57344
+  ],
+  "slots": [
+   [
+    61730,
+    61744
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f152",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57344
+  ],
+  "slots": [
+   [
+    61778,
+    61802
+   ]
+  ],
+  "max": 45,
+  "jp": "響子先生が美久を殺害した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f182",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57344
+  ],
+  "slots": [
+   [
+    61826,
+    61854
+   ]
+  ],
+  "max": 45,
+  "jp": "響子先生が美久の第一発見者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f1b2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57344
+  ],
+  "slots": [
+   [
+    61874,
+    61904
+   ]
+  ],
+  "max": 45,
+  "jp": "響子先生は美久に連絡網を渡した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f1e2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57344
+  ],
+  "slots": [
+   [
+    61922,
+    61958
+   ]
+  ],
+  "max": 45,
+  "jp": "美久は響子先生にイタズラ電話をかけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f216",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57348
+  ],
+  "slots": [
+   [
+    61974,
+    61988
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f246",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57348
+  ],
+  "slots": [
+   [
+    62022,
+    62056
+   ]
+  ],
+  "max": 45,
+  "jp": "桜井は響子先生に暴力を振るっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f276",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57348
+  ],
+  "slots": [
+   [
+    62070,
+    62098
+   ]
+  ],
+  "max": 45,
+  "jp": "響子先生と桜井は不倫している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f2a6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57348
+  ],
+  "slots": [
+   [
+    62118,
+    62140
+   ]
+  ],
+  "max": 45,
+  "jp": "響子先生と桜井は共犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f2da",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57352
+  ],
+  "slots": [
+   [
+    62170,
+    62184
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f30a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57352
+  ],
+  "slots": [
+   [
+    62218,
+    62240
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名を使って殺害した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f33a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57352
+  ],
+  "slots": [
+   [
+    62266,
+    62292
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名を使って視線を送った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f36a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57352
+  ],
+  "slots": [
+   [
+    62314,
+    62340
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名を使って遺体を盗んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f39a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57352
+  ],
+  "slots": [
+   [
+    62362,
+    62374
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名は東子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f3ca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57352
+  ],
+  "slots": [
+   [
+    62410,
+    62424
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名は佳都子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f3fe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57356
+  ],
+  "slots": [
+   [
+    62462,
+    62476
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f42e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57356
+  ],
+  "slots": [
+   [
+    62510,
+    62534
+   ]
+  ],
+  "max": 45,
+  "jp": "お母さんが美久を殺害した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f45e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57356
+  ],
+  "slots": [
+   [
+    62558,
+    62588
+   ]
+  ],
+  "max": 45,
+  "jp": "美久はお母さんにとって一人娘だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f48e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57356
+  ],
+  "slots": [
+   [
+    62606,
+    62628
+   ]
+  ],
+  "max": 45,
+  "jp": "美久とお母さんは共犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f4c2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57360
+  ],
+  "slots": [
+   [
+    62658,
+    62672
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f4f2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57360
+  ],
+  "slots": [
+   [
+    62706,
+    62724
+   ]
+  ],
+  "max": 45,
+  "jp": "美久と淳子は親友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f522",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57360
+  ],
+  "slots": [
+   [
+    62754,
+    62774
+   ]
+  ],
+  "max": 45,
+  "jp": "淳子が美久を殺害した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f552",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57360
+  ],
+  "slots": [
+   [
+    62802,
+    62822
+   ]
+  ],
+  "max": 45,
+  "jp": "美久と淳子は同級生だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f582",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57360
+  ],
+  "slots": [
+   [
+    62850,
+    62868
+   ]
+  ],
+  "max": 45,
+  "jp": "美久と淳子は共犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f5b6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57364
+  ],
+  "slots": [
+   [
+    62902,
+    62916
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f5e6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57364
+  ],
+  "slots": [
+   [
+    62950,
+    62972
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名を使って殺害した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f616",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57364
+  ],
+  "slots": [
+   [
+    62998,
+    63024
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名を使って視線を送った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f646",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57364
+  ],
+  "slots": [
+   [
+    63046,
+    63058
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名は東子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f676",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57364
+  ],
+  "slots": [
+   [
+    63094,
+    63108
+   ]
+  ],
+  "max": 45,
+  "jp": "忌み名は佳都子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f6aa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57368
+  ],
+  "slots": [
+   [
+    63146,
+    63160
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f6da",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57368
+  ],
+  "slots": [
+   [
+    63194,
+    63232
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんは電話ボックスで忌み名を収集",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f70a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57368
+  ],
+  "slots": [
+   [
+    63242,
+    63278
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんは未来の情報で忌み名を収集",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f73a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57368
+  ],
+  "slots": [
+   [
+    63290,
+    63326
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんは留守番電話で忌み名を収集",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f76a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57368
+  ],
+  "slots": [
+   [
+    63338,
+    63370
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんは連絡網で忌み名を収集",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f79e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57372
+  ],
+  "slots": [
+   [
+    63390,
+    63404
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f7ce",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57372
+  ],
+  "slots": [
+   [
+    63438,
+    63464
+   ]
+  ],
+  "max": 45,
+  "jp": "父さんとさとるくんは親友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f7fe",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57372
+  ],
+  "slots": [
+   [
+    63486,
+    63512
+   ]
+  ],
+  "max": 45,
+  "jp": "父さんがさとるくんを殺した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f82e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57372
+  ],
+  "slots": [
+   [
+    63534,
+    63562
+   ]
+  ],
+  "max": 45,
+  "jp": "さとるくんは父さんの忌み名だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f85e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   57372
+  ],
+  "slots": [
+   [
+    63582,
+    63614
+   ]
+  ],
+  "max": 45,
+  "jp": "父さんはさとるくんを調査している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00fd84",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63852
+  ],
+  "slots": [
+   [
+    64900,
+    64984
+   ]
+  ],
+  "max": null,
+  "jp": "【落合圭三（おちあい　けいぞう）】[n]東東スポーツの記者。何やら嗅ぎ回っている様子。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00fddc",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63856
+  ],
+  "slots": [
+   [
+    64988,
+    65048
+   ]
+  ],
+  "max": null,
+  "jp": "【鏑木輝充（かぶらぎ　てるみつ）】[n]運ばれてきた救急患者。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00fe1c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63860
+  ],
+  "slots": [
+   [
+    65052,
+    65130
+   ]
+  ],
+  "max": null,
+  "jp": "【鏑木輝充（かぶらぎ　てるみつ）】[n]カリスマモデル。右腕に重傷を負い、死亡。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00fe70",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63864
+  ],
+  "slots": [
+   [
+    65136,
+    65268
+   ]
+  ],
+  "max": null,
+  "jp": "【鏑木輝充（かぶらぎ　てるみつ）】[n]カリスマモデル。右腕に重傷を負い、死亡。[n]死の直前、うわ言で『カシマレイコ』と[n]言っていたらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00fef8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63868
+  ],
+  "slots": [
+   [
+    65272,
+    65378
+   ]
+  ],
+  "max": null,
+  "jp": "【希樹比佐子（まれき　ひさこ）】[n]鏑木の婚約者。マネキンのように整った容姿を持つ。[n]いつも手袋をしている。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ff68",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63872
+  ],
+  "slots": [
+   [
+    65384,
+    65528
+   ]
+  ],
+  "max": null,
+  "jp": "【希樹比佐子（まれき　ひさこ）】[n]鏑木の婚約者。マネキンのように整った容姿を持つ。[n]いつも手袋をしている。[n]過去に事故に遭い、右手に大怪我をした。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00fffc",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63876
+  ],
+  "slots": [
+   [
+    65532,
+    65608
+   ]
+  ],
+  "max": null,
+  "jp": "【津積孝平（つつみ　こうへい）】[n]インターンの青年。頼りないところが多い。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01004c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63880
+  ],
+  "slots": [
+   [
+    65612,
+    65666
+   ]
+  ],
+  "max": null,
+  "jp": "【福岡篤文（ふくおか　あつふみ）】[n]入院患者の少年。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010088",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63884
+  ],
+  "slots": [
+   [
+    65672,
+    65740
+   ]
+  ],
+  "max": null,
+  "jp": "【福岡篤文（ふくおか　あつふみ）】[n]入院患者の少年。妄想癖がある。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0100d0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63888
+  ],
+  "slots": [
+   [
+    65744,
+    65790
+   ]
+  ],
+  "max": null,
+  "jp": "【高田幸造（たかだ　こうぞう）】[n]先輩医師。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010104",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63892
+  ],
+  "slots": [
+   [
+    65796,
+    65896
+   ]
+  ],
+  "max": null,
+  "jp": "【高田幸造（たかだ　こうぞう）】[n]先輩医師で一流の腕を持つ外科医。[n]同じ医師として尊敬に値する人物。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01016c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   63896
+  ],
+  "slots": [
+   [
+    65900,
+    65982
+   ]
+  ],
+  "max": null,
+  "jp": "【カシマレイコ】[n]有名な都市伝説。カシマさんとも呼ばれる。[n]発祥は不明で謎が多い。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01076a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63904
+  ],
+  "slots": [
+   [
+    67434,
+    67448
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01079a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63904
+  ],
+  "slots": [
+   [
+    67482,
+    67508
+   ]
+  ],
+  "max": 45,
+  "jp": "妄想でカシマレイコになった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0107ca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63904
+  ],
+  "slots": [
+   [
+    67530,
+    67568
+   ]
+  ],
+  "max": 45,
+  "jp": "列車事故が原因でカシマレイコと呼ばれた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0107fa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63904
+  ],
+  "slots": [
+   [
+    67578,
+    67610
+   ]
+  ],
+  "max": 45,
+  "jp": "薬の副作用でカシマレイコになった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01082a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63904
+  ],
+  "slots": [
+   [
+    67626,
+    67656
+   ]
+  ],
+  "max": 45,
+  "jp": "人体実験でカシマレイコになった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01085a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63904
+  ],
+  "slots": [
+   [
+    67674,
+    67706
+   ]
+  ],
+  "max": 45,
+  "jp": "カシマレイコと呼ばれイジメられた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01088e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63908
+  ],
+  "slots": [
+   [
+    67726,
+    67740
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0108be",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63908
+  ],
+  "slots": [
+   [
+    67774,
+    67804
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんが鏑木に硫酸をかけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0108ee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63908
+  ],
+  "slots": [
+   [
+    67822,
+    67846
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんは鏑木の婚約者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01091e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63908
+  ],
+  "slots": [
+   [
+    67870,
+    67898
+   ]
+  ],
+  "max": 45,
+  "jp": "鏑木は比佐子さんの地元の友人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01094e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63908
+  ],
+  "slots": [
+   [
+    67918,
+    67942
+   ]
+  ],
+  "max": 45,
+  "jp": "鏑木は比佐子さんの同級生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01097e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63908
+  ],
+  "slots": [
+   [
+    67966,
+    67998
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんが鏑木の右腕を切断した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0109ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63908
+  ],
+  "slots": [
+   [
+    68014,
+    68048
+   ]
+  ],
+  "max": 45,
+  "jp": "鏑木は比佐子さんにイジメられていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0109de",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63908
+  ],
+  "slots": [
+   [
+    68062,
+    68088
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんが鏑木に復讐した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010a12",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63912
+  ],
+  "slots": [
+   [
+    68114,
+    68128
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010a42",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63912
+  ],
+  "slots": [
+   [
+    68162,
+    68190
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんは津積くんの婚約者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010a72",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63912
+  ],
+  "slots": [
+   [
+    68210,
+    68242
+   ]
+  ],
+  "max": 45,
+  "jp": "津積くんは比佐子さんの地元の友人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010aa2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63912
+  ],
+  "slots": [
+   [
+    68258,
+    68286
+   ]
+  ],
+  "max": 45,
+  "jp": "津積くんは比佐子さんの同級生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010ad2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63912
+  ],
+  "slots": [
+   [
+    68306,
+    68344
+   ]
+  ],
+  "max": 45,
+  "jp": "津積くんは比佐子さんにイジメられていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010b02",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63912
+  ],
+  "slots": [
+   [
+    68354,
+    68386
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんは津積くんに復讐したい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010b36",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63916
+  ],
+  "slots": [
+   [
+    68406,
+    68420
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010b66",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63916
+  ],
+  "slots": [
+   [
+    68454,
+    68480
+   ]
+  ],
+  "max": 45,
+  "jp": "鏑木はカリスマモデルだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010b96",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63916
+  ],
+  "slots": [
+   [
+    68502,
+    68532
+   ]
+  ],
+  "max": 45,
+  "jp": "鏑木の死因は人食いバクテリアだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010bc6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63916
+  ],
+  "slots": [
+   [
+    68550,
+    68574
+   ]
+  ],
+  "max": 45,
+  "jp": "鏑木の死因はショック死だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010bf6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63916
+  ],
+  "slots": [
+   [
+    68598,
+    68620
+   ]
+  ],
+  "max": 45,
+  "jp": "鏑木の死因は列車事故だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010c2a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63920
+  ],
+  "slots": [
+   [
+    68650,
+    68664
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010c5a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63920
+  ],
+  "slots": [
+   [
+    68698,
+    68720
+   ]
+  ],
+  "max": 45,
+  "jp": "二人には同棲疑惑がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010c8a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63920
+  ],
+  "slots": [
+   [
+    68746,
+    68764
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は地元の友人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010cba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63920
+  ],
+  "slots": [
+   [
+    68794,
+    68808
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は同級生だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010cee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63924
+  ],
+  "slots": [
+   [
+    68846,
+    68860
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010d1e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63924
+  ],
+  "slots": [
+   [
+    68894,
+    68926
+   ]
+  ],
+  "max": 45,
+  "jp": "落合は鏑木に同棲疑惑を向けていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010d4e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63924
+  ],
+  "slots": [
+   [
+    68942,
+    68968
+   ]
+  ],
+  "max": 45,
+  "jp": "落合はスクープを狙っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010d7e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63924
+  ],
+  "slots": [
+   [
+    68990,
+    69014
+   ]
+  ],
+  "max": 45,
+  "jp": "落合は鏑木を取材していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010dae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63924
+  ],
+  "slots": [
+   [
+    69038,
+    69064
+   ]
+  ],
+  "max": 45,
+  "jp": "落合が鏑木の右腕を切断した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010de2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63928
+  ],
+  "slots": [
+   [
+    69090,
+    69104
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010e12",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63928
+  ],
+  "slots": [
+   [
+    69138,
+    69162
+   ]
+  ],
+  "max": 45,
+  "jp": "高田先生が福岡くんを妄想",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010e42",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63928
+  ],
+  "slots": [
+   [
+    69186,
+    69216
+   ]
+  ],
+  "max": 45,
+  "jp": "高田先生が福岡くんに新薬を投与",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010e72",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63928
+  ],
+  "slots": [
+   [
+    69234,
+    69260
+   ]
+  ],
+  "max": 45,
+  "jp": "高田先生が福岡くんにイジメ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010ea6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63932
+  ],
+  "slots": [
+   [
+    69286,
+    69300
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010ed6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63932
+  ],
+  "slots": [
+   [
+    69334,
+    69360
+   ]
+  ],
+  "max": 45,
+  "jp": "落合はスクープを狙っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010f06",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63932
+  ],
+  "slots": [
+   [
+    69382,
+    69402
+   ]
+  ],
+  "max": 45,
+  "jp": "落合が福岡くんを取材",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010f36",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63932
+  ],
+  "slots": [
+   [
+    69430,
+    69456
+   ]
+  ],
+  "max": 45,
+  "jp": "落合が福岡くんに新薬を投与",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010f66",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63932
+  ],
+  "slots": [
+   [
+    69478,
+    69504
+   ]
+  ],
+  "max": 45,
+  "jp": "落合は福岡くんに復讐したい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010f9a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63936
+  ],
+  "slots": [
+   [
+    69530,
+    69544
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010fca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63936
+  ],
+  "slots": [
+   [
+    69578,
+    69606
+   ]
+  ],
+  "max": 45,
+  "jp": "福岡くんはポルターガイストだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010ffa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63936
+  ],
+  "slots": [
+   [
+    69626,
+    69654
+   ]
+  ],
+  "max": 45,
+  "jp": "福岡くんには妄想する癖がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01102a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63936
+  ],
+  "slots": [
+   [
+    69674,
+    69702
+   ]
+  ],
+  "max": 45,
+  "jp": "福岡くんには薬の副作用がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01105a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63936
+  ],
+  "slots": [
+   [
+    69722,
+    69742
+   ]
+  ],
+  "max": 45,
+  "jp": "福岡くんはエスパーだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01108e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63940
+  ],
+  "slots": [
+   [
+    69774,
+    69788
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0110be",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63940
+  ],
+  "slots": [
+   [
+    69822,
+    69858
+   ]
+  ],
+  "max": 45,
+  "jp": "津積くんは高田先生に妄想を抱いている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0110ee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63940
+  ],
+  "slots": [
+   [
+    69870,
+    69902
+   ]
+  ],
+  "max": 45,
+  "jp": "高田先生は津積くんをイジメている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01111e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63940
+  ],
+  "slots": [
+   [
+    69918,
+    69954
+   ]
+  ],
+  "max": 45,
+  "jp": "津積くんは高田先生の秘密を知っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011152",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63944
+  ],
+  "slots": [
+   [
+    69970,
+    69984
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011182",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63944
+  ],
+  "slots": [
+   [
+    70018,
+    70054
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんと高田先生は同棲疑惑がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0111b2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63944
+  ],
+  "slots": [
+   [
+    70066,
+    70100
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんと高田先生は婚約している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0111e2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63944
+  ],
+  "slots": [
+   [
+    70114,
+    70146
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんは高田先生に復讐したい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011212",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   63944
+  ],
+  "slots": [
+   [
+    70162,
+    70192
+   ]
+  ],
+  "max": 45,
+  "jp": "比佐子さんは高田先生の元患者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0117f0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70452
+  ],
+  "slots": [
+   [
+    71664,
+    71728
+   ]
+  ],
+  "max": null,
+  "jp": "【羽黒薫（はぐろ　かおる）】[n]親友。おしとやかで口数も少ない。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011834",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70456
+  ],
+  "slots": [
+   [
+    71732,
+    71842
+   ]
+  ],
+  "max": null,
+  "jp": "【下橋ミキ（しもはし　みき）】[n]新聞部のホープ・・・・・・と言っても部員は一人。[n]何にでも首を突っ込みたがる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0118a8",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70460
+  ],
+  "slots": [
+   [
+    71848,
+    71960
+   ]
+  ],
+  "max": null,
+  "jp": "【佐倉智子（さくら　ともこ）】[n]演劇部の先輩。男勝りの性格で頼りがいがある。[n]ちょっと強引なところも・・・・・・[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01191c",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70464
+  ],
+  "slots": [
+   [
+    71964,
+    72034
+   ]
+  ],
+  "max": null,
+  "jp": "【お婆さん（おばあさん）】[n]バス停で会ったお婆さん。なんか怒ってる。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011968",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70468
+  ],
+  "slots": [
+   [
+    72040,
+    72106
+   ]
+  ],
+  "max": null,
+  "jp": "【小杉先生（こすぎせんせい）】[n]狗山女学校の教師。温厚で優しい。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0119b0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70472
+  ],
+  "slots": [
+   [
+    72112,
+    72194
+   ]
+  ],
+  "max": null,
+  "jp": "【管理人さん（かんりにんさん）】[n]狗山女学校の管理人さん。詳しいことは知らない。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011a08",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70476
+  ],
+  "slots": [
+   [
+    72200,
+    72270
+   ]
+  ],
+  "max": null,
+  "jp": "【多々良イサミ（たたら　いさみ）】[n]４０年前に神隠しに遭った女生徒。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011a54",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70480
+  ],
+  "slots": [
+   [
+    72276,
+    72340
+   ]
+  ],
+  "max": null,
+  "jp": "【羽黒亮二（はぐろ　りょうじ）】[n]４０年前に失踪した科学教師。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011a98",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70484
+  ],
+  "slots": [
+   [
+    72344,
+    72406
+   ]
+  ],
+  "max": null,
+  "jp": "【科学教師（かがくきょうし）】[n]４０年前に失踪した科学教師。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011adc",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70488
+  ],
+  "slots": [
+   [
+    72412,
+    72524
+   ]
+  ],
+  "max": null,
+  "jp": "【間宮ゆうか（まみや　ゆうか）】[n]１年前、東京から転校してきた。[n]村のことに関しては、まだわからないことが多い。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011b50",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70492
+  ],
+  "slots": [
+   [
+    72528,
+    72618
+   ]
+  ],
+  "max": null,
+  "jp": "【天狗様】[n]このあたりの村には天狗信仰があり、[n]『神隠し』も天狗様の仕業と考えられている。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011bb0",
+  "box": "logic_profile",
+  "label": null,
+  "ptr": [
+   70496
+  ],
+  "slots": [
+   [
+    72624,
+    72714
+   ]
+  ],
+  "max": null,
+  "jp": "【羽黒薫（はぐろ　かおる）】[n]親友。宿直室で死んでいた・・・・・・。[n]そんな・・・・・・。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0122a6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70504
+  ],
+  "slots": [
+   [
+    74406,
+    74420
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0122d6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70504
+  ],
+  "slots": [
+   [
+    74454,
+    74470
+   ]
+  ],
+  "max": 45,
+  "jp": "薫は神隠しされた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012306",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70504
+  ],
+  "slots": [
+   [
+    74502,
+    74524
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は親子の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012336",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70504
+  ],
+  "slots": [
+   [
+    74550,
+    74566
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は姉弟だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012366",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70504
+  ],
+  "slots": [
+   [
+    74598,
+    74614
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は恋仲だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01239a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70508
+  ],
+  "slots": [
+   [
+    74650,
+    74664
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0123ca",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70508
+  ],
+  "slots": [
+   [
+    74698,
+    74726
+   ]
+  ],
+  "max": 45,
+  "jp": "羽黒家が多々良家を神隠しした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0123fa",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70508
+  ],
+  "slots": [
+   [
+    74746,
+    74780
+   ]
+  ],
+  "max": 45,
+  "jp": "羽黒家は多々良家に絶対服従を強いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01242a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70508
+  ],
+  "slots": [
+   [
+    74794,
+    74822
+   ]
+  ],
+  "max": 45,
+  "jp": "羽黒家が多々良家を没落させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01245a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70508
+  ],
+  "slots": [
+   [
+    74842,
+    74872
+   ]
+  ],
+  "max": 45,
+  "jp": "羽黒家と多々良家には因縁がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01248a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70508
+  ],
+  "slots": [
+   [
+    74890,
+    74926
+   ]
+  ],
+  "max": 45,
+  "jp": "羽黒家は多々良家に復讐心を抱いている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0124be",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70512
+  ],
+  "slots": [
+   [
+    74942,
+    74956
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0124ee",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70512
+  ],
+  "slots": [
+   [
+    74990,
+    75010
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は神隠しに遭った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01251e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70512
+  ],
+  "slots": [
+   [
+    75038,
+    75066
+   ]
+  ],
+  "max": 45,
+  "jp": "二人の間には本当の愛があった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01254e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70512
+  ],
+  "slots": [
+   [
+    75086,
+    75104
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は事故に遭った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01257e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70512
+  ],
+  "slots": [
+   [
+    75134,
+    75152
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は駆け落ちした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0125b2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70516
+  ],
+  "slots": [
+   [
+    75186,
+    75200
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0125e2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70516
+  ],
+  "slots": [
+   [
+    75234,
+    75262
+   ]
+  ],
+  "max": 45,
+  "jp": "二人の間には本当の愛があった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012612",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70516
+  ],
+  "slots": [
+   [
+    75282,
+    75306
+   ]
+  ],
+  "max": 45,
+  "jp": "薫は小杉先生に殺害された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012642",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70516
+  ],
+  "slots": [
+   [
+    75330,
+    75342
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は共犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012672",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70516
+  ],
+  "slots": [
+   [
+    75378,
+    75390
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は親子だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0126a2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70516
+  ],
+  "slots": [
+   [
+    75426,
+    75442
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は姉弟だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0126d2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70516
+  ],
+  "slots": [
+   [
+    75474,
+    75508
+   ]
+  ],
+  "max": 45,
+  "jp": "小杉先生は薫に復讐心を燃やしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012702",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70516
+  ],
+  "slots": [
+   [
+    75522,
+    75538
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は恋仲だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012736",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70520
+  ],
+  "slots": [
+   [
+    75574,
+    75588
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012766",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70520
+  ],
+  "slots": [
+   [
+    75622,
+    75652
+   ]
+  ],
+  "max": 45,
+  "jp": "下橋ミキは新聞部に所属している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012796",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70520
+  ],
+  "slots": [
+   [
+    75670,
+    75694
+   ]
+  ],
+  "max": 45,
+  "jp": "黒猫は下橋ミキのペットだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0127c6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70520
+  ],
+  "slots": [
+   [
+    75718,
+    75744
+   ]
+  ],
+  "max": 45,
+  "jp": "長靴を使ったのは下橋ミキだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0127f6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70520
+  ],
+  "slots": [
+   [
+    75766,
+    75790
+   ]
+  ],
+  "max": 45,
+  "jp": "下橋ミキはイタズラ好きだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012826",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70520
+  ],
+  "slots": [
+   [
+    75814,
+    75830
+   ]
+  ],
+  "max": 45,
+  "jp": "犯人は下橋ミキだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01285a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70524
+  ],
+  "slots": [
+   [
+    75866,
+    75880
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01288a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70524
+  ],
+  "slots": [
+   [
+    75914,
+    75932
+   ]
+  ],
+  "max": 45,
+  "jp": "小杉先生が殺害した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0128ba",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70524
+  ],
+  "slots": [
+   [
+    75962,
+    75980
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は駆け落ちした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0128ea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70524
+  ],
+  "slots": [
+   [
+    76010,
+    76022
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は親子だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01291a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70524
+  ],
+  "slots": [
+   [
+    76058,
+    76070
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は姉弟だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01294a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70524
+  ],
+  "slots": [
+   [
+    76106,
+    76122
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は恋仲だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01297e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70528
+  ],
+  "slots": [
+   [
+    76158,
+    76172
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0129ae",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70528
+  ],
+  "slots": [
+   [
+    76206,
+    76230
+   ]
+  ],
+  "max": 45,
+  "jp": "先輩は小杉先生に絶対服従",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0129de",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70528
+  ],
+  "slots": [
+   [
+    76254,
+    76266
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は共犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012a0e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70528
+  ],
+  "slots": [
+   [
+    76302,
+    76318
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は親子だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012a3e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70528
+  ],
+  "slots": [
+   [
+    76350,
+    76366
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は姉弟だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012a6e",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70528
+  ],
+  "slots": [
+   [
+    76398,
+    76410
+   ]
+  ],
+  "max": 45,
+  "jp": "二人は恋仲だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012aa2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70532
+  ],
+  "slots": [
+   [
+    76450,
+    76464
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012ad2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70532
+  ],
+  "slots": [
+   [
+    76498,
+    76524
+   ]
+  ],
+  "max": 45,
+  "jp": "宿直室にいたのは小杉先生だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012b02",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70532
+  ],
+  "slots": [
+   [
+    76546,
+    76572
+   ]
+  ],
+  "max": 45,
+  "jp": "長靴を使ったのは小杉先生だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012b32",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70532
+  ],
+  "slots": [
+   [
+    76594,
+    76616
+   ]
+  ],
+  "max": 45,
+  "jp": "小杉先生はイタズラ好き",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012b62",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70532
+  ],
+  "slots": [
+   [
+    76642,
+    76658
+   ]
+  ],
+  "max": 45,
+  "jp": "小杉先生が犯人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012b92",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70532
+  ],
+  "slots": [
+   [
+    76690,
+    76708
+   ]
+  ],
+  "max": 45,
+  "jp": "小杉先生は共犯者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012bc2",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70532
+  ],
+  "slots": [
+   [
+    76738,
+    76756
+   ]
+  ],
+  "max": 45,
+  "jp": "小杉先生が実行犯だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012bf6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70536
+  ],
+  "slots": [
+   [
+    76790,
+    76804
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012c26",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70536
+  ],
+  "slots": [
+   [
+    76838,
+    76842
+   ]
+  ],
+  "max": 45,
+  "jp": "親子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012c56",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70536
+  ],
+  "slots": [
+   [
+    76886,
+    76890
+   ]
+  ],
+  "max": 45,
+  "jp": "恋仲",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012c86",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70536
+  ],
+  "slots": [
+   [
+    76934,
+    76938
+   ]
+  ],
+  "max": 45,
+  "jp": "殺害",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012cb6",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70536
+  ],
+  "slots": [
+   [
+    76982,
+    76988
+   ]
+  ],
+  "max": 45,
+  "jp": "共犯者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012cea",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70540
+  ],
+  "slots": [
+   [
+    77034,
+    77048
+   ]
+  ],
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012d1a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70540
+  ],
+  "slots": [
+   [
+    77082,
+    77106
+   ]
+  ],
+  "max": 45,
+  "jp": "私と薫には本当の愛がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012d4a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70540
+  ],
+  "slots": [
+   [
+    77130,
+    77144
+   ]
+  ],
+  "max": 45,
+  "jp": "私と薫は恋仲だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012d7a",
+  "box": "logic_topic",
+  "label": null,
+  "ptr": [
+   70540
+  ],
+  "slots": [
+   [
+    77178,
+    77192
+   ]
+  ],
+  "max": 45,
+  "jp": "私と薫は親友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

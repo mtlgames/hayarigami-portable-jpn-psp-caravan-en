@@ -1,0 +1,344 @@
+[
+ {
+  "id": "selecter:000028",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   4
+  ],
+  "slots": [
+   [
+    40,
+    44
+   ]
+  ],
+  "max": 31,
+  "jp": "序章",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:000048",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   4
+  ],
+  "slots": [
+   [
+    72,
+    76
+   ]
+  ],
+  "max": 15,
+  "jp": "序章",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ },
+ {
+  "id": "selecter:000070",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   8
+  ],
+  "slots": [
+   [
+    112,
+    134
+   ]
+  ],
+  "max": 31,
+  "jp": "第零話　チェーンメール",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:000090",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   8
+  ],
+  "slots": [
+   [
+    144,
+    150
+   ]
+  ],
+  "max": 15,
+  "jp": "第零話",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ },
+ {
+  "id": "selecter:0000b8",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   12
+  ],
+  "slots": [
+   [
+    184,
+    204
+   ]
+  ],
+  "max": 31,
+  "jp": "第一話　コックリさん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:0000d8",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   12
+  ],
+  "slots": [
+   [
+    216,
+    222
+   ]
+  ],
+  "max": 15,
+  "jp": "第一話",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ },
+ {
+  "id": "selecter:000104",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   16
+  ],
+  "slots": [
+   [
+    260,
+    270
+   ]
+  ],
+  "max": 31,
+  "jp": "第二話　鬼",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:000124",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   16
+  ],
+  "slots": [
+   [
+    292,
+    298
+   ]
+  ],
+  "max": 15,
+  "jp": "第二話",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ },
+ {
+  "id": "selecter:000150",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   20
+  ],
+  "slots": [
+   [
+    336,
+    356
+   ]
+  ],
+  "max": 31,
+  "jp": "最終話　名前の無い駅",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:000170",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   20
+  ],
+  "slots": [
+   [
+    368,
+    374
+   ]
+  ],
+  "max": 15,
+  "jp": "最終話",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ },
+ {
+  "id": "selecter:00019c",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   24
+  ],
+  "slots": [
+   [
+    412,
+    430
+   ]
+  ],
+  "max": 31,
+  "jp": "霧崎編　さとるくん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:0001bc",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   24
+  ],
+  "slots": [
+   [
+    444,
+    450
+   ]
+  ],
+  "max": 15,
+  "jp": "霧崎編",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ },
+ {
+  "id": "selecter:0001e8",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   28
+  ],
+  "slots": [
+   [
+    488,
+    508
+   ]
+  ],
+  "max": 31,
+  "jp": "人見編　カシマレイコ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:000208",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   28
+  ],
+  "slots": [
+   [
+    520,
+    526
+   ]
+  ],
+  "max": 15,
+  "jp": "人見編",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ },
+ {
+  "id": "selecter:000234",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   32
+  ],
+  "slots": [
+   [
+    564,
+    580
+   ]
+  ],
+  "max": 31,
+  "jp": "ゆうか編　神隠し",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:000254",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   32
+  ],
+  "slots": [
+   [
+    596,
+    604
+   ]
+  ],
+  "max": 15,
+  "jp": "ゆうか編",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ },
+ {
+  "id": "selecter:000280",
+  "box": "chapter_title",
+  "label": null,
+  "ptr": [
+   36
+  ],
+  "slots": [
+   [
+    640,
+    656
+   ]
+  ],
+  "max": 31,
+  "jp": "退魔師　犬童蘭子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "selecter:0002a0",
+  "box": "chapter_short",
+  "label": null,
+  "ptr": [
+   36
+  ],
+  "slots": [
+   [
+    672,
+    678
+   ]
+  ],
+  "max": 15,
+  "jp": "退魔編",
+  "en": "",
+  "status": "data",
+  "notes": "Unused short title"
+ }
+]

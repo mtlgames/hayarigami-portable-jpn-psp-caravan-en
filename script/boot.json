@@ -1,0 +1,3815 @@
+[
+ {
+  "id": "boot:068a00",
+  "box": "dialog",
+  "label": null,
+  "ptr": [
+   [
+    42176,
+    42180
+   ]
+  ],
+  "slots": [
+   [
+    428544,
+    428548
+   ]
+  ],
+  "max": null,
+  "jp": "はい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068a08",
+  "box": "dialog",
+  "label": null,
+  "ptr": [
+   [
+    42256,
+    42260
+   ]
+  ],
+  "slots": [
+   [
+    428552,
+    428558
+   ]
+  ],
+  "max": null,
+  "jp": "いいえ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068a10",
+  "box": "metric",
+  "label": null,
+  "ptr": [
+   [
+    42328,
+    42332
+   ],
+   [
+    42492,
+    42496
+   ]
+  ],
+  "slots": [
+   [
+    428560,
+    428562
+   ]
+  ],
+  "max": null,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "Font measurement sample"
+ },
+ {
+  "id": "boot:068a28",
+  "box": "dialog",
+  "label": null,
+  "ptr": [
+   [
+    42956,
+    42964
+   ]
+  ],
+  "slots": [
+   [
+    428584,
+    428596
+   ]
+  ],
+  "max": null,
+  "jp": "はい　いいえ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068ac8",
+  "box": "metric",
+  "label": null,
+  "ptr": [
+   [
+    67196,
+    67204
+   ]
+  ],
+  "slots": [
+   [
+    428744,
+    428746
+   ]
+  ],
+  "max": null,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "Font measurement sample"
+ },
+ {
+  "id": "boot:068ae8",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    74248,
+    74260
+   ]
+  ],
+  "slots": [
+   [
+    428776,
+    428786
+   ]
+  ],
+  "max": null,
+  "jp": "バックログ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068af4",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    74316,
+    74328
+   ]
+  ],
+  "slots": [
+   [
+    428788,
+    428798
+   ]
+  ],
+  "max": null,
+  "jp": "キャンセル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068b00",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    74384,
+    74388
+   ]
+  ],
+  "slots": [
+   [
+    428800,
+    428812
+   ]
+  ],
+  "max": null,
+  "jp": "高速スキップ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068c08",
+  "box": "metric",
+  "label": null,
+  "ptr": [
+   [
+    84400,
+    84412
+   ],
+   [
+    85352,
+    85356
+   ],
+   [
+    85724,
+    85844
+   ]
+  ],
+  "slots": [
+   [
+    429064,
+    429066
+   ]
+  ],
+  "max": null,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "Font measurement sample"
+ },
+ {
+  "id": "boot:068ca0",
+  "box": "bracket",
+  "label": null,
+  "ptr": [
+   [
+    113604,
+    113608
+   ],
+   [
+    113632,
+    113636
+   ]
+  ],
+  "slots": [
+   [
+    429216,
+    429226
+   ]
+  ],
+  "max": null,
+  "jp": "〔　？　〕",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068cac",
+  "box": "bracket",
+  "label": null,
+  "ptr": [
+   [
+    113708,
+    113712
+   ],
+   [
+    113736,
+    113740
+   ]
+  ],
+  "slots": [
+   [
+    429228,
+    429230
+   ]
+  ],
+  "max": null,
+  "jp": "〔",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068cb0",
+  "box": "bracket",
+  "label": null,
+  "ptr": [
+   [
+    113800,
+    113804
+   ],
+   [
+    113832,
+    113840
+   ]
+  ],
+  "slots": [
+   [
+    429232,
+    429234
+   ]
+  ],
+  "max": null,
+  "jp": "〕",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068d30",
+  "box": "menu",
+  "label": null,
+  "ptr": [
+   [
+    119976,
+    119980
+   ]
+  ],
+  "slots": [
+   [
+    429360,
+    429364
+   ]
+  ],
+  "max": null,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068d50",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    122892,
+    122896
+   ]
+  ],
+  "slots": [
+   [
+    429392,
+    429394
+   ]
+  ],
+  "max": null,
+  "jp": "㌻",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068d54",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    122932,
+    122936
+   ]
+  ],
+  "slots": [
+   [
+    429396,
+    429416
+   ]
+  ],
+  "max": null,
+  "jp": "　でよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068d6c",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    123024,
+    123032
+   ]
+  ],
+  "slots": [
+   [
+    429420,
+    429430
+   ]
+  ],
+  "max": null,
+  "jp": "苗字の変更",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068d78",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    123044,
+    123048
+   ]
+  ],
+  "slots": [
+   [
+    429432,
+    429436
+   ]
+  ],
+  "max": null,
+  "jp": "風海",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068d80",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    123152,
+    123160
+   ]
+  ],
+  "slots": [
+   [
+    429440,
+    429450
+   ]
+  ],
+  "max": null,
+  "jp": "名前の変更",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068d8c",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    123172,
+    123180
+   ]
+  ],
+  "slots": [
+   [
+    429452,
+    429456
+   ]
+  ],
+  "max": null,
+  "jp": "純也",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068d94",
+  "box": "dialog",
+  "label": null,
+  "ptr": [
+   [
+    123232,
+    123236
+   ]
+  ],
+  "slots": [
+   [
+    429460,
+    429486
+   ]
+  ],
+  "max": null,
+  "jp": "シナリオ選択画面へ戻ります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068db0",
+  "box": "dialog",
+  "label": null,
+  "ptr": [
+   [
+    123716,
+    123724
+   ]
+  ],
+  "slots": [
+   [
+    429488,
+    429510
+   ]
+  ],
+  "max": null,
+  "jp": "タイトル画面へ戻ります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068e10",
+  "box": "dialog",
+  "label": null,
+  "ptr": [
+   [
+    124012,
+    124016
+   ]
+  ],
+  "slots": [
+   [
+    429584,
+    429612
+   ]
+  ],
+  "max": null,
+  "jp": "シナリオを選択してください。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068e4c",
+  "box": "scenario",
+  "label": null,
+  "ptr": [
+   [
+    130000,
+    130012
+   ]
+  ],
+  "slots": [
+   [
+    429644,
+    429650
+   ]
+  ],
+  "max": null,
+  "jp": "%s　%s",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068e54",
+  "box": "scenario",
+  "label": null,
+  "ptr": [
+   [
+    130044,
+    130060
+   ]
+  ],
+  "slots": [
+   [
+    429652,
+    429660
+   ]
+  ],
+  "max": null,
+  "jp": "タイトル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068e60",
+  "box": "scenario",
+  "label": null,
+  "ptr": [
+   [
+    130088,
+    130104
+   ]
+  ],
+  "slots": [
+   [
+    429664,
+    429678
+   ]
+  ],
+  "max": null,
+  "jp": "シナリオ選択中",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068e94",
+  "box": "dialog",
+  "label": null,
+  "ptr": [
+   [
+    132196,
+    132212
+   ]
+  ],
+  "slots": [
+   [
+    429716,
+    429728
+   ]
+  ],
+  "max": null,
+  "jp": "リードエラー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:068ea4",
+  "box": "debug",
+  "label": null,
+  "ptr": [
+   [
+    132304,
+    132316
+   ]
+  ],
+  "slots": [
+   [
+    429732,
+    429736
+   ]
+  ],
+  "max": null,
+  "jp": "悪悪",
+  "en": "",
+  "status": "data",
+  "notes": "Sound debug display"
+ },
+ {
+  "id": "boot:0690bc",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689236
+   ]
+  ],
+  "slots": [
+   [
+    430270,
+    430276
+   ]
+  ],
+  "max": null,
+  "jp": "セーブ",
+  "en": "",
+  "status": "new",
+  "notes": "Preserve prefix 3e1e"
+ },
+ {
+  "id": "boot:0690c8",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689240
+   ]
+  ],
+  "slots": [
+   [
+    430282,
+    430288
+   ]
+  ],
+  "max": null,
+  "jp": "ロード",
+  "en": "",
+  "status": "new",
+  "notes": "Preserve prefix 3e1e"
+ },
+ {
+  "id": "boot:0690d4",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689244
+   ]
+  ],
+  "slots": [
+   [
+    430294,
+    430304
+   ]
+  ],
+  "max": null,
+  "jp": "データ削除",
+  "en": "",
+  "status": "new",
+  "notes": "Preserve prefix 3e12"
+ },
+ {
+  "id": "boot:0690e4",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689248
+   ]
+  ],
+  "slots": [
+   [
+    430310,
+    430322
+   ]
+  ],
+  "max": null,
+  "jp": "データベース",
+  "en": "",
+  "status": "new",
+  "notes": "Preserve prefix 3e0c"
+ },
+ {
+  "id": "boot:0690f4",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689252
+   ]
+  ],
+  "slots": [
+   [
+    430326,
+    430338
+   ]
+  ],
+  "max": null,
+  "jp": "推理ロジック",
+  "en": "",
+  "status": "new",
+  "notes": "Preserve prefix 3e0c"
+ },
+ {
+  "id": "boot:069104",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689256
+   ]
+  ],
+  "slots": [
+   [
+    430342,
+    430354
+   ]
+  ],
+  "max": null,
+  "jp": "高速スキップ",
+  "en": "",
+  "status": "new",
+  "notes": "Preserve prefix 3e0a"
+ },
+ {
+  "id": "boot:069114",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689260
+   ]
+  ],
+  "slots": [
+   [
+    430358,
+    430372
+   ]
+  ],
+  "max": null,
+  "jp": "オートスキップ",
+  "en": "",
+  "status": "new",
+  "notes": "Preserve prefix 3e06"
+ },
+ {
+  "id": "boot:069128",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689264
+   ]
+  ],
+  "slots": [
+   [
+    430378,
+    430388
+   ]
+  ],
+  "max": null,
+  "jp": "バックログ",
+  "en": "",
+  "status": "new",
+  "notes": "Preserve prefix 3e14"
+ },
+ {
+  "id": "boot:069138",
+  "box": "shortcut",
+  "label": null,
+  "ptr": [
+   [
+    689268
+   ]
+  ],
+  "slots": [
+   [
+    430392,
+    430408
+   ]
+  ],
+  "max": null,
+  "jp": "メッセージパネル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069224",
+  "box": "drama_title",
+  "label": null,
+  "ptr": [
+   [
+    689272
+   ]
+  ],
+  "slots": [
+   [
+    430628,
+    430648
+   ]
+  ],
+  "max": null,
+  "jp": "第一夜　『笑顔の男』",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06923c",
+  "box": "drama_title",
+  "label": null,
+  "ptr": [
+   [
+    689276
+   ]
+  ],
+  "slots": [
+   [
+    430652,
+    430674
+   ]
+  ],
+  "max": null,
+  "jp": "第二夜　『残念ながら』",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069254",
+  "box": "drama_title",
+  "label": null,
+  "ptr": [
+   [
+    689280
+   ]
+  ],
+  "slots": [
+   [
+    430676,
+    430698
+   ]
+  ],
+  "max": null,
+  "jp": "第三夜　『償いメール』",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06926c",
+  "box": "drama_title",
+  "label": null,
+  "ptr": [
+   [
+    689284
+   ]
+  ],
+  "slots": [
+   [
+    430700,
+    430718
+   ]
+  ],
+  "max": null,
+  "jp": "第四夜　『同窓会』",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069280",
+  "box": "drama_title",
+  "label": null,
+  "ptr": [
+   [
+    689288
+   ]
+  ],
+  "slots": [
+   [
+    430720,
+    430736
+   ]
+  ],
+  "max": null,
+  "jp": "第五夜　『死因』",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069294",
+  "box": "drama_title",
+  "label": null,
+  "ptr": [
+   [
+    689292
+   ]
+  ],
+  "slots": [
+   [
+    430740,
+    430754
+   ]
+  ],
+  "max": null,
+  "jp": "第六夜　『肉』",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0692a4",
+  "box": "drama_body",
+  "label": null,
+  "ptr": [
+   [
+    689296
+   ]
+  ],
+  "slots": [
+   [
+    430756,
+    430868
+   ]
+  ],
+  "max": null,
+  "jp": "どこかで見たことあるな、って[0D][0A]人いますよね？　そういう人の[0D][0A]顔とか特徴は、覚えておいた方が[0D][0A]いいそうですよ・・・",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069318",
+  "box": "drama_body",
+  "label": null,
+  "ptr": [
+   [
+    689300
+   ]
+  ],
+  "slots": [
+   [
+    430872,
+    431012
+   ]
+  ],
+  "max": null,
+  "jp": "写真を撮ったときに、まったく[0D][0A]違うものが写ってたことってある？[0D][0A]そういう場合は、写真を[0D][0A]早く供養してもらった方がいい[0D][0A]かもしれませんよ・・・",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0693a8",
+  "box": "drama_body",
+  "label": null,
+  "ptr": [
+   [
+    689304
+   ]
+  ],
+  "slots": [
+   [
+    431016,
+    431160
+   ]
+  ],
+  "max": null,
+  "jp": "みんな色々な人と、お互いメール[0D][0A]しあってると思うんだけど、時々[0D][0A]思いませんか？　この返信って、[0D][0A]本当に、本人が書いて送って[0D][0A]いるのかなって・・・",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06943c",
+  "box": "drama_body",
+  "label": null,
+  "ptr": [
+   [
+    689308
+   ]
+  ],
+  "slots": [
+   [
+    431164,
+    431330
+   ]
+  ],
+  "max": null,
+  "jp": "”死体洗い”のバイトを本当に[0D][0A]やったことある人がいるそうです、[0D][0A]ただ・・「死体洗い」って[0D][0A]募集しているのですかね？[0D][0A]アルバイトの情報誌には掲載[0D][0A]されてませんよね・・・",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0694e4",
+  "box": "drama_body",
+  "label": null,
+  "ptr": [
+   [
+    689312
+   ]
+  ],
+  "slots": [
+   [
+    431332,
+    431424
+   ]
+  ],
+  "max": null,
+  "jp": "死亡原因があまりに現実離れし[0D][0A]ている場合、医者は嘘をつくことが[0D][0A]あるって聞いたんだけど・・・",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069544",
+  "box": "drama_body",
+  "label": null,
+  "ptr": [
+   [
+    689316
+   ]
+  ],
+  "slots": [
+   [
+    431428,
+    431564
+   ]
+  ],
+  "max": null,
+  "jp": "有名すぎて怖くない話ってある[0D][0A]よね？　でも、実際に体験して[0D][0A]しまうと有名な話で聞いたことが[0D][0A]あるからこそ・・・[0D][0A]より怖いらしいんだ・・・",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06960c",
+  "box": "sharing",
+  "label": null,
+  "ptr": [
+   [
+    689384
+   ]
+  ],
+  "slots": [
+   [
+    431628,
+    431781
+   ]
+  ],
+  "max": null,
+  "jp": "　　　　　　　　警告[0A]ワイヤレスＬＡＮスイッチがＯＦＦになっています。[0A]スイッチをＯＮにして、○ボタンを押してください。[0A]　[0A]　　　　　　○進む　　　×戻る ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06977c",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149684,
+    149688
+   ]
+  ],
+  "slots": [
+   [
+    431996,
+    431998
+   ]
+  ],
+  "max": null,
+  "jp": "０",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069780",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149776,
+    149784
+   ]
+  ],
+  "slots": [
+   [
+    432000,
+    432002
+   ]
+  ],
+  "max": null,
+  "jp": "１",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069784",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149796,
+    149804
+   ]
+  ],
+  "slots": [
+   [
+    432004,
+    432006
+   ]
+  ],
+  "max": null,
+  "jp": "２",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069788",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149816,
+    149824
+   ]
+  ],
+  "slots": [
+   [
+    432008,
+    432010
+   ]
+  ],
+  "max": null,
+  "jp": "３",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06978c",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149836,
+    149844
+   ]
+  ],
+  "slots": [
+   [
+    432012,
+    432014
+   ]
+  ],
+  "max": null,
+  "jp": "４",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069790",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149856,
+    149864
+   ]
+  ],
+  "slots": [
+   [
+    432016,
+    432018
+   ]
+  ],
+  "max": null,
+  "jp": "５",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069794",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149876,
+    149884
+   ]
+  ],
+  "slots": [
+   [
+    432020,
+    432022
+   ]
+  ],
+  "max": null,
+  "jp": "６",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069798",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149896,
+    149904
+   ]
+  ],
+  "slots": [
+   [
+    432024,
+    432026
+   ]
+  ],
+  "max": null,
+  "jp": "７",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06979c",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149916,
+    149924
+   ]
+  ],
+  "slots": [
+   [
+    432028,
+    432030
+   ]
+  ],
+  "max": null,
+  "jp": "８",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0697a0",
+  "box": "digit",
+  "label": null,
+  "ptr": [
+   [
+    149936,
+    149944
+   ]
+  ],
+  "slots": [
+   [
+    432032,
+    432034
+   ]
+  ],
+  "max": null,
+  "jp": "９",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0697cc",
+  "box": "database",
+  "label": null,
+  "ptr": [
+   [
+    150056,
+    150060
+   ]
+  ],
+  "slots": [
+   [
+    432076,
+    432084
+   ]
+  ],
+  "max": null,
+  "jp": "Ｆｉｌｅ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0697d8",
+  "box": "database",
+  "label": null,
+  "ptr": [
+   [
+    150096,
+    150120
+   ]
+  ],
+  "slots": [
+   [
+    432088,
+    432094
+   ]
+  ],
+  "max": null,
+  "jp": "Ｎｏ．",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0697e0",
+  "box": "database",
+  "label": null,
+  "ptr": [
+   [
+    150308,
+    150312
+   ]
+  ],
+  "slots": [
+   [
+    432096,
+    432100
+   ]
+  ],
+  "max": null,
+  "jp": "不明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0697e8",
+  "box": "database",
+  "label": null,
+  "ptr": [
+   [
+    150344,
+    150348
+   ]
+  ],
+  "slots": [
+   [
+    432104,
+    432110
+   ]
+  ],
+  "max": null,
+  "jp": "未取得",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0697f0",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    432144
+   ]
+  ],
+  "slots": [
+   [
+    432112,
+    432116
+   ]
+  ],
+  "max": null,
+  "jp": "かな",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0697f8",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    432148
+   ]
+  ],
+  "slots": [
+   [
+    432120,
+    432124
+   ]
+  ],
+  "max": null,
+  "jp": "カナ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069800",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    432152
+   ]
+  ],
+  "slots": [
+   [
+    432128,
+    432132
+   ]
+  ],
+  "max": null,
+  "jp": "英数",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069808",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    432156
+   ]
+  ],
+  "slots": [
+   [
+    432136,
+    432140
+   ]
+  ],
+  "max": null,
+  "jp": "漢字",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069820",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    151372,
+    153936
+   ]
+  ],
+  "slots": [
+   [
+    432160,
+    432162
+   ]
+  ],
+  "max": null,
+  "jp": "＊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069824",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    151480,
+    151484
+   ],
+   [
+    151496,
+    151504
+   ]
+  ],
+  "slots": [
+   [
+    432164,
+    432168
+   ]
+  ],
+  "max": null,
+  "jp": "中止",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06982c",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    151584,
+    151588
+   ]
+  ],
+  "slots": [
+   [
+    432172,
+    432176
+   ]
+  ],
+  "max": null,
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069834",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    151656,
+    151668
+   ]
+  ],
+  "slots": [
+   [
+    432180,
+    432184
+   ]
+  ],
+  "max": null,
+  "jp": "削除",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06983c",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    151732,
+    151736
+   ]
+  ],
+  "slots": [
+   [
+    432188,
+    432192
+   ]
+  ],
+  "max": null,
+  "jp": "入力",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069844",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    152296,
+    152300
+   ]
+  ],
+  "slots": [
+   [
+    432196,
+    432202
+   ]
+  ],
+  "max": null,
+  "jp": "初期値",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06984c",
+  "box": "metric",
+  "label": null,
+  "ptr": [
+   [
+    152432,
+    152436
+   ],
+   [
+    152996,
+    152548
+   ],
+   [
+    152604,
+    152748
+   ],
+   [
+    152420,
+    153012
+   ],
+   [
+    153752,
+    153756
+   ]
+  ],
+  "slots": [
+   [
+    432204,
+    432206
+   ]
+  ],
+  "max": null,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "Font measurement sample"
+ },
+ {
+  "id": "boot:069850",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    153916,
+    153924
+   ]
+  ],
+  "slots": [
+   [
+    432208,
+    432212
+   ]
+  ],
+  "max": null,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069858",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    156524,
+    156528
+   ]
+  ],
+  "slots": [
+   [
+    432216,
+    432238
+   ]
+  ],
+  "max": null,
+  "jp": "これでよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069870",
+  "box": "name_menu",
+  "label": null,
+  "ptr": [
+   [
+    157216,
+    157224
+   ]
+  ],
+  "slots": [
+   [
+    432240,
+    432260
+   ]
+  ],
+  "max": null,
+  "jp": "入力を中止しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0698cc",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    159472,
+    159476
+   ]
+  ],
+  "slots": [
+   [
+    432332,
+    432342
+   ]
+  ],
+  "max": null,
+  "jp": "モード変更",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0698d8",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    159592,
+    159596
+   ]
+  ],
+  "slots": [
+   [
+    432344,
+    432348
+   ]
+  ],
+  "max": null,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0698e0",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    159672,
+    159680
+   ]
+  ],
+  "slots": [
+   [
+    432352,
+    432356
+   ]
+  ],
+  "max": null,
+  "jp": "確定",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0698e8",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    160016,
+    160024
+   ]
+  ],
+  "slots": [
+   [
+    432360,
+    432380
+   ]
+  ],
+  "max": null,
+  "jp": "フリーカーソルモード",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069900",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    160080,
+    160092
+   ],
+   [
+    169008,
+    169012
+   ]
+  ],
+  "slots": [
+   [
+    432384,
+    432398
+   ]
+  ],
+  "max": null,
+  "jp": "キーワード一覧",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069910",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    161000,
+    161016
+   ],
+   [
+    163756,
+    163760
+   ],
+   [
+    165980,
+    165988
+   ]
+  ],
+  "slots": [
+   [
+    432400,
+    432404
+   ]
+  ],
+  "max": null,
+  "jp": "選択",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069918",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    161072,
+    161084
+   ]
+  ],
+  "slots": [
+   [
+    432408,
+    432420
+   ]
+  ],
+  "max": null,
+  "jp": "ズームアウト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069928",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    161140,
+    161144
+   ]
+  ],
+  "slots": [
+   [
+    432424,
+    432434
+   ]
+  ],
+  "max": null,
+  "jp": "ズームイン",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069934",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    163320,
+    163324
+   ]
+  ],
+  "slots": [
+   [
+    432436,
+    432464
+   ]
+  ],
+  "max": null,
+  "jp": "キーワードスロット選択モード",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069954",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    164300,
+    164312
+   ],
+   [
+    167792,
+    167804
+   ]
+  ],
+  "slots": [
+   [
+    432468,
+    432474
+   ]
+  ],
+  "max": null,
+  "jp": "前項目",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06995c",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    164368,
+    164372
+   ],
+   [
+    167860,
+    167864
+   ]
+  ],
+  "slots": [
+   [
+    432476,
+    432482
+   ]
+  ],
+  "max": null,
+  "jp": "次項目",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069964",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    165324,
+    165328
+   ]
+  ],
+  "slots": [
+   [
+    432484,
+    432504
+   ]
+  ],
+  "max": null,
+  "jp": "キーワード選択モード",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06997c",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    166968,
+    166972
+   ]
+  ],
+  "slots": [
+   [
+    432508,
+    432518
+   ]
+  ],
+  "max": null,
+  "jp": "解説モード",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069988",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    168512,
+    168516
+   ]
+  ],
+  "slots": [
+   [
+    432520,
+    432526
+   ]
+  ],
+  "max": null,
+  "jp": "検証？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069abc",
+  "box": "metric",
+  "label": null,
+  "ptr": [
+   [
+    176196,
+    176228
+   ]
+  ],
+  "slots": [
+   [
+    432828,
+    432830
+   ]
+  ],
+  "max": null,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "Font measurement sample"
+ },
+ {
+  "id": "boot:069b1c",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    182392,
+    182404
+   ]
+  ],
+  "slots": [
+   [
+    432924,
+    432930
+   ]
+  ],
+  "max": null,
+  "jp": "前送り",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:069b24",
+  "box": "logic_menu",
+  "label": null,
+  "ptr": [
+   [
+    182460,
+    182464
+   ]
+  ],
+  "slots": [
+   [
+    432932,
+    432938
+   ]
+  ],
+  "max": null,
+  "jp": "後送り",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a6f8",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    224644,
+    224648
+   ],
+   [
+    225564,
+    225568
+   ]
+  ],
+  "slots": [
+   [
+    435960,
+    435962
+   ]
+  ],
+  "max": null,
+  "jp": "：",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a6fc",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    224716,
+    224736
+   ]
+  ],
+  "slots": [
+   [
+    435964,
+    435970
+   ]
+  ],
+  "max": null,
+  "jp": "%s　%s",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a704",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    224744,
+    224760
+   ]
+  ],
+  "slots": [
+   [
+    435972,
+    435986
+   ]
+  ],
+  "max": null,
+  "jp": "プレイ時間　%s",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a714",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    224864,
+    224868
+   ],
+   [
+    225056,
+    225060
+   ]
+  ],
+  "slots": [
+   [
+    435988,
+    435990
+   ]
+  ],
+  "max": null,
+  "jp": "％",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a718",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    224924,
+    224944
+   ]
+  ],
+  "slots": [
+   [
+    435992,
+    436012
+   ]
+  ],
+  "max": null,
+  "jp": "既読率 %s　取得率 %s",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a734",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    224956,
+    224972
+   ]
+  ],
+  "slots": [
+   [
+    436020,
+    436128
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータに保存される情報は、[0A]オプション設定、データベース取得率、[0A]既読率、その他共通フラグになります。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a7a4",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    225184,
+    225200
+   ]
+  ],
+  "slots": [
+   [
+    436132,
+    436148
+   ]
+  ],
+  "max": null,
+  "jp": "メッセージ既読率",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a7b8",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    225276,
+    225292
+   ]
+  ],
+  "slots": [
+   [
+    436152,
+    436170
+   ]
+  ],
+  "max": null,
+  "jp": "データベース取得率",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a7cc",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    225716,
+    225732
+   ]
+  ],
+  "slots": [
+   [
+    436172,
+    436182
+   ]
+  ],
+  "max": null,
+  "jp": "プレイ時間",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a7d8",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227720,
+    227736
+   ],
+   [
+    227252,
+    227736
+   ]
+  ],
+  "slots": [
+   [
+    436184,
+    436206
+   ]
+  ],
+  "max": null,
+  "jp": "ロードに失敗しました。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a7f0",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227320,
+    227324
+   ],
+   [
+    228972,
+    227324
+   ],
+   [
+    228948,
+    227324
+   ],
+   [
+    228608,
+    227324
+   ],
+   [
+    228576,
+    227324
+   ],
+   [
+    228264,
+    227324
+   ],
+   [
+    228236,
+    227324
+   ],
+   [
+    228136,
+    227324
+   ],
+   [
+    228112,
+    227324
+   ],
+   [
+    228084,
+    227324
+   ],
+   [
+    227280,
+    227324
+   ]
+  ],
+  "slots": [
+   [
+    436208,
+    436256
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱のアクセスエラーです",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a824",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227640,
+    227644
+   ],
+   [
+    228156,
+    227644
+   ],
+   [
+    227300,
+    227644
+   ]
+  ],
+  "slots": [
+   [
+    436260,
+    436296
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱を入れて",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a84c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227316,
+    227624
+   ]
+  ],
+  "slots": [
+   [
+    436300,
+    436328
+   ]
+  ],
+  "max": null,
+  "jp": "データのロードに失敗しました",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a86c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227524,
+    227528
+   ],
+   [
+    228844,
+    228868
+   ]
+  ],
+  "slots": [
+   [
+    436332,
+    436362
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータをチェック中です",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a88c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227532,
+    227544
+   ],
+   [
+    228192,
+    228840
+   ]
+  ],
+  "slots": [
+   [
+    436364,
+    436420
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱の抜き差しを行わないで下さい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a8c8",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227648,
+    227668
+   ]
+  ],
+  "slots": [
+   [
+    436424,
+    436434
+   ]
+  ],
+  "max": null,
+  "jp": "ください。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a8d4",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228920,
+    227892
+   ],
+   [
+    228120,
+    227892
+   ],
+   [
+    227696,
+    227892
+   ]
+  ],
+  "slots": [
+   [
+    436436,
+    436452
+   ]
+  ],
+  "max": null,
+  "jp": "パラメータが不正",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a8e8",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227740,
+    227764
+   ]
+  ],
+  "slots": [
+   [
+    436456,
+    436478
+   ]
+  ],
+  "max": null,
+  "jp": "データが壊れています。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a900",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227768,
+    227772
+   ]
+  ],
+  "slots": [
+   [
+    436480,
+    436530
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータがありません。ロードを再実行すると、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a934",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227776,
+    227780
+   ]
+  ],
+  "slots": [
+   [
+    436532,
+    436586
+   ]
+  ],
+  "max": null,
+  "jp": "いいえを選択すると、プレイデータのロードへ移行します。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a96c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227788,
+    227800
+   ]
+  ],
+  "slots": [
+   [
+    436588,
+    436622
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータの再検索を行います。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a990",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227992,
+    228000
+   ]
+  ],
+  "slots": [
+   [
+    436624,
+    436654
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱が",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a9b0",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    227996,
+    228004
+   ]
+  ],
+  "slots": [
+   [
+    436656,
+    436718
+   ]
+  ],
+  "max": null,
+  "jp": "”メモリースティック㌻デュオ”スロットに差し込まれていません。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06a9f0",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228012,
+    228016
+   ]
+  ],
+  "slots": [
+   [
+    436720,
+    436778
+   ]
+  ],
+  "max": null,
+  "jp": "本タイトルのシステムデータとプレイデータ１つを保存するには",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06aa2c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228024,
+    228028
+   ]
+  ],
+  "slots": [
+   [
+    436780,
+    436820
+   ]
+  ],
+  "max": null,
+  "jp": "合計７３６ＫＢ以上の空き容量が必要です。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06aa58",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228036,
+    228040
+   ],
+   [
+    228400,
+    228404
+   ]
+  ],
+  "slots": [
+   [
+    436824,
+    436854
+   ]
+  ],
+  "max": null,
+  "jp": "このままゲームを開始しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06aa78",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228252,
+    228424
+   ]
+  ],
+  "slots": [
+   [
+    436856,
+    436896
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱を認識中です",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06aaa4",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228368,
+    228376
+   ],
+   [
+    228528,
+    228532
+   ]
+  ],
+  "slots": [
+   [
+    436900,
+    436940
+   ]
+  ],
+  "max": null,
+  "jp": "”メモリースティック㌻デュオ”スロットの",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06aad0",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228372,
+    228380
+   ]
+  ],
+  "slots": [
+   [
+    436944,
+    437004
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱のシステムデータは壊れています。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ab10",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228388,
+    228392
+   ]
+  ],
+  "slots": [
+   [
+    437008,
+    437050
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータを読み込むことができません。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ab3c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228540,
+    228548
+   ]
+  ],
+  "slots": [
+   [
+    437052,
+    437104
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱の空き容量が足りません。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ab74",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228580,
+    228588
+   ]
+  ],
+  "slots": [
+   [
+    437108,
+    437134
+   ]
+  ],
+  "max": null,
+  "jp": "プレイデータがありません。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ab90",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228596,
+    228660
+   ]
+  ],
+  "slots": [
+   [
+    437136,
+    437180
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータを新規作成してよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06abc0",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228612,
+    228616
+   ]
+  ],
+  "slots": [
+   [
+    437184,
+    437232
+   ]
+  ],
+  "max": null,
+  "jp": "現在のシステムデータを上書きすることになります。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06abf4",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228620,
+    228640
+   ]
+  ],
+  "slots": [
+   [
+    437236,
+    437288
+   ]
+  ],
+  "max": null,
+  "jp": "ロードを行わないとシステムデータの更新が行えません。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ac2c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228664,
+    228688
+   ]
+  ],
+  "slots": [
+   [
+    437292,
+    437322
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータが存在しません。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ac4c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228792,
+    228796
+   ]
+  ],
+  "slots": [
+   [
+    437324,
+    437384
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱に『流行り神ＰＯＲＴＡＢＬＥ』の",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ac8c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228804,
+    228812
+   ]
+  ],
+  "slots": [
+   [
+    437388,
+    437446
+   ]
+  ],
+  "max": null,
+  "jp": "『流行り神ＰＯＲＴＡＢＬＥ』のシステムデータがセーブされた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06acc8",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228808,
+    228816
+   ]
+  ],
+  "slots": [
+   [
+    437448,
+    437476
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータがありません。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ace8",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228828,
+    228836
+   ]
+  ],
+  "slots": [
+   [
+    437480,
+    437528
+   ]
+  ],
+  "max": null,
+  "jp": "メモリースティック㌻デュオ㈱を差し込んで下さい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ad1c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    228980,
+    228960
+   ],
+   [
+    228952,
+    228960
+   ]
+  ],
+  "slots": [
+   [
+    437532,
+    437560
+   ]
+  ],
+  "max": null,
+  "jp": "データのセーブに失敗しました",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ad3c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    229764,
+    229772
+   ]
+  ],
+  "slots": [
+   [
+    437564,
+    437602
+   ]
+  ],
+  "max": null,
+  "jp": "セーブの前に、一時的にロードを行います",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ad6c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    230084,
+    230096
+   ]
+  ],
+  "slots": [
+   [
+    437612,
+    437651
+   ]
+  ],
+  "max": null,
+  "jp": "流行り神ＰＯＲＴＡＢＬＥ システムデータ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ad94",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    230564,
+    230568
+   ]
+  ],
+  "slots": [
+   [
+    437652,
+    437674
+   ]
+  ],
+  "max": null,
+  "jp": "データを削除しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06adac",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    230832,
+    230836
+   ],
+   [
+    232056,
+    232064
+   ]
+  ],
+  "slots": [
+   [
+    437676,
+    437700
+   ]
+  ],
+  "max": null,
+  "jp": "ロードを再実行しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06adc8",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    230936,
+    230940
+   ]
+  ],
+  "slots": [
+   [
+    437704,
+    437728
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータの新規作成",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ade4",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    231096,
+    231108
+   ]
+  ],
+  "slots": [
+   [
+    437732,
+    437756
+   ]
+  ],
+  "max": null,
+  "jp": "流行り神ＰＯＲＴＡＢＬＥ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ae08",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    232188,
+    232196
+   ]
+  ],
+  "slots": [
+   [
+    437768,
+    437790
+   ]
+  ],
+  "max": null,
+  "jp": "ロードを終了しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ae20",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    232300,
+    232304
+   ]
+  ],
+  "slots": [
+   [
+    437792,
+    437796
+   ]
+  ],
+  "max": null,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ae54",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    233248,
+    233256
+   ]
+  ],
+  "slots": [
+   [
+    437844,
+    437866
+   ]
+  ],
+  "max": null,
+  "jp": "ゲームを開始しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06ae6c",
+  "box": "save",
+  "label": null,
+  "ptr": [
+   [
+    233384,
+    233392
+   ]
+  ],
+  "slots": [
+   [
+    437868,
+    437918
+   ]
+  ],
+  "max": null,
+  "jp": "システムデータをロードせずにゲームを開始しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:06b73c",
+  "box": "save_utf8",
+  "label": null,
+  "ptr": [
+   [
+    712452
+   ]
+  ],
+  "slots": [
+   [
+    440124,
+    440145
+   ]
+  ],
+  "max": null,
+  "jp": "新規作成データ",
+  "en": "",
+  "status": "new",
+  "notes": "PSP savedata UTF-8"
+ },
+ {
+  "id": "boot:06b754",
+  "box": "save_utf8",
+  "label": null,
+  "ptr": [
+   [
+    712456
+   ]
+  ],
+  "slots": [
+   [
+    440148,
+    440178
+   ]
+  ],
+  "max": null,
+  "jp": "セーブが完了しました",
+  "en": "",
+  "status": "new",
+  "notes": "PSP savedata UTF-8"
+ },
+ {
+  "id": "boot:06b774",
+  "box": "save_utf8",
+  "label": null,
+  "ptr": [
+   [
+    712460
+   ]
+  ],
+  "slots": [
+   [
+    440180,
+    440213
+   ]
+  ],
+  "max": null,
+  "jp": "処理が中断されました。",
+  "en": "",
+  "status": "new",
+  "notes": "PSP savedata UTF-8"
+ },
+ {
+  "id": "boot:06b798",
+  "box": "save_utf8",
+  "label": null,
+  "ptr": [
+   [
+    246984,
+    246992
+   ]
+  ],
+  "slots": [
+   [
+    440216,
+    440321
+   ]
+  ],
+  "max": null,
+  "jp": "空き容量が不足しています。セーブするには空き容量があと %s以上必要です。",
+  "en": "",
+  "status": "new",
+  "notes": "PSP savedata UTF-8"
+ },
+ {
+  "id": "boot:06b81c",
+  "box": "sdk_sample",
+  "label": null,
+  "ptr": [
+   [
+    440460
+   ]
+  ],
+  "slots": [
+   [
+    440348,
+    440360
+   ]
+  ],
+  "max": null,
+  "jp": "時の草原",
+  "en": "",
+  "status": "data",
+  "notes": "SDK example save"
+ },
+ {
+  "id": "boot:06b82c",
+  "box": "sdk_sample",
+  "label": null,
+  "ptr": [
+   [
+    440464
+   ]
+  ],
+  "slots": [
+   [
+    440364,
+    440453
+   ]
+  ],
+  "max": null,
+  "jp": "9年前の 7/9 にタイムスリップ\nあなたの持ち物 : 地図, 時計, 万年筆",
+  "en": "",
+  "status": "data",
+  "notes": "SDK example save"
+ },
+ {
+  "id": "boot:06b8a4",
+  "box": "sdk_sample",
+  "label": null,
+  "ptr": [
+   [
+    440548
+   ]
+  ],
+  "slots": [
+   [
+    440484,
+    440499
+   ]
+  ],
+  "max": null,
+  "jp": "対戦モード",
+  "en": "",
+  "status": "data",
+  "notes": "SDK example save"
+ },
+ {
+  "id": "boot:06b8b4",
+  "box": "sdk_sample",
+  "label": null,
+  "ptr": [
+   [
+    440552
+   ]
+  ],
+  "slots": [
+   [
+    440500,
+    440543
+   ]
+  ],
+  "max": null,
+  "jp": "使用マシン : TypeA\n対戦人数 : 5人",
+  "en": "",
+  "status": "data",
+  "notes": "SDK example save"
+ },
+ {
+  "id": "boot:06b8ec",
+  "box": "save_utf8",
+  "label": null,
+  "ptr": [
+   [
+    440668
+   ]
+  ],
+  "slots": [
+   [
+    440556,
+    440607
+   ]
+  ],
+  "max": null,
+  "jp": "新規に作成します。よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "PSP savedata UTF-8"
+ },
+ {
+  "id": "boot:06b920",
+  "box": "save_utf8",
+  "label": null,
+  "ptr": [
+   [
+    440672
+   ]
+  ],
+  "slots": [
+   [
+    440608,
+    440665
+   ]
+  ],
+  "max": null,
+  "jp": "データを上書きします。よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "PSP savedata UTF-8"
+ },
+ {
+  "id": "boot:0a3ce4",
+  "box": "sharing",
+  "label": null,
+  "ptr": [
+   [
+    251544,
+    251552
+   ]
+  ],
+  "slots": [
+   [
+    670948,
+    670978
+   ]
+  ],
+  "max": null,
+  "jp": "シェアリングが中断されました。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "boot:0a8348",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    688968,
+    688974
+   ]
+  ],
+  "max": 15,
+  "jp": "セーブ",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 0"
+ },
+ {
+  "id": "boot:0a8360",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    688992,
+    688998
+   ]
+  ],
+  "max": 15,
+  "jp": "ロード",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 1"
+ },
+ {
+  "id": "boot:0a8378",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    689016,
+    689026
+   ]
+  ],
+  "max": 15,
+  "jp": "データ削除",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 2"
+ },
+ {
+  "id": "boot:0a8390",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    689040,
+    689050
+   ]
+  ],
+  "max": 15,
+  "jp": "オプション",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 3"
+ },
+ {
+  "id": "boot:0a83a8",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    689064,
+    689076
+   ]
+  ],
+  "max": 15,
+  "jp": "データベース",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 4"
+ },
+ {
+  "id": "boot:0a83c0",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    689088,
+    689096
+   ]
+  ],
+  "max": 15,
+  "jp": "氏名変更",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 5"
+ },
+ {
+  "id": "boot:0a83d8",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    689112,
+    689124
+   ]
+  ],
+  "max": 15,
+  "jp": "推理ロジック",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 6"
+ },
+ {
+  "id": "boot:0a83f0",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    689136,
+    689148
+   ]
+  ],
+  "max": 15,
+  "jp": "シナリオ選択",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 7"
+ },
+ {
+  "id": "boot:0a8408",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    689160,
+    689174
+   ]
+  ],
+  "max": 15,
+  "jp": "タイトルへ戻る",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 8"
+ },
+ {
+  "id": "boot:0a8420",
+  "box": "pause_menu",
+  "label": null,
+  "ptr": [
+   [
+    121440,
+    121444
+   ],
+   [
+    121712,
+    121716
+   ]
+  ],
+  "slots": [
+   [
+    689184,
+    689188
+   ]
+  ],
+  "max": 15,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "Table index 9"
+ }
+]

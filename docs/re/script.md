@@ -8,12 +8,38 @@ this game), with the PSP-specific differences verified below.
 
 | Source | Location | Encoding | Count | Roundtrip |
 |---|---|---|---|---|
-| `STORY.DAT` | `start.dat` | XOR `0xFF` Shift-JIS | 14,432 entries (14,169 `msg`, 255 `logic_slot`, 6 `name_default`, 2 `name_prompt`) + 36 strays | **verified** (with 4-zero pad rule below) |
+| `STORY.DAT` | `start.dat` | XOR `0xFF` Shift-JIS | 14,446 entries (14,169 `msg`, 255 `logic_slot`, 6 `name_default`, 2 `name_prompt`, 14 `logic_prompt`) + 89 residue rows | **verified** |
 | `LOGIC.DAT` | `start.dat` | XOR `0xFF` Shift-JIS | 671 entries (165 `logic_profile`, 506 `logic_topic`) | **verified** (byte-exact, 77,328 B) |
 | `OCCULTFILE.DAT` | `start.dat` | XOR `0xFF` Shift-JIS | 400 entries (200 titles + 200 bodies) | **verified** (byte-exact, 245,632 B) |
 | `KEYWORD.DAT` | `start.dat` | **plain** Shift-JIS | 227 entries (+ kana readings) | **verified** (byte-exact, 10,080 B) |
 | `SELECTER.DAT` | `start.dat` | XOR `0xFF` Shift-JIS | 9 chapter titles (+ 9 unused short names) | **verified** (byte-exact, 720 B) |
-| `BOOT.BIN` `.rodata`/`.data` | `EBOOT.BIN` | **plain** Shift-JIS | ~135 referenced UI/system strings + 10-entry fixed menu table | **verified** (via ELF relocs + raw scan) |
+| `BOOT.BIN` `.rodata`/`.data` | `EBOOT.BIN` | plain CP932 and UTF-8 | 140 CP932 UI strings + 10 menu records + 6 UTF-8 save strings, 10 data rows | **verified** (ELF relocs + raw scan) |
+| `PARAM.SFO` | `PSP_GAME` | UTF-8 | 1 XMB title | **verified** (SFO key index) |
+
+## Extraction and coverage (Phase 4)
+
+`python -X utf8 tools/extract.py --out work/fresh-script` reads the pinned ISO and writes a fresh dump. It refuses
+to overwrite any existing document. The tracked `script/*.json` files have 16,102 rows, including 192 marked
+`data`. The 15,910 other rows are candidates for the marker build. `python -X utf8 tests/test_extract.py`
+checks the Japanese, IDs and layout against the original, re-encodes the fields from the committed JSON and
+compares all seven reconstructed files byte for byte. It also checks the command, record and pointer counts,
+scans for uncovered CP932 runs and names, and checks UTF-8 strings in the ELF. This proves original-layout
+replay. Relocation and whether a string is actually displayed need the marker build.
+
+- `id` is bank plus hexadecimal file offset. `story_00` covers labels below 10000, then one file per 10000 labels.
+  `label` is the enclosing script label. `slots` are decimal half-open byte ranges. For messages the ID points
+  at the opening command, the range covers the body, and embedded `[slot:hexOffset]` tokens expand from separate
+  `logic_slot` rows. Do not insert the latter twice. `ptr` lists file offsets of pointer fields for the containing
+  record, or arrays of ELF relocation sites (word or HI16/LO16 pair). Check shared HI16s before moving strings.
+  `max` is a fixed capacity in bytes without the NUL, or null where no such field applies. Widths still need measuring.
+- `jp` retains spaces and punctuation. `[XX]` preserves a byte, including `[0D][0A]` in Audio Drama descriptions.
+  `[|]` separates independently padded adjacent runs. Profiles and encyclopedia bodies use `[n]` for NUL-delimited
+  lines. UTF-8 rows use literal Unicode with JSON newline escapes. `en` starts empty (`--lang` selects the target).
+  Use stable IDs for translation memory. Do not merge rows by Japanese text.
+- Verified scan exceptions in `tests/test_extract.py` include ID arrays under `0321`, a double and two binary
+  sequences in BOOT, and the stale ends of logic topics. The remaining start archive files were also scanned for
+  names and kana in both encodings. Only a texture and the JIS conversion table gave kana-like matches.
+  Graphics, the keyboard grid, separate Game Sharing programs and the PSP firmware updater are outside this check.
 
 ## `STORY.DAT` (2,649,504 bytes)
 
@@ -41,8 +67,11 @@ this game), with the PSP-specific differences verified below.
     land on `ff 0c 01 00`.
   - Opcode `0003` (message start, 14,228 occurrences): `len = 10` (`ff 0a 03 00 <6 arg bytes>`, padded with 2 zero bytes to
     12 bytes), vs DS `len = 12`. Message body begins at `offset + 12` (`(4 + len(args) + 3) & ~3`).
-  - 36 text runs whose raw byte length is a multiple of 4 are followed by an explicit `00 00 00 00` terminator word before
-    the next `0xFF` command (e.g. `0xfcb8`). Preserve or track these for byte-exact identity/roundtrip.
+  - All 744 six-byte `0391` commands occupy 12 bytes. The extra zero word (e.g. `0xfcb8`) follows the aligned
+    command in 36 cases inside messages and 708 outside. This is independent of text length.
+  - 121 nonempty runs lie outside `0003..0004`. Of these, 32 belong to 14 logic prompts in `0835..0836`,
+    interleaved with `0837` ID lists. The fifteenth prompt at `0xc8bc` only contains an ID list. Keep all 89
+    other runs (authoring fragments and whitespace) as data. 59 ordinary messages contain controls alone.
   - String-carrying opcodes (verified by scanning all opcodes with `max_len > 16` or variable length):
     - `00D0`: ruby text (`u8 len`, XOR SJIS, NUL), closed by `00D1` (651 occurrences).
     - `0323`: default player name (`u8 slot`, XOR SJIS, NUL; 6 occurrences: slots 0/8 `風海`, slots 1/9 `純也`).
@@ -79,7 +108,8 @@ this game), with the PSP-specific differences verified below.
 
 - **Verified (byte-exact roundtrip with DS parser unchanged):**
   - `KEYWORD.DAT`: 228 rows (`0xE4`), 227 non-empty plain Shift-JIS keywords + family/given kana readings.
-  - `SELECTER.DAT`: 9 records of `0x48` bytes: 32-byte XOR title, 16-byte XOR short name, 24 bytes metadata (including
+  - `SELECTER.DAT`: 9 indexed records, first two spaced `0x48` apart, then `0x4c`. Read the offsets rather than
+    assuming a stride. Each has a 32-byte XOR title, 16-byte XOR short name and metadata (including
     start/end `STORY.DAT` label IDs: `1..99`, `10001..19999`, ..., `80001..89999`).
 
 ## `BOOT.BIN` (`EBOOT.BIN`) text ranges
@@ -87,7 +117,9 @@ this game), with the PSP-specific differences verified below.
 - **Verified (ELF relocation walk + unreferenced scan):**
   - **`.rodata` cluster 0 (`0x68a00..0x68ea4`):** dialog buttons (`はい`, `いいえ`, `戻る`), shortcuts (`バックログ`,
     `キャンセル`, `高速スキップ`), name-change labels & defaults (`風海`, `純也`), scenario-select prompts, read error.
-  - **`.rodata` cluster 1 (`0x69104..0x69b24`):**
+  - **`.rodata` cluster 1 (`0x690bc..0x69b24`, inclusive starts):**
+    - Eight shortcuts beginning with a two-byte pixel skip (`3e xx`). Preserve that prefix outside the text span,
+      including the first five shortcuts before `0x69104`.
     - Shortcut/menu strings (`>\n高速スキップ`, `メッセージパネル`, etc.)
     - **PSP-exclusive Audio Drama (6 Nights) titles & descriptions (`0x69224..0x695b4`):** `第一夜 『笑顔の男』` ..
       `第六夜 『肉』` plus 6 multi-line (`\r\n`) introductions.
@@ -98,8 +130,10 @@ this game), with the PSP-specific differences verified below.
   - **`.rodata` cluster 2 (`0x6a6f8..0x6ae6c`):** save/load & Memory Stick Duo prompts (51 strings, including boot prompt
     `システムデータをロードせずにゲームを開始しますか？`, `プレイ時間 %s`, `既読率 %s　取得率 %s`, Memory Stick Duo™
     messages using `㌻` and `㈱`).
-  - **`.rodata` Game Sharing abort (`0xa3ce4`):** `シェアリングが中断されました。` (`0x6b8b4` is an unused Sony SDK UTF-8
-    sample string).
+  - **UTF-8 savedata strings (`0x6b73c..0x6b920`):** six save prompts included for marker verification, four SDK
+    example game descriptions marked as data. Five `亜` glyph samples and the writable `悪悪` debug buffer
+    (`0x68ea4`, stores at vaddr `0x20600` and `0x20608`) are also data.
+  - **`.rodata` Game Sharing abort (`0xa3ce4`):** `シェアリングが中断されました。`
   - **`.data` fixed menu table (`0xa8348..0xa8438`, 10 × 24-byte slots):** only entry 0 (`セーブ`) has a direct relocation;
     entries 1..9 (`ロード`, `データ削除`, `オプション`, `データベース`, `氏名変更`, `推理ロジック`, `シナリオ選択`,
     `タイトルへ戻る`, `戻る`) are indexed by `base + i * 0x18`.
