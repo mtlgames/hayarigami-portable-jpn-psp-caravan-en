@@ -34,8 +34,8 @@
   "max": 15,
   "jp": "序章",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  },
  {
   "id": "selecter:000070",
@@ -72,8 +72,8 @@
   "max": 15,
   "jp": "第零話",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  },
  {
   "id": "selecter:0000b8",
@@ -110,8 +110,8 @@
   "max": 15,
   "jp": "第一話",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  },
  {
   "id": "selecter:000104",
@@ -148,8 +148,8 @@
   "max": 15,
   "jp": "第二話",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  },
  {
   "id": "selecter:000150",
@@ -186,8 +186,8 @@
   "max": 15,
   "jp": "最終話",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  },
  {
   "id": "selecter:00019c",
@@ -224,8 +224,8 @@
   "max": 15,
   "jp": "霧崎編",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  },
  {
   "id": "selecter:0001e8",
@@ -262,8 +262,8 @@
   "max": 15,
   "jp": "人見編",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  },
  {
   "id": "selecter:000234",
@@ -300,8 +300,8 @@
   "max": 15,
   "jp": "ゆうか編",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  },
  {
   "id": "selecter:000280",
@@ -338,7 +338,7 @@
   "max": 15,
   "jp": "退魔編",
   "en": "",
-  "status": "data",
-  "notes": "Unused short title"
+  "status": "new",
+  "notes": "Save header"
  }
 ]

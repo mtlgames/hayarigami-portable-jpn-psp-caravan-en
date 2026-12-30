@@ -304,5 +304,5 @@ def selecter(raw):
             if any(raw[stop:pos + size]):
                 raise ValueError(f"unexpected title padding at {stop:x}")
             bank.add(box, pos, pos, stop, decode(raw[pos:stop]), limit=size - 1,
-                     ptr=[ptr], data=bool(offset), notes="Unused short title" if offset else "")
+                     ptr=[ptr], notes="Save header" if offset else "")
     return bank

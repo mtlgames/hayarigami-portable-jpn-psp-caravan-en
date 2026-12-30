@@ -5,5 +5,6 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| FONTA and FONTB | Player's own ULJS00035 disc, start.dat | Original game assets | Delta only | Dialogue and menus | Alias unassigned SJIS cells, set space trims, mirror slash, draw tilde in tools/insert.py |
+
+The build reads the two atlases from the verified dump. No atlas is tracked or packaged separately.

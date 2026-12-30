@@ -112,6 +112,12 @@ replay. Relocation and whether a string is actually displayed need the marker bu
     assuming a stride. Each has a 32-byte XOR title, 16-byte XOR short name and metadata (including
     start/end `STORY.DAT` label IDs: `1..99`, `10001..19999`, ..., `80001..89999`).
 
+**Phase 5 correction** — All 18 fields are player text. The database footer calls `1f804` from
+  `24b2c` to fetch the full title. The save header calls `1f87c` from `1fbc0` to copy record+32.
+  A marked long title showed in the database while the save screen still showed 序章. The nine
+  short titles are now translation rows, bringing the counts to 15,919 candidates and 183 data rows.
+  Scenario Select itself uses the separate chapter textures.
+
 ## `BOOT.BIN` (`EBOOT.BIN`) text ranges
 
 - **Verified (ELF relocation walk + unreferenced scan):**

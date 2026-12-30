@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json). `python tools/skill.py` prints its folder; `python tools/skill.py X.py ...` runs one of its scripts. Read its SKILL.md before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py --identity` -> build/hayarigami_portable_en.iso (checks the dump first, rebuilds and compares all bytes. Currently also the default.)
+- Build:    `python -X utf8 tools/build.py --identity` -> build/hayarigami_portable_en.iso (default, byte comparison). `--marker` inserts IDs. `python -X utf8 tools/marker_check.py` runs the marker gate.
 - Check:    `python -X utf8 tools/check.py`  (every `tests/test_*.py`; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route-str "300 -;6 left;60 -;6 circle" --sheet` (never pipe it: the exit code is the result)

@@ -62,7 +62,44 @@ All text goes through the font manager at `vaddr 0x3ab4..0x4f80` and its wrapper
   - **IMPORTANT for Phase 5:** both `draw_str` (`lhu` + `sll $s4, 1`) and `str_width` (`lbu` + `lbu 1($v1)` + `addiu $s4, 2`)
     **always advance 2 bytes per character**, even when `lo < 0x80`! (They also check `lo == 0x3E` `>` as a 2-byte pixel-skip
     control code, e.g. `>\n高速スキップ`.)
-  - Therefore, to render compact 1-byte ASCII English cleanly across menus, prompts, logic diagrams, and the database,
-    Phase 5 should patch `draw_str` and `str_width` (and verify the dialogue reader's 1-byte vs 2-byte step + `queue_str`'s
-    64-byte cap) so bytes `< 0x80` advance by 1 byte (`ch = byte`) while bytes `>= 0x80` advance by 2 bytes, and optionally
-    tune `FONTA`/`FONTB` ASCII glyph bitmaps and `.FTD` bearings for crisp English typography.
+
+## English encoding and marker proof (Phase 5)
+
+**Verified in PPSSPP.** Use the original proportional faces. The script reader consumes single-byte ASCII
+and two-byte SJIS together. Menu readers and input slots require pairs. `tools/insert.py` assigns 95 entries
+from the vacant 86 row (40 through 9F, skipping 7F) to the existing ASCII glyph IDs in both fonts. Even
+period needs the mapping table, since it selects glyph 95. Angle bracket > must use the alias in dialogue
+too, or it disappears. Backslash uses a mirrored slash in place of yen, and tilde is a new centred wave.
+The third name tab has both cases, digits and hyphen. The five input positions are independent 32px cells.
+
+**Verified by disassembly and shots.** Default scales at ELF file A643C are 80, 100 and 90 percent.
+Scale cell width and each signed trim separately with truncation toward zero. The scale-level function at
+8A84 multiplies the base by 100 + 10n for negative levels, 100 + 20n otherwise. Spaces advance 8px.
+The live dialogue glyph records start at module base + A6340 + 83A88 (relative to segment 1).
+Normal text begins at x16. The fourth baseline of a low window leaves room for the wait arrow at y257.
+The nine-line upper window and the smaller ten-line diary use different line spacing. At 39 letters per row,
+the diary lost its last two rows and the end of row eight. Keep visible glyphs below the observed cut
+at about 300 even though the page storage itself is larger. The marker gate reserves 20 slots.
+
+**Reproduction.** Install `pyeboot` in the build interpreter. Run `python -X utf8 tools/marker_check.py`.
+The marker image rewrites the five data banks, BOOT, signed EBOOT and PARAM.SFO with the user's dump
+as input. Signing is checked by comparing the decrypted result with BOOT. It does not touch translation JSON.
+Dialogue shows the original command offset in brackets. For short fields, use the group and compact ID in
+`work/qa/markers/text.tsv` to find the script ID. Digits identify themselves. `firmware.tsv` separately
+records six UTF-8 utility fields and the XMB name. Those are byte-checked. The firmware decides what to
+show, e.g. PPSSPP substitutes NEW DATA in its save list, and headless does not draw the XMB.
+
+`docs/boxes.tsv` records conservative pixel budgets, the face and percent used by the estimator,
+rows, and the native proof path. Fixed byte capacities also apply. In particular UI pairs halve
+available letters. Keep the 64-byte queue including its terminator in mind. For longer English labels
+relocate the original references or change the readers before resorting to abbreviations. Re-measure
+after changing font, layout or renderer. The estimator checks the disposable marker payload. Production
+fitting must also model expanded format arguments, inline variables, stacked waits, icons and offsets.
+
+`tools/marker_tour.py` cold boots each route. The viewer uses the built story, omits diary delays,
+and stops before transition effects. Debug probes slide the registration strings to x275, raise the
+question panel from below the viewport, open the hidden-panel return hint, and select the WLAN-off
+branch before networking. No probe is installed on disc. Database entry 089 is the longest. The last
+visible line ID 2H21 denotes row 74 (zero-based 21 in base 36). Japanese headings on its detail page
+and the drama screen are textures, tracked in graphics.md. Marker proofs cover layouts. The full
+translated routes, glyph coverage and graphics review belong to the later QA pass.

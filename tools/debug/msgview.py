@@ -214,7 +214,8 @@ def render_items(iso, out_dir, items, *, state=None, sheet=False, crop=None, ver
 
                 # Step until the message reaches stop_pc (pressing circle on any internal [w]/[p] waits)
                 done = False
-                for _ in range(90):
+                # A ten-line Latin diary entry may type for over 720 frames.
+                for _ in range(180):
                     cur += 8
                     run.run_to(cur)
                     st, sub, lbl, off, pc, flg = warpmod.read_ctx0(run.ws)

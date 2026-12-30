@@ -207,12 +207,13 @@ def _find_story_label_offset(ws, story_ptr, label_id):
     raise ValueError(f"label {label_id} not found in STORY.DAT")
 
 
-def _diagram_for_label(label_id, label_off):
+def _diagram_for_label(label_id, label_off, ws, story_ptr):
     """Return diagram id to preload if label_id is after a chapter's 07D8 load, else None."""
     ch = savemod.chapter_for_label(label_id)
     best = None
-    for dch, did, dlbl, doff in LOGIC_DIAGRAMS:
-        if dch == ch and doff < label_off and dlbl != label_id:
+    for dch, did, dlbl, _ in LOGIC_DIAGRAMS:
+        # Label order survives translation. Absolute offsets do not.
+        if dch == ch and _find_story_label_offset(ws, story_ptr, dlbl)[1] < label_off:
             best = did
     return best
 
@@ -224,7 +225,7 @@ def warp_to_label(run, cur, label_id, *, wait_dialogue=True, all_flags=False, sh
     ch = savemod.chapter_for_label(label_id)
 
     # Preload chapter's logic diagram if warping past its 07D8 command
-    diag = _diagram_for_label(label_id, loff)
+    diag = _diagram_for_label(label_id, loff, run.ws, story_ptr)
     saved_pre = None
     if diag is not None and loff >= 0x1FB0:
         preamble = bytes([
@@ -334,7 +335,7 @@ def read_scenes(path):
 
 
 def run_scene(scene_name, iso, out_dir, *, unlock=False, nodes=False, shot_every=0,
-              save_state=None, sav=None, plain_save=False, check_flag=None):
+              save_state=None, sav=None, plain_save=False, check_flag=None, after=None):
     spec = resolve_scene(scene_name)
     out = Path(out_dir)
     if out.exists():
@@ -447,6 +448,8 @@ def run_scene(scene_name, iso, out_dir, *, unlock=False, nodes=False, shot_every
 
         if save_state:
             run.save_state(str(save_state))
+        if after:
+            after(run, cur)
 
         elapsed = time.time() - t0
         return True, f"OK {scene_name:18s} f={cur:4d} mm={r32(run.ws, MAIN_MODE):#05x} ({elapsed:.1f}s)", shot_path

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Phase 4 passed 2026-12-30. The current build is still Japanese.
+- **Phase:** 6. Translation and graphics, not started. Phase 5 passed 2026-12-30. The current build is a disposable English ID test.
 - **Done:**
   - Phase 0: repo wired (hooks, `tools/check.py`, `tools/smoke.py`), dump pinned in `rom.sha1`, PPSSPP v2.0.2 and xdelta3 in `tools/`, headless fork qa-4 boots to title menu (`tools/smoke.py rom`).
   - Phase 1: full reverse engineering recorded in `docs/re/` (`archives.md`, `script.md`, `text-engine.md`, `graphics.md`).
@@ -16,7 +16,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/smoke.py` exited 0 after retrying PPSSPP startup. The built ISO cold-booted to the title menu and responded to Right (first-item glow 13.5% to 0.0%, proof in `work/qa/smoke/`).
   - Phase 4: `python -X utf8 tests/test_extract.py` exited 0 (7 tests). All 19 tests passed via `python -X utf8 tools/check.py`, including the identity rebuild. The tracked `script/*.json` files roundtrip against seven original files read directly from the pinned ISO. 16,102 rows include 15,910 translation candidates and 192 data rows. See `docs/re/script.md` for the schema, range checks and exclusions. `tools/extract.py --out work/fresh-script` dumps to a new directory without overwriting edits.
     - Newly identified text includes 14 logic prompts outside regular messages, five earlier shortcuts, UTF-8 savedata strings and the XMB title. Preserve nested `[slot:offset]` commands, the extra word after `0391`, shortcut pixel skips, and post-NUL topic bytes. No English text inserted yet.
-- **Next:** Phase 5 — read the marker and PSP notes. Test the existing proportional font and two-byte menu stepping (`docs/re/text-engine.md`), implement relocation and an ID marker build, verify text vs data in game and measure every box with proof shots for `boxes.py`. Include the logic prompts, name entry, PSP save UI and Audio Drama. Original-layout replay does not test relocation or rendering.
+  - Phase 5: `python -X utf8 tools/marker_check.py` exited 0. The signed marker ISO passed readback, cold boot, title input, the layout tour and boxes.py (0 problems, 28 proof shots). All 23 repository tests passed. The marker check rebuilds the image on each invocation and caches the tour by payload and debug tools. Proofs and ID lookup are under `work/qa/markers/`.
+    - The save header exposed nine previously excluded SELECTER short titles. There are now 15,919 candidates and 183 data rows. 16,271 in-game destinations map to 36 layouts, with separate checks for seven firmware fields. Dialogue uses native proportional Latin. The menu and name grid use two-byte aliases. See `docs/re/text-engine.md`, `docs/boxes.tsv` and `tools/widths.py`. Limit a page to 280 visible glyphs even where ten rows fit.
+- **Next:** Phase 6 — read the skill's translation and graphics references and D1–D11. Prepare batches and graphics groups, glossary and briefs. Use the earlier DS English as translation memory, review with Codex as directed by the harness, and cover the PSP-only material. Preserve control flow and format strings. Budget for relocation of long UI strings in fixed fields before shortening text. Implement production variable, control and page fitting alongside batch checks. The marker data are disposable.
 - **Open bugs:** none.
-- **Not checked:** keyboard input in the PPSSPP GUI window (`tools/ppsspp/`, unattended run); `emu.py --selfcheck` fails by design on this game (see `AGENTS.md`).
+- **Not checked:** Physical hardware, XMB rendering, firmware utility text chosen by the OS, keyboard input in the PPSSPP GUI, or every individual script path. The tour samples each in-game layout. Text drawn as art still awaits the graphics pass. `emu.py --selfcheck` fails by design (see `AGENTS.md`).
 - **Waiting on the user:** nothing.

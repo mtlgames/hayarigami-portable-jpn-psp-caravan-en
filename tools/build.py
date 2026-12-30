@@ -1,4 +1,4 @@
-"""Rebuild the PSP disc directly from the pinned dump. Phase 3 has no English edits yet."""
+"""Rebuild the PSP disc directly from the pinned dump."""
 import argparse
 from contextlib import ExitStack
 from hashlib import sha1
@@ -54,7 +54,7 @@ def verify_identity(original, rebuilt):
     print(f"byte-identical: {rebuilt.stat().st_size:,} bytes, SHA-1 {digest.hexdigest()}")
 
 
-def build(output=BUILD):
+def build(output=BUILD, *, marker=False):
     check_rom.check()
     output.parent.mkdir(parents=True, exist_ok=True)
     # Publish the ISO only after comparison. A failed build leaves any previous build intact.
@@ -67,16 +67,21 @@ def build(output=BUILD):
             for path, lba, size, _ in iso9660.listing(src):
                 start = lba * 2048
                 files[path] = stack.enter_context(memoryview(disc)[start:start + size])
+            if marker:
+                import markers
+                markers.make(files, temp)
             rebuild_archives(files)
             iso9660.patch(ROM, rebuilt, files)
-        verify_identity(ROM, rebuilt)
+        if not marker:
+            verify_identity(ROM, rebuilt)
         rebuilt.replace(output)
     print(f"built {output}")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--identity", action="store_true",
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--identity", action="store_true",
                         help="rebuild without edits and compare every byte (currently the default)")
-    parser.parse_args()
-    build()
+    mode.add_argument("--marker", action="store_true", help="insert disposable English ID markers")
+    build(marker=parser.parse_args().marker)
