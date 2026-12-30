@@ -8,9 +8,11 @@
 English pictures: gfx/out/<group>/NAME.png, RGBA, the size of the original. One per texture; a texture that stands in
 several packs is replaced in each. tex5100 and tex5101 have two versions: NAME_v0, NAME_v1 (docs/re/graphics.md).
 gfx/texts.tsv lists what has to be redrawn: name, group, note ("kept: reason" for text that stays Japanese). The
-wording stands in each group's generator, tools/gfx_<group>.py.
+wording stands in each group's generator, tools/gfx_<group>.py. gfx/areas.tsv: the parts of a sheet (the game cuts its
+sprites out by fixed coordinates) a redraw may change, glow and outline included; `check` fails on a change beside them.
 Format: docs/re/graphics.md. Alpha is stored 0-128."""
 import argparse
+import fnmatch
 import functools
 import hashlib
 import re
@@ -28,7 +30,8 @@ from paths import ROM, ROOT
 
 ART = ROOT / "gfx/out"
 TEXTS = ROOT / "gfx/texts.tsv"
-JOBS = 4
+AREAS = ROOT / "gfx/areas.tsv"
+JOBS = 8
 HEAD = 16
 PALETTE = 1024
 SWIZZLE = np.array([(i & ~0x18) | ((i & 0x08) << 1) | ((i & 0x10) >> 1) for i in range(256)])
@@ -173,6 +176,17 @@ def texts():
     return [dict(zip(rows[0], r)) for r in rows[1:]]
 
 
+@functools.cache
+def areas(name, size):
+    """[(x0, y0, x1, y1)] a redraw of this sheet may change, effects included; None: the picture is one sprite, a whole
+    screen or scene art."""
+    for line in AREAS.read_text(encoding="utf-8").splitlines()[1:]:
+        pattern, wanted, rects, _ = line.split("\t")
+        if fnmatch.fnmatch(name, pattern) and fnmatch.fnmatch("{}x{}".format(*size), wanted):
+            return [tuple(map(int, r.split(","))) for r in rects.split()]
+    return None
+
+
 def names(args):
     """Names, and ranges as oftx0001-0200."""
     out = []
@@ -208,6 +222,14 @@ def check_part(pictures):
             before = np.array(decode(original(name)))
             if np.array_equal(before, source):
                 raise ValueError("the same as the original")
+            if (rects := areas(name, picture.size)) is not None:
+                off = ((before != source).any(2)  # as drawn: what the palette moves is measured above
+                       & ((before[..., 3] >= 6) | (source[..., 3] >= 6)))  # fainter than that is not stored
+                for x0, y0, x1, y1 in rects:
+                    off[y0:y1, x0:x1] = False
+                if off.any():
+                    y, x = np.argwhere(off)[0]
+                    raise ValueError(f"{off.sum()} pixels changed outside its areas (gfx/areas.tsv), the first at {x},{y}")
         except ValueError as error:
             print(f"{name}: {error}", flush=True)
             bad += 1

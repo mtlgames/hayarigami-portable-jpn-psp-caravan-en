@@ -288,11 +288,13 @@ def onee_chan():
 def clipping():
     a = orig("tex3511")
     main = [(102, 41), (113, 218), (93, 219), (82, 42)]
+    long = [(102, 41), (114.4, 240), (94.4, 241), (82, 42)]  # the school's full name runs on down the column
     sub = [(80, 85), (90, 236), (75, 237), (65, 86)]
     side = [(55, 117), (55, 186), (32, 187), (32, 118)]
     for quad in (main, sub, side):
         lift(a, quad, thresh=12, k=25)
-    write(a, main, (182, 19), [("Inuyama High Girl Spirited Away", 91, 10, 13, PRINT, "mm", 180)], 0.15, gain=1.35)
+    write(a, long, (200, 19), [("Girl Spirited Away at Inuyama Girls' School", 100, 10, 12, PRINT, "mm", 199)], 0.15,
+          gain=1.35)  # read out in story:2224c8
     write(a, sub, (151, 13), [("Police Consider Foul Play", 75, 6.5, 12.5, PRINT, "mm", 148)], 0.18, gain=1.35)
     write(a, side, (69, 23), [("Science Teacher", 34, 6, 10, PRINT, "mm", 66),
                               ("Missing", 34, 17, 11, PRINT, "mm", 66)], 0.18, gain=1.4)

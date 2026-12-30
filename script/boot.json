@@ -970,7 +970,7 @@
   ],
   "max": null,
   "jp": "写真を撮ったときに、まったく[0D][0A]違うものが写ってたことってある？[0D][0A]そういう場合は、写真を[0D][0A]早く供養してもらった方がいい[0D][0A]かもしれませんよ・・・",
-  "en": "Have you ever taken a photo and found something else entirely in it? If so, you may want to have that photo blessed, and soon...",
+  "en": "Have you ever taken a photo and found something else entirely in it? If so, you might want to have memorial rites performed for that photo, and soon...",
   "status": "translated",
   "notes": ""
  },
@@ -991,7 +991,7 @@
   ],
   "max": null,
   "jp": "みんな色々な人と、お互いメール[0D][0A]しあってると思うんだけど、時々[0D][0A]思いませんか？　この返信って、[0D][0A]本当に、本人が書いて送って[0D][0A]いるのかなって・・・",
-  "en": "We all swap mails with all sorts of people, but don't you wonder at times? Was this reply really written and sent by the person you think it was...?",
+  "en": "We all trade messages with all sorts of people, but don't you ever wonder? Did the person you think you're talking to really write that reply...?",
   "status": "translated",
   "notes": ""
  },
@@ -1012,7 +1012,7 @@
   ],
   "max": null,
   "jp": "”死体洗い”のバイトを本当に[0D][0A]やったことある人がいるそうです、[0D][0A]ただ・・「死体洗い」って[0D][0A]募集しているのですかね？[0D][0A]アルバイトの情報誌には掲載[0D][0A]されてませんよね・・・",
-  "en": "They say some people really have worked part-time \"washing corpses.\" Only... where do you find that job? You never see it in the magazines...",
+  "en": "They say some people really have worked part-time \"washing corpses.\" But... who advertises for \"corpse washers\"? It's never in the job magazines...",
   "status": "translated",
   "notes": ""
  },
@@ -1404,7 +1404,7 @@
   ],
   "max": null,
   "jp": "かな",
-  "en": "Hira",
+  "en": "Hiragana",
   "status": "translated",
   "notes": ""
  },
@@ -1425,7 +1425,7 @@
   ],
   "max": null,
   "jp": "カナ",
-  "en": "Kata",
+  "en": "Katakana",
   "status": "translated",
   "notes": ""
  },
@@ -2241,7 +2241,7 @@
   ],
   "max": null,
   "jp": "システムデータに保存される情報は、[0A]オプション設定、データベース取得率、[0A]既読率、その他共通フラグになります。",
-  "en": "The system data holds your options, the database completion, the read rate and other shared flags.",
+  "en": "System data holds your options, database completion, how much you have read and other shared flags.",
   "status": "translated",
   "notes": ""
  },
@@ -2285,7 +2285,7 @@
   ],
   "max": null,
   "jp": "データベース取得率",
-  "en": "Database Found",
+  "en": "Entries Found",
   "status": "translated",
   "notes": ""
  },
@@ -2705,7 +2705,7 @@
   ],
   "max": null,
   "jp": "本タイトルのシステムデータとプレイデータ１つを保存するには",
-  "en": "To save this game's system data and one play data,",
+  "en": "To save system data and one play data file,",
   "status": "translated",
   "notes": ""
  },
@@ -2727,7 +2727,7 @@
   ],
   "max": null,
   "jp": "合計７３６ＫＢ以上の空き容量が必要です。",
-  "en": "at least 736 KB of free space is needed.",
+  "en": "you need at least 736 KB of free space.",
   "status": "translated",
   "notes": ""
  },
@@ -3021,7 +3021,7 @@
   ],
   "max": null,
   "jp": "『流行り神ＰＯＲＴＡＢＬＥ』のシステムデータがセーブされた",
-  "en": "For your saved Hayarigami Portable system data,",
+  "en": "Please insert the Memory Stick Duo™",
   "status": "translated",
   "notes": ""
  },
@@ -3065,7 +3065,7 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱を差し込んで下さい。",
-  "en": "please insert the Memory Stick Duo™.",
+  "en": "containing your Hayarigami Portable system data.",
   "status": "translated",
   "notes": ""
  },

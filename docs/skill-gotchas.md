@@ -21,3 +21,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md (§Checks): test a table of letter widths against the font as the build changes it, not as the disc has it. Two glyphs redrawn by the build had stale widths.
 - SKILL.md (guard): in-place `sed` is refused for any file, and also when a heredoc only mentions it. The Edit tool trims a blank at the end of a line.
 - pipeline.md (skill paths): tools/skill.py exports SCRIPTS as a string. Join with pathlib.Path or an f-string.
+- translation.md (§Story pass): `batches.py chapters` lets text with no story order (menus, keywords, database) out of the gate on the word that batch review covers it. 1,473 lines had no review at all. Give such lists files and verdicts of their own, cut at fixed ids so that an edit in one leaves the others valid.
+- translation.md (§Story pass): writing `fixed` for a chapter whose corrections went in after the last reading hides that nobody read them, and one such late Minor brought back an error an earlier review had caught. Keep the hash of the chapter each report was written on, and take verdicts only from reports on the current text.
+- graphics.md (§Survey): check each "kept: no Japanese on it" row against the survey and an 8x zoom. A 24 px seal on a sheet of Latin icons was waived that way.

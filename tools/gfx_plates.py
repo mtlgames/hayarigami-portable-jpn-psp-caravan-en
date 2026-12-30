@@ -97,7 +97,7 @@ PLATES = {
     "tex6706": "Akemi Harada",          # 原田朱美
     "tex6707": "Miku Harada",
     "tex6708": "Satoru-kun",            # さとるくん
-    "tex6720": "True Name",             # 忌み名
+    "tex6720": "Imina",                 # 忌み名 (D17: "True Names" is the database's alone)
     "tex6801": "Kozo Takada",           # 高田幸造
     "tex6802": "Kohei Tsutsumi",        # 津積孝平
     "tex6803": "Keizo Ochiai",          # 落合圭三

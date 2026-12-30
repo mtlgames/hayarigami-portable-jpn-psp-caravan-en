@@ -22,6 +22,14 @@ def test_lint():
     run("tools/batches.py", "lint")
 
 
+def test_every_line_is_reviewed_somewhere(tmp_path):
+    """Exit 1 when a line with Japanese stands in none of the files the story pass has a verdict for."""
+    run("tools/batches.py", "chapters", "--out", str(tmp_path))
+    shown = "".join(p.read_text(encoding="utf-8") for p in tmp_path.glob("*.txt"))
+    for bank in ("story", "boot", "keyword", "logic", "occult", "selecter", "sfo"):
+        assert f">> {bank}:" in shown, bank
+
+
 @pytest.mark.skipif(not ROM.is_file(), reason="needs the dump in rom/")
 def test_every_picture_is_drawn():
     run("tools/gfx.py", "todo")

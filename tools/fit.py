@@ -26,6 +26,7 @@ PLANNED = {
     "keyword": 260,  # the list panel (x342-454) made wider to the left
     "logic_topic": 505,  # drawn at 70% instead of 80%; also needs the menu reader to take single bytes (45 letters)
     "occult_title": 330,  # drawn smaller, or the two key hints beside it moved
+    "name_tab": 81,  # Katakana; the four tabs of the name entry spread to the left of x280
     "name_default": CELLS * 19,  # eight entry cells instead of five
     "name_confirm": 210,  # the line starts 5 px further left
     "menu": 44,  # Back: 3 px past the measured gap to the next key hint

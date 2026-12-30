@@ -178,6 +178,24 @@ def story(synopsis):
     return out
 
 
+def lists():
+    """[(part, [entries])]: the text outside the story (menus, keywords, deductions, database), in file order. Each part
+    gets a file and a verdict beside the chapters, so that every line of script/ is under the gate."""
+    files = {path.stem: entries for path, _, entries in docs()}
+    out = []
+    for name, stems in LISTS.items():
+        parts = [[]]
+        for e in [e for stem in stems for e in files[stem] if e["jp"]]:
+            if e["id"] in LIST_CUTS:
+                parts.append([])
+            parts[-1].append(e)
+        out += [(f"list {name} part {n}", part) for n, part in enumerate(parts, 1)]
+    return out
+
+
+LISTS = {"menus": ("boot", "selecter", "sfo", "keyword"), "logic": ("logic",), "occult": ("occult",)}
+# where a new part starts, a title each: fixed, so that an edit in one part leaves the verdicts of the others alone
+LIST_CUTS = {"occult:00db9c", "occult:01a884", "occult:027d4c", "occult:034f84"}
 CHAPTERS = {"story_00": "opening", "story_01": "ep0", "story_02": "ep1", "story_03": "ep2", "story_04": "finale",
             "story_05": "kirisaki", "story_06": "hitomi", "story_07": "yuuka", "story_08": "ranko"}
 
@@ -574,20 +592,20 @@ def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
     placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
+    for n, (name, entries) in enumerate(story(synopsis) + lists(), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows, before = [], None
         for e in entries:
             shown, label = where(e)
+            shown = shown if e["box"] == "msg" else label
             head = f"## label {label}\n" if e["box"] == "msg" and label != before else ""
             before = label if e["box"] == "msg" else before
             rows.append(f"{head}>> {entry_key(e)} | {shown} | {e['jp']}\n   {e['en']}\n")
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    menus = {"boot", "sfo", "logic", "occult", "keyword", "selecter"}  # lists and articles, no story order: batch review covers them
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed and k.split(":")[0] not in menus]
+    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:

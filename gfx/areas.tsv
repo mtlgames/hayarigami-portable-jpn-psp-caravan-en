@@ -1,0 +1,11 @@
+name	size	areas	what
+sys1	256x256	0,160,24,184	the seal's sprite
+sys2	256x256	0,0,87,25 87,0,175,25 0,25,180,51 62,93,204,120 6,100,44,117 0,121,192,143 0,145,192,167 0,169,192,191	three headings and Options with their glow; the chip's face; the three bars
+trtx	272x480	0,0,272,42 0,56,272,74 0,80,272,122 0,136,272,154 0,160,272,202 0,216,272,234 0,240,272,282 0,296,272,314 0,320,272,362 0,376,272,394 0,400,272,442 0,456,272,474	title with its outline, and the kana reading, of each drama's 80 rows
+trplay	480x110	180,8,300,31 242,76,320,100	Playing; Stop
+selecterc	256x256	96,0,137,27 5,68,118,109 5,117,118,157 5,164,118,205 5,212,118,253 135,68,245,109 135,119,245,157	Unread; the six ratings with their glow
+tex0007	256x256	0,0,192,24	the numerals over the beads
+tex0008	256x256	0,0,256,32 5,52,118,93 5,101,118,141 5,148,118,189 5,196,118,237 135,52,245,93 135,103,245,141	the heading over its rule; the six ratings with their glow
+tex0035	64x64	4,6,56,36	the button's face
+tex6*	*x192	0,117,240,141	the name plate under the portrait
+tex6*	*x48	0,0,240,24	the chip's face

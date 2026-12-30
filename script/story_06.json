@@ -29,7 +29,7 @@
   ],
   "max": null,
   "jp": "どうしたのだろう？[w]寒さのせいで調子が悪いのか？[w]ふとオイルタンクを見てみると、[n]そこには何かでタンクをこじ開けた跡がある。[p]",
-  "en": "What was wrong with it?[w]Was the cold making it act up?[w]I happened to glance at the fuel tank, and there were marks where someone had tried to pry it open.[p]",
+  "en": "What was wrong with it?[w]Was the cold making it act up?[w]I happened to glance at the oil tank and noticed marks where someone had pried it open with something.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -369,7 +369,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・か、[rb:かぶらぎ]鏑木[/rb]・・・・・・」[w]顔まで覆われていた患者のシートが[rb:めく]捲[/rb]られて、[n]津積くんがつぶやいた。[p]",
-  "en": "\"...K-Kaburagi...\"[w]The sheet that had covered the patient up to his face was turned back, and Tsutsumi-kun murmured the name.[p]",
+  "en": "\"...K-Kaburagi...\"[w]As the sheet covering even the patient's face was turned back, Tsutsumi-kun murmured the name.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1270,7 +1270,7 @@
   ],
   "max": null,
   "jp": "実際に発行された新聞と見比べてみると、そこに書かれ[n]ていることは会見で話された事の２割程度[c:00cf:0800]・・・[c:00cf:0200]それ以外[n]は記者の想像が、まるで真実のように書かれていた。[p]",
-  "en": "When I compared the published articles with what I'd heard, only about twenty percent of what was printed came from the press conference[c:00cf:0800]...[c:00cf:0200] The rest was the reporter's own speculation, passed off as fact.[p]",
+  "en": "When I compared what I'd heard with what actually appeared in the papers, only about twenty percent of what was said at the press conference had made it into print[c:00cf:0800]...[c:00cf:0200] The rest was the reporter's own speculation, passed off as fact.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16247,7 +16247,7 @@
   ],
   "max": null,
   "jp": "「これは・・・」[w]それは、何かでオイルタンクをこじ開けようとした跡のようだ。[w]「どうしてこんなときに・・・ロクでもない日だわ」[p]",
-  "en": "\"This is...\"[w]They looked like the marks of someone trying to pry the fuel tank open with something.[w]\"Why now, of all times...? What a rotten day.\"[p]",
+  "en": "\"This is...\"[w]They looked like the marks of someone trying to pry the oil tank open with something.[w]\"Why now, of all times...? What a rotten day.\"[p]",
   "status": "translated",
   "notes": ""
  },

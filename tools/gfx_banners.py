@@ -199,7 +199,7 @@ def class_sprites(picture, drop):
         left = (layer.width - a - 7 - b) / 2
         base = layer.height / 2 + kit.cap_height(kit.SERIF, big) / 2
         mask = Image.new("L", layer.size, 0)
-        for string, size, x, wide in ((letter, big, left, a), ("Class", small, left + a + 7, b)):
+        for string, size, x, wide in (("Class", small, left, b), (letter, big, left + b + 7, a)):  # as in the text (D15)
             box = (round(x), 0, round(x + wide) + 1, round(base))
             mask = ImageChops.lighter(mask, kit.mask_of(string, layer.size, box, size=size, valign="bottom",
                                                         align="left", squeeze=0.95))

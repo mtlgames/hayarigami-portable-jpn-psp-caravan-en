@@ -352,6 +352,10 @@ Names and terms that the sequel shares are the same in its glossary.
 | 副院長 | deputy director | | | |
 | 日蓮宗 | Nichiren school | | | |
 | 神仏混淆 | mingling of Shinto and Buddhism / Fusion of Shinto and Buddhism | | the database title: The Fusion of Shinto and Buddhism (神仏習合) | |
+| 検挙率 | clearance rate | | the share of cases solved, not of arrests | arrest rate |
+| 九字 | Nine Cuts / nine characters | | the database title is "The Nine Cuts", as in the DS patch; the text explains the nine characters | |
+| 五寸釘 | five-inch / 15 cm | | "five-inch nail"; the database title and Added banner, as in the DS patch; its article explains the measure (15 cm) | |
+| 変死体 | unnatural death / unnatural causes | | the database title is "Unnatural Deaths", as in the DS patch; its article sets 異状死体 ("abnormal death") beside it | |
 | ターボばばあ | Turbo Granny | | also "100-Kilometer Granny"; the school's ones are Hags | Turbo Hag |
 
 ## Phrasing (from play)

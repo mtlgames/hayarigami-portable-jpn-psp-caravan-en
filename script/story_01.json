@@ -6166,7 +6166,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001e207][slot:1b538][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]この情報の蓄積が、日本警察の犯罪検挙率[c:006a:0001e207][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e207][c:006b]の高さにも[n]つながっている。[p]",
-  "en": "[c:006a:0001e207][slot:1b538][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]This store of information was one of the things behind the high arrest rate of the Japanese police[c:006a:0001e207][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e207][c:006b].[p]",
+  "en": "[c:006a:0001e207][slot:1b538][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]This store of information was one of the things behind the high crime clearance rate of the Japanese police[c:006a:0001e207][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100e207][c:006b].[p]",
   "status": "translated",
   "notes": ""
  },
@@ -6183,7 +6183,7 @@
   ],
   "max": null,
   "jp": "【日本警察の・・・】登録",
-  "en": "Added: Japan's Arrest Rate",
+  "en": "Added: Japan's Crime Clearance Rate",
   "status": "translated",
   "notes": ""
  },

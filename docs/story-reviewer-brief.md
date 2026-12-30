@@ -17,12 +17,14 @@ judging what per-batch review can't see. Read-only: no edits, no git, no subagen
   stable. Name the line where a voice drifts or goes neutral.
 - Emotion: anger, fear, grief and comedy are as strong as the Japanese; a running gag keeps its punchline.
 - Terms that differ between batches for the same thing.
-- Accuracy only where a line breaks one of the above; single lines were reviewed already.
+- Accuracy, line by line: most of this text was imported from the DS patch and has had no other line review. Report a
+  meaning that differs from the Japanese (who does what to whom, what a number or a negation applies to, an omission),
+  not a freer wording of the same meaning.
 
 ## Report
 ### Issues
-#### Critical (continuity break, reveal given away, wrong speaker)
-#### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead, term drift)
+#### Critical (continuity break, reveal given away, wrong speaker, meaning reversed)
+#### Important (clear mistranslation or omission, voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead, term drift)
 #### Minor (deferred to the polish pass; at most 10)
 Each as one line, TAB-separated: `id<TAB>problem in a few words<TAB>full corrected English with all codes`.
 ### Assessment

@@ -1,5 +1,5 @@
 """Draw the menu textures (title menu, system sheet, menu backgrounds, audio drama titles and player) into
-gfx/out/menu/. sys1 holds no Japanese and is not drawn.
+gfx/out/menu/. On sys1, the sheet of the running game, only the round stamp is Japanese.
 
     python -X utf8 tools/gfx_menu.py [NAME ..]
 
@@ -9,7 +9,7 @@ import sys
 
 import cv2
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 import gfxkit as kit
 
@@ -24,9 +24,12 @@ GREY, ORANGE, CREAM, BLOOD = (142, 142, 142), (228, 104, 36), (242, 234, 222), (
 
 # --- system sheet (sys2): the orange headings, the chip, the three data bars
 HEADINGS = [("New Game", (1, 1, 85, 24)), ("Continue", (88, 1, 172, 24)), ("Game Sharing", (0, 25, 178, 48)),
-            ("Options", (64, 96, 202, 120))]
+            ("Options", (64, 93, 202, 117))]
 BARS = [("Load Play Data", 121), ("Save Play Data", 145), ("Save System Data", 169)]
 CHIP = "Answer"
+
+# --- the running game's sheet (sys1): the seal, 済 in the original
+STAMP, SEAL, SEAL_DARK = (0, 160, 24, 184), (222, 44, 44), (184, 14, 14)
 
 # --- backgrounds: (words, rect of the Japanese, box of the English, size, align)
 FOOTER = [("OK", (108, 247, 150, 266), (111, 247, 180, 266), 16, "left"),
@@ -161,7 +164,7 @@ def title():
 def system():
     picture = kit.open_art("sys2")
     size = min(kit.largest(words, box[2] - box[0] - 6, range(19, 11, -1)) for words, box in HEADINGS)
-    kit.clear(picture, (64, 93, 202, 96))  # the top of the last heading's glow
+    kit.clear(picture, (64, 93, 202, 121))  # the last heading with its glow, down to the first bar
     for words, box in HEADINGS:
         kit.clear(picture, box)
         kit.text(picture, words, box, (222, 204, 184), edge=(232, 130, 24), size=size,
@@ -174,8 +177,26 @@ def system():
         a[101:116, x] = np.round(a[101:116, 7] * (1 - t) + a[101:116, 40] * t)
     picture = Image.fromarray(a)
     for words, top in BARS:
-        kit.text(picture, words, (4, top + 1, 189, top + 21), BLACK, edge=WHITE, size=17)
+        kit.text(picture, words, (4, top, 189, top + 20), BLACK, edge=WHITE, size=17)
     kit.text(picture, CHIP, (7, 101, 40, 115), (232, 228, 220), size=12, squeeze=0.78, shadow=(BLACK, 1, 1))
+    return picture
+
+
+def stamp():
+    """sys1: the red seal over what is finished. The word stands across its ring, which breaks off around it."""
+    picture = kit.open_art("sys1")
+    kit.clear(picture, STAMP)
+    x0, y0, x1, y1 = STAMP
+    big = 8
+    ring = Image.new("L", ((x1 - x0) * big, (y1 - y0) * big), 0)
+    draw = ImageDraw.Draw(ring)
+    draw.ellipse((big // 2, big // 2, ring.width - big // 2 - 1, ring.height - big // 2 - 1), outline=255, width=big * 3 // 2)
+    draw.rectangle((0, 6 * big, ring.width, 18 * big), fill=0)
+    layer = Image.new("L", picture.size, 0)
+    layer.paste(ring.resize((x1 - x0, y1 - y0), Image.LANCZOS), (x0, y0))
+    kit.blend(picture, SEAL_DARK, layer)
+    word = kit.mask_of("Done", picture.size, (x0 + 1, y0 + 6, x1, y0 + 18), kit.BRUSH, 15, squeeze=0.75)
+    kit.blend(picture, SEAL, word.point(lambda v: min(255, v * 3 // 2)))
     return picture
 
 
@@ -208,7 +229,7 @@ def player():
 
 
 def main():
-    makers = {"bg5569": title, "sys2": system, "trtx": dramas, "trplay": player}
+    makers = {"bg5569": title, "sys1": stamp, "sys2": system, "trtx": dramas, "trplay": player}
     for name in sys.argv[1:] or [*makers, *SCREENS]:
         kit.save(makers[name]() if name in makers else screen(name), GROUP, name)
 
