@@ -299,17 +299,26 @@ def drawn(text, words):
 
 
 def place(text, jp, words, line):
-    """Lines the Japanese puts at a fixed x ([c:00d2:x], [c:00d6:x]): one that would run out of the window starts
-    further left, and lines of one column move together."""
+    """Lines the Japanese puts at a fixed x ([c:00d2:x], [c:00d6:x]): one it centred is centred again on the English
+    width, one that would run out of the window starts further left, and lines of one column move together."""
     if "[c:0066]" in jp or not PLACE.search(jp):
         return text
+    centred = {}  # {code: every Japanese line that uses it stands in the middle of the screen}
+    for part in LINES.split(jp)[::2]:
+        start, size = drawn(part, words)
+        for code in PLACE.findall(part)[:1]:
+            centred[code] = centred.get(code, True) and size > 0 and abs(start + size / 2 - CENTRE) <= 12
     parts = LINES.split(text)
     left = {}
     for part in parts[::2]:
-        size = drawn(part, words)[1]
+        start, size = drawn(part, words)
         for code in PLACE.findall(part)[:1]:
             at = px(f"[c:{code[0]}:{code[1]}]")
-            left[code] = min(left.get(code, at), max(0, line - size))
+            if centred.get(code):  # a column of centred lines stands on its widest one
+                middle = max(0, round(CENTRE - size / 2 - (start - at)))
+                left[code] = min(left.get(code, middle), middle)
+            else:
+                left[code] = min(left.get(code, at), max(0, line - size))
     out = []
     for part, stop in zip(parts[::2], parts[1::2] + [""]):
         if len(PLACE.findall(part)) == 1 and "[c:00d9:" not in part:
