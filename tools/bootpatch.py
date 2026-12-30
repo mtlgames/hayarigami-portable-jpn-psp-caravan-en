@@ -315,6 +315,10 @@ BOXES = [
     # the audio drama screen: titles and summary at 90%
     (0x23148, "addu $t1, $zero, $zero", "addiu $t1, $zero, -1"),
     (0x231B0, "addu $t1, $zero, $zero", "addiu $t1, $zero, -1"),
+    # the database's lower strip: entry titles up to 300 px ran under the Details button
+    (0x24AE4, "addu $t1, $zero, $zero", "addiu $t1, $zero, -2"),
+    # the Deduction Logic topic line: the longest answers are wider than the bar at full size
+    (0x2CBB8, "addu $t1, $zero, $zero", "addiu $t1, $zero, -1"),
 ]
 
 

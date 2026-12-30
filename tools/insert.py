@@ -4,6 +4,7 @@ from struct import pack_into, unpack_from
 from pathlib import Path
 
 from textcodec import ARG_TEXT, INVERT, LINE, TOKEN, command, encode_control, pad, u16, u32
+import fit
 from textbanks import sections
 
 
@@ -168,7 +169,32 @@ def story(bank, texts, compact=False):
             out.extend(message(texts[e.id], slots, e.box == "logic_prompt"))
         cursor = e.end
     gap(len(bank.raw)-12)
+    if compact:
+        slide_banners(out, [texts[e.id] for e in bank.entries if e.box == "logic_slot" and e.id in texts])
     return pad(bytes(out), 16)
+
+
+# A registration banner starts off the screen and one of these moves (0x057b: x, y, z, frames) brings it to x275, the
+# same three for every banner. The English is wider than that leaves room for.
+BANNER_X = 275
+BANNER_ROWS = (20, 70, 120)
+BANNER_RIGHT = 474
+
+
+def slide_banners(out, texts):
+    """Stop the banners far enough left for the widest one."""
+    widest = max(fit.text_width(fit.CODE.sub("", text), "A80") for text in texts)
+    x = min(BANNER_X, BANNER_RIGHT - widest)
+    found = 0
+    for y in BANNER_ROWS:
+        command_ = b"\xff\x0e\x7b\x05" + BANNER_X.to_bytes(2, "little") + y.to_bytes(2, "little")
+        at = out.find(command_)
+        while at >= 0:
+            pack_into("<H", out, at+4, x)
+            found += 1
+            at = out.find(command_, at+1)
+    if found != 2*len(BANNER_ROWS):
+        raise ValueError(f"{found} banner moves, expected two a row")
 
 
 def fixed(out, offset, size, data):

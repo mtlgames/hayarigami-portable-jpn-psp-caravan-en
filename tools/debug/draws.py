@@ -1,6 +1,6 @@
 """Which code draws each string of a screen: break at queue_str from a warp state.
 
-    draws.py IMAGE STATES SCENE [SCENE ..]     prints caller, x, y, scale and the text, once per caller and text
+    draws.py IMAGE STATES SCENE[:ROUTE] [..]   prints caller, x, y, scale and the text, once per caller and text
 
 The caller is queue_str's return address in BOOT.BIN (vaddr); a wrapper's own return address is read off its stack
 (docs/re/text-engine.md)."""
@@ -20,8 +20,12 @@ WRAPPERS = {0x8BD0: [0x2C, 0x20, 0], 0x8C80: [0x20]}
 def main():
     iso, states, scenes = sys.argv[1], Path(sys.argv[2]), sys.argv[3:]
     for scene in scenes:
+        scene, _, route = scene.partition(":")  # SCENE:ROUTE plays emu.py's route first
         run = warp.start_psp(iso, ROOT / "work/qa/draws" / scene, state=str(states / f"{scene}.ppst"))
         try:
+            if route:
+                warp.run_route(run, 0, route)
+                run.shot(f"{scene}.png")
             run.ws.s.settimeout(10)
             call = run.ws.call
             call("cpu.breakpoint.add", address=QUEUE_STR)
