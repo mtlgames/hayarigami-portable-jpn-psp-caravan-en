@@ -103,3 +103,16 @@ branch before networking. No probe is installed on disc. Database entry 089 is t
 visible line ID 2H21 denotes row 74 (zero-based 21 in base 36). Japanese headings on its detail page
 and the drama screen are textures, tracked in graphics.md. Marker proofs cover layouts. The full
 translated routes, glyph coverage and graphics review belong to the later QA pass.
+
+## The English build (phase 7)
+
+- `tools/bootpatch.py` rewrites `draw_str` (vaddr 41e8) and `str_width` (4bb8) in place: one byte per character below
+  0x80, two above, `>` still skips pixels. The relocation entries move with the instructions they belong to.
+- Label helpers (8ab0, 8acc, 8c8c, 8eb8, 8fbc) take a size step in `$t1`: 0 is 100%, -1 90%, -2 80%. `BOXES` in
+  bootpatch patches single instructions, each checked against the original. `python -X utf8 tools/debug/draws.py`
+  shows which call draws a string.
+- Name entry: the number of letters is set by 266ec (at most 15), with 5 from the pause menu (1e020, 1e0a0) and from
+  byte 6 of the story's `03E9` command. All four are 8 now.
+- Registration banners: `057b` places one at x490 and two shared script routines move it to x275; the build moves those
+  stops left (`insert.slide_banners`).
+- Strings that no longer fit their place in BOOT.BIN move to the slots other moved strings freed (`insert.relocate`).

@@ -63,9 +63,10 @@ def lettering(name, text):
     """(ink, shade) of a line, BOX rows with the capitals' middle in the middle."""
     s = draw.Style(*FACE)
     width = s.width(text)
-    if width > WIDEST:
-        s = draw.Style(*FACE, xscale=WIDEST / width)
-        width = WIDEST
+    widest = WIDEST if name == MOVIES[0] else draw.W - LEFT - 10  # ed02's start at the left: stop short of the edge
+    if width > widest:
+        s = draw.Style(*FACE, xscale=widest / width)
+        width = widest
     x = CENTRE - width / 2 if name == MOVIES[0] else LEFT
     ink = draw.shrink(s.text(text, x, BOX / 2 + s.cap / 2, (BOX, draw.W)))
     return ink, draw.edge(ink, soft=1.0, strength=0.95, grow=2)

@@ -1,34 +1,34 @@
 # group	wrap	line_max	shot	note
 # Face + percent, simultaneous lines (0 for scrolling/script pagination), geometry in native 480x272.
 msg	px	426	work/qa/markers/viewer/v_normal.png	A80 4 Stored breaks. x16 y161 pitch 27, reserve 18 for page arrow. Upper window uses same x.
-choice	px	284	work/qa/markers/viewer/v_choice.png	A80 4 x56 after 0048 skip. Leave space for icons, other skips and right edge.
+choice	px	350	work/qa/markers/viewer/v_choice.png	A80 4 x56 after 0048 skip. Leave space for icons, other skips and right edge. Phase 7: x56 to the message's right edge; no frame stands there.
 positioned	px	426	work/qa/markers/viewer/v_positioned.png	A80 0 Subtract each 00D2/00D6 offset. Preserve original vertical placement.
 diary	px	400	work/qa/markers/viewer/v_diary.png	A72 10 x48 y18 pitch 25. Preserve stored rows, 280 visible characters per page.
 logic_prompt	px	318	work/qa/markers/ep0_10041/prompt.png	A80 3 x30, 32 glyph records per row, 40 pitch. Reserve 102 for the inserted answer.
 bracket	px	70	work/qa/markers/ep0_10041/prompt.png	A80 1 Inline green answer at end of prompt. Single glyphs flank substituted answer.
-logic_slot	px	182	work/qa/markers/registration/late.png	A80 1 x275 y20/70/120, one row per registration.
-name_default	px	120	work/qa/markers/menu_name/final.png	A80 1 Input grid uses five 32px cells, also inserted inline. Five letters max.
+logic_slot	px	444	work/qa/markers/registration/late.png	A80 1 x275 y20/70/120, one row per registration. Phase 7: The build stops every banner left of the widest one (insert.slide_banners).
+name_default	px	152	work/qa/markers/menu_name/final.png	A80 1 Input grid uses five 32px cells, also inserted inline. Five letters max. Phase 7: Eight entry cells (bootpatch.BOXES, insert.story).
 name_prompt	px	440	work/qa/markers/input/prompt.png	A80 1 Header x20 above input cells, y7.
-name_tab	px	42	work/qa/markers/menu_name/alphabet.png	B100 1 Four tabs from x280 to x465 including selection brackets.
+name_tab	px	81	work/qa/markers/menu_name/alphabet.png	B100 1 Four tabs from x280 to x465 including selection brackets. Phase 7: The four tabs are spaced by word at 60% (bootpatch.TABS).
 name_menu	px	78	work/qa/markers/menu_name/final.png	B90 1 Action labels y255 with 96px button pitch. Cursor mask is one glyph.
-name_confirm	px	205	work/qa/markers/menu_name/confirm.png	A80 1 Centred variable width panel y96 above yes/no.
-keyword	px	74	work/qa/markers/menu_logic/list.png	A80 1 x373 through 447 inside scroll list, clear cursor at x354. Also inline.
+name_confirm	px	210	work/qa/markers/menu_name/confirm.png	A80 1 Centred variable width panel y96 above yes/no. Phase 7: Fits its panel.
+keyword	px	260	work/qa/markers/menu_logic/list.png	A80 1 x373 through 447 inside scroll list, clear cursor at x354. Also inline. Phase 7: The list panel widens itself.
 logic_profile	px	438	work/qa/markers/profile/open.png	A80 5 x16 through 463, y135 with 20px pitch. Stored rows.
-logic_topic	px	438	work/qa/markers/menu_logic/next.png	A80 1 x16 through 463 y214, fixed 46 byte field.
+logic_topic	px	497	work/qa/markers/menu_logic/next.png	A80 1 x16 through 463 y214, fixed 46 byte field. Phase 7: Drawn at 90% (bootpatch.BOXES).
 logic_mode	px	254	work/qa/markers/menu_logic/final.png	A80 1 Header after art at x204, y31.
-logic_menu	px	114	work/qa/markers/menu_logic/final.png	B90 1 Trigger hints x50 and 179. Cap by next icon, pair with keyword list footer.
+logic_menu	px	118	work/qa/markers/menu_logic/final.png	B90 1 Trigger hints x50 and 179. Cap by next icon, pair with keyword list footer. Phase 7: Label and icon moved left, 70% (bootpatch.BOXES).
 database	px	40	work/qa/markers/menu_db/final.png	B80 1 File x50, No. x90, number x120 in lower strip.
 digit	px	16	work/qa/markers/menu_db/final.png	B80 1 Single digit cells for three-digit entry number.
 chapter_title	px	263	work/qa/markers/menu_db/final.png	B80 1 Chapter source at x185 y228, separate scenario art.
 chapter_short	px	150	work/qa/markers/menu_save/continue.png	B90 1 Save header right column x289 y45. Seven pairs max.
-occult_title	px	235	work/qa/markers/menu_db/final.png	B100 1 Lower strip x50 before cross at x295. Detail header is a texture.
+occult_title	px	330	work/qa/markers/menu_db/final.png	B100 1 Lower strip x50 before cross at x295. Detail header is a texture. Phase 7: Drawn at 70% (bootpatch.BOXES).
 occult_body	px	405	work/qa/markers/menu_db/entry.png	B100 0 x35 before scrollbar x451, six visible rows at pitch 30. Stored lines scroll.
-drama_title	px	167	work/qa/markers/title_drama/final.png	A80 1 Selected row begins at x31 before divider x208. Unselected starts at x15.
-drama_body	px	245	work/qa/markers/title_drama/final.png	A80 6 x209 y87 with 24px pitch. CRLF in ELF.
-pause_menu	px	145	work/qa/markers/menu_main/final.png	A80 1 Ten rows x145 y25 pitch 20 in panel ending x309. Seven pairs max.
+drama_title	px	190	work/qa/markers/title_drama/final.png	A80 1 Selected row begins at x31 before divider x208. Unselected starts at x15. Phase 7: Drawn at 90% (bootpatch.BOXES).
+drama_body	px	280	work/qa/markers/title_drama/final.png	A80 6 x209 y87 with 24px pitch. CRLF in ELF. Phase 7: Drawn at 90% (bootpatch.BOXES).
+pause_menu	px	160	work/qa/markers/menu_main/final.png	A80 1 Ten rows x145 y25 pitch 20 in panel ending x309. Seven pairs max. Phase 7: Inside the panel.
 shortcut	px	140	work/qa/markers/shortcut_menu/final.png	B100 1 Popup x157 through 299. Keep configured pixel skips outside text.
-key_config	px	82	work/qa/markers/title_option/config.png	B80 1 Direction labels inside 86px rules. Keep two-byte skip prefix.
-menu	px	40	work/qa/markers/panel/hint.png	B90 1 Back hint x440 beside cross at x416.
+key_config	px	118	work/qa/markers/title_option/config.png	B80 1 Direction labels inside 86px rules. Keep two-byte skip prefix. Phase 7: On the longer rules of the redrawn bg5557.
+menu	px	44	work/qa/markers/panel/hint.png	B90 1 Back hint x440 beside cross at x416. Phase 7: Clear of the next key hint.
 dialog	px	300	work/qa/markers/menu_title_ask/final.png	A80 1 Dialog centred at x240, autosized. Preserve yes/no gap.
 answer	px	124	work/qa/markers/menu_title_ask/final.png	A80 1 Centre pair on y160. Individual answer limited by slot.
 scenario	px	170	work/qa/markers/menu_save/continue.png	B90 1 Left header x193, two inserted names. Cap combined names by right column.

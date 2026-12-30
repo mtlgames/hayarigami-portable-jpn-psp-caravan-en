@@ -18,24 +18,6 @@ WIDEST = CELLS * 19  # px the wrap reserves for a [name:N], whatever the player 
 SPACE = 8
 BRACKET = 19  # the game puts a keyword between two full-width brackets
 CENTRE = 224  # px from the left edge of the text to the middle of the screen
-# Boxes phase 7 makes larger, {box: px at the box's own font scale}: engine work before abbreviations (D4). The
-# measured budget of today's window is in docs/boxes.tsv. Emptied as each one is done there.
-PLANNED = {
-    "choice": 350,  # x56 to the message's own right edge (x442) less one trailing icon; no frame stands there
-    "logic_slot": 444,  # frameless banner at x275: start each as far left as its text needs (0579 header)
-    "keyword": 260,  # the list panel (x342-454) made wider to the left
-    "logic_topic": 505,  # drawn at 70% instead of 80%; also needs the menu reader to take single bytes (45 letters)
-    "occult_title": 330,  # drawn smaller, or the two key hints beside it moved
-    "name_tab": 81,  # Katakana; the four tabs of the name entry spread to the left of x280
-    "name_default": CELLS * 19,  # eight entry cells instead of five
-    "name_confirm": 210,  # the line starts 5 px further left
-    "menu": 44,  # Back: 3 px past the measured gap to the next key hint
-    "logic_menu": 118,  # Change Mode: the label starts 4 px further left
-    "key_config": 118,  # the labels start further from the console picture, on the longer rules of bg5557's art
-    "pause_menu": 160,  # the panel (x145-309) has the room; the centred labels keep 2 px of it on each side
-    "drama_title": 190,  # drawn at 72% instead of 80%
-    "drama_body": 280,  # drawn at 70% instead of 80%
-}
 CHOICE_ROWS = 5  # lines of choices; with more than 3 the build starts the message higher (y), as the original does
 CODE = re.compile(r"(\[[^\]]*\])")
 GAP = re.compile(r"((?<!\bDr\.)(?<!\bMr\.)(?<!\bMs\.)(?<!\bMrs\.) )")  # a line may break here, not after a title
@@ -70,13 +52,13 @@ def advances():
 
 @functools.cache
 def boxes():
-    """{box: (px, font scale, rows)} from docs/boxes.tsv, with PLANNED applied; 0 rows: no limit."""
+    """{box: (px, font scale, rows)} from docs/boxes.tsv; 0 rows: no limit."""
     out = {}
     for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines():
         if line and not line.startswith("#"):
             name, _, px, _, note = line.split("\t")
             face, rows, _ = note.split(" ", 2)
-            out[name] = (PLANNED.get(name, int(px)), face, int(rows))
+            out[name] = (int(px), face, int(rows))
     return out
 
 

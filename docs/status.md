@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Phase 6 passed 2026-12-30. The image in `build/` is still a disposable ID test: no English has been inserted yet.
+- **Phase:** 8. QA in the emulator: not started. Phase 7 passed 2026-12-30: `python -X utf8 tools/build.py` makes the English image, `build/hayarigami_portable_en.iso`.
 - **Done:**
   - Phase 0: repo wired (hooks, `tools/check.py`, `tools/smoke.py`), dump pinned in `rom.sha1`, PPSSPP v2.0.2 and xdelta3 in `tools/`, headless fork qa-4 boots to title menu (`tools/smoke.py rom`).
   - Phase 1: full reverse engineering recorded in `docs/re/` (`archives.md`, `script.md`, `text-engine.md`, `graphics.md`).
@@ -22,7 +22,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Text: all 15,919 lines have English in `script/*.json` that fits its box as `tools/fit.py` lays it out. Lines shared with the DS game come from the owner's DS patch (D11, D12), the rest is new. Codex reviews every line: the 36 story chapters, and since the failed review of phase 6 also seven files of the text outside the story (menus, keywords, deductions, database; 1,473 lines no review had covered). All 43 have the verdict `ok`, given by the reviewer on the text as it is now: `tools/review.py verdicts` refuses a report on an older version, and no verdict is set by hand. Reports are in `work/qa/story/` (not in git). 133 Minors wait in `docs/polish.md`.
     - Pictures: 447 English textures in `gfx/out/`, made by `tools/gfx_<group>.py`; the rest of `gfx/texts.tsv` is marked "kept:" with its reason (D13). `gfx/areas.tsv` gives the parts of each sprite sheet a redraw may change; `tools/gfx.py check` fails on a change beside them.
     - Movies: both staff rolls (`tools/movie_credits.py`, `gfx/credits.tsv`) and the captions of `op01` and `tokuhou` (`tools/movie_captions.py`, `gfx/captions.tsv`) are English. `tools/movies.py build` makes them from the dump in `gfx/out/movies/` (not in git), at the size of the originals. Where huge letters covered moving footage, a few frames keep soft patches behind the English (tokuhou 550-561, 569-638, 1027-1084; op01 1576, 1616); op01 1358-1362 and tokuhou 1299-1304 hold a clean neighbouring frame. Writing on filmed objects stays (D18).
-- **Next:** Phase 7. `docs/phase7.md` lists all it needs: inserting text, pictures and movies, the boxes to enlarge, the menu readers. The polish pass (`docs/polish.md`) and its reread belong to it as well. Then the one-command check.
-- **Open bugs:** none.
-- **Not checked:** Physical hardware, XMB rendering, firmware utility text chosen by the OS, keyboard input in the PPSSPP GUI, or every individual script path. The tour samples each in-game layout. No English text, picture or movie of phase 6 has been seen in the running game; `docs/phase7.md` names the ones to look at. The movies were checked as decoded frames. `emu.py --selfcheck` fails by design (see `AGENTS.md`).
+  - Phase 7: `python -X utf8 tools/phase7.py` exited 0 (tests, lint, English build, only the translation's files and code changed, polish list closed). The build inserts text, pictures and movies; patches the menu readers and the boxes (`docs/re/text-engine.md`); polish pass applied and reread by codex, the last reading's Minors declined in `docs/polish.md`. All 44 scenes of the debug tool were shot on the English image and all four movies play in PPSSPP.
+    - Fixed on the way: TX2 palettes are only reordered when header byte 15 bit 1 is clear (all 447 pictures redrawn); PPSSPP stops at x264's own SEIs, so the movies keep the original's (`tools/pmf.py`); keyword furigana dropped; eight-letter names.
+    - Warp states hold the loaded game data: regenerate them after any change (`warp.py regen ... --rom build/hayarigami_portable_en.iso`). `tools/debug/look.py` plays on from a state, `tools/debug/draws.py` finds what draws a string.
+- **Next:** Phase 8. Visual QA over every chapter; `docs/phase7.md` names what to look at.
+- **Open bugs:** none known.
+- **Not checked:** Physical hardware, XMB rendering, firmware utility text chosen by the OS, keyboard input in the PPSSPP GUI, or every individual script path. `emu.py --selfcheck` fails by design (see `AGENTS.md`).
 - **Waiting on the user:** nothing that holds the work up. Staff names the DS patch does not have are best guesses (D14): corrections go into `gfx/credits.tsv`.
