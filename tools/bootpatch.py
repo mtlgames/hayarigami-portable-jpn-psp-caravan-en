@@ -35,7 +35,7 @@ def assemble(lines, at):
             target = labels[words[-1]] if words[-1] in labels else int(words[-1], 16)
             offset = (target - here - 4) >> 2
             regs = {"$zero": 0, "$v0": 2, "$v1": 3, "$a0": 4, "$a1": 5, "$a2": 6, "$a3": 7, "$t0": 8,
-                    "$s0": 16, "$s1": 17, "$s2": 18, "$s3": 19, "$s4": 20}
+                    "$s0": 16, "$s1": 17, "$s2": 18, "$s3": 19, "$s4": 20, "$s5": 21, "$s6": 22}
             op = words[0]
             rs = 0 if op == "b" else regs[words[1]]
             rt = regs[words[2]] if op in ("beq", "bne") else 0
@@ -254,9 +254,77 @@ WIDTH = (0x4BB8, 0x4CCC, [
 ])
 
 
+# The name entry's four tabs stood 44 px apart from x282. Theirs are words of different lengths now: each tab is as wide
+# as its byte of $s2 (LSB first), 8 px from the next, from x264, drawn at 60%. The bracket round the chosen tab takes
+# the same width. $s1 reads the four string pointers where they are, which frees the slots.
+TABS = (0x250C4, 0x25158, [
+    "keep 0x250c4",  # lui $v1: the string pointers
+    "keep 0x250c8",  # addiu $v0
+    "move $s1, $v0",
+    "keep 0x250e0",  # lui $v0: the entry's state
+    "keep 0x250e4",  # addiu $s3
+    "move $s6, $zero",
+    "addiu $s4, $zero, 3",
+    "addiu $s5, $zero, 4",
+    "addiu $s0, $zero, 256",
+    "lui $s2, 0x2120",  # widths 55, 58, 32, 33
+    "ori $s2, $s2, 0x3a37",
+    "nop",
+    "nop",
+    "nop",
+    "nop",
+    "nop",
+    "nop",
+    "top:",
+    "lbu $v0, 2($s3)",
+    "addiu $s0, $s0, 8",
+    "beq $v0, $s6, 0x25898",  # the chosen tab: draw its bracket first
+    "keep 0x25114",  # lui $v1
+    "beq $s6, $s4, 0x2588c",
+    "nop",
+    "lw $a3, 0($s1)",  # 0x25120 and 0x25124: the two addresses the code outside comes back to
+    "move $a0, $s0",
+    "addiu $a1, $zero, 0x20",
+    "addiu $a2, $zero, 0x6d60",
+    "move $t0, $zero",
+    "addiu $t1, $zero, -4",
+    "move $t2, $zero",  # proportional: 1 drew each letter in a full cell
+    "keep 0x2513c",  # jal: draw the label
+    "addiu $s6, $s6, 1",
+    "andi $v1, $s2, 0xff",
+    "addu $s0, $s0, $v1",
+    "srl $s2, $s2, 8",
+    "bne $s6, $s5, top",
+    "addiu $s1, $s1, 4",
+])
+TAB_BRACKET = (0x25898, 0x258A8, [
+    "move $a0, $s0",
+    "addiu $a1, $zero, 0x28",
+    "addiu $a2, $zero, 0x6d6a",
+    "andi $a3, $s2, 0xff",
+])
+
+
+# Labels moved or drawn a size step smaller, one instruction each: (vaddr, the original, the new one). A label's size
+# argument $t1 is in steps of 10%: 0 is 100%, -1 90%, -2 80%.
+BOXES = [
+    # the Deduction Logic header: "Change Mode" and its button icon ran into the Select icon
+    (0x26E58, "addiu $a1, $zero, 0xca", "addiu $a1, $zero, 190"),   # the icon
+    (0x26E7C, "addiu $a0, $zero, 0xf2", "addiu $a0, $zero, 230"),   # the label
+    (0x26E8C, "addiu $t1, $zero, -1", "addiu $t1, $zero, -3"),
+    # the audio drama screen: titles and summary at 90%
+    (0x23148, "addu $t1, $zero, $zero", "addiu $t1, $zero, -1"),
+    (0x231B0, "addu $t1, $zero, $zero", "addiu $t1, $zero, -1"),
+]
+
+
 def engine(boot):
-    """BOOT.BIN with the patched readers."""
+    """BOOT.BIN with the patched readers and boxes."""
     raw = bytearray(boot)
-    for start, end, source in (DRAW, WIDTH):
+    for start, end, source in (DRAW, WIDTH, TABS, TAB_BRACKET):
         replace(raw, start, end, source)
+    for at, old, new in BOXES:
+        if bytes(raw[at + TEXT_OFFSET:at + TEXT_OFFSET + 4]) != assemble([old], at):
+            raise ValueError(f"{at:x} is not {old!r}")
+        replace(raw, at, at + 4, [new])
     return bytes(raw)

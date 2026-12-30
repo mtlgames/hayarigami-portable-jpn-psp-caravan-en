@@ -379,6 +379,8 @@ def fit(box, group, text, jp, words=None, y=230):
         return "[n]".join(lines)
     if box in ("drama_body", "sharing", "save") and group != "save_stat":  # a stat is one line round its number
         lines = wrap_lines(re.sub(r"\[0D\]|\r", "", text).replace("[0A]", "[n]").replace("\n", "[n]"), room, face)
+        if box == "save":  # each string is drawn on its own row: a break the Japanese lacks prints as a glyph
+            rows = jp.count("[0A]") + 1
         if len(lines) > rows:
             raise Fit(f"{len(lines)} lines, the box holds {rows}")
         return ("[0D][0A]" if "[0D]" in jp else "[0A]").join(lines)

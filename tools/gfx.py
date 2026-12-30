@@ -31,7 +31,7 @@ from paths import ROM, ROOT
 ART = ROOT / "gfx/out"
 TEXTS = ROOT / "gfx/texts.tsv"
 AREAS = ROOT / "gfx/areas.tsv"
-JOBS = 8
+JOBS = 4  # each loads numpy and Pillow; eight ran a busy machine out of paging space
 HEAD = 16
 PALETTE = 1024
 SWIZZLE = np.array([(i & ~0x18) | ((i & 0x08) << 1) | ((i & 0x10) >> 1) for i in range(256)])

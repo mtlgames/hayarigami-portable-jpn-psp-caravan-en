@@ -1446,7 +1446,7 @@
   ],
   "max": null,
   "jp": "英数",
-  "en": "ABC/123",
+  "en": "ABC",
   "status": "translated",
   "notes": ""
  },
@@ -2499,7 +2499,7 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱の抜き差しを行わないで下さい",
-  "en": "Do not insert or remove a Memory Stick Duo™.",
+  "en": "Do not remove the Memory Stick Duo™.",
   "status": "translated",
   "notes": ""
  },
@@ -2595,7 +2595,7 @@
   ],
   "max": null,
   "jp": "システムデータがありません。ロードを再実行すると、",
-  "en": "There is no system data. If you load again,",
+  "en": "No system data. If you load again,",
   "status": "translated",
   "notes": ""
  },
@@ -2705,7 +2705,7 @@
   ],
   "max": null,
   "jp": "本タイトルのシステムデータとプレイデータ１つを保存するには",
-  "en": "To save system data and one play data file,",
+  "en": "To save system data and one save file,",
   "status": "translated",
   "notes": ""
  },
@@ -2823,7 +2823,7 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱のシステムデータは壊れています。",
-  "en": "The Memory Stick Duo™ system data is corrupt.",
+  "en": "The Memory Stick Duo™ data is corrupt.",
   "status": "translated",
   "notes": ""
  },
@@ -2867,7 +2867,7 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱の空き容量が足りません。",
-  "en": "The Memory Stick Duo™ has too little free space.",
+  "en": "The Memory Stick Duo™ is too full.",
   "status": "translated",
   "notes": ""
  },
@@ -2933,7 +2933,7 @@
   ],
   "max": null,
   "jp": "現在のシステムデータを上書きすることになります。",
-  "en": "This will overwrite the current system data.",
+  "en": "The system data will be overwritten.",
   "status": "translated",
   "notes": ""
  },
@@ -2955,7 +2955,7 @@
   ],
   "max": null,
   "jp": "ロードを行わないとシステムデータの更新が行えません。",
-  "en": "Without loading, the system data cannot be updated.",
+  "en": "Updating system data needs a load first.",
   "status": "translated",
   "notes": ""
  },
@@ -3065,7 +3065,7 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱を差し込んで下さい。",
-  "en": "containing your Hayarigami Portable system data.",
+  "en": "with your Hayarigami Portable data.",
   "status": "translated",
   "notes": ""
  },
@@ -3113,7 +3113,7 @@
   ],
   "max": null,
   "jp": "セーブの前に、一時的にロードを行います",
-  "en": "The data will be loaded temporarily before saving.",
+  "en": "Loading once before saving.",
   "status": "translated",
   "notes": ""
  },
