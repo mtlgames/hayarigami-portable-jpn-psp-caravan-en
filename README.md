@@ -36,6 +36,10 @@ The tools need Python 3.12+ and your own dump of the Japanese game (ULJS00035, v
 `rom/Hayarigami_Portable_JPN_PSP-Caravan.iso` (429,522,944 bytes, SHA-1 `160ae0366ad8acecc43bef1b31a4366db9148554`). Any
 other dump is refused, see `rom.sha1`.
 
+Run `python -X utf8 tools/build.py --identity` from the repository root to unpack and rebuild the disc, then compare
+every byte with your dump. The rebuilt image at `build/hayarigami_portable_en.iso` still contains the original
+Japanese text. Run `python -X utf8 tools/check.py` with pytest installed to run the test suite.
+
 ## Support
 
 If you enjoy this translation, you can support my work on Ko-fi:

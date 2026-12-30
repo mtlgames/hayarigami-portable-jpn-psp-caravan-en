@@ -5,11 +5,14 @@
 - **Verified:** `rom/Hayarigami_Portable_JPN_PSP-Caravan.iso` is 429,522,944 bytes (209,728 sectors, 409.62 MiB).
 - **Verified:** `PSP_GAME/PARAM.SFO` holds `DISC_ID = ULJS00035`, `DISC_VERSION = 1.01`, `PSP_SYSTEM_VER = 2.00`,
   `TITLE = '流行り神ＰＯＲＴＡＢＬＥ'` (37/128 bytes UTF-8).
-- **Verified:** Unpacked tree (`work/iso/`, 574 files): 451 `.tx2` (38.56 MiB), 53 `.dat` (68.23 MiB), 7 `.ogm` (3D particle
+- **Verified:** Unpacked tree (`work/iso/`, 534 files): 451 `.tx2` (38.56 MiB), 53 `.dat` (68.23 MiB), 7 `.ogm` (3D particle
   models), 6 `.prx` (Sony media modules), 5 `.bin` (`BOOT.BIN`, `EBOOT.BIN`, `UMD_DATA.BIN`, `UPDATE/*`), 4 `.pmf` movies
   (107.30 MiB), 3 `.pak` (139.65 MiB), 2 `.png` (`ICON0.PNG`, `PIC1.PNG`), 2 `.sfo`, 1 `.at3` (`SND0.AT3`).
 - **Free space on disc:** ISO9660 images can grow past the original end when `iso9660.patch` relocates resized files
   (keep unchanged files at their original sectors so `xdelta3 -B` patches stay small and pass `patchaudit.py`).
+- **Verified:** `python -X utf8 tools/build.py --identity` reads the pinned ISO directly, rebuilds the 51 archives
+  and tables below, and writes all 534 files back through the vendored skill module `tools/iso9660.py`. It preserves
+  the signed executable and all other untouched assets verbatim. Every byte matches, including sector padding.
 
 ## Executable (`SYSDIR/EBOOT.BIN` & `SYSDIR/BOOT.BIN`)
 
@@ -37,6 +40,8 @@
     zero bytes to 16-byte alignment (`12,064` bytes total).
   - Lists 500 standalone files in `USRDIR/` plus `SNDPAK.PAK` (`sound/SndPak.pak`) and `SYS1.TX2` (`SYSTEM/sys1.tx2`),
     all with **0 size mismatches**. (Excludes `DATA.DAT`, the 4 `.pmf` movies, and `upload00/01.dat`.)
+  - Offsets are cumulative sizes, starting at zero, in directory order. Recalculating them from the final ISO file
+    lengths reproduces the original table exactly. They are independent of ISO sector placement.
   - **CRITICAL:** `vaddr 0x5c38` loads the entire `DATA.DAT` into RAM at boot. Before loading `start.dat` (e.g.
     `vaddr 0x85ac` calling `0x5ce0`), `vaddr 0x5ce0` looks up the basename in `DATA.DAT` and returns its `size` field,
     which the caller passes directly to `malloc` (`jal 0xd20`) and `read` (`jal 0x5dcc`). **Whenever any file listed in
@@ -56,8 +61,11 @@
 
 ## `USRDIR/tp*.dat` (49 texture packs)
 
-- **Verified (all 49 files parsed, 1,007 total entries, 630 unique IDs, 0 anomalies, no compression):**
+- **Verified (all 49 files rebuilt, 1,007 total entries, 630 unique IDs, no compression):**
   - Header: `u32 header_size` (`8 + count * 8`, padded to 16), `u32 count`, then `count` pairs `(u32 tex_id, u32 offset)`.
+  - All 18 packs with even counts contain eight nonzero or partially nonzero padding bytes after the index. Keep
+    these bytes from the source pack. `tp0699.dat` has two identical copies of ID 6606 at offsets 853040 and 881728.
+    Preserve directory order and update both copies when redrawing the image.
   - Each slice `[offset : next_offset]` is a complete `.TX2` image (`texXXXX`, IDs `1..6830`).
   - **15 texture IDs have 2 distinct versions** across different `tp*.dat` packs (e.g. `tex3100..3110` at 480×272 vs
     352×200, `tex3112`, `tex5100`, `tex5101`, `tex2409`, `tex2500..2502`). Patchers must match by `(pack, id)` or content
