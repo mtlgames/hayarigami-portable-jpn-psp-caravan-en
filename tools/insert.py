@@ -267,7 +267,9 @@ def keywords(bank, texts, compact=False):
         for off,size in ((4,2),(16,12),(20,14)):
             old = u32(raw,p+off)
             data = raw[old:old+u16(raw,p+size)]
-            if e := entries.get(old):
+            if compact and off != 4:
+                data = b""  # the family and given names' kana readings, printed over the keyword
+            elif e := entries.get(old):
                 data = stored(texts[e.id], None) if compact else latin(texts[e.id])
             pack_into("<I", out, p+off, len(out))
             pack_into("<H", out, p+size, len(data))
