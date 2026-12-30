@@ -1,0 +1,235 @@
+# The staff roll of hyarigami_ed01.pmf and hyarigami_ed02.pmf, the same lines in both. Names the DS patch has are
+# spelled as there; the rest are best guesses (docs/decisions.md D14). The last columns say where the Japanese stands
+# in each movie's roll: middle row, first column-last column (measured, tools/movie_credits.py).
+# Japanese	English	ed01	ed02
+<< 流行り神 PORTABLE スタッフ >>	<< Hayarigami Portable Staff >>	137 53-431	243 30-371
+【脚本】	[Script]	193 215-268	296 35-83
+新川宗平	Sohei Niikawa	224 205-278	325 31-99
+(監修・第零話・第一話・第三話・退魔編担当)	(Supervision, Episode 0, Episode 1, Episode 3, Exorcist)	252 65-419	353 33-335
+瀧本正至	Masashi Takimoto	309 204-278	407 31-100
+安本亨	Toru Yasumoto	338 214-268	435 30-79
+松川しゅうさく	Shusaku Matsukawa	367 181-296	462 32-96
+林直孝	Naotaka Hayashi	396 214-268	489 31-80
+久川行美	Yukimi Hisakawa	424 206-279	516 32-100
+(第二話・データベース担当)	(Episode 2, Database)	453 134-350	544 33-205
+小林正和	Masakazu Kobayashi	511 206-278	599 32-100
+(霧崎編・人見編・ゆうか編担当)	(Kirisaki, Hitomi and Yuuka chapters)	540 116-367	626 33-236
+【プログラム】	[Programming]	653 187-297	733 35-112
+堀 一夫	Kazuo Hori	684 211-272	762 31-88
+磯井直樹	Naoki Isoi	712 204-279	789 31-100
+【スクリプト】	[Scripting]	826 187-297	897 35-99
+石原健	Ken Ishihara	856 215-269	926 31-83
+【キャラクターデザイン】	[Character Design]	970 139-345	1033 35-167
+菅原健	Ken Sugawara	1000 215-269	1062 32-83
+【制作進行】	[Production Management]	1114 196-287	1170 35-119
+輿石亨	Toru Koshiishi	1144 214-268	1199 31-79
+【スペシャルサンクス】	[Special Thanks]	1258 148-335	1306 35-158
+大崎芳郎	Yoshiro Osaki	1288 206-278	1335 32-99
+山頬裕之	Hiroyuki Yamatsura	1316 206-279	1362 32-101
+相坂将太郎	Shotaro Aisaka	1345 195-287	1389 32-118
+【マニュアル・パッケージデザイン】	[Manual & Package Design]	1459 91-393	1497 35-242
+亜部めぐみ	Megumi Abe	1489 196-287	1526 32-102
+【特報ムービー】	[Special Trailer]	1603 177-306	1633 35-137
+有限会社 メディアジャパン	Media Japan Ltd.	1633 119-363	1662 32-210
+< 出演 >	< Cast >	1690 209-274	1717 30-95
+森美保(目)	Miho Mori (Eye)	1719 202-286	1744 31-111
+中村やす(ターボばばあ)	Yasu Nakamura (Turbo Granny)	1748 147-344	1771 32-185
+黒澤淳(追われる運転手)	Jun Kurosawa (Pursued Driver)	1777 145-344	1799 32-203
+< 撮影協力 >	< Filming Assistance >	1834 190-293	1854 30-131
+Remix(ムカデ)	Remix (Centipede)	1864 184-299	1880 30-134
+< ディレクター・編集 >	< Director & Editor >	1920 142-341	1935 30-172
+青木俊樹	Toshiki Aoki	1949 205-279	1962 31-100
+< プロデューサー・撮影 >	< Producer & Camera >	2007 132-351	2017 30-202
+大島伸司	Shinji Oshima	2035 206-276	2045 32-98
+【営業・広報】	[Sales & Publicity]	2149 186-297	2152 35-128
+今浩之	Hiroyuki Kon	2179 215-270	2181 31-82
+井上恵一	Keiichi Inoue	2208 206-278	2208 32-100
+長谷康世	Yasuyo Hase	2237 205-279	2235 31-99
+杉浦裕美子	Yumiko Sugiura	2265 195-288	2263 31-117
+佐藤圭太	Keita Sato	2294 205-279	2290 31-101
+佐藤智洋	Tomohiro Sato	2352 205-278	2344 30-100
+【スーパーバイザー】	[Supervisor]	2465 158-325	2453 35-158
+泉達也	Tatsuya Izumi	2495 215-270	2481 33-82
+【ディレクター】	[Director]	2609 177-306	2589 35-114
+簗瀬涼司	Ryoji Yanase	2639 206-276	2617 32-98
+【プロデューサー】	[Producer]	2753 167-316	2725 35-144
+新川宗平	Sohei Niikawa	2784 204-278	2754 31-99
+【PORTABLE版開発】	[Portable Version Developer]	2897 129-354	2862 35-247
+株式会社 オーツー	O-TWO Inc.	2927 156-325	2891 32-163
+<< 流行り神 スタッフ >>	<< Hayarigami Staff >>	3186 132-351	3136 30-200
+【脚本】	[Script]	3242 215-268	3189 35-83
+新川宗平	Sohei Niikawa	3273 204-278	3218 31-99
+(監修・第零話・第一話・第三話・退魔編担当)	(Supervision, Episode 0, Episode 1, Episode 3, Exorcist)	3302 65-419	3246 33-335
+瀧本正至	Masashi Takimoto	3359 206-278	3300 31-100
+安本亨	Toru Yasumoto	3387 214-268	3328 30-79
+松川しゅうさく	Shusaku Matsukawa	3416 175-302	3355 31-107
+林直孝	Naotaka Hayashi	3445 214-268	3382 31-81
+久川行美	Yukimi Hisakawa	3474 206-278	3410 31-100
+(第二話・データベース担当)	(Episode 2, Database)	3504 134-350	3437 33-205
+小林正和	Masakazu Kobayashi	3560 206-278	3492 32-100
+(霧崎編・人見編・ゆうか編担当)	(Kirisaki, Hitomi and Yuuka chapters)	3590 116-367	3519 33-236
+【キャラクターデザイン】	[Character Design]	3703 139-345	3626 35-167
+菅原健	Ken Sugawara	3732 215-269	3655 32-83
+【音楽】	[Music]	3847 215-268	3763 35-83
+酒井良	Ryo Sakai	3876 215-269	3792 31-83
+【メインプログラム】	[Main Programming]	3990 158-325	3899 35-144
+簗瀬涼司	Ryoji Yanase	4021 206-276	3928 32-98
+【プログラム】	[Programming]	4134 187-297	4036 35-112
+山本雅博	Masahiro Yamamoto	4165 206-279	4065 32-101
+社本高晃	Takaaki Shamoto	4193 205-279	4092 31-101
+【背景レイアウト】	[Background Layout]	4307 167-316	4200 35-135
+小島俊彦	Toshihiko Kojima	4337 206-277	4228 32-98
+【背景原画】	[Background Key Art]	4451 196-287	4336 35-119
+小島俊彦	Toshihiko Kojima	4481 206-277	4365 32-98
+大塚章文	Akifumi Otsuka	4510 207-279	4392 32-101
+嵯峨通剛	Michitaka Saga	4539 205-277	4419 31-100
+佐藤一文	Kazufumi Sato	4567 205-279	4447 30-101
+森吉彰吾	Shogo Moriyoshi	4596 205-278	4473 31-101
+【背景】	[Backgrounds]	4710 215-268	4581 35-83
+有限会社 草薙	Kusanagi Ltd.	4740 176-307	4610 32-145
+< 美術監督 >	< Art Director >	4883 176-307	4746 30-131
+緒続学	Manabu Otsuzuki	4913 215-268	4774 30-81
+< 背景スタッフ >	< Background Staff >	4970 157-326	4828 30-139
+平原寛子	Hiroko Hirahara	4999 205-278	4856 31-99
+海野有希	Yuki Unno	5027 206-278	4882 31-99
+橋本和幸	Kazuyuki Hashimoto	5056 205-278	4910 31-100
+木原祐爾	Yuji Kihara	5085 205-278	4937 32-98
+若松栄司	Eiji Wakamatsu	5113 205-276	4965 31-98
+田畑美香	Mika Tabata	5142 206-279	4993 32-101
+井上京	Kyo Inoue	5170 215-268	5020 32-81
+小倉一男	Kazuo Ogura	5199 206-276	5046 32-98
+川本亜夕	Ayu Kawamoto	5228 205-276	5074 32-99
+中座洋次	Yoji Nakaza	5257 207-279	5101 32-100
+< 背景スキャン >	< Background Scanning >	5314 171-313	5156 30-139
+平田浩章	Hiroaki Hirata	5344 205-278	5183 31-100
+< 背景協力 >	< Background Help >	5400 187-296	5238 30-131
+田中貞彦	Sadahiko Tanaka	5429 206-277	5265 32-99
+近藤康敬	Yasutaka Kondo	5458 205-279	5292 31-101
+荒井賢	Ken Arai	5486 215-270	5319 32-81
+【グラフィックデザイン】	[Graphic Design]	5600 139-345	5427 35-164
+泉達也	Tatsuya Izumi	5630 215-270	5456 33-82
+大西洋	Hiroshi Onishi	5659 216-269	5482 32-82
+小島俊彦	Toshihiko Kojima	5688 206-277	5511 32-99
+【効果音】	[Sound Effects]	5802 206-277	5618 35-101
+神保大介	Daisuke Jimbo	5832 204-279	5647 32-101
+山本公子	Kimiko Yamamoto	5860 206-278	5674 32-99
+【演出】	[Direction]	5974 215-268	5782 35-83
+篠田鷹一	Takaichi Shinoda	6004 205-278	5810 30-100
+竹内司	Tsukasa Takeuchi	6033 214-266	5838 31-80
+早川尊仁	Takahito Hayakawa	6062 205-278	5864 32-100
+澄川貴紀	Takanori Sumikawa	6090 205-279	5892 30-101
+西浦祐太	Yuta Nishiura	6119 206-279	5920 32-101
+森卓巳	Takumi Mori	6148 214-269	5946 31-82
+長谷川剛	Tsuyoshi Hasegawa	6205 205-277	6002 31-100
+古田翔矢	Shoya Furuta	6234 206-279	6029 31-100
+【オープニングムービー】	[Opening Movie]	6348 139-345	6136 35-180
+有限会社 メディアジャパン	Media Japan Ltd.	6378 119-363	6165 32-210
+< 出演 >	< Cast >	6521 209-274	6302 30-95
+斉藤範子	Noriko Saito	6551 211-284	6329 33-99
+窪田浩一	Koichi Kubota	6579 211-283	6356 32-100
+山崎吉範	Yoshinori Yamazaki	6608 212-284	6383 32-101
+田中千佳子	Chikako Tanaka	6636 202-293	6411 32-117
+倉本恵理	Eri Kuramoto	6665 210-284	6438 30-100
+山田亮太	Ryota Yamada	6694 212-284	6466 32-101
+野村史	Fumi Nomura	6723 220-275	6493 31-82
+五十川夕夏	Yuka Isogawa	6752 201-293	6520 30-119
+< 撮影・編集 >	< Camera & Editing >	6809 180-303	6575 30-140
+照山明	Akira Teruyama	6838 218-270	6603 31-81
+< 照明 >	< Lighting >	6895 206-277	6657 30-95
+田村昌裕	Masahiro Tamura	6924 209-282	6684 32-101
+< スタイリスト >	< Stylist >	6981 171-313	6739 30-120
+堀内春香	Haruka Horiuchi	7010 207-282	6766 31-101
+< ヘアメイク >	< Hair & Makeup >	7068 180-303	6821 30-119
+篠原志奈	Shina Shinohara	7097 208-281	6848 30-100
+< AD >	< Assistant Director >	7154 209-274	6903 30-95
+石山英憲	Hidenori Ishiyama	7183 211-283	6930 31-101
+< 技術協力 >	< Technical Assistance >	7240 190-293	6985 30-131
+GAI PROJECT	GAI PROJECT	7271 143-345	7013 32-227
+< 出演協力 >	< Casting Assistance >	7326 190-293	7067 30-131
+Theatre劇団子	Theatre Gekidanko	7355 153-339	7094 32-208
+< 撮影協力 >	< Filming Assistance >	7412 187-296	7149 30-131
+日本大学芸術学部	Nihon University College of Art	7442 170-316	7176 34-172
+テイコク 株式会社	Teikoku Co., Ltd.	7470 164-332	7204 30-156
+西部区民事務所	Seibu Residents' Office	7499 182-313	7231 32-155
+イズ企画	Izu Kikaku	7527 212-283	7258 30-88
+株式会社 ネクシスコミュニケーションズ	Nexis Communications Co., Ltd.	7556 80-413	7286 31-273
+リフレッシュサロンMYU	Refresh Salon MYU	7585 138-358	7313 30-183
+竹内千佳	Chika Takeuchi	7614 210-284	7340 31-101
+岡村智憲	Tomonori Okamura	7642 212-283	7367 32-101
+佐藤亮太	Ryota Sato	7671 210-285	7395 30-101
+工藤道絵	Michie Kudo	7700 210-285	7422 30-101
+田村圭一	Keiichi Tamura	7729 212-283	7449 32-100
+榊佑介	Yusuke Sakaki	7758 220-275	7477 31-83
+< ディレクター >	< Director >	7815 171-312	7531 30-126
+森田淳也	Junya Morita	7844 208-282	7558 31-100
+< プロデューサー >	< Producer >	7901 161-322	7612 30-156
+岩木勇一郎	Yuichiro Iwaki	7930 198-291	7640 32-118
+【エンディングテーマ】	[Ending Theme]	8044 148-335	7748 35-163
+『Phantom』	"Phantom"	8074 169-314	7777 32-172
+作詞:平田純子	Lyrics: Junko Hirata	8103 194-325	7804 31-192
+作曲・編曲:酒井良	Music & Arrangement: Ryo Sakai	8132 136-307	7832 31-175
+歌:村田あゆみ	Vocals: Ayumi Murata	8160 214-343	7859 31-194
+【営業・広報】	[Sales & Publicity]	8274 187-297	7967 35-128
+下條聡男	Toshio Shimojo	8304 206-277	7996 32-98
+井上恵一	Keiichi Inoue	8333 206-278	8023 32-100
+萩本奈津子	Natsuko Hagimoto	8361 196-288	8049 31-117
+佐藤数浩	Kazuhiro Sato	8390 205-279	8077 31-100
+小澤隆利	Takatoshi Ozawa	8419 206-277	8105 32-98
+宇賀初女	Hatsume Uga	8447 206-279	8132 32-101
+杉浦裕美子	Yumiko Sugiura	8476 195-288	8160 31-117
+世古哲久	Tetsuhisa Seko	8505 205-279	8187 31-101
+高原史仁	Fumihito Takahara	8534 206-278	8214 32-101
+松田岳久	Takehisa Matsuda	8563 204-279	8241 32-101
+久保裕美	Hiromi Kubo	8591 206-278	8269 32-100
+市原一輝	Kazuki Ichihara	8620 206-279	8296 31-100
+【パッケージ・ロゴデザイン】	[Package & Logo Design]	8734 119-364	8403 35-204
+岩見田亜紀	Aki Iwamida	8764 196-289	8432 32-119
+【マニュアルデザイン】	[Manual Design]	8878 148-335	8540 35-167
+亜部めぐみ	Megumi Abe	8908 196-287	8569 32-102
+【写真提供】	[Photo Courtesy]	9022 196-287	8676 35-119
+エリザベート・バートリ肖像画	Portrait of Elizabeth Bathory	9052 110-374	8705 30-214
+photo:TopFoto/Orion Press	Photo: TopFoto/Orion Press	9082 130-353	8734 30-255
+【開発サポート】	[Development Support]	9194 177-306	8840 35-132
+小林良綱	Yoshitsuna Kobayashi	9224 206-278	8869 32-100
+池田真一	Shinichi Ikeda	9253 206-278	8896 32-100
+山本義紀	Yoshinori Yamamoto	9282 206-279	8923 32-101
+小林禎昇	Sadanori Kobayashi	9310 206-279	8950 32-99
+若林美ゆき	Miyuki Wakabayashi	9339 196-284	8978 31-103
+村田敦	Atsushi Murata	9368 215-270	9006 31-83
+森下大輔	Daisuke Morishita	9396 205-278	9032 31-101
+三崎真人	Masato Misaki	9426 205-279	9060 31-100
+小林大輔	Daisuke Kobayashi	9454 206-278	9088 32-101
+井上孝太郎	Kotaro Inoue	9483 196-287	9114 32-118
+【スペシャルサンクス】	[Special Thanks]	9596 148-335	9222 35-158
+澁谷知子	Tomoko Shibuya	9627 205-278	9251 31-99
+八木貴弘	Takahiro Yagi	9655 205-278	9278 31-100
+飯岡富士男	Fujio Iioka	9684 195-286	9305 30-116
+三浦正人	Masato Miura	9713 205-279	9333 31-100
+谷口法之	Noriyuki Taniguchi	9741 204-279	9360 32-101
+菅原修	Osamu Sugawara	9770 215-269	9387 32-83
+松本圭	Kei Matsumoto	9798 214-269	9415 32-82
+伊藤道明	Michiaki Ito	9827 204-277	9442 31-99
+小島徹也	Tetsuya Kojima	9856 206-279	9469 32-100
+古川隆信	Takanobu Furukawa	9885 206-278	9497 31-99
+渡辺貴紀	Takanori Watanabe	9913 205-279	9524 31-101
+礒田亮介	Ryosuke Isoda	9942 204-279	9551 30-101
+石井良裕	Yoshihiro Ishii	9970 205-279	9579 31-101
+東光輝	Koki Higashi	9999 216-269	9605 32-82
+新川知子	Tomoko Niikawa	10028 204-278	9633 31-99
+(株)アーツビジョン	Arts Vision Inc.	10057 161-321	9660 30-144
+制作班 team Poligon 木野内 正義	Production Team: team Poligon, Masayoshi Kinouchi	10086 120-401	9688 42-310
+白山直樹	Naoki Shirayama	10114 207-279	9715 32-100
+【協力】	[Thanks to]	10228 215-268	9822 35-83
+株式会社 ソニー・コンピュータエンタテインメント	Sony Computer Entertainment Inc.	10258 12-466	9851 31-333
+サイトロン・アンド・アート 株式会社	Scitron & Art Inc.	10287 72-413	9879 30-253
+AII 株式会社	AII Co., Ltd.	10402 168-317	9988 32-165
+ポールトゥウィン 株式会社	Pole To Win Co., Ltd.	10431 120-365	10015 30-199
+NIS America, Inc.	NIS America, Inc.	10460 121-350	10043 32-253
+【ディレクター】	[Director]	10631 177-306	10205 35-114
+泉達也	Tatsuya Izumi	10661 215-270	10234 33-82
+【プロデューサー】	[Producer]	10804 167-316	10369 35-144
+新川宗平	Sohei Niikawa	10834 204-278	10398 31-99
+【エグゼクティブプロデューサー】	[Executive Producer]	10976 100-383	10533 35-237
+北角浩一	Koichi Kitazumi	11006 206-278	10562 31-100
+【企画・制作】	[Planned & Produced by]	11178 187-297	10724 35-128
+株式会社 日本一ソフトウェア	Nippon Ichi Software, Inc.	11208 109-372	10754 31-232

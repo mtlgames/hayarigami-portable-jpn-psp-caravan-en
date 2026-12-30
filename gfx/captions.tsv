@@ -1,0 +1,184 @@
+# movie	first	last	japanese	english ("|" = new line)	box of the Japanese "x0,y0,x1,y1" (">box" = box of the last frame, "auto" = found by itself)	options
+op01	148	296	この物語はフィクションです。実在する個人・企業・宗教・思想・団体とは一切関係ありません。	This story is a work of fiction.|It has no connection to any real person, company,|religion, ideology or organization.	31,97,451,178	kind=disclaimer
+op01	498	652	蔓延する噂　感染する恐怖	Spreading Rumors  Infectious Fear	47,123,437,151	kind=spread
+op01	999	1000	首なしライダー	Headless Rider	10,163,480,248	-
+op01	1001	1002	首なしライダー	Headless Rider	23,143,318,188	-
+op01	1010	1011	ツチノコ	Tsuchinoko	26,95,480,215	-
+op01	1019	1020	ベッドの下の男	The Man Under the Bed	36,170,316,208	-
+op01	1021	1022	走る二宮金次郎	The Running Kinjiro|Ninomiya	55,128,480,194	-
+op01	1037	1038	真夜中の合わせ鏡	Facing Mirrors|at Midnight	0,71,480,191	-
+op01	1039	1040	真夜中の合わせ鏡	Facing Mirrors at Midnight	0,151,410,204	-
+op01	1060	1061	黒猫	Black Cat	54,156,199,228	-
+op01	1062	1063	クッシー	Kusshie	195,117,480,187	-
+op01	1070	1071	ヒザ裏にフジツボ	Barnacles Behind|the Knee	0,42,480,252	-
+op01	1072	1073	ヒザ裏にフジツボ	Barnacles Behind the Knee	0,152,356,192	-
+op01	1256	1257	たたり	Curse	54,167,464,272	fill=1254,1255
+op01	1258	1259	キツネの霊	Spirit	0,8,345,153	fill=1255,1261
+op01	1262	1263	キツネの霊	Fox Spirit	0,20,383,110	fill=1261
+op01	1306	1307	キツネの霊	Fox Spirit	251,18,480,76	fill=1308
+op01	1318	1319	霊	Spirit	0,0,244,272	grow=5 fill=1317,1322
+op01	1320	1321	たたり	Curse	150,0,455,65	fill=1322
+op01	1358	1362	死	Death	110,20,430,255>84,0,449,272	kind=death ref=1363 fill=1363 plate=0,0,480,272
+op01	1552	1553	ターボばばあ	Turbo Granny	0,151,455,244	-
+op01	1554	1555	呪いのワラ人形	Cursed Straw Doll	148,113,458,151	-
+op01	1562	1563	ドッペルゲンガー	Doppelganger	48,204,480,261	-
+op01	1576	1577	死神	Grim Reaper	0,104,330,272	grow=8
+op01	1578	1579	山道の親子	Parent and Child|on the Mountain Road	145,87,460,142	diff=14
+op01	1580	1581	悪夢	Nightmare	218,74,480,227	diff=14
+op01	1584	1585	背の上の死者	On Your Back	0,142,480,272	diff=14
+op01	1586	1587	聞いた	Heard It	119,67,424,252	diff=14
+op01	1589	1590	背の上の死者	The Dead on Your Back	0,119,186,176	diff=14
+op01	1605	1606	ピアスの白い糸	The White Thread|in the Earring Hole	0,123,408,178	-
+op01	1609	1610	ピアス	Pierced Ears	96,60,446,203	-
+op01	1616	1617	都市伝説	Urban Legend	104,180,480,272	grow=8
+op01	1718	1719	旧トンネル	Old Tunnel	0,0,415,196	-
+op01	1746	1747	白いワンピースの女	Woman in a White Dress	0,118,480,255	-
+op01	1748	1749	白い	White	112,55,456,272	grow=5
+op01	2185	2186	さん	-san	0,80,154,235	-
+op01	2187	2188	四時のばばあ	Four O'Clock Hag	175,181,465,226	-
+op01	2195	2196	聞いた	Heard It	8,181,353,272	-
+op01	2197	2198	黒	Black	196,0,480,101	grow=5
+op01	2205	2206	夜中に鳴り響くピアノ	The Piano That Plays|at Midnight	0,78,354,114	-
+op01	2223	2224	心霊写真	Spirit Photo	55,167,480,272	-
+op01	2225	2226	動く人体模型	The Moving|Anatomy Model	43,185,340,230	-
+op01	2227	2228	未来の夫	Your Future Husband	146,27,480,117	-
+op01	2242	2243	凍りついた耳	The Frozen Ear	134,30,480,127	-
+op01	2244	2245	凍りついた耳	The Frozen Ear	0,118,340,238	fill=2241,2248
+op01	2246	2247	都市伝説	Urban Legend	0,106,480,272	grow=5
+op01	2348	2349	映っ	Caught On	0,0,446,203	grow=5 fill=2347
+op01	2350	2351	エレベーター	Elevator	94,16,394,83	diff=14 fill=2352 plate=0,0,420,96
+op01	2381	2382	警備	Security	0,103,480,272	grow=5 fill=2380
+op01	2383	2384	怨霊	Vengeful Spirit	0,105,258,250	fill=2385
+op01	2390	2392	警備	Security	150,0,480,112	grow=4 fill=2389,2393
+op01	2672	2673	告発	Accusation	0,125,444,272	grow=5 chroma=40
+op01	2674	2675	死者の告発	Accusations|from the Dead	25,48,480,151	chroma=40
+op01	2678	2679	噂	Rumor	93,101,480,272	grow=5 chroma=40
+op01	2683	2684	かしまれいこ	Kashima Reiko	0,121,448,191	chroma=40
+op01	2685	2686	かしまれいこ	Kashima|Reiko	0,61,480,271	grow=5 chroma=40
+op01	2692	2693	戸口に立つ死者	The Dead at the Door	0,167,475,237	chroma=40
+op01	2703	2704	走る	Running	143,30,480,252	grow=5 chroma=40
+op01	2705	2706	伝説	Legend	0,0,480,152	grow=5 chroma=40
+op01	2713	2714	消えるヒッチハイカー	The Vanishing Hitchhiker	0,114,480,154	chroma=40
+op01	2748	2749	都市伝説	Urban Legend	0,203,480,272	chroma=40
+op01	2868	2869	廃墟	Ruins	28,48,480,272	grow=5
+op01	2875	2876	廃墟に	In the Ruins	0,0,411,93	-
+op01	2885	2886	病院	Hospital	0,8,374,218	grow=5
+op01	2887	2887	殺人	Murder	40,90,480,272	grow=5
+op01	2888	2888	殺人事件	Murder Case	38,90,480,272	grow=5
+op01	2889	2889	殺人事件	Murder Case	120,168,480,272	-
+op01	3604	3605	山小屋の4人	Four in the|Mountain Hut	0,58,311,135	-
+op01	3606	3607	山小屋の4人	Four in the Hut	0,150,384,272	-
+op01	3611	3612	噂	Rumor	150,0,480,226	grow=5
+op01	3613	3614	都市伝説	Urban Legend	0,121,308,236	-
+op01	3623	3624	人喰いバクテリア	Flesh-Eating|Bacteria	21,76,456,166	-
+op01	3625	3626	人喰いバクテリア	Flesh-Eating Bacteria	149,161,480,204	-
+op01	3627	3628	人喰いバクテリア	Flesh-Eating	30,87,440,232	-
+op01	4009	4010	駅のコインロッカー	Station Coin Locker	auto	-
+op01	4011	4012	赤マント	The Red Cloak	auto	-
+op01	4013	4014	赤い紙、青い紙	Red Paper, Blue Paper	auto	-
+op01	4015	4016	生霊	Living Ghost	auto	-
+op01	4017	4018	こっくりさん	Kokkuri-san	auto	-
+op01	4019	4020	サッちゃん	Satchan	auto	-
+op01	4021	4022	テケテケ	Teke-Teke	auto	-
+op01	4023	4024	スカイフィッシュ	Skyfish	auto	-
+op01	4025	4026	ひきこさん	Hikiko-san	auto	-
+op01	4027	4028	紫の鏡	The Purple Mirror	auto	-
+op01	4029	4030	コインロッカーベイビー	Coin Locker Baby	auto	-
+op01	4031	4032	トイレの花子さん	Hanako-san of the Toilet	auto	-
+op01	4033	4034	チェーンメール	Chain Mail	auto	-
+op01	4035	4036	不幸の手紙	Letter of Misfortune	auto	-
+op01	4037	4038	斧男	The Axe Man	auto	area=125,68,360,198
+op01	4041	4042	死体洗いのバイト	The Corpse-Washing Job	auto	-
+op01	4043	4044	超自然現象	The Supernatural	auto	-
+op01	4047	4048	ポルターガイスト	Poltergeists	auto	-
+op01	4049	4050	怪談	Ghost Stories	auto	-
+op01	4051	4052	神隠し	Spirited Away	auto	-
+op01	4053	4054	幽体離脱	Out-of-Body Experience	auto	-
+op01	4055	4056	地図から消された村	The Village Erased from the Map	auto	-
+op01	4057	4058	デジャ・ヴ	Deja Vu	auto	-
+op01	4059	4060	狐憑き	Fox Possession	auto	-
+op01	4061	4062	赤い部屋	The Red Room	auto	-
+op01	4063	4064	ホムンクルス	Homunculus	auto	-
+op01	4065	4066	悪魔のほくろ	The Devil's Mole	auto	-
+op01	4067	4068	輪廻転生	Reincarnation	auto	-
+op01	4069	4070	さとるくん	Satoru-kun	auto	-
+op01	4071	4072	鉄の処女	Iron Maiden	auto	-
+op01	4073	4074	百物語	A Hundred Ghost Stories	auto	-
+op01	4075	4076	ジャンピングばあさん	The Jumping Granny	auto	-
+op01	4077	4078	十三階段	The Thirteen Steps	auto	-
+op01	4079	4080	黒魔術	Black Magic	auto	-
+op01	4081	4082	丑の刻参り	The Hour-of-the-Ox Curse	auto	-
+op01	4083	4084	お前だ！	It's You!	auto	-
+op01	4085	4086	呪詛	Curses	auto	-
+op01	4087	4088	サブリミナル	Subliminal Messages	auto	-
+op01	4089	4090	首なしドライバー	Headless Driver	auto	-
+op01	4091	4092	吸血鬼	Vampires	auto	-
+op01	4093	4094	エスパー	Espers	auto	-
+op01	4095	4096	金縛り	Sleep Paralysis	auto	-
+op01	4097	4098	鬼	Oni	auto	-
+op01	4099	4100	キャトルミューティレーション	Cattle Mutilation	auto	-
+op01	4101	4102	テーブルターニング	Table-Turning	auto	-
+op01	4103	4104	催眠	Hypnosis	auto	-
+op01	4105	4106	耳袋	Mimibukuro	auto	-
+op01	4107	4108	死ね死ね死ね	Die Die Die	auto	-
+op01	4111	4112	赤いクレヨン	The Red Crayon	auto	-
+op01	4113	4114	人体発火	Spontaneous Combustion	auto	-
+op01	4115	4116	車の下の切り裂き魔	The Slasher Under the Car	auto	-
+op01	4117	4118	ネッシー	Nessie	auto	-
+op01	4119	4120	結界	Spirit Barrier	auto	-
+op01	4121	4122	七不思議	Seven Wonders	auto	-
+op01	4123	4124	ウイジャ盤	Ouija Board	auto	-
+op01	4125	4126	フォークロア	Folklore	auto	-
+op01	4127	4128	言霊	Kotodama	auto	-
+op01	2841	2864	（手首切断の情報提供を求める看板）	Information wanted: severed hand	0,0,0,0	kind=sub
+op01	3046	3076	幽霊出る？	Ghosts appear here?	0,0,0,0	kind=sub
+op01	3553	3597	死ね死ね死ね…	Die Die Die Die Die...	0,0,0,0	kind=sub
+tokuhou	34	106	特報	Special Trailer	90,75,390,195	kind=tokuhou
+tokuhou	525	527	噂	Rumor	0,30,300,210	plate=0,0,265,272 ink=78,128,128 stripes=1
+tokuhou	528	531	噂	Rumor	0,10,280,190	plate=0,0,215,272 ink=118,132,134 stripes=1
+tokuhou	532	540	噂	Rumor	0,0,220,135	kind=behind ref=543 plate=0,0,290,272 fill=543 ink=150,128,128 stripes=1
+tokuhou	550	552	友達の友達から聞い	Heard from a friend of a friend	0,176,480,266	grow=5 chroma=40 thr=165 mosaic=556,559
+tokuhou	553	555	友達の友達から聞い	Heard from a friend of a friend	0,176,480,266	grow=5 chroma=40 thr=165 mosaic=556,559
+tokuhou	556	559	友達の友達から聞い	a friend of a friend	0,70,480,262	grow=5 thr=165 chroma=40 stripes=1 mosaic=550,553
+tokuhou	560	561	友達の友達から聞い	a friend of a friend	0,70,480,262	grow=5 thr=165 chroma=40 stripes=1
+tokuhou	569	573	ベッドの下の男	The Man Under the Bed	0,12,420,77	stripes=1 fill=586,590
+tokuhou	572	576	コインロッカーベイビー	Coin Locker Baby	215,92,480,130	fill=586,590
+tokuhou	574	578	未来の夫	Your Future Husband	0,164,383,247	stripes=1 fill=586,590
+tokuhou	577	582	紫の鏡	The Purple Mirror	0,27,299,114	stripes=1 fill=586,590
+tokuhou	579	584	凍りついた耳	The Frozen Ear	158,176,480,220	fill=586,590
+tokuhou	597	601	赤い部屋	The Red Room	28,28,480,153	grow=5 stripes=1 fill=592,596,608
+tokuhou	600	604	花子さん	Hanako-san	0,156,364,238	stripes=1 fill=592,596,608
+tokuhou	602	606	ドッペルゲンガー	Doppelganger	199,43,424,68	fill=592,596,608
+tokuhou	619	624	不幸の手紙	Letter of Misfortune	40,170,480,255	stripes=1 grow=4 fill=610,615,618
+tokuhou	622	626	死体洗いのバイト	The Corpse-Washing Job	18,92,403,135	fill=610,615,618
+tokuhou	624	629	チェーンメール	Chain Mail	103,25,383,60	fill=610,615,618
+tokuhou	627	638	呪いのワラ人形	Cursed Straw Doll	21,195,480,248	stripes=1 fill=610,615,618
+tokuhou	631	638	都市伝説	Urban Legend	54,90,419,170	kind=dark
+tokuhou	971	980	噂に、、、	Rumor has it...	0,140,480,272	grow=9 diff=12 thr=70 chroma=90 edge=1 ink=205,112,124
+tokuhou	1027	1033	消され	Erased	58,0,480,96	stripes=1 grow=4 fill=1026,1054,1064
+tokuhou	1030	1037	丑の刻参り	The Hour-of-the-Ox Curse	166,186,456,241	fill=1026,1054,1064
+tokuhou	1035	1039	十三階段	The Thirteen Steps	0,84,424,171	stripes=1 fill=1026,1054,1064
+tokuhou	1040	1044	神隠し	Spirited Away	288,192,480,252	fill=1026,1054,1064
+tokuhou	1044	1048	心霊写真	Spirit Photo	118,12,480,87	stripes=1 fill=1026,1054,1064
+tokuhou	1048	1051	くっついたカップル	The Couple Stuck Together	56,182,480,230	fill=1026,1054,1064
+tokuhou	1065	1069	たたり	Curse	0,144,370,267	stripes=1 grow=4 fill=1026,1054,1064
+tokuhou	1069	1073	ケサランパサラン	Kesaran-Pasaran	125,26,480,65	fill=1026,1054,1064
+tokuhou	1074	1078	悪魔のほくろ	The Devil's Mole	128,198,480,258	fill=1026,1054,1064
+tokuhou	1078	1081	爪の跡	Claw Marks	16,33,306,103	stripes=1 fill=1026,1054,1064
+tokuhou	1080	1084	牛の首	The Cow's Head	94,98,480,233	stripes=1 grow=4 thr=190 fill=1026,1054,1064
+tokuhou	1239	1242	百鬼夜行	Night Parade	266,0,480,250	vert=1 stripes=1 thr=150 chroma=60 grow=4 fill=1236,1238 plate=255,0,480,272
+tokuhou	1243	1245	百鬼夜行	Night Parade	266,0,480,250	vert=1 stripes=1 thr=150 chroma=60 grow=4 fill=1236,1238 plate=255,0,480,272
+tokuhou	1243	1250	眠れぬ	Sleepless	18,0,204,250	rot=62 thr=140 chroma=60 grow=4 fill=1236,1238 plate=0,0,200,272
+tokuhou	1246	1253	百鬼夜行	Night Parade of|One Hundred Demons	256,6,352,272	vert=1 thr=140 chroma=60 grow=4 fill=1236,1238 plate=262,0,480,272
+tokuhou	1291	1296	怪奇	Bizarre	8,0,208,272	vert=1 stripes=1 thr=165 chroma=50 grow=4 fill=1290,1288 plate=0,0,215,272
+tokuhou	1297	1298	怪奇	Bizarre	11,51,126,191	vert=1 thr=115 chroma=100 grow=5 fill=1290,1288
+tokuhou	1299	1303	怪奇	Bizarre	45,51,122,188	vert=1 thr=170 chroma=50 fill=1290,1288
+tokuhou	1299	1304	飛頭蛮	Flying Head	104,0,244,272	vert=1 stripes=1 thr=150 chroma=50 grow=4 fill=1290,1288 plate=0,0,480,272
+tokuhou	1305	1310	飛頭蛮	Flying Head	75,7,190,267	vert=1 thr=165 chroma=50 fill=1290,1288
+tokuhou	1439	1444	悪霊　ここから出して	Evil Spirit	0,15,300,150	kind=grey area=0,0,480,272
+tokuhou	1439	1444	悪霊　ここから出して	Let me out of here	0,196,440,272	kind=grey area=0,0,480,272
+tokuhou	1445	1447	悪霊	Evil Spirit	0,15,300,150	kind=grey area=0,0,480,272
+tokuhou	1445	1448	出して	Let Me Out	0,100,475,272	kind=grey area=0,0,480,272
+tokuhou	1914	1971	続編	Sequel	150,64,335,130	kind=sequel ref=1900,1990 diff=18 chroma=80 thr=120 fill=1900,1990
+tokuhou	1914	1971	鋭意製作中	Now in Production	72,141,416,209	kind=sequel ref=1900,1990 change=28 grow=3 fill=1900,1990
+tokuhou	1166	1215	百鬼夜行	Night Parade of One Hundred Demons	0,0,0,0	kind=sub

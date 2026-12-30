@@ -16,6 +16,7 @@ import hashlib
 import re
 import struct
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -27,6 +28,7 @@ from paths import ROM, ROOT
 
 ART = ROOT / "gfx/out"
 TEXTS = ROOT / "gfx/texts.tsv"
+JOBS = 4
 HEAD = 16
 PALETTE = 1024
 SWIZZLE = np.array([(i & ~0x18) | ((i & 0x08) << 1) | ((i & 0x10) >> 1) for i in range(256)])
@@ -183,10 +185,18 @@ def names(args):
 
 
 def check(which):
+    """The number of pictures with a problem. Each of JOBS processes takes every JOBS-th picture, the slow big ones too."""
+    todo = [(n, p) for n, p in english().items() if not which or n in which]
+    todo.sort(key=lambda t: -t[1].stat().st_size)
+    if len(todo) < 24:
+        return check_part(todo)
+    with ProcessPoolExecutor(JOBS) as pool:
+        return sum(pool.map(check_part, [todo[k::JOBS] for k in range(JOBS)]))
+
+
+def check_part(pictures):
     bad = 0
-    for name, path in english().items():
-        if which and name not in which:
-            continue
+    for name, path in pictures:
         try:
             with Image.open(path) as picture:
                 source = np.array(picture.convert("RGBA")).astype(int)
@@ -199,7 +209,7 @@ def check(which):
             if np.array_equal(before, source):
                 raise ValueError("the same as the original")
         except ValueError as error:
-            print(f"{name}: {error}")
+            print(f"{name}: {error}", flush=True)
             bad += 1
     return bad
 

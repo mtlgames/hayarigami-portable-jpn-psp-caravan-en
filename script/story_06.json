@@ -182,7 +182,7 @@
   ],
   "max": null,
   "jp": "彼のように腕に覚えのある医師のもとで訓練できるという[n]のは、私にとって非常に喜ばしいことである。[w]それだけでも幸せを感じている。[c:0321:01006d04][p]",
-  "en": "To train under a doctor as sure of his skills as he was could only be a delight to me.[w]That alone was enough to make me happy.[c:0321:01006d04][p]",
+  "en": "I was delighted to be training under a doctor with such confidence in his own abilities.[w]That alone was enough to make me happy.[c:0321:01006d04][p]",
   "status": "translated",
   "notes": ""
  },
@@ -607,7 +607,7 @@
   ],
   "max": null,
   "jp": "無言で首を振る私に、[c:01f7:8080808014000000]高田先生は強い光を宿した瞳を[n]向けている。[w]この人は、まだあきらめていない[c:00cf:0800]・・・[c:00cf:0200]そう思える瞳の輝きが[n]そこにはある。[p]",
-  "en": "I shook my head without a word, [c:01f7:8080808014000000]but Dr. Takada turned on me eyes that held a fierce light.[w]He hasn't given up yet[c:00cf:0800]...[c:00cf:0200] The gleam in them made me think so.[p]",
+  "en": "I shook my head without a word, [c:01f7:8080808014000000]but there was a fierce light in Dr. Takada's eyes as he looked at me.[w]He hadn't given up yet[c:00cf:0800]...[c:00cf:0200] I could see it in his eyes.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -709,7 +709,7 @@
   ],
   "max": null,
   "jp": "高田先生は電極を両手に持ち、呆然と立ちつくしている。[w]患者を救えなかったという残念な結果に、[n]一人いらだっているようにも見えた。[p]",
-  "en": "Dr. Takada stood there in a daze, a paddle in each hand.[w]He had failed to save his patient, and he seemed to me to be fuming over it all by himself.[p]",
+  "en": "Dr. Takada stood there in a daze, a paddle in each hand.[w]He seemed to be quietly berating himself for having failed to save his patient.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1270,7 +1270,7 @@
   ],
   "max": null,
   "jp": "実際に発行された新聞と見比べてみると、そこに書かれ[n]ていることは会見で話された事の２割程度[c:00cf:0800]・・・[c:00cf:0200]それ以外[n]は記者の想像が、まるで真実のように書かれていた。[p]",
-  "en": "When I compared what I'd heard with what actually appeared in the papers, only about twenty percent of what had been said at the press conference made it into print[c:00cf:0800]...[c:00cf:0200] The rest was the reporter's own speculation, passed off as fact.[p]",
+  "en": "When I compared the published articles with what I'd heard, only about twenty percent of what was printed came from the press conference[c:00cf:0800]...[c:00cf:0200] The rest was the reporter's own speculation, passed off as fact.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1406,7 +1406,7 @@
   ],
   "max": null,
   "jp": "[c:02be:3200010a0400][c:044e:32000001ff00][c:00cd:03ff]「知らないよ！！ そんなこと！！！」[c:00ce][wait:50][c:02be:0000010a0000][p]",
-  "en": "[c:02be:3200010a0400][c:044e:32000001ff00][c:00cd:03ff]\"How should I know!! A thing like that!!!\"[c:00ce][wait:50][c:02be:0000010a0000][p]",
+  "en": "[c:02be:3200010a0400][c:044e:32000001ff00][c:00cd:03ff]\"I don't know!! How should I know!!!\"[c:00ce][wait:50][c:02be:0000010a0000][p]",
   "status": "translated",
   "notes": ""
  },
@@ -2375,7 +2375,7 @@
   ],
   "max": null,
   "jp": "「そんなことはしないよ・・・」[w]「本当ですか？」[w]「ああ、本当だ。俺は真実が知りたいだけなんだ[c:00cf:0800]・・・[c:00cf:0200][n]だが手段は選ぶさ」[p]",
-  "en": "\"I wouldn't do that...\"[w]\"Really?\"[w]\"Yeah, really. All I want is to know the truth[c:00cf:0800]...[c:00cf:0200] But I'm choosy about my methods.\"[p]",
+  "en": "\"I wouldn't do that...\"[w]\"Really?\"[w]\"Yeah, really. All I want is to know the truth[c:00cf:0800]...[c:00cf:0200] But there are lines I won't cross.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2477,7 +2477,7 @@
   ],
   "max": null,
   "jp": "「・・・わかりました。出口はあちらです・・・」[w]「やれやれ、疑り深い先生だ。また来るよ」[w]「できれば、私のいないときにお願いします」[w]「はっ！ 顔に似合わずキツイね～」[p]",
-  "en": "\"...I see. The exit is that way...\"[w]\"Boy, you don't trust anyone, do you, Doc? I'll be back.\"[w]\"Preferably when I'm not here, please.\"[w]\"Ha! You've got a sharper tongue than you'd think to look at you!\"[p]",
+  "en": "\"...I see. The exit is that way...\"[w]\"Boy, you don't trust anyone, do you, Doc? I'll be back.\"[w]\"Preferably when I'm not here, please.\"[w]\"Ha! With a face like that, who'd guess you had such a sharp tongue?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2545,7 +2545,7 @@
   ],
   "max": null,
   "jp": "あの状態は、彼の職業柄、無くなったも同然だった。[w]そして鏑木本人は・・・・・・[n][c:0066][c:00d6:3e00][choice:0000000000000000]カシマレイコの話を知っていた[c:006a:0100e812][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]カシマレイコの話を知らなかった[c:006a:0100e912][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "In that state, and in his profession, it was as good as lost.[w]And Kaburagi himself...[n][c:0066][c:00d6:3e00][choice:0000000000000000]Knew the story of Kashima Reiko[c:006a:0100e812][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]Didn't know of Kashima Reiko[c:006a:0100e912][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "In that state, and in his profession, it was as good as lost.[w]And Kaburagi himself...[n][c:0066][c:00d6:3e00][choice:0000000000000000]Knew the story of Kashima Reiko[c:006a:0100e812][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]Didn't know the story of Kashima Reiko[c:006a:0100e912][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -2562,7 +2562,7 @@
   ],
   "max": null,
   "jp": "カシマレイコの話を知らなかった[c:00cf:0800]・・・・・・？[c:00cf:0200][p]",
-  "en": "He didn't know of Kashima Reiko[c:00cf:0800]...?[c:00cf:0200][p]",
+  "en": "He didn't know the story of Kashima Reiko[c:00cf:0800]...?[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -3599,7 +3599,7 @@
   ],
   "max": null,
   "jp": "いや、そんなオカルトめいたこと[c:00cf:0800]・・・[c:00cf:0200]科学的に論証が[n]不可能な問題などない。[pause:14000400]その二つの関連性を科学的に[n]論証しきれないのは、私の知識が不足しているだけだ。[p]",
-  "en": "No, nothing so occult[c:00cf:0800]...[c:00cf:0200] There is no problem that cannot be demonstrated scientifically. [pause:14000400]If I couldn't fully demonstrate the connection between the two, it was only because my own knowledge fell short.[p]",
+  "en": "No, nothing so occult[c:00cf:0800]...[c:00cf:0200] There's nothing science can't explain. [pause:14000400]If I couldn't explain the connection between the two scientifically, it was only because my own knowledge fell short.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3616,7 +3616,7 @@
   ],
   "max": null,
   "jp": "そのとき、ピタリと物体の鳴動が止んだ。[w]そして、私は目撃した・・・[w]おそらく科学的な論証は不可能な事態を[c:00cf:0800]・・・[c:00cf:0200][p]",
-  "en": "Just then, the rattling stopped dead.[w]And I witnessed it...[w]Something that science could probably never demonstrate[c:00cf:0800]...[c:00cf:0200][p]",
+  "en": "Just then, the rattling stopped dead.[w]And I witnessed something...[w]Something that science could probably never explain[c:00cf:0800]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -5095,7 +5095,7 @@
   ],
   "max": null,
   "jp": "「そりゃ、もちろんですよ！[pause:1e000400] 式部先生と食事が[n]できるなんて・・・最高の[rb:ばんさん]晩餐[/rb]になりそうですよ！！」[w]「・・・そう、光栄だわ」[p]",
-  "en": "\"Well, of course it is! [pause:1e000400]Having dinner with you, Dr. Shikibu... It's going to be the finest supper ever!!\"[w]\"...Is it? I'm honored.\"[p]",
+  "en": "\"Well, of course it is! [pause:1e000400]Having dinner with you, Dr. Shikibu... This is going to be the best dinner of my life!!\"[w]\"...Is it? I'm honored.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5282,7 +5282,7 @@
   ],
   "max": null,
   "jp": "「大丈夫でした・・・どうぞ気兼ねなく・・・」[w]「そう？[pause:14000400] それなら気兼ねなく注文させてもらうわね」[p]",
-  "en": "\"It's all right... Please, don't hold back...\"[w]\"No? [pause:14000400]Then I'll order without holding back.\"[p]",
+  "en": "\"It's all right... Please, don't hold back...\"[w]\"Really? [pause:14000400]Then I won't hold back when I order.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5877,7 +5877,7 @@
   ],
   "max": null,
   "jp": "突然、多量の爪が排水溝から溢れてきた。[pause:00000000]それはまるで[n]映像を逆再生しているかのように、排水溝から次々と出て[n]くる[c:00cf:0800]・・・[c:00cf:0200]いつしか足下は爪で一杯になっていた・・・[p]",
-  "en": "Suddenly, a great mass of nails came welling up out of the drain. [pause:00000000]Like a film played backward, they came out of the drain one after another[c:00cf:0800]...[c:00cf:0200] Before I knew it, the floor around my feet was covered in nails...[p]",
+  "en": "Suddenly, a mass of human nails welled up out of the drain. [pause:00000000]Like a film running backward, they kept coming, one after another[c:00cf:0800]...[c:00cf:0200] Before I knew it, the floor around my feet was covered in nails...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5894,7 +5894,7 @@
   ],
   "max": null,
   "jp": "[c:02be:3200010a0400][c:044e:32000001c800][c:00cd:05ff]「きゃぁぁぁああああっっ！！」[c:00ce][wait:100]",
-  "en": "[c:02be:3200010a0400][c:044e:32000001c800][c:00cd:05ff]\"Eeeeeeeeeeeek!!\"[c:00ce][wait:100]",
+  "en": "[c:02be:3200010a0400][c:044e:32000001c800][c:00cd:05ff]\"Aaaaaaaaaah!!\"[c:00ce][wait:100]",
   "status": "translated",
   "notes": ""
  },
@@ -6523,7 +6523,7 @@
   ],
   "max": null,
   "jp": "私は片手で彼女を室内へと促して、扉を閉めた。[w]彼女はスウッと、音も立てずに室内へと入っていく。[w]何だか・・・物静かそうな感じである。[p]",
-  "en": "With one hand I ushered her into the room, and then I closed the door.[w]She glided inside without making a sound.[w]She seemed... a quiet sort of person.[p]",
+  "en": "I gestured for her to come in and closed the door behind her.[w]She glided into the room without a sound.[w]She seemed... a quiet sort of person.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -8597,7 +8597,7 @@
   ],
   "max": null,
   "jp": "花瓶が飛び交い、福岡くんのベッドが宙に浮いた。[w]あの・・・説明のつかない現象・・・あれは・・・何だったの[n]だろうか[c:00cf:0800]・・・[c:00cf:0200]未だにその正体はわからない。[p]",
-  "en": "The vases flying about, Fukuoka-kun's bed floating in midair.[w]That... inexplicable phenomenon... What... had it been[c:00cf:0800]...?[c:00cf:0200] I still had no idea what lay behind it.[p]",
+  "en": "The vase flying across the room, Fukuoka-kun's bed floating in midair.[w]That... inexplicable phenomenon... What... had it been[c:00cf:0800]...?[c:00cf:0200] I still had no idea what lay behind it.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9396,7 +9396,7 @@
   ],
   "max": null,
   "jp": "それはともかく、カシマレイコの隣にある[n]『再燃』の文字[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "That aside, there was the word 'Rekindled' right next to Kashima Reiko[c:00cf:0800]...[c:00cf:0200][p]",
+  "en": "That aside, there was the word 'Rekindled' in the Kashima Reiko headline[c:00cf:0800]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -9532,7 +9532,7 @@
   ],
   "max": null,
   "jp": "「相変わらず寒いわね・・・ここは・・・」[w]遺体を腐敗から守るためには当然の処置だ。[pause:00000000]しかし[n]白衣一枚でここに来てしまったのは間違いだった。[p]",
-  "en": "\"It's as cold as ever... in here...\"[w]A natural measure, to keep the bodies from decomposing. [pause:00000000]But coming here in nothing but a lab coat had been a mistake.[p]",
+  "en": "\"It's as cold as ever... in here...\"[w]Naturally, they had to keep the bodies from decomposing. [pause:00000000]But coming down here with only my lab coat to keep me warm had been a mistake.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9804,7 +9804,7 @@
   ],
   "max": null,
   "jp": "そして、複数の足音がしたはずなのに・・・[w]目の前には高田先生しかいない。[w]他に、誰かがいたのだろうか？[p]",
-  "en": "And there should have been several sets of footsteps...[w]But only Dr. Takada was there in front of me.[w]Had there been someone else?[p]",
+  "en": "And I could have sworn I'd heard several sets of footsteps...[w]But only Dr. Takada was there in front of me.[w]Had there been someone else?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9906,7 +9906,7 @@
   ],
   "max": null,
   "jp": "高田先生に腕の話をするか、それとも㊤㊥㊦？[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]高田に腕の話をする[c:006a:0100ff12][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]高田に停電中の話をする[c:006a:01000013][c:00d9:0e00][c:006b][/choice][c:006a:01004d04][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]高田にかまわず、暖を取りに行く[c:006a:01000113][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]高田にかまわず、暖を取りに行く[c:006a:01000113][c:00d9:0e00][c:006b][/choice][c:006d][c:006b][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000202000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
-  "en": "Tell Dr. Takada about the arm, or--?[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Tell Dr. Takada about the arm[c:006a:0100ff12][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Tell Dr. Takada about the blackout[c:006a:01000013][c:00d9:0e00][c:006b][/choice][c:006a:01004d04][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Leave Dr. Takada and go warm up[c:006a:01000113][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Leave Dr. Takada and go warm up[c:006a:01000113][c:00d9:0e00][c:006b][/choice][c:006d][c:006b][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000202000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
+  "en": "Tell Dr. Takada about the arm, or--?[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Tell Dr. Takada about the arm[c:006a:0100ff12][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Tell Dr. Takada what I heard during the blackout[c:006a:01000013][c:00d9:0e00][c:006b][/choice][c:006a:01004d04][c:006c:090001000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000100][c:00cd:6408]Leave Dr. Takada and go warm up[c:006a:01000113][c:00d9:0e00][c:006b][c:00ce][/choice][c:006d][c:006c:090301000000][c:00d6:1800][c:00d9:0d00][c:00d6:1000][choice:0000000001000000]Leave Dr. Takada and go warm up[c:006a:01000113][c:00d9:0e00][c:006b][/choice][c:006d][c:006b][c:0067][c:0072:000000000200][c:0322:00000000][c:0073][c:0072:010000000200][c:0322:01000000][c:0073][c:0072:020000000200][c:0322:02000000][c:0073][c:006c:000202000000][c:0322:01000802][c:006d][c:0515:4b1f000000000000000000000000000000000000][c:0516][wait:60][c:0515:4c1f000000000000000000000000000000000000][c:0516]",
   "status": "translated",
   "notes": ""
  },
@@ -9991,7 +9991,7 @@
   ],
   "max": null,
   "jp": "切り離されただけだったはずの右腕が[n]いずこかへと消え失せてしまっている。[w]「鋭利な刃物で切られたようだな・・・」[p]",
-  "en": "The right arm should only have been severed, but now it had vanished altogether.[w]\"It looks as if it was cut with a sharp blade...\"[p]",
+  "en": "When I'd looked before, the right arm was still there, severed from the body. Now it had vanished altogether.[w]\"It looks as if it was cut with a sharp blade...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10212,7 +10212,7 @@
   ],
   "max": null,
   "jp": "研究室に行くと、そこには津積くんがいた。[w]「あ、津積くん・・・」[w]この間の食事のときの情景が頭をよぎる。[n]あの日は[c:00cf:0800]・・・[c:00cf:0200]思いのほか楽しかった。[p]",
-  "en": "When I got to the office, Tsutsumi-kun was there.[w]\"Oh, Tsutsumi-kun...\"[w]The scene at dinner the other day crossed my mind. That evening[c:00cf:0800]...[c:00cf:0200] had been more fun than I'd expected.[p]",
+  "en": "When I got to the office, Tsutsumi-kun was there.[w]\"Oh, Tsutsumi-kun...\"[w]I thought back to our dinner last night. It[c:00cf:0800]...[c:00cf:0200] had been more fun than I'd expected.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10263,7 +10263,7 @@
   ],
   "max": null,
   "jp": "こんな気持ちは久しぶりかもしれない。[p]",
-  "en": "It may have been a long time since I had last felt this way.[p]",
+  "en": "It had been a long time since I'd felt this way, hadn't it?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10382,7 +10382,7 @@
   ],
   "max": null,
   "jp": "「そうですか[c:00cf:0800]・・・[c:00cf:0200]あの・・・ところで・・・」[w]「な、何？」[w]「あの・・・この間は楽しかったですね」[w]「そうね・・・久しぶりに[c:00cf:0800]・・・[c:00cf:0200]楽しかったわ」[p]",
-  "en": "\"I see[c:00cf:0800]...[c:00cf:0200] Um... By the way...\"[w]\"Y-Yes?\"[w]\"Um... The other day was fun, wasn't it?\"[w]\"Yes, it was... I hadn't had[c:00cf:0800]...[c:00cf:0200] that much fun in a long time.\"[p]",
+  "en": "\"I see[c:00cf:0800]...[c:00cf:0200] Um... By the way...\"[w]\"Y-Yes?\"[w]\"Um... Last night was fun, wasn't it?\"[w]\"Yes, it was... I hadn't had[c:00cf:0800]...[c:00cf:0200] that much fun in a long time.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10552,7 +10552,7 @@
   ],
   "max": null,
   "jp": "これからもこういった会話が私たちの間で繰り返されて[n]いくのだろうか？[w]それは嬉しくもあり、何だかどこかで寂しいような[n]あいまいな気持ちだった。[p]",
-  "en": "Would conversations like this one go on repeating themselves between the two of us from now on?[w]The thought made me happy, and yet somewhere it was a little sad, too. It was a hazy sort of feeling.[p]",
+  "en": "Would we go on having conversations like this?[w]The thought made me happy, and yet I felt a little lonely, too. I couldn't quite put my finger on it.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11402,7 +11402,7 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・[c:00cf:0200]ふん、下らんな」[w]「それがどういう方法だったかは[n]聞けなかったんですが・・・」[w]「下らんよ、そんな話・・・」[p]",
-  "en": "\"[c:00cf:0800]...[c:00cf:0200]Hmph. Ridiculous.\"[w]\"I didn't get to hear what their methods were, but...\"[w]\"It's ridiculous, a story like that...\"[p]",
+  "en": "\"[c:00cf:0800]...[c:00cf:0200]Hmph. Ridiculous.\"[w]\"I didn't get to hear exactly how they went about it, but...\"[w]\"Ridiculous. The whole story...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -12082,7 +12082,7 @@
   ],
   "max": null,
   "jp": "「い、いえ、ダメというわけではないですけど、[n]今は別の話を・・・・・・」[p]",
-  "en": "\"N-No, it isn't that it's a no, but right now we're talking about something else...\"[p]",
+  "en": "\"N-No, I didn't say that, but right now we're talking about something else...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -12864,7 +12864,7 @@
   ],
   "max": null,
   "jp": "「あります」[w]「・・・ふふ、自信がおありなんですね。警察の方は[n]諦めたのに・・・」[p]",
-  "en": "\"I do.\"[w]\"...Heh heh, you seem very sure of yourself. Even though the police gave up...\"[p]",
+  "en": "\"I do.\"[w]\"...Hee hee. You seem very sure of yourself. Even though the police gave up...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14275,7 +14275,7 @@
   ],
   "max": null,
   "jp": "「あの新聞が出てから・・・ひどいイジメに遭って何度も[n]死のうかと思った[c:00cf:0800]・・・[c:00cf:0200][w]でも、死ななかったわ・・・アイツらのために」[p]",
-  "en": "\"After that newspaper came out... the bullying was so awful that I thought about dying, over and over[c:00cf:0800]...[c:00cf:0200][w]But I didn't die... I had them to pay back.\"[p]",
+  "en": "\"After that article came out... the bullying was so bad I thought about killing myself more times than I can count[c:00cf:0800]...[c:00cf:0200][w]But I didn't die... I had them to pay back.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14292,7 +14292,7 @@
   ],
   "max": null,
   "jp": "「鏑木は・・・いつの間にかカリスマと呼ばれていた。[w]そんなモデルの彼が右腕を失ったら[c:00cf:0800]・・・[c:00cf:0200]きっとマスコミは[n]大騒ぎするわ」[p]",
-  "en": "\"Kaburagi... Before I knew it, people were calling him 'charismatic.'[w]If a model like him lost his right arm[c:00cf:0800]...[c:00cf:0200] the media would go wild.\"[p]",
+  "en": "\"Kaburagi... Before I knew it, he was a huge star.[w]If a model like him lost his right arm[c:00cf:0800]...[c:00cf:0200] the media would go wild.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14428,7 +14428,7 @@
   ],
   "max": null,
   "jp": "「どうして私に・・・・・・？」[w]「津積は、あなたのことが好きなのよ。[w]できれば、あなたの手で津積を殺させたかったん[n]だけど[c:00cf:0800]・・・・・・[c:00cf:0200]うふふ」[p]",
-  "en": "\"Why me...?\"[w]\"Tsutsumi is in love with you.[w]What I really wanted was for you to kill him with your own hand[c:00cf:0800]...[c:00cf:0200] Hee hee.\"[p]",
+  "en": "\"Why me...?\"[w]\"Tsutsumi is in love with you.[w]What I really wanted was for you to kill him with your own hands[c:00cf:0800]...[c:00cf:0200] Hee hee.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14496,7 +14496,7 @@
   ],
   "max": null,
   "jp": "何ともやりきれない事件だった。[w]私は、ふと高田先生との約束を思い出した。[w]明日の夜、先生と食事を[c:00cf:0800]・・・・・・[c:00cf:0200][n]この曇った心を洗い流すための逃げ道を[n]無意識に探していたから思い出したのかもしれない。[w]しかし、その前に[c:00cf:0800]・・・・・・[c:00cf:0200][n]最後にもう一度だけ事件の整理をしておこう。[w]そしたら、自分を解放してあげよう[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "It had been an unbearably sad case.[w]Suddenly I remembered my promise to Dr. Takada.[w]Tomorrow night, dinner with the doctor[c:00cf:0800]...[c:00cf:0200] Perhaps I had remembered it because, without knowing it, I was looking for an escape, something to wash this clouded heart of mine clean.[w]But before that[c:00cf:0800]...[c:00cf:0200] I would go over the case in my mind, one last time.[w]And then I would set myself free[c:00cf:0800]...[c:00cf:0200][p]",
+  "en": "It had been an unbearably sad case.[w]Suddenly I remembered my promise to Dr. Takada.[w]Dinner with him tomorrow night[c:00cf:0800]...[c:00cf:0200] Perhaps I'd remembered because, without realizing it, I was looking for some way to shake off the gloom.[w]But first[c:00cf:0800]...[c:00cf:0200] I would go over the case one last time.[w]Then I'd let myself put it behind me[c:00cf:0800]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -14717,7 +14717,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・張り付くことが仕事なもんでね[c:00cf:0800]・・・[c:00cf:0200]」[n]落合は苦笑まじりに答えた。[w]「そう。結構なお仕事ね」[w]私もこの男の扱いには慣れてきた。[p]",
-  "en": "\"...Sticking to people is my job, see[c:00cf:0800]...[c:00cf:0200]\"[n]Ochiai answered with a wry smile.[w]\"I see. What a splendid job.\"[w]I was getting used to handling this man, too.[p]",
+  "en": "\"...I get paid to keep tabs on people, see[c:00cf:0800]...[c:00cf:0200]\"[n]Ochiai answered with a wry smile.[w]\"I see. What a splendid job.\"[w]I was getting used to handling this man, too.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14785,7 +14785,7 @@
   ],
   "max": null,
   "jp": "「もう福岡くんには張り付かなくていいの？」[w]「・・・ああ[c:00cf:0800]・・・[c:00cf:0200]彼も・・・もういないからな・・・」[p]",
-  "en": "\"Don't you have to stick to Fukuoka-kun anymore?\"[w]\"...Yeah, well[c:00cf:0800]...[c:00cf:0200] he's... not around anymore, either...\"[p]",
+  "en": "\"Don't you have to keep tabs on Fukuoka-kun anymore?\"[w]\"...Yeah, well[c:00cf:0800]...[c:00cf:0200] he's... not around anymore, either...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15363,7 +15363,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・張り付くことが仕事なもんでね[c:00cf:0800]・・・[c:00cf:0200]」[n]落合は苦笑まじりに答えた。[w]「そう。結構なお仕事ね」[w]私もこの男の扱いには慣れてきた。[p]",
-  "en": "\"...Sticking to people is my job, see[c:00cf:0800]...[c:00cf:0200]\"[n]Ochiai answered with a wry smile.[w]\"I see. What a splendid job.\"[w]I was getting used to handling this man, too.[p]",
+  "en": "\"...I get paid to keep tabs on people, see[c:00cf:0800]...[c:00cf:0200]\"[n]Ochiai answered with a wry smile.[w]\"I see. What a splendid job.\"[w]I was getting used to handling this man, too.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15431,7 +15431,7 @@
   ],
   "max": null,
   "jp": "「もう福岡くんには張り付かなくていいの？」[w]「・・・ああ[c:00cf:0800]・・・[c:00cf:0200]彼も・・・もういないからな・・・」[p]",
-  "en": "\"Don't you have to stick to Fukuoka-kun anymore?\"[w]\"...Yeah, well[c:00cf:0800]...[c:00cf:0200] he's... not around anymore, either...\"[p]",
+  "en": "\"Don't you have to keep tabs on Fukuoka-kun anymore?\"[w]\"...Yeah, well[c:00cf:0800]...[c:00cf:0200] he's... not around anymore, either...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15720,7 +15720,7 @@
   ],
   "max": null,
   "jp": "しかし、これもファイルが壊れているせいか、[n]文字化けして読むことができなかった[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "But that file must have been corrupted, too, for the text was garbled, and I couldn't read it[c:00cf:0800]...[c:00cf:0200][p]",
+  "en": "But perhaps the file was corrupted. The text was garbled, and I couldn't read it[c:00cf:0800]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -15788,7 +15788,7 @@
   ],
   "max": null,
   "jp": "あのとき・・・先生が最後に託したファイル[c:00cf:0800]・・・[c:00cf:0200][n]それは今でも大切に保管してある。[w]いつの日か、あのファイルを読める日が来ることを[n]信じて[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "The file that the doctor... entrusted to me at the very end[c:00cf:0800]...[c:00cf:0200] I still keep it safe, even now.[w]Believing that someday, the day will come when I can read it[c:00cf:0800]...[c:00cf:0200][p]",
+  "en": "The file the doctor entrusted to me... at the very end[c:00cf:0800]...[c:00cf:0200] I still keep it safe.[w]I still believe that someday I'll be able to read it[c:00cf:0800]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -16060,7 +16060,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600]わからない[c:00cf:0800]・・・[c:00cf:0400]わからない[c:00cf:0800]・・・[c:00cf:0200]わからない・・・！[w]何もかも・・・私の常識の[rb:はんちゅう]範疇[/rb]から外れている。[p]",
-  "en": "[c:00cf:0600]It made no sense[c:00cf:0800]...[c:00cf:0400] No sense[c:00cf:0800]...[c:00cf:0200] None of it made sense...![w]All of it... was outside the bounds of my common sense.[p]",
+  "en": "[c:00cf:0600]I didn't know[c:00cf:0800]...[c:00cf:0400] I didn't know[c:00cf:0800]...[c:00cf:0200] I didn't know...![w]Everything... defied what I'd always taken for granted.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16077,7 +16077,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400][c:00d6:5f00]何が真実で、何が嘘なのか[c:00cf:0800]・・・・・・[n][c:00d6:3200][c:00cf:0200]残されたのは、虚無のような現実だけだった。[c:00cf:0200][wait:180][c:02bd:0000008064000000][wait:100]",
-  "en": "[c:00cf:0400][c:00d6:5f00]What was the truth, and what was a lie[c:00cf:0800]...[n][c:00d6:3200][c:00cf:0200]All that was left to me[n]was a reality like a void.[c:00cf:0200][wait:180][c:02bd:0000008064000000][wait:100]",
+  "en": "[c:00cf:0400][c:00d6:5f00]What was the truth, and what was a lie[c:00cf:0800]...[n][c:00d6:3200][c:00cf:0200]All I had left[n]was the emptiness of reality.[c:00cf:0200][wait:180][c:02bd:0000008064000000][wait:100]",
   "status": "translated",
   "notes": ""
  },
@@ -16383,7 +16383,7 @@
   ],
   "max": null,
   "jp": "何者かによって故意に消されてしまったのだ。[w]おそらくは高田先生と福岡くんも同じように・・・・・・[p]",
-  "en": "Someone had erased it on purpose.[w]And most likely, Dr. Takada and Fukuoka-kun in the same way...[p]",
+  "en": "Someone had deliberately erased it.[w]And most likely, they'd erased Dr. Takada and Fukuoka-kun, too...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16553,7 +16553,7 @@
   ],
   "max": null,
   "jp": "あのとき・・・先生が最後に託したメッセージ[c:00cf:0800]・・・[c:00cf:0200][n]それは今でも大切に保管してある。[w]いつの日か、あのファイルを読める日が来ることを[n]信じて[c:00cf:0800]・・・・・・[c:00cf:0200][p]",
-  "en": "The message that the doctor... entrusted to me at the very end[c:00cf:0800]...[c:00cf:0200] I still keep it safe, even now.[w]Believing that someday, the day will come when I can read that file[c:00cf:0800]...[c:00cf:0200][p]",
+  "en": "The message the doctor entrusted to me... at the very end[c:00cf:0800]...[c:00cf:0200] I still keep it safe.[w]I still believe that someday I'll be able to read that file[c:00cf:0800]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },

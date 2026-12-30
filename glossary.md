@@ -13,7 +13,7 @@ Names and terms that the sequel shares are the same in its glossary.
 
 ## Style rules
 - Plain ASCII, straight quotes. 「」 -> "...", 『』 -> '...', ・・・・・・ and ・・・ -> `...`, ─── -> `--`, ！？ -> `!?`, （） -> ( ), 《》 -> << >>. A comma or full stop goes inside a closing quote, single or double ('Saito.'). No space before a dash. The rating is "Class S", never "Rank S".
-- Every choice the player picks starts with a capital, also when it ends the sentence above it ("I--" / "Went up to the old portrait"): each is a button of its own (`tests/test_choices.py`).
+- Every choice the player picks starts with a capital, also when it ends the sentence above it ("I--" / "Went up to the old portrait"): each is a button of its own.
 - Voices, address forms and example lines: docs/style-reference.md. Twists that must not leak: docs/synopsis.md.
 
 ## Characters
@@ -206,7 +206,7 @@ Names and terms that the sequel shares are the same in its glossary.
 | 自己暗示 | autosuggestion | | | self-suggestion |
 | 獅子王 | Shishio | | the sword of Minamoto no Yorimasa | |
 | 走馬灯 | revolving lantern / flash | | "my life flashed before my eyes" where it is the idiom | |
-| 筋自動運動 | ideomotor effect / automatic muscle movement | | the database title: Ideomotor Effect | |
+| 筋自動運動 | ideomotor effect | | the database title: Ideomotor Effect | automatic muscle movement |
 | 自動書記 | automatic writing | | | |
 | 予知能力 | precognition | | | |
 | 逆行催眠 | regression hypnosis | | | |
@@ -255,7 +255,7 @@ Names and terms that the sequel shares are the same in its glossary.
 | キャトルミューティレーション | cattle mutilation | | | |
 | 臓器売買 | organ trafficking / organ trade | | | |
 | さとるくん | Satoru-kun | | | |
-| 忌み名 | true name / imina | | keyword "true name", running text "imina"; first time: "imina, a true name" | |
+| 忌み名 | imina / true name | | "imina" in the text, the keyword and the deductions; "true name" only in the database, which explains it ("True Names") | |
 | 言霊 | kotodama | | power of words | |
 | 電話ボックス | phone booth | | | |
 | 見ないで | Don't look / Don't you look / not look | | flyer, message and scream: "Don't look" | |
@@ -339,6 +339,20 @@ Names and terms that the sequel shares are the same in its glossary.
 | 天井裏 | attic | | | |
 | 肝試し | test of courage | | | |
 | 県警 | prefectural police | | | |
+| その他の危険 | Other Dangers | | chapter of the database | |
+| 渋谷のタケシくん像 | the Takeshi-kun of Shibuya statue | | | |
+| 幽体 | spirit body | | | |
+| 結句 | closing verse | | | |
+| 石川 | Ishikawa | | | |
+| 三田村 | Mitamura | | | |
+| 火の玉 | fireball / ball of fire | | | |
+| 丑寅のもの | what comes from the northeast | | | |
+| 水戸光圀 | Mito Mitsukuni | | "Lord Mito Mitsukuni" | |
+| 凝視法 | eye fixation | | | |
+| 副院長 | deputy director | | | |
+| 日蓮宗 | Nichiren school | | | |
+| 神仏混淆 | mingling of Shinto and Buddhism / Fusion of Shinto and Buddhism | | the database title: The Fusion of Shinto and Buddhism (神仏習合) | |
+| ターボばばあ | Turbo Granny | | also "100-Kilometer Granny"; the school's ones are Hags | Turbo Hag |
 
 ## Phrasing (from play)
 
@@ -348,15 +362,15 @@ Names and terms that the sequel shares are the same in its glossary.
 ## Decisions from earlier batches
 - 【検証１】 is "Deduction 1". 『…』の正体は in a deduction: "Who is '...' really?".
 - The Kokkuri-san board is English in the game's pictures (A to Z, 0 to 9, Yes, No, Man, Woman): 'the letters from A to Z'.
-- Added-to-database banners (`logic_slot`, 167 px): "Added: <title>"; a title too wide is cut at a word with "...". Where dropping "The" or a shorter name says it whole, that is used instead: "HQ and Precincts", "School's Seven Wonders", "Hour-of-the-Ox Curse", "Golden Nine-Tailed Fox", and "Police Headquarters" (cut, it would read like the entry "Metropolitan Police").
+- Added-to-database banners (`logic_slot`): "Added: <title>" with the entry's full title, word for word. The box is widened to 444 px for them (docs/decisions.md D11), so nothing is cut or shortened as on the DS. The one exception is "Added: This Time...", cut in Japanese too: the full title gives the story's last line away.
 - Suimei's 研究室 is his "office"; heartbeat ドクン is "Ba-dump."; Sasaki's 勝手にしろ is "Do what you like."
 - 噂のバラマキ装置 (ep2, ep3): "machine that spreads rumors".
-- 十字ボタン is "+Control Pad". 人物パネル is "character panel", キーワードスロット "keyword slot".
+- 人物パネル is "character panel", キーワードスロット "keyword slot".
 - An emergency number (119, 110) stays a number.
 - Indou introduces herself in the words of `docs/style-reference.md`: "Name's Ranko Indou. 'In' like the character for a
   doggy, 'dou' like the kid in Shuten-doji. 'Indou.' Rank's Inspector."
 - 奥さん to Yukari is "ma'am"; she objects to the word. The keyword 鬼 draws "oni" (it was "demon" at first), as the text around it says.
 - 隣のおばちゃん (Yusuke's name for Satoko Anzai) is "Auntie": the narrator uses it as a clue in ep2:98a30.
 - Ochiai calls doctors "Doc" and Atsufumi "kiddo"; Atsufumi calls him "mister". Miki's 羽黒さん / 薫さん stay apart.
-- 素材 (Takada) is 'material'. 忌み名 in the text is "imina", its keyword draws "true name"; 本当の名前 is "real name".
+- 素材 (Takada) is 'material'. 本当の名前 is "real name", never "true name" or "imina": the difference is a clue.
 - A clear slip in a database entry (a wrong year, a miswritten title) is put right; an odd opinion or claim stays.

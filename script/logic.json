@@ -9571,7 +9571,7 @@
   ],
   "max": 45,
   "jp": "忌み名を使って殺害した",
-  "en": "Used the true name to murder",
+  "en": "Used the imina to murder",
   "status": "translated",
   "notes": ""
  },
@@ -9590,7 +9590,7 @@
   ],
   "max": 45,
   "jp": "忌み名を使って視線を送った",
-  "en": "Used the true name to send the gaze",
+  "en": "Used the imina to send the gaze",
   "status": "translated",
   "notes": ""
  },
@@ -9609,7 +9609,7 @@
   ],
   "max": 45,
   "jp": "忌み名を使って遺体を盗んだ",
-  "en": "Used the true name to steal the body",
+  "en": "Used the imina to steal the body",
   "status": "translated",
   "notes": ""
  },
@@ -9628,7 +9628,7 @@
   ],
   "max": 45,
   "jp": "忌み名は東子",
-  "en": "The true name is Toko",
+  "en": "The imina is Toko",
   "status": "translated",
   "notes": ""
  },
@@ -9647,7 +9647,7 @@
   ],
   "max": 45,
   "jp": "忌み名は佳都子",
-  "en": "The true name is Katsuko",
+  "en": "The imina is Katsuko",
   "status": "translated",
   "notes": ""
  },
@@ -9856,7 +9856,7 @@
   ],
   "max": 45,
   "jp": "忌み名を使って殺害した",
-  "en": "Used the true name to murder",
+  "en": "Used the imina to murder",
   "status": "translated",
   "notes": ""
  },
@@ -9875,7 +9875,7 @@
   ],
   "max": 45,
   "jp": "忌み名を使って視線を送った",
-  "en": "Used the true name to send the gaze",
+  "en": "Used the imina to send the gaze",
   "status": "translated",
   "notes": ""
  },
@@ -9894,7 +9894,7 @@
   ],
   "max": 45,
   "jp": "忌み名は東子",
-  "en": "The true name is Toko",
+  "en": "The imina is Toko",
   "status": "translated",
   "notes": ""
  },
@@ -9913,7 +9913,7 @@
   ],
   "max": 45,
   "jp": "忌み名は佳都子",
-  "en": "The true name is Katsuko",
+  "en": "The imina is Katsuko",
   "status": "translated",
   "notes": ""
  },
@@ -9951,7 +9951,7 @@
   ],
   "max": 45,
   "jp": "さとるくんは電話ボックスで忌み名を収集",
-  "en": "Satoru-kun gets true names: phone booth",
+  "en": "Satoru-kun collects imina: phone booth",
   "status": "translated",
   "notes": ""
  },
@@ -9970,7 +9970,7 @@
   ],
   "max": 45,
   "jp": "さとるくんは未来の情報で忌み名を収集",
-  "en": "Satoru-kun gets true names: future info",
+  "en": "Satoru-kun collects imina: future info",
   "status": "translated",
   "notes": ""
  },
@@ -9989,7 +9989,7 @@
   ],
   "max": 45,
   "jp": "さとるくんは留守番電話で忌み名を収集",
-  "en": "Satoru-kun gets true names: answering machine",
+  "en": "Satoru-kun collects imina: answering machine",
   "status": "translated",
   "notes": ""
  },
@@ -10008,7 +10008,7 @@
   ],
   "max": 45,
   "jp": "さとるくんは連絡網で忌み名を収集",
-  "en": "Satoru-kun gets true names: contact list",
+  "en": "Satoru-kun collects imina: contact list",
   "status": "translated",
   "notes": ""
  },
@@ -10084,7 +10084,7 @@
   ],
   "max": 45,
   "jp": "さとるくんは父さんの忌み名だ",
-  "en": "Satoru-kun is Dad's true name",
+  "en": "Satoru-kun is Dad's imina",
   "status": "translated",
   "notes": ""
  },

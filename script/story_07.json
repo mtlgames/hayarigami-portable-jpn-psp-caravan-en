@@ -182,7 +182,7 @@
   ],
   "max": null,
   "jp": "隣には、楽しそうな顔をした先輩・・・・・・[n][var:6910]先輩がいる。[p]",
-  "en": "Next to me, looking like she was having a grand old time, stood my senior... [var:6910].[p]",
+  "en": "Next to me, looking like she was having a grand old time, stood my senior... [var:6910]-senpai.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -437,7 +437,7 @@
   ],
   "max": null,
   "jp": "先輩が前置きもなく聞いてくる。[w]「いえ、初耳ですけど・・・・・・それに食事中に・・・・・・」[p]",
-  "en": "Senpai got straight to it, without so much as a hello.[w]\"No, that's a new one on me... And, um, we're kind of eating here...\"[p]",
+  "en": "Senpai got straight to the point.[w]\"No, that's a new one on me... And, um, we're kind of eating here...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -709,7 +709,7 @@
   ],
   "max": null,
   "jp": "これからも、ずっと・・・・・・[p]",
-  "en": "From now on, too... always...[p]",
+  "en": "And she always will be...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -879,7 +879,7 @@
   ],
   "max": null,
   "jp": "ただ、ときたま[n]「そんなことに首を突っ込まなくても・・・・・・」[n]と思うときはあるけどね。[p]",
-  "en": "Though I'll admit that every so often I do think,[n]\"Did you really have to stick your nose into that...?\"[p]",
+  "en": "Though I'll admit there were times when I'd think,[n]\"Did you really have to stick your nose into that...?\"[n]Just once in a while, mind you.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1236,7 +1236,7 @@
   ],
   "max": null,
   "jp": "[c:01f7:8080808014000000][wait:20]「もちろん！ 私が何の証拠もなく動く女だと思うか？[n]ちゃーんと根拠があるんだよ」[p]",
-  "en": "[c:01f7:8080808014000000][wait:20]\"Of course! You think I'm the kind of woman who makes a move without any proof? I've got solid grounds for this.\"[p]",
+  "en": "[c:01f7:8080808014000000][wait:20]\"Of course! You think I'd go charging in without any proof? I've got it right here!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1287,7 +1287,7 @@
   ],
   "max": null,
   "jp": "「えーと、[n]市内の[rb:いぬやま]狗山[/rb]女学校にて女生徒が『神隠し』・・・・・・？」[n]こっちはデカデカと大見出しの記事になっている。[p]",
-  "en": "\"Let's see... 'Girl student of Inuyama Girls' School in the city spirited away'...?\"[n]This one was a big article under a great big headline.[p]",
+  "en": "\"Let's see... 'Student at Local Inuyama Girls' School Spirited Away'...?\"[n]This one was a big article under a great big headline.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1372,7 +1372,7 @@
   ],
   "max": null,
   "jp": "当時、事件は『神隠し』と言われていたんだ。[w]新聞での扱いは、科学教師の記事は小さいけど、[n]女生徒の記事は大きく扱われている。[p]",
-  "en": "At the time, people said the two had been 'spirited away.'[w]In the newspapers, the article on the science teacher was small, while the one on the girl student was given a lot of space.[p]",
+  "en": "Back then, people called it a 'spiriting away.'[w]The papers gave the science teacher's story very little space, but the girl's story got a big headline.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1831,7 +1831,7 @@
   ],
   "max": null,
   "jp": "当時、事件は『神隠し』と言われていたんだ。[w]新聞での扱いは、科学教師の記事は小さいけど、[n]女生徒の記事は大きく扱われている。[p]",
-  "en": "At the time, people said the two had been 'spirited away.'[w]In the newspapers, the article on the science teacher was small, while the one on the girl student was given a lot of space.[p]",
+  "en": "Back then, people called it a 'spiriting away.'[w]The papers gave the science teacher's story very little space, but the girl's story got a big headline.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2222,7 +2222,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00017608][slot:2251c4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「・・・・・・え？」[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000500]「[var:6f10][c:00cb][c:006a:00017608][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007608][c:006b]が怒っていらっしゃるぞ！[n]そのお怒り、身をもって知るがいいわ！！」[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
-  "en": "[c:006a:00017608][slot:2251c4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"...Huh?\"[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000500]\"[var:6f10][c:00cb][c:006a:00017608][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007608][c:006b] is angry! You'll learn his wrath with your own flesh and bone!!\"[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
+  "en": "[c:006a:00017608][slot:2251c4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"...Huh?\"[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000500]\"[var:6f10][c:00cb][c:006a:00017608][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007608][c:006b] is angry! May you feel his wrath in your very bones!!\"[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
   "status": "translated",
   "notes": ""
  },
@@ -2443,7 +2443,7 @@
   ],
   "max": null,
   "jp": "「君たちも冬休みだからと言ってハメを外さないように[n]しなさいね」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000][wait:20]「はい！ その辺のことには自信があります」[p]",
-  "en": "\"Now, it may be winter vacation, but don't get carried away, girls.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000][wait:20]\"Yes, sir! That's one thing you can trust us on!\"[p]",
+  "en": "\"Now, it may be winter vacation, but don't get carried away, girls.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000][wait:20]\"Yes, sir! We're real pros at that!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3888,7 +3888,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・え？」[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000500]「天狗様が怒っていらっしゃるぞ！[n]そのお怒り、身をもって知るがいいわ！！」[p]",
-  "en": "\"...Huh?\"[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000500]\"Lord Tengu is angry! You'll learn his wrath with your own flesh and bone!!\"[p]",
+  "en": "\"...Huh?\"[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000500]\"Lord Tengu is angry! May you feel his wrath in your very bones!!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4092,7 +4092,7 @@
   ],
   "max": null,
   "jp": "「君たちも冬休みだからと言ってハメを外さないように[n]しなさいね」[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000]「はい！ その辺のことには自信があります」[p]",
-  "en": "\"Now, it may be winter vacation, but don't get carried away, girls.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000]\"Yes, sir! That's one thing you can trust us on!\"[p]",
+  "en": "\"Now, it may be winter vacation, but don't get carried away, girls.\"[w][c:01f7:0000000014000300][wait:20][c:01f7:8080808014000000]\"Yes, sir! We're real pros at that!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4364,7 +4364,7 @@
   ],
   "max": null,
   "jp": "薫は真っ直ぐ前を向いたまま言った。[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000200][wait:20]「では、続けますね。その昔、今から４０年近く前・・・・・・」[p]",
-  "en": "Kaoru said, looking straight ahead.[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000200][wait:20]\"Then I'll continue. Once upon a time, nearly forty years ago...\"[p]",
+  "en": "Kaoru kept her eyes straight ahead as she spoke.[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000200][wait:20]\"Then I'll continue,\" Miki said. \"Once upon a time, nearly forty years ago...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5996,7 +5996,7 @@
   ],
   "max": null,
   "jp": "ようやく私たちは、今は誰も使っていない、[n]第２科学準備室にたどり着いた。[p]",
-  "en": "At last we reached Science Prep Room 2, which nobody used anymore.[p]",
+  "en": "So here we were at last, outside Science Prep Room 2. Nobody used it anymore.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -6540,7 +6540,7 @@
   ],
   "max": null,
   "jp": "え？ そこで舐めるか、普通・・・・・・？[w]「・・・・・・そして血を舐めたＡくんは思わずこう漏らした！」[p]",
-  "en": "Huh? Who in their right mind would lick it...?[w]\"...And having licked the blood, A-kun couldn't help but let these words slip out!\"[p]",
+  "en": "Huh? Who in their right mind would lick it...?[w]\"...And the second A-kun tasted that blood, he just blurted it out!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -6659,7 +6659,7 @@
   ],
   "max": null,
   "jp": "ようやく私たちは、今は誰も使っていない、[n]第２科学準備室にたどり着いた。[p]",
-  "en": "At last we reached Science Prep Room 2, which nobody used anymore.[p]",
+  "en": "So here we were at last, outside Science Prep Room 2. Nobody used it anymore.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7373,7 +7373,7 @@
   ],
   "max": null,
   "jp": "ダメだ。[w]混乱する自らの意志を抑えられない。[w]今にも・・・・・・叫び出しそうだ・・・・・・[p]",
-  "en": "It was no good.[w]I couldn't keep my panicking mind under control.[w]I felt like I was going to scream... any second now...[p]",
+  "en": "It was no good.[w]I was panicking, and I couldn't stop.[w]Any second now... I was going to scream...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7594,7 +7594,7 @@
   ],
   "max": null,
   "jp": "ミキか先輩か・・・・・・薫が弾いているという、[n]淡い期待を胸に込めて・・・・・・[p]",
-  "en": "With the faint hope in my heart that it was Miki or Senpai... or Kaoru playing...[p]",
+  "en": "I was still hoping, just a little, that it was Miki or Senpai... or Kaoru playing...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7951,7 +7951,7 @@
   ],
   "max": null,
   "jp": "「いえ、結構です。もう、お腹いっぱいです」[w]私は強くお断りした。[p]",
-  "en": "\"No, thank you. I've had more than enough.\"[w]I turned her down, very firmly.[p]",
+  "en": "\"No, thank you. I've had my fill.\"[w]I turned her down, very firmly.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10110,7 +10110,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00017e08][slot:237d2c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:0193:0000000020030100]・・・・・・意識が薄れていくのがわかる・・・・・・[w]走馬灯[c:00cb][c:006a:00017e08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007e08][c:006b]は見えないから・・・・・・[n]死ぬわけじゃないのかな・・・・・・？[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
-  "en": "[c:006a:00017e08][slot:237d2c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:0193:0000000020030100]...I could feel myself losing consciousness...[w]I didn't see my life going by like a revolving lantern[c:00cb][c:006a:00017e08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007e08][c:006b], so... maybe I wasn't dying...?[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
+  "en": "[c:006a:00017e08][slot:237d2c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:0193:0000000020030100]...I could feel myself blacking out...[w]My life wasn't flashing before my eyes like the pictures on a revolving lantern[c:00cb][c:006a:00017e08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007e08][c:006b], so... maybe I wasn't dying...?[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
   "status": "translated",
   "notes": ""
  },
@@ -10416,7 +10416,7 @@
   ],
   "max": null,
   "jp": "天狗なんて・・・本当にいるわけないのに・・・[w]でも、それが実在しているかのように思えてしまうのは、[n]きっとこの異常な状況ゆえの事なのだろう。[p]",
-  "en": "There was no such thing... as a tengu...[w]And yet I was beginning to feel as though it really did exist. No doubt it was because of the bizarre situation I was in.[p]",
+  "en": "There was no such thing as a tengu... right?[w]But I was actually starting to believe in them. All this weird stuff was really getting to me.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10756,7 +10756,7 @@
   ],
   "max": null,
   "jp": "ここに・・・ホルマリン漬けがあるのか・・・・・・？[p][c:0392:6b0180800000]",
-  "en": "Was the girl in formalin... in here...?[p][c:0392:6b0180800000]",
+  "en": "Was the Girl in Formalin... in here...?[p][c:0392:6b0180800000]",
   "status": "translated",
   "notes": ""
  },
@@ -10875,7 +10875,7 @@
   ],
   "max": null,
   "jp": "「４人でやれば・・・何とかなりそうですよ」[w]意外にも薫が積極案を口にする。[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000000][wait:20]「おし！ やってみるか！」[w]先輩が腕まくりの真似をして棚に近づく。[p]",
-  "en": "\"If the four of us do it together... I think we can manage...\"[w]It was Kaoru, of all people, who came out in favor of trying.[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000000][wait:20]\"Okay! Let's give it a shot!\"[w]Senpai made as if to roll up her sleeves and walked up to the shelves.[p]",
+  "en": "\"If the four of us do it together... I think we can manage...\"[w]Kaoru, of all people, was the one suggesting we give it a try.[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014000000][wait:20]\"Okay! Let's give it a shot!\"[w]Senpai made as if to roll up her sleeves and walked up to the shelves.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10926,7 +10926,7 @@
   ],
   "max": null,
   "jp": "「いくぞ！ せ㊤㊥㊥㊦のっ！！！」[w][c:0392:2b0280800000][c:0393:2b020a000000]「動いた！」[p]",
-  "en": "\"Here we go! One, two, threeee!!!\"[w][c:0392:2b0280800000][c:0393:2b020a000000]\"It moved!\"[p]",
+  "en": "\"Here we go! One, two, threeee!!!\"[w][c:0392:2b0280800000][c:0393:2b020a000000]\"They moved!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11147,7 +11147,7 @@
   ],
   "max": null,
   "jp": "「そうだな。この生徒、多々良家の娘だったんだな・・・・・・」[n][p]",
-  "en": "\"Yeah. So this student was a daughter of the Tatara family...\"[p]",
+  "en": "\"Yeah. So this student was a daughter of the Tatara family...\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -11215,7 +11215,7 @@
   ],
   "max": null,
   "jp": "たまたま愛した相手が教師であり、生徒だっただけだ。[w]それは不幸としか言いようがないだろう。[w]何だか・・・本当にかわいそう・・・[p]",
-  "en": "The one they loved simply happened to be a teacher, and a student.[w]You couldn't call it anything but misfortune.[w]I felt... really sorry for them...[p]",
+  "en": "She just happened to fall for her teacher, and he just happened to fall for his student.[w]How unlucky could two people get?[w]I felt... so sorry for them both...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11827,7 +11827,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600]それは私のぼやけた視界に[c:00cf:0800]・・・[c:00cf:0600]入ってきた。[p]",
-  "en": "[c:00cf:0600]Into my blurred field of vision[c:00cf:0800]...[c:00cf:0600] it came.[p]",
+  "en": "[c:00cf:0600]Through the blur, I could see it[c:00cf:0800]...[c:00cf:0600] coming into view.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -12626,7 +12626,7 @@
   ],
   "max": null,
   "jp": "その・・・私にしがみついているモノは・・・手足を絡めてきて[n]・・・私は完全に身体の自由を奪われた・・・。[p]",
-  "en": "The thing... clinging to me... wrapped its arms and legs around me... and I completely lost the freedom to move...[p]",
+  "en": "The thing... clinging to me... wrapped its arms and legs around me... I couldn't move a muscle...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -12643,7 +12643,7 @@
   ],
   "max": null,
   "jp": "辺りは真っ暗で・・・何も見えない。[w]その・・・後ろにいるモノが何なのか・・・[n]それも・・・全くわからない。[p]",
-  "en": "It was pitch dark all around... I couldn't see a thing.[w]That thing... behind me... What it was... I had no idea of that, either.[p]",
+  "en": "It was pitch dark... I couldn't see a thing.[w]And that thing... on my back... I had no idea... what it was...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -13442,7 +13442,7 @@
   ],
   "max": null,
   "jp": "その・・・私にしがみついているモノは・・・手足を絡めてきて[n]・・・私は完全に身体の自由を奪われた・・・。[p]",
-  "en": "The thing... clinging to me... wrapped its arms and legs around me... and I completely lost the freedom to move...[p]",
+  "en": "The thing... clinging to me... wrapped its arms and legs around me... I couldn't move a muscle...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -13459,7 +13459,7 @@
   ],
   "max": null,
   "jp": "辺りは真っ暗で・・・何も見えない。[w]その・・・後ろにいるモノが何なのか・・・[n]それも・・・全くわからない。[p]",
-  "en": "It was pitch dark all around... I couldn't see a thing.[w]That thing... behind me... What it was... I had no idea of that, either.[p]",
+  "en": "It was pitch dark... I couldn't see a thing.[w]And that thing... on my back... I had no idea... what it was...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -13884,7 +13884,7 @@
   ],
   "max": null,
   "jp": "「あの・・・どうして私は助かったんです？」[w]「多々良のおばあちゃんがね・・・発見してくれたのよ。[n]感謝なさいね」[p]",
-  "en": "\"Um... How is it that I was saved?\"[w]\"Old Granny Tatara... She's the one who found you. You be sure to thank her.\"[p]",
+  "en": "\"Um... How did I make it out alive?\"[w]\"Old Granny Tatara... She's the one who found you. You be sure to thank her.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14173,7 +14173,7 @@
   ],
   "max": null,
   "jp": "「神隠しじゃ！ 天狗様の祠になんて行ったから・・・[n]神隠しに遭ったんじゃ！！」[w]「お婆さん・・・・・・」[p]",
-  "en": "\"They've been spirited away! They would go to Lord Tengu's shrine... and so they were spirited away!!\"[w]\"Ma'am...\"[p]",
+  "en": "\"They've been spirited away! It's because they went to Lord Tengu's Shrine... That's why they've been spirited away!!\"[w]\"Ma'am...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15227,7 +15227,7 @@
   ],
   "max": null,
   "jp": "「あたた・・・飛び上がったら足[rb:くじ]挫[/rb]いちゃいました」[w]ミキは足首をさすりながら言う。[w]踏んだり蹴ったりだな、ミキ・・・・・・[p]",
-  "en": "\"Ow, ow... I twisted my foot when I jumped up,\"[w]said Miki, rubbing her ankle.[w]When it rains, it pours, huh, Miki...?[p]",
+  "en": "\"Ow, ow... I twisted my ankle when I jumped up,\"[w]said Miki, rubbing her ankle.[w]When it rains, it pours, huh, Miki...?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15992,7 +15992,7 @@
   ],
   "max": null,
   "jp": "「あたた・・・飛び上がったら足[rb:くじ]挫[/rb]いちゃいました」[w]ミキは足首をさすりながら言う。[w]踏んだり蹴ったりだな、ミキ・・・・・・[p]",
-  "en": "\"Ow, ow... I twisted my foot when I jumped up,\"[w]said Miki, rubbing her ankle.[w]When it rains, it pours, huh, Miki...?[p]",
+  "en": "\"Ow, ow... I twisted my ankle when I jumped up,\"[w]said Miki, rubbing her ankle.[w]When it rains, it pours, huh, Miki...?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16315,7 +16315,7 @@
   ],
   "max": null,
   "jp": "ああ。どうしても一人で行かなきゃいけない[n]状況になってしまった・・・[w]正直言って心細い・・・・・・[p]",
-  "en": "Oh, boy. Now I was stuck with going alone, whether I liked it or not...[w]To be honest, I felt awfully forlorn...[p]",
+  "en": "Oh, great. Now I was stuck going alone, whether I liked it or not...[w]Honestly, I was scared to go by myself...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -17165,7 +17165,7 @@
   ],
   "max": null,
   "jp": "ああ。どうしても一人で行かなきゃいけない[n]状況になってしまった・・・[w]正直言って心細い・・・・・・[p]",
-  "en": "Oh, boy. Now I was stuck with going alone, whether I liked it or not...[w]To be honest, I felt awfully forlorn...[p]",
+  "en": "Oh, great. Now I was stuck going alone, whether I liked it or not...[w]Honestly, I was scared to go by myself...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -18219,7 +18219,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00017e08][slot:248e48][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:0193:0000000020030100]・・・・・・意識が薄れていくのがわかる・・・・・・[w]走馬灯[c:00cb][c:006a:00017e08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007e08][c:006b]は見えないから・・・・・・[n]死ぬわけじゃないのかな・・・・・・？[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
-  "en": "[c:006a:00017e08][slot:248e48][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:0193:0000000020030100]...I could feel myself losing consciousness...[w]I didn't see my life going by like a revolving lantern[c:00cb][c:006a:00017e08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007e08][c:006b], so... maybe I wasn't dying...?[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
+  "en": "[c:006a:00017e08][slot:248e48][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b][c:0193:0000000020030100]...I could feel myself blacking out...[w]My life wasn't flashing before my eyes like the pictures on a revolving lantern[c:00cb][c:006a:00017e08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01007e08][c:006b], so... maybe I wasn't dying...?[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
   "status": "translated",
   "notes": ""
  },
@@ -18525,7 +18525,7 @@
   ],
   "max": null,
   "jp": "天狗なんて・・・本当にいるわけないのに・・・[w]でも、それが実在しているかのように思えてしまうのは、[n]きっとこの異常な状況ゆえの事なのだろう。[p]",
-  "en": "There was no such thing... as a tengu...[w]And yet I was beginning to feel as though it really did exist. No doubt it was because of the bizarre situation I was in.[p]",
+  "en": "There was no such thing as a tengu... right?[w]But I was actually starting to believe in them. All this weird stuff was really getting to me.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -19052,7 +19052,7 @@
   ],
   "max": null,
   "jp": "さすがに羽黒家の薫に聞くのは、はばかられるけど、[n]ミキに聞けば、村の歴史がわかるかもしれない・・・[p]",
-  "en": "I could hardly ask Kaoru, being a Haguro herself. But if I asked Miki, I might learn the history of the village...[p]",
+  "en": "Kaoru was a Haguro herself, so I couldn't exactly ask her. But if I asked Miki, I might learn about the village's history...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -19239,7 +19239,7 @@
   ],
   "max": null,
   "jp": "ちょっとヌメヌメしてる・・・何なの、これ・・・！？[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]ねぇ、先輩のイタズラでしょう？[c:006a:01008513][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]ねぇ、誰？ 誰なの？[c:006a:01008613][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "It was kind of slimy... What was this thing...!?[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Hey, this is your prank, right, Senpai?[c:006a:01008513][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Hey, who is it? Who are you?[c:006a:01008613][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "It was kind of slimy... What was this thing...!?[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Hey, this is one of your pranks, right, Senpai?[c:006a:01008513][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Hey, who is it? Who are you?[c:006a:01008613][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -19817,7 +19817,7 @@
   ],
   "max": null,
   "jp": "わかんないけど・・・[n]このままじゃ、マズい気がする・・・・・・[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]思い切り振りほどく[c:006a:01008713][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]様子を見てみよう[c:006a:01008813][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "I didn't really know, but... I had a feeling this was going to end badly...[n][n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Shake it off as hard as I can[c:006a:01008713][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Wait and see what happens[c:006a:01008813][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "I didn't really know, but... I had a feeling this was going to end badly...[n][c:0515:4a1f000000000000000000000000000000000000][c:0516][c:0515:521f000009000000000000000000000000000000][c:0516][wait:60][c:0066][c:00d6:4800][choice:0000000000000000]Shake it off as hard as I can[c:006a:01008713][c:00d9:0e00][c:006b][/choice][c:00d6:4800][choice:0000000000000000]Wait and see what happens[c:006a:01008813][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -20072,7 +20072,7 @@
   ],
   "max": null,
   "jp": "「そんな怒るなよ～、なぁ、いいじゃんか～」[w]「知りません！」[w]「なぁ、行こうぜ！ さっきのことは水に流してさぁ」[p]",
-  "en": "\"Aw, don't be mad. C'mon, please?\"[w]\"Not my problem!\"[w]\"C'mon, let's go! Forget about before, it's all water under the bridge!\"[p]",
+  "en": "\"Aw, don't be mad. C'mon, please?\"[w]\"Not my problem!\"[w]\"C'mon, let's go! Can't we just flush that whole thing away?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -20191,7 +20191,7 @@
   ],
   "max": null,
   "jp": "先輩は懐中電灯を放り投げる。[w]もう、我が道の人だなぁ、先輩は。[w]「わかりました・・・待ってますよ・・・」[p]",
-  "en": "Senpai tossed me the flashlight.[w]Honestly, she really does go her own way, that one.[w]\"All right... I'll be waiting...\"[p]",
+  "en": "Senpai tossed me the flashlight.[w]Honestly, Senpai just does whatever she wants, doesn't she?[w]\"All right... I'll be waiting...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -21058,7 +21058,7 @@
   ],
   "max": null,
   "jp": "天狗なんて・・・本当にいるわけないのに・・・[w]でも、それが実在しているかのように思えてしまうのは、[n]きっとこの異常な状況ゆえの事なのだろう。[p]",
-  "en": "There was no such thing... as a tengu...[w]And yet I was beginning to feel as though it really did exist. No doubt it was because of the bizarre situation I was in.[p]",
+  "en": "There was no such thing as a tengu... right?[w]But I was actually starting to believe in them. All this weird stuff was really getting to me.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -22809,7 +22809,7 @@
   ],
   "max": null,
   "jp": "そして・・・ブレザーの束縛から解放されたアイツは・・・[w]ゆっくりと・・・ゆっくりとこちらに近づいて・・・[w]そして・・・私の身体に・・・[p]",
-  "en": "And then... now that it was free of the blazer, the thing...[w]slowly... ever so slowly, came closer...[w]and then... over my body...[p]",
+  "en": "And then... the thing worked itself free of my blazer...[w]Slowly... ever so slowly, it came closer...[w]And then... it...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -22826,7 +22826,7 @@
   ],
   "max": null,
   "jp": "覆い被さった・・・[p]",
-  "en": "it draped itself...[p]",
+  "en": "dropped down on top of me...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -23030,7 +23030,7 @@
   ],
   "max": null,
   "jp": "少しずつ暗闇に目が慣れてきて、[n]動かない親友の全体像がボンヤリと浮かび上がる。[p]",
-  "en": "Little by little my eyes got used to the dark, and the whole shape of my best friend, lying still, came hazily into view.[p]",
+  "en": "Little by little, my eyes adjusted to the dark, and I could just make out my best friend's motionless figure.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -23081,7 +23081,7 @@
   ],
   "max": null,
   "jp": "身体に触れてみると、[n]生者のものとは明らかに違う冷たさを感じる。[p]",
-  "en": "When I touched her body, I felt a coldness that clearly wasn't that of a living person.[p]",
+  "en": "The second I touched her, I felt how cold she was. Nobody alive could be that cold.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -23846,7 +23846,7 @@
   ],
   "max": null,
   "jp": "まさか生きていた！ なんていうのは・・・[n]希望的観測だろうか・・・・・・[p]",
-  "en": "Don't tell me she was alive! Or was that... just wishful thinking...?[p]",
+  "en": "Could she actually be alive!? Or was that... just wishful thinking...?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -25699,7 +25699,7 @@
   ],
   "max": null,
   "jp": "その身体の中に取り込まれていった・・・・・・[p]",
-  "en": "was taken inside that body...[p]",
+  "en": "was being drawn into its body...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -26583,7 +26583,7 @@
   ],
   "max": null,
   "jp": "「・・・それはですね・・・」[w]ミキは薫のほうへ目をやる。[w]薫が羽黒家の人間だという事を気にしているのだろう。[p]",
-  "en": "\"...Well, you see...\"[w]Miki glanced over at Kaoru.[w]It must have bothered her that Kaoru was one of the Haguros.[p]",
+  "en": "\"...Well, you see...\"[w]Miki glanced over at Kaoru.[w]She was probably wondering whether to say all this in front of Kaoru. After all, Kaoru was a Haguro herself.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27093,7 +27093,7 @@
   ],
   "max": null,
   "jp": "これは・・・・・・[w]このまま外へ出られるはず・・・・・・[p]",
-  "en": "This was...[w]We should be able to get outside through here...[p]",
+  "en": "This was...[w]I should be able to get outside through here...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27161,7 +27161,7 @@
   ],
   "max": null,
   "jp": "[c:0393:900332000808][c:0388:0f008000]「ええ・・・[n]当時、[rb:りゅうせい]隆盛[/rb]の極みに登り詰めていた多々良家でしたが・・・[n]さっきも話したように『神隠し』の噂によって没落しました・・・」[n][p]",
-  "en": "[c:0393:900332000808][c:0388:0f008000]\"Yes... Back then, the Tatara family had climbed to the very height of its glory, but... as I told you before, the rumor of the 'spiriting away' ruined them...\"[p]",
+  "en": "[c:0393:900332000808][c:0388:0f008000]\"Yes... Back then, the Tatara family had climbed to the very height of its glory, but... as I told you before, the rumor of the 'spiriting away' ruined them...\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -27365,7 +27365,7 @@
   ],
   "max": null,
   "jp": "「・・・すでに駆け落ちをした二人には、[n]心を痛めつつも、どうすることもできなかった・・・」[p]",
-  "en": "\"...With the two of them already run off together, it must have pained the family terribly, but there was nothing they could do...\"[p]",
+  "en": "\"...And the two of them had already run off together... It must've broken their hearts, but there was nothing they could do...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27552,7 +27552,7 @@
   ],
   "max": null,
   "jp": "そう思うと・・・更に悔しい思いがした。[w]犯人が担いでいったに違いない。[n]どこへ向かっているのだろう？[p]",
-  "en": "The thought of it... made it hurt even more.[w]The culprit must have carried her off. Where were they headed?[p]",
+  "en": "The thought of it... made me even angrier.[w]The culprit must have carried her off. Where were they headed?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27773,7 +27773,7 @@
   ],
   "max": null,
   "jp": "「せ、先輩！」[w]「ゆ、ゆうが・・・だ・・・だすげで・・・・・・」[p]",
-  "en": "\"S-Senpai!\"[w]\"Y-Yuuga... H... Helb be...\"[p]",
+  "en": "\"S-Senpai!\"[w]\"Y-Yuuga... Hh... help me...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27807,7 +27807,7 @@
   ],
   "max": null,
   "jp": "「痛いよぉ・・・いだいよぉ・・・ゆうがぁ・・・・・・」[w]「せ、先輩・・・」[w]まさか・・・先輩まで・・・これが・・・神隠しだと言うの？[p]",
-  "en": "\"It hurts... Id hurds... Yuuga...\"[w]\"S-Senpai...\"[w]No... not Senpai, too... Was this... what being spirited away was?[p]",
+  "en": "\"It hurts... It huuurts... Yuugaaa...\"[w]\"S-Senpai...\"[w]No... not Senpai, too... Was this... what being spirited away was?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27926,7 +27926,7 @@
   ],
   "max": null,
   "jp": "「これに・・・・・・取り込まれたら・・・[n]全てが終わり・・・でず・・・[n]ゆうが・・・どにがぐ・・・早く逃げで・・・・・・」[p]",
-  "en": "\"If this... takes you in... it's all... over... Yuuga... Please, jusd... hurry and rud away...\"[p]",
+  "en": "\"If it... swallows you up... it's all... over... Yuuga... Just... hurry... run...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27943,7 +27943,7 @@
   ],
   "max": null,
   "jp": "「逃げてって言っても・・・・・・」[n]「早ぐ・・・逃げで・・・・・・・・・ください・・・」[p]",
-  "en": "\"You're telling me to run, but...\"[n]\"Hurry... Rud away... please...\"[p]",
+  "en": "\"You're telling me to run, but...\"[n]\"Hurry... R-run... please...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -27994,7 +27994,7 @@
   ],
   "max": null,
   "jp": "このまま・・・アイツに取り込まれるよりは・・・！[p]",
-  "en": "Anything was better... than being taken in by that thing...![p]",
+  "en": "Anything was better... than being swallowed up by that thing...![p]",
   "status": "translated",
   "notes": ""
  },
@@ -28232,7 +28232,7 @@
   ],
   "max": null,
   "jp": "これは・・・・・・[w]このまま外へ出られるはず・・・・・・[p]",
-  "en": "This was...[w]We should be able to get outside through here...[p]",
+  "en": "This was...[w]I should be able to get outside through here...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -28538,7 +28538,7 @@
   ],
   "max": null,
   "jp": "[c:01f7:0000000014000100][wait:20][c:01f7:8080808014000200]「本当ですか？ 一か八かだったんじゃ？」[w]「違うわよ！ 失礼な！」[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000100][wait:20]「・・・・・・ふふふ・・・・・・」[p]",
-  "en": "[c:01f7:0000000014000100][wait:20][c:01f7:8080808014000200]\"Really? Are you sure it wasn't all or nothing?\"[w]\"It was not! How rude!\"[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000100][wait:20]\"...Hee hee hee...\"[p]",
+  "en": "[c:01f7:0000000014000100][wait:20][c:01f7:8080808014000200]\"Really? Weren't you just winging it?\"[w]\"I was not! How rude!\"[w][c:01f7:0000000014000200][wait:20][c:01f7:8080808014000100][wait:20]\"...Hee hee hee...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -28980,7 +28980,7 @@
   ],
   "max": null,
   "jp": "これは・・・・・・[w]このまま外へ出られるはず・・・・・・[p]",
-  "en": "This was...[w]We should be able to get outside through here...[p]",
+  "en": "This was...[w]I should be able to get outside through here...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -29048,7 +29048,7 @@
   ],
   "max": null,
   "jp": "[c:0388:0f008000]「ええ・・・[n]当時、[rb:りゅうせい]隆盛[/rb]の極みに登り詰めていた多々良家でしたが・・・[n]さっきも話したように『神隠し』の噂によって没落しました・・・」[n][p]",
-  "en": "[c:0388:0f008000]\"Yes... Back then, the Tatara family had climbed to the very height of its glory, but... as I told you before, the rumor of the 'spiriting away' ruined them...\"[p]",
+  "en": "[c:0388:0f008000]\"Yes... Back then, the Tatara family had climbed to the very height of its glory, but... as I told you before, the rumor of the 'spiriting away' ruined them...\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -30102,7 +30102,7 @@
   ],
   "max": null,
   "jp": "やはり・・・彼女は実体を持たない性質の者・・・[n]幽霊なのだろうか？[p]",
-  "en": "So she really was... the kind of being that has no substance... a ghost?[p]",
+  "en": "So she really was... something without a solid body... a ghost?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -30850,7 +30850,7 @@
   ],
   "max": null,
   "jp": "ゆっくりと後ずさりするが、[n]その黒い影も徐々に近づいてくる。[w]大きな翼を広げて・・・[p]",
-  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]With its huge wings spread wide...[p]",
+  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]That huge wing spread wide...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -31445,7 +31445,7 @@
   ],
   "max": null,
   "jp": "ゆっくりと後ずさりするが、[n]その黒い影も徐々に近づいてくる。[w]大きな翼を広げて・・・[p]",
-  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]With its huge wings spread wide...[p]",
+  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]That huge wing spread wide...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -31989,7 +31989,7 @@
   ],
   "max": null,
   "jp": "ゆっくりと後ずさりするが、[n]その黒い影も徐々に近づいてくる。[w]大きな翼を広げて・・・[p]",
-  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]With its huge wings spread wide...[p]",
+  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]That huge wing spread wide...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -32686,7 +32686,7 @@
   ],
   "max": null,
   "jp": "「え！？ そうだったんですか？」[p]",
-  "en": "\"What!? Is that so?\"[p]",
+  "en": "\"What!? Really?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -33111,7 +33111,7 @@
   ],
   "max": null,
   "jp": "その後のみんなのことだけど、[n]先輩は結局、回復しないまま、今に至っている。[p]",
-  "en": "As for what happened to everybody afterward, Senpai never did recover, to this day.[p]",
+  "en": "As for what happened to everybody afterward... Senpai still hasn't recovered.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -33536,7 +33536,7 @@
   ],
   "max": null,
   "jp": "この話は先輩からもたらされたものだった。[w]最初に先輩は私を誘った・・・そして強引に・・・[p]",
-  "en": "This story had come from Senpai.[w]In the beginning, Senpai had invited me... and then, pushily...[p]",
+  "en": "This story had come from Senpai.[w]First, Senpai had asked me to come along... and then she'd practically dragged...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -33553,7 +33553,7 @@
   ],
   "max": null,
   "jp": "薫も・・・そして・・・ミキが話に乗ってきたとき、[n]先輩はあからさまに嫌そうな顔をした・・・[n][c:0066][c:00d6:3e00][choice:0000000000000000]それはミキが嫌いだから[c:006a:0100a813][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]それは計画が狂うから[c:006a:0100a913][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "Kaoru, too... And... when Miki had jumped at the story, Senpai had made an openly sour face...[n][c:0066][c:00d6:3e00][choice:0000000000000000]Because she disliked Miki[c:006a:0100a813][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]Because it would upset her plan[c:006a:0100a913][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "Kaoru along, too... And when Miki had jumped at the story, Senpai had looked downright annoyed...[n][c:0066][c:00d6:3e00][choice:0000000000000000]Because she disliked Miki[c:006a:0100a813][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]Because it would upset her plan[c:006a:0100a913][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -33706,7 +33706,7 @@
   ],
   "max": null,
   "jp": "それは計画が狂うからだろう・・・[w]ミキという計画外の人間が入り込む事で、先輩の思い描い[n]ていたシナリオは変更を[rb:よぎ]余儀[/rb]なくされた・・・[p]",
-  "en": "It must have been because it would upset her plan...[w]With Miki, a person who wasn't part of the plan, getting mixed up in it, Senpai had been forced to change the scenario she'd had in mind...[p]",
+  "en": "It must have been because it would upset her plan...[w]Senpai hadn't counted on Miki coming along. Now she'd been forced to rewrite the whole script...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -33995,7 +33995,7 @@
   ],
   "max": null,
   "jp": "もしかして、先生がどこかを通ってきたと[n]考えるのが間違っているのかも・・・・・・。[p]",
-  "en": "Maybe it was a mistake to think that he'd come through anywhere at all...[p]",
+  "en": "Maybe I'd been wrong to assume he'd taken any route at all...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -34114,7 +34114,7 @@
   ],
   "max": null,
   "jp": "先生がどこかを通ってきたと考えるから[n]おかしなことになるんだ・・・・・・。[p]",
-  "en": "It was thinking that he'd come through somewhere that made everything so strange...[p]",
+  "en": "What didn't make sense was assuming he'd come here from somewhere else...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -34675,7 +34675,7 @@
   ],
   "max": null,
   "jp": "「わ・・・・・・・・・私・・・・・・・・・？」[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014002800][wait:20]「そうだ、俺はお前に復讐してやろうと考え、[n]その計画を実行しようとした！」[p]",
-  "en": "\"M-Me...?\"[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014002800][wait:20]\"That's right. I made up my mind to get my revenge on you, and I was going to carry out my plan!\"[p]",
+  "en": "\"M-Me...?\"[w][c:01f7:0000000014000100][wait:20][c:01f7:8080808014002800][wait:20]\"That's right! I wanted revenge on you, and I was damn well going to get it!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -34828,7 +34828,7 @@
   ],
   "max": null,
   "jp": "「せ、先輩！？」[w][c:01f7:8080808014000000][wait:20]突如として天井裏から飛び降りてきたのは・・・先輩だった。[w]先生の背中に向かって・・・先輩の蹴りが・・・[p]",
-  "en": "\"S-Senpai!?\"[w][c:01f7:8080808014000000][wait:20]The person who'd suddenly come leaping down from the attic was... Senpai.[w]Right into Mr. Kosugi's back... went her kick...[p]",
+  "en": "\"S-Senpai!?\"[w][c:01f7:8080808014000000][wait:20]It was Senpai! She'd come flying down from the attic...[w]Her foot slammed straight into Mr. Kosugi's back...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -35015,7 +35015,7 @@
   ],
   "max": null,
   "jp": "「仕方ねぇだろ。罪を償わないわけには・・・いかないさ」[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]「・・・・・・・・・佐倉さん・・・・・・・・・」[p]",
-  "en": "\"Can't be helped, can it? I can't just... not pay for what I did.\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]\"...Sakura-san...\"[p]",
+  "en": "\"What choice do I have? I've gotta... pay for what I did.\"[w][c:01f7:0000000014000000][wait:20][c:01f7:8080808014000100][wait:20]\"...Sakura-san...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -35185,7 +35185,7 @@
   ],
   "max": null,
   "jp": "せっかく送り出してくれた先輩の気持ちを[n]台無しにしてしまいそうな気がして・・・・・・[p]",
-  "en": "Because I felt that if we did, we'd be spoiling what Senpai had done for us by sending us on our way...[p]",
+  "en": "I felt like turning back would mean throwing away everything Senpai had tried to do for us by sending us away...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -35763,7 +35763,7 @@
   ],
   "max": null,
   "jp": "「え！？ そうだったんですか？」[p]",
-  "en": "\"What!? Is that so?\"[p]",
+  "en": "\"What!? Really?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -35882,7 +35882,7 @@
   ],
   "max": null,
   "jp": "小杉先生の口から出た『復讐』という言葉・・・・・・[n]あれは薫が科学教師の娘だったから・・・・・・[p]",
-  "en": "The word 'revenge' that had come from Mr. Kosugi's mouth... That was because Kaoru was the science teacher's daughter...[p]",
+  "en": "So that was what Mr. Kosugi meant by 'revenge'... It was because Kaoru was the science teacher's daughter...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -36120,7 +36120,7 @@
   ],
   "max": null,
   "jp": "私もミキも黙って首を振っただけだった。[w]別に薫に怒る気なんて無い。[n]薫は何も悪くないんだから。[p]",
-  "en": "Miki and I both just shook our heads without a word.[w]I had no intention of being mad at Kaoru. She hadn't done anything wrong.[p]",
+  "en": "Miki and I both just shook our heads without a word.[w]How could I be mad at Kaoru? She hadn't done anything wrong.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -36307,7 +36307,7 @@
   ],
   "max": null,
   "jp": "その後のみんなのことだけど、[n]先輩は結局、回復しないまま、今に至っている。[p]",
-  "en": "As for what happened to everybody afterward, Senpai never did recover, to this day.[p]",
+  "en": "As for what happened to everybody afterward... Senpai still hasn't recovered.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -36885,7 +36885,7 @@
   ],
   "max": null,
   "jp": "「だとしたら、という仮定よ。あくまでね。[w]この辺じゃ、家の没落っていうのは[n]大変なことなんでしょ？」[p]",
-  "en": "\"If he were, I mean. It's only a hypothesis.[w]Around here, a family's downfall is a really big deal, right?\"[p]",
+  "en": "\"I'm just saying what if. That's all.[w]Around here, a family's downfall is a really big deal, right?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -36987,7 +36987,7 @@
   ],
   "max": null,
   "jp": "「でも、可能性はあります。[n]例えば、次のバス停で降りて・・・・・・」[p]",
-  "en": "\"But it is possible. For example, if he got off at the next stop...\"[p]",
+  "en": "\"But he could have come back. Say he got off at the next stop...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -37157,7 +37157,7 @@
   ],
   "max": null,
   "jp": "「やっぱり・・・・・・」[w]血痕をたどっていった先には、扉の開いた昇降口がある。[w]そして、血痕は更に外へと続いている。[p]",
-  "en": "\"I knew it...\"[w]At the end of the trail of blood was the school entrance, its doors standing open.[w]And the trail of blood went on from there, outside.[p]",
+  "en": "\"I knew it...\"[w]We followed the blood trail to the school entrance. The doors stood wide open.[w]And the trail continued outside.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -37463,7 +37463,7 @@
   ],
   "max": null,
   "jp": "もうすぐ・・・[w]真実が、全てが明らかになるまで、もうすぐだ。[p]",
-  "en": "Almost there...[w]Any moment now, the truth, and everything else, would come to light.[p]",
+  "en": "Almost there...[w]Just a little longer and I'd know the truth... all of it.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -37667,7 +37667,7 @@
   ],
   "max": null,
   "jp": "ゆっくりと後ずさりするが、[n]その黒い影も徐々に近づいてくる。[w]大きな翼を広げて・・・[p]",
-  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]With its huge wings spread wide...[p]",
+  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]That huge wing spread wide...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -37990,7 +37990,7 @@
   ],
   "max": null,
   "jp": "「あの・・・どうして私は助かったんです？」[w]「あなたのお友達よ、下橋さんって言うの？ [n]彼女が警察に駆け込んで来たのよ」[p]",
-  "en": "\"Um... How did I get saved?\"[w]\"It was your friend. Shimohashi-san, was it? She came running in to the police.\"[p]",
+  "en": "\"Um... How did I survive?\"[w]\"It was your friend. Shimohashi-san, was it? She came running to the police.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -38024,7 +38024,7 @@
   ],
   "max": null,
   "jp": "「そうよ、それで天狗の祠まで行ってみたら崖下に[n]あなたがいて・・・もう少し発見が遅くなっていたら・・・[n]助からなかったかもね」[p]",
-  "en": "\"That's right. So they went to Tengu's Shrine, and there you were at the bottom of the cliff... If they'd found you just a little later... you might not have made it.\"[p]",
+  "en": "\"That's right. So they went to Tengu's Shrine, and there you were partway down the cliff... If they'd found you just a little later... you might not have made it.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -38211,7 +38211,7 @@
   ],
   "max": null,
   "jp": "「え！？ そうだったんですか？」[p]",
-  "en": "\"What!? Is that so?\"[p]",
+  "en": "\"What!? Really?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -38806,7 +38806,7 @@
   ],
   "max": null,
   "jp": "「どこをどう伝わったら、そんな噂に変形して、[n]私たちにもたらされるのか・・・・・・[n]そして噂の中に隠された真実・・・・・・[n]何だか私、興味が湧いてきたよ」[p]",
-  "en": "\"How did it get passed around, for it to twist into a rumor like that and make its way to us...? And then there was the truth hidden inside it... You know, I'm starting to get kind of interested.\"[p]",
+  "en": "\"How many people did that story go through before it reached us? How'd it turn into a rumor like that...? And what about the truth hidden inside it...? You know, I'm getting really curious!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39112,7 +39112,7 @@
   ],
   "max": null,
   "jp": "ゆっくりと後ずさりするが、その黒い影も徐々に近づいてくる。[w]大きな翼を広げて・・・[p]",
-  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]With its huge wings spread wide...[p]",
+  "en": "Slowly I backed away, but little by little the black shadow came closer, too.[w]That huge wing spread wide...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39401,7 +39401,7 @@
   ],
   "max": null,
   "jp": "「・・・というわけで、先輩はしばらくして回復したんだけど・・・[n]事件当時のことは何も覚えていなかったの。私も両親の[n]仕事の都合でその後、転校しちゃったから・・・」[p]",
-  "en": "\"...And that's what happened. Senpai recovered after a while, but... she didn't remember a thing about the time of the case. And I had to change schools after that, because of my parents' work, so...\"[p]",
+  "en": "\"...And that's what happened. Senpai recovered after a while, but... she couldn't remember a thing about that night. And I had to change schools after that because of my parents' work, so...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39605,7 +39605,7 @@
   ],
   "max": null,
   "jp": "「そう。もしかしたら、ミキさんが見たという[n]天井裏の天狗・・・[n]その人物が全ての犯行をおこなったとは[n]考えられないかな？」[p]",
-  "en": "\"Right. Now, the tengu that Miki-san said she saw in the attic... Couldn't we suppose that that figure committed all of the crimes?\"[p]",
+  "en": "\"Right. What about the tengu Miki-san said she saw in the attic...? Could that person have been behind it all?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39707,7 +39707,7 @@
   ],
   "max": null,
   "jp": "「でも先輩はその後しばらく錯乱状態になって[n]いたんだよ。[n]そんな状態になるなんて・・・」[p]",
-  "en": "\"But Senpai was out of her mind for quite a while after that, you know. For her to end up in a state like that...\"[p]",
+  "en": "\"But Senpai was out of her mind for ages after that, you know. What could've shaken her up that badly...?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39877,7 +39877,7 @@
   ],
   "max": null,
   "jp": "薫の死体の行方・・・・・・[w]警察の捜査でも見つからなかった死体・・・・・・[w]薫はどこへ行ったのだろう？[p]",
-  "en": "Where Kaoru's body had gone...[w]The body that even the police investigation hadn't found...[w]Where had Kaoru gone?[p]",
+  "en": "Where had Kaoru's body gone...?[w]Even the police had never found it...[w]Where had Kaoru gone?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39911,7 +39911,7 @@
   ],
   "max": null,
   "jp": "もしかしたら、死体という認識が[n]すでに間違っているのかもしれない。[p]",
-  "en": "Maybe it was already a mistake to think of her as a dead body.[p]",
+  "en": "Maybe I was wrong to think of Kaoru as dead in the first place.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39962,7 +39962,7 @@
   ],
   "max": null,
   "jp": "・・・・・・[name:9]くんは一生懸命、[n]事件の真相について自らの推理を語ってくれた。[p]",
-  "en": "...[name:9]-kun did his very best to tell me his own deduction about the truth of the case.[p]",
+  "en": "...[name:9]-kun tried so hard to explain what he thought had really happened.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39979,7 +39979,7 @@
   ],
   "max": null,
   "jp": "しかし、それは私を納得させるものじゃなかった。[p]",
-  "en": "But it wasn't something that could convince me.[p]",
+  "en": "But I just couldn't buy it.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -39996,7 +39996,7 @@
   ],
   "max": null,
   "jp": "この事件は私自身の力で解き明かすべき問題だ[n]ということなのだろう。[p]",
-  "en": "I supposed that meant this case was a problem I had to solve on my own.[p]",
+  "en": "Maybe this was one mystery I had to solve on my own.[p]",
   "status": "translated",
   "notes": ""
  },

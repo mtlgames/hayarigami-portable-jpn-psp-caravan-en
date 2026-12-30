@@ -403,7 +403,7 @@
   ],
   "max": null,
   "jp": "唾[|]と一緒に陰にこもっていた毒気を吐き出さにゃ。[pause:00000000]ぺっ。[w]あ、[wait:30]しもた。[pause:00000000]よう考えたら、ここ寺やった。[w][c:00cf:0800]・・・・・・[c:00cf:0200]まぁええか。[pause:00000000]ウチの唾は特製やさかいな。[p]",
-  "en": "Best[|] spit that festerin' poison outta me, along with a good gob of spit. [pause:00000000]Ptoo.[w]Ah, [wait:30]shoot. [pause:00000000]Come to think of it, this was a temple.[w][c:00cf:0800]...[c:00cf:0200]Aw, who cares. [pause:00000000]My spit's extra-special stuff, after all.[p]",
+  "en": "Best[|] spit out all that poison I've been bottlin' up. [pause:00000000]Ptoo.[w]Ah, [wait:30]shoot. [pause:00000000]Just remembered I'm in a temple.[w][c:00cf:0800]...[c:00cf:0200]Aw, who cares. [pause:00000000]My spit's extra-special stuff, after all.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1287,7 +1287,7 @@
   ],
   "max": null,
   "jp": "「[c:00cf:0800]・・・・・・[c:00cf:0200]こいつは、ちぃとばかし手強いかもしれんなぁ」[p]",
-  "en": "\"[c:00cf:0800]...[c:00cf:0200]This one just might be a wee bit of a handful.\"[p]",
+  "en": "\"[c:00cf:0800]...[c:00cf:0200]This one might give me a little more trouble than I figured.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1593,7 +1593,7 @@
   ],
   "max": null,
   "jp": "[c:00d2:a000]《[c:00cf:0600]何者じゃ[c:00cf:0800]・・・・・・？[c:00cf:0200]》[p]",
-  "en": "[n][n][c:00d2:a000]<<[c:00cf:0600]Who goes there[c:00cf:0800]...?[c:00cf:0200]>>[p]",
+  "en": "[n][n][c:00d2:a000]<<[c:00cf:0600]Who are you[c:00cf:0800]...?[c:00cf:0200]>>[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1627,7 +1627,7 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0600]何者じゃ？[wait:30] 答えやれ、[rb:げせん]下賤[/rb]の女[c:00cf:0800]・・・・・・[c:00cf:0200]》[p]",
-  "en": "<<[c:00cf:0600]Who goes there? [wait:30]Answer, lowborn woman[c:00cf:0800]...[c:00cf:0200]>>[p]",
+  "en": "<<[c:00cf:0600]Who are you? [wait:30]Answer me, lowborn woman[c:00cf:0800]...[c:00cf:0200]>>[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1831,7 +1831,7 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0700]おのれ、言わせておけば！[c:00cf:0200][c:044e:14000000c800][c:02be:140001320400] [c:00cd:05ff]人間めぇぇっ！》[c:00ce][p]",
-  "en": "<<[c:00cf:0700]Curse you! This one lets you speak, and you dare...! [c:00cf:0200][c:044e:14000000c800][c:02be:140001320400] [c:00cd:05ff]Accursed huuuman!>>[c:00ce][p]",
+  "en": "<<[c:00cf:0700]Curse you! This one lets you speak, and you dare...! [c:00cf:0200][c:044e:14000000c800][c:02be:140001320400] [c:00cd:05ff]You wretched mortal!>>[c:00ce][p]",
   "status": "translated",
   "notes": ""
  },
@@ -1916,7 +1916,7 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0500]このわらわが[c:00cf:0600]人間如きに[c:00cf:0800]・・・・・・！[c:00cf:0200]》[p]",
-  "en": "<<[c:00cf:0500]That this one [c:00cf:0600]should, by a mere human[c:00cf:0800]...![c:00cf:0200]>>[p]",
+  "en": "<<[c:00cf:0500]This one, [c:00cf:0600]brought low by a mere mortal[c:00cf:0800]...![c:00cf:0200]>>[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2018,7 +2018,7 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0500]どうだ[c:00cf:0800]・・・・・・？[c:00cf:0500] わらわにトドメを刺すなら、それもよかろう。[w]だが断末魔の苦しみをあの者どもにも分かちおうてもらおう[n]ぞ？》[p]",
-  "en": "<<[c:00cf:0500]Well[c:00cf:0800]...? [c:00cf:0500]If you would deal this one the final blow, so be it.[w]But shall this one not have those mortals share in her death throes as well?>>[p]",
+  "en": "<<[c:00cf:0500]Well[c:00cf:0800]...? [c:00cf:0500]If you would deal this one the final blow, so be it.[w]But those mortals shall share every pang of this one's dying agony.>>[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2239,7 +2239,7 @@
   ],
   "max": null,
   "jp": "「薬を飲んでも骨が引っ付くわけじゃないぞ。[w]痛みを誤魔化しておるに過ぎん。無理はせぬことじゃ」[p]",
-  "en": "\"Taking medicine does not knit your bones back together, you know.[w]It only fools the pain. You must not push yourself, hm?\"[p]",
+  "en": "\"Medicine will not knit your bones back together, you know.[w]It merely masks the pain. You must not push yourself, hm?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2273,7 +2273,7 @@
   ],
   "max": null,
   "jp": "「あのとき、お前さんの境遇に同情したのは失敗だったのぅ。[n]いくら怨みを晴らしたとて、それは新たな憎しみを呼ぶだけ[n]じゃぞ？」[p]",
-  "en": "\"Perhaps it was a mistake, taking pity on your circumstances back then, eh? However many grudges you settle, it only calls forth new hatred, you know.\"[p]",
+  "en": "\"Perhaps I was wrong to take pity on you back then, eh? Even if you have your revenge, what will it bring you but more hatred?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2647,7 +2647,7 @@
   ],
   "max": null,
   "jp": "「我々は神に選択肢を[rb:はくだつ]剥奪[/rb]されたのです。[w]もう生きる道は、これしか無いのですよ[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "\"We are people whom God has stripped of all choices.[w]This is the only road left to us if we are to live[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "en": "\"The gods have left us no choice.[w]This is the only way we can go on living[c:00cf:0800]...[c:00cf:0200]\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2868,7 +2868,7 @@
   ],
   "max": null,
   "jp": "[c:00cd:0a01]うわぁぁぁぁあああ[n]あああっっ！！！！[c:00ce][wait:120]",
-  "en": "[n][n][c:00cd:0a01]Uwaaaaaaaaaaaaaaah!!!![c:00ce][wait:120]",
+  "en": "[n][n][c:00cd:0a01]Aaaaaaaaaaaaaah!!!![c:00ce][wait:120]",
   "status": "translated",
   "notes": ""
  },
@@ -3208,7 +3208,7 @@
   ],
   "max": null,
   "jp": "まぁ、あの二人が配属されよったら、ウチの分まで張り切って[n]もらおか。[p]",
-  "en": "Oh well. Once those two got assigned to us, I'd have 'em work hard enough for me, too.[p]",
+  "en": "Oh well. If those two did get assigned to us, I'd have 'em do my share of the work, too.[p]",
   "status": "translated",
   "notes": ""
  },

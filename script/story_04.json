@@ -29,7 +29,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400]「鬼は人の心に住んでいる。[wait:30][n]これが[name:8]警部補の導き出した一つの答えだ」[c:00cf:0200][p][wait:30][c:00d8:8080800064000000][wait:100]",
-  "en": "[c:00cf:0400]\"Oni dwell in the hearts of men. [wait:30]That is the one answer Lieutenant [name:8] arrived at.\"[c:00cf:0200][p][wait:30][c:00d8:8080800064000000][wait:100]",
+  "en": "[c:00cf:0400]\"Oni dwell in the hearts of men. [wait:30]That is one answer Lieutenant [name:8] arrived at.\"[c:00cf:0200][p][wait:30][c:00d8:8080800064000000][wait:100]",
   "status": "translated",
   "notes": ""
  },
@@ -352,7 +352,7 @@
   ],
   "max": null,
   "jp": "「そこで俺は松浦教授の力を借りて、[n]お前に逆行催眠をかけることにしたんだ」[p]",
-  "en": "\"So I borrowed Professor Matsuura's skills and had you put under regression hypnosis.\"[p]",
+  "en": "\"So, with Professor Matsuura's help, I put you under regression hypnosis.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -505,7 +505,7 @@
   ],
   "max": null,
   "jp": "「すまんな、人見」[n]兄さんが苦笑しながら礼を述べる。[p]",
-  "en": "\"Sorry about that, Hitomi.\"[n]My brother thanked her with a wry smile.[p]",
+  "en": "\"Thanks, Hitomi.\"[n]My brother thanked her with a wry smile.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3106,7 +3106,7 @@
   ],
   "max": null,
   "jp": "最初の脱落者は小暮さんだった。[w]みんな、言いたくても自分を抑えていたが、[n]とうとう我慢しきれなくなったようだ。[p]",
-  "en": "The first to drop out was Kogure-san.[w]We had all been wanting to say it and holding ourselves back, but it seemed he could stand it no longer.[p]",
+  "en": "Kogure-san was the first to crack.[w]We'd all wanted to ask, but we'd been holding back. Apparently, he couldn't stand it any longer.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3123,7 +3123,7 @@
   ],
   "max": null,
   "jp": "「怖いのか、小暮くん？ [n]キミは見てくれに似合わず[wait:20]臆[wait:20]病[wait:20]だな」[p]",
-  "en": "\"Are you scared, Kogure-kun? For all your looks, you're quite the [wait:20]cow[wait:20]ard[wait:20], aren't you?\"[p]",
+  "en": "\"Are you scared, Kogure-kun? For a man your size, you're quite the [wait:20]cow[wait:20]ard[wait:20], aren't you?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3293,7 +3293,7 @@
   ],
   "max": null,
   "jp": "間一髪のところだった。[w]人見さんが突き飛ばしてくれなかったら、[n]どうなっていたことか[c:00cf:0400]・・・・・・[c:00cf:0200]。[p]",
-  "en": "It was a hair's breadth escape.[w]If Hitomi-san hadn't shoved me out of the way, who knows what would have become of me[c:00cf:0400]...[c:00cf:0200][p]",
+  "en": "That was close.[w]If Hitomi-san hadn't shoved me out of the way, who knows what would have become of me[c:00cf:0400]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -3412,7 +3412,7 @@
   ],
   "max": null,
   "jp": "「ねぇ、今の電車見た？ 車内に人影があったわ」[p]",
-  "en": "\"Say, did you see that train just now? There were figures inside.\"[p]",
+  "en": "\"Say, did you see that train just now? I caught a glimpse of someone inside.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3446,7 +3446,7 @@
   ],
   "max": null,
   "jp": "「違うの。そうじゃないの。あれは㊤㊥㊦」[p]",
-  "en": "\"No. That's not what I mean. Those were--\"[p]",
+  "en": "\"No. That's not what I mean. What I saw was--\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4551,7 +4551,7 @@
   ],
   "max": null,
   "jp": "ぼくはせめてもの気持ちとして、[n]遺体に向かって[rb:あいとう]哀悼[/rb]の意を捧げた・・・・・・[p]",
-  "en": "As the least I could do, I offered the body my condolences...[p]",
+  "en": "The least I could do was pay my respects to the dead man...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5554,7 +5554,7 @@
   ],
   "max": null,
   "jp": "一一零三・・・・・・１１０３・・・・・・[p]",
-  "en": "One one zero three... 1103...[p]",
+  "en": "One One Zero Three... 1103...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5860,7 +5860,7 @@
   ],
   "max": null,
   "jp": "背後から冷たい圧力が加わってくる。[w]初めて経験する[rb:せんりつ]戦慄[/rb]。これが殺気か・・・・・・？ [w]ぼくは殺されるのか[c:00cf:0a00]・・・・・・[c:00cf:0200]？[p]",
-  "en": "A cold pressure bore down on me from behind.[w]I had never known such a shudder. Was this what they called the urge to kill...?[w]Was I going to be killed[c:00cf:0a00]...[c:00cf:0200]?[p]",
+  "en": "A cold pressure bore down on me from behind.[w]I'd never felt a chill like it. Was this what it felt like to sense someone's murderous intent...?[w]Was I going to be killed[c:00cf:0a00]...[c:00cf:0200]?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5996,7 +5996,7 @@
   ],
   "max": null,
   "jp": "「キミたち。無闇に首を突っ込むと後悔するぞ」[w]不意に男の声が会話に割って入ってきた。[p]",
-  "en": "\"You there. Poke your noses into this recklessly, and you will regret it.\"[w]Without warning, a man's voice cut into the conversation.[p]",
+  "en": "\"If you persist in meddling without knowing the risks, you will regret it.\"[w]Without warning, a man's voice cut into the conversation.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -6897,7 +6897,7 @@
   ],
   "max": null,
   "jp": "しかし、どうしたことだろう。[w]足音は、ぼくらを避けるように遠のいてゆく。[w]何で逃げるんだ・・・・・・？[p]",
-  "en": "But something was wrong.[w]The footsteps kept receding, as if to avoid us.[w]Why was she running away...?[p]",
+  "en": "But something was wrong.[w]The footsteps kept receding, as if to avoid us.[w]Why were they running away...?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7322,7 +7322,7 @@
   ],
   "max": null,
   "jp": "「やだ[c:00cf:0500]・・・・・・[c:00cf:0200]！ 扉の鍵を閉め忘れてたわ[c:00cf:0500]・・・・・・[c:00cf:0200]！」[w]ゆうかさんの顔に自責と後悔の表情が浮かぶ。[p]",
-  "en": "\"Oh no[c:00cf:0500]...[c:00cf:0200]! I forgot to lock the door again[c:00cf:0500]...[c:00cf:0200]!\"[w]Guilt and regret rose to Yuuka-san's face.[p]",
+  "en": "\"Oh no[c:00cf:0500]...[c:00cf:0200]! I forgot to lock the door behind you[c:00cf:0500]...[c:00cf:0200]!\"[w]Guilt and regret showed on Yuuka-san's face.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7951,7 +7951,7 @@
   ],
   "max": null,
   "jp": "「そんなことないよ。あの日、[name:9]くんは、[n]ちゃんと私のこと逃がしてくれたもの」[p]",
-  "en": "\"That's not true! That day, [name:9]-kun, you totally helped me get away.\"[p]",
+  "en": "\"That's not true! You made sure I got away that day, [name:9]-kun.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -8291,7 +8291,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00015408][slot:1a840c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]「超音波[c:006a:00015408][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01005408][c:006b]ってことも考えられるわ。[wait:30]普通人間の耳に[n]聞こえるのは５０～１５０００ヘルツの音波なの」[n][p]",
-  "en": "[c:006a:00015408][slot:1a840c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]\"It could be ultrasound[c:006a:00015408][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01005408][c:006b], too. [wait:30]Normally, the human ear can hear sound waves from 50 to 15,000 hertz.[p]",
+  "en": "[c:006a:00015408][slot:1a840c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]\"It could be ultrasound[c:006a:00015408][c:00cb][c:0515:5e1f000003000000000000000000000000000000][c:0321:01005408][c:006b], too. [wait:30]Normally, the human ear can hear sound waves from 50 to 15,000 hertz.\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -8393,7 +8393,7 @@
   ],
   "max": null,
   "jp": "「へぇ～[c:00cf:0400]・・・・・・[c:00cf:0200]」[w]思わずぼくの口から感心の声が漏れる。[p]",
-  "en": "\"Wow[c:00cf:0400]...[c:00cf:0200]\"[w]The admiring sound slipped out of my mouth before I knew it.[p]",
+  "en": "\"Wow[c:00cf:0400]...[c:00cf:0200]\"[w]I couldn't help sounding impressed.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -8767,7 +8767,7 @@
   ],
   "max": null,
   "jp": "「でも、そうじゃなかったら[c:00cf:0800]・・・・・・？[c:00cf:0200]」[n]ぼくのネガティブな質問に、ゆうかさんは笑って答えた。[n][p]",
-  "en": "\"But what if you're wrong[c:00cf:0800]...?[c:00cf:0200]\"[n]Yuuka-san answered my negative question with a laugh.[p]",
+  "en": "\"But what if you're wrong[c:00cf:0800]...?[c:00cf:0200]\"[n]Yuuka-san laughed off my misgivings.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9039,7 +9039,7 @@
   ],
   "max": null,
   "jp": "ぼくの耳にも背後から裸足で歩くような足音が聞こえた。[w]聞きたくはなかったが・・・・・・。[p]",
-  "en": "I had heard it too: from behind us, something like the footsteps of bare feet.[w]Not that I had wanted to hear it...[p]",
+  "en": "I'd heard it too. It sounded like someone walking barefoot behind us.[w]Not that I'd wanted to hear it...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9430,7 +9430,7 @@
   ],
   "max": null,
   "jp": "「あなたは宇宙人ですか？」[n][wait:30]当初、兄さんが唱えていた宇宙人説を確かめるため、[n]一応聞いてみた。[p]",
-  "en": "\"Are you an alien?\"[n][wait:30]I asked just to be sure, in order to check the alien theory my brother had put forward at the start.[p]",
+  "en": "\"Are you an alien?\"[n][wait:30]I thought I'd better check my brother's original theory about aliens, just in case.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9600,7 +9600,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0500]ゆうかさん[c:00cf:0a00]・・・・・・[c:00cf:0500][wait:50]どうか、キミだけでも[c:00cf:0a00]・・・・・・[c:00cf:0200][p]",
-  "en": "[c:00cf:0500]Yuuka-san[c:00cf:0a00]... [c:00cf:0500][wait:50]Please, you at least[c:00cf:0a00]...[c:00cf:0200][p]",
+  "en": "[c:00cf:0500]Yuuka-san[c:00cf:0a00]... [c:00cf:0500][wait:50]Please, at least let her get away[c:00cf:0a00]...[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -9838,7 +9838,7 @@
   ],
   "max": null,
   "jp": "ぼくの安心を覆すように外から激しく扉が叩かれる。[p]",
-  "en": "As if to overturn my relief, there came a violent pounding on the door from outside.[p]",
+  "en": "My relief was short-lived. Something began pounding violently on the door from outside.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9957,7 +9957,7 @@
   ],
   "max": null,
   "jp": "ぼくはもう一度イスを手にして、大きく振りかぶった。[w][c:00cf:0100][c:00cd:03ff]「消えろぉぉぉぉおおっっ！ ！」[c:00ce][c:00cb][wait:50][c:00cf:0200]",
-  "en": "I took hold of the chair once more and raised it high above my head.[w][c:00cf:0100][c:00cd:03ff]\"Disappeeeaaar!!\"[c:00ce][c:00cb][wait:50][c:00cf:0200]",
+  "en": "I took hold of the chair once more and raised it high above my head.[w][c:00cf:0100][c:00cd:03ff]\"Go awaaaay!!\"[c:00ce][c:00cb][wait:50][c:00cf:0200]",
   "status": "translated",
   "notes": ""
  },
@@ -10212,7 +10212,7 @@
   ],
   "max": null,
   "jp": "「[name:9]くんが機械を壊したおかげで呪縛から[n]解放されたんじゃないかしら？ だから、お礼にこんな・・・・・・」[n][p]",
-  "en": "\"And when you broke the machine, [name:9]-kun, it freed them from the spell. So this is, like, their way of saying thank you...\"[p]",
+  "en": "\"Maybe smashing that machine set them free, [name:9]-kun. And this is, like, their way of saying thank you...\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -10484,7 +10484,7 @@
   ],
   "max": null,
   "jp": "「ほら、やっぱり危害を加えるつもりはないのよ。[n][wait:30]頼んで逃がしてもらいましょうよ」[p]",
-  "en": "\"See? I knew it doesn't mean us any harm. [wait:30]Let's ask it to let us go!\"[p]",
+  "en": "\"See? I knew it! It doesn't mean us any harm. [wait:30]Let's ask it to let us go!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10552,7 +10552,7 @@
   ],
   "max": null,
   "jp": "「ほら、やっぱり危害を加えるつもりはないのよ。[wait:30][n]お願いして逃がしてもらいましょうよ」[p]",
-  "en": "\"See? I knew it doesn't mean us any harm. [wait:30]Let's ask it nicely to let us go!\"[p]",
+  "en": "\"See? I knew it! It doesn't mean us any harm. [wait:30]Let's ask it nicely to let us go!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11028,7 +11028,7 @@
   ],
   "max": null,
   "jp": "ぼくとゆうかさんは、あの地下世界で体験した[n]出来事の一部始終を語った。[p]",
-  "en": "Yuuka-san and I told them everything we had been through in that underground world, from beginning to end.[p]",
+  "en": "Yuuka-san and I told them what had happened down there, from start to finish.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11079,7 +11079,7 @@
   ],
   "max": null,
   "jp": "「お願い！[c:01f7:8080808000000e00][c:01f7:8080808000001400][c:01f7:0000000028001400][c:01f8:ee02af0028001400][c:01f6:79fff0ffffff28001400] 私たちを出口まで連れてって！」[n][wait:20]しびれを切らしたゆうかさんが叫んだ。[p]",
-  "en": "\"Please! [c:01f7:8080808000000e00][c:01f7:8080808000001400][c:01f7:0000000028001400][c:01f8:ee02af0028001400][c:01f6:79fff0ffffff28001400]Take us to the exit!\"[n][wait:20]Yuuka-san cried, her patience at an end.[p]",
+  "en": "\"Please! [c:01f7:8080808000000e00][c:01f7:8080808000001400][c:01f7:0000000028001400][c:01f8:ee02af0028001400][c:01f6:79fff0ffffff28001400]Will you take us to the exit?\"[n][wait:20]Yuuka-san cried, her patience at an end.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11419,7 +11419,7 @@
   ],
   "max": null,
   "jp": "「お願い！[c:01f7:8080808000000e00][c:01f7:8080808000001400][c:01f7:0000000028001400][c:01f8:ee02af0028001400][c:01f6:79fff0ffffff28001400] 私たちを出口まで連れてって！」[n][wait:20]しびれを切らしたゆうかさんが叫んだ。[p]",
-  "en": "\"Please! [c:01f7:8080808000000e00][c:01f7:8080808000001400][c:01f7:0000000028001400][c:01f8:ee02af0028001400][c:01f6:79fff0ffffff28001400]Take us to the exit!\"[n][wait:20]Yuuka-san cried, her patience at an end.[p]",
+  "en": "\"Please! [c:01f7:8080808000000e00][c:01f7:8080808000001400][c:01f7:0000000028001400][c:01f8:ee02af0028001400][c:01f6:79fff0ffffff28001400]Will you take us to the exit?\"[n][wait:20]Yuuka-san cried, her patience at an end.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -12065,7 +12065,7 @@
   ],
   "max": null,
   "jp": "恐怖心が麻痺してきたのだろうか？ いつの間にか、[n]そんな強気な考え方ができるようになっていた。[pause:00000300]",
-  "en": "Had my sense of fear gone numb? Before I knew it, I had become able to think that boldly.[pause:00000300]",
+  "en": "Had I gone numb to fear? Since when was I so brave?[pause:00000300]",
   "status": "translated",
   "notes": ""
  },
@@ -12235,7 +12235,7 @@
   ],
   "max": null,
   "jp": "「まさか、あの地下墓地は実験の犠牲者たちの[c:00cf:0800]・・・・・・？[c:00cf:0200]」[n]ぼくは否定されることを願いつつ尋ねた。[p]",
-  "en": "\"Don't tell me that underground cemetery is for the victims of the experiments[c:00cf:0800]...?[c:00cf:0200]\"[n]I asked, hoping it would be denied.[p]",
+  "en": "\"Were the people buried in that underground cemetery victims of the experiments[c:00cf:0800]...?[c:00cf:0200]\"[n]I asked, desperately hoping for a no.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -12949,7 +12949,7 @@
   ],
   "max": null,
   "jp": "「まさか、あの地下墓地は実験の犠牲者たちの[c:00cf:0800]・・・・・・？[c:00cf:0200]」[wait:30][n]ぼくは否定されることを願いつつ尋ねた。[p]",
-  "en": "\"Don't tell me that underground cemetery is for the victims of the experiments[c:00cf:0800]...?[c:00cf:0200]\"[wait:30][n]I asked, hoping it would be denied.[p]",
+  "en": "\"Were the people buried in that underground cemetery victims of the experiments[c:00cf:0800]...?[c:00cf:0200]\"[wait:30][n]I asked, desperately hoping for a no.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -13986,7 +13986,7 @@
   ],
   "max": null,
   "jp": "ぼくとゆうかさんは、あの地下世界で体験した[n]出来事の一部始終を語った。[p]",
-  "en": "Yuuka-san and I told them everything we had been through in that underground world, from beginning to end.[p]",
+  "en": "Yuuka-san and I told them what had happened down there, from start to finish.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14173,7 +14173,7 @@
   ],
   "max": null,
   "jp": "「見間違いですって！？[n][wait:20]私たちが見たのは、そんなレベルじゃ[c:00cf:0600]・・・・・・」[c:00cf:0200][p]",
-  "en": "\"Playing tricks on us!? [wait:20]What we saw was, like, way beyond anything like[c:00cf:0600]...\"[c:00cf:0200][p]",
+  "en": "\"Playing tricks on us!? [wait:20]What we saw was way beyond anything like that[c:00cf:0600]...\"[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },

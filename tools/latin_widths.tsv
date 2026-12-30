@@ -1,4 +1,4 @@
-# Latin advances in px, from FONTA/FONTB .FTD by insert.advances; tests/test_fit.py compares them with the dump
+# Latin advances in px as the build draws them: FONTA/FONTB .FTD after insert.fonts, by insert.advances; tests/test_fit.py compares them with the dump
 code	A80	A72	B80	B90	B100
 20	8	8	8	8	8
 21	6	6	4	5	4
@@ -60,7 +60,7 @@ code	A80	A72	B80	B90	B100
 59	13	13	11	13	14
 5A	13	12	9	11	12
 5B	8	7	5	6	6
-5C	16	15	11	13	14
+5C	10	9	6	7	8
 5D	7	7	4	5	6
 5E	10	9	6	7	8
 5F	19	17	8	9	10
@@ -94,4 +94,4 @@ code	A80	A72	B80	B90	B100
 7B	8	7	4	5	5
 7C	12	11	3	4	3
 7D	7	7	4	5	4
-7E	9	8	6	7	8
+7E	12	11	12	14	15

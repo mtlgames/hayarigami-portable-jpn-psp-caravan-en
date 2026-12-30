@@ -13,4 +13,11 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md (marker): check every short duplicate in context. SELECTER record+32 feeds the save header even though the chapter selection screen is a texture.
 - emulator-qa.md (warp): choose the preceding logic diagram by the relocated label table. Fixed Japanese offsets can silently select the wrong diagram after a rebuild.
 - pipeline.md (width gate): a page can fit horizontally and still lose the final rows. The Hayarigami ten-row diary stopped at about 300 displayed glyphs despite a 680-record page buffer. A 280-glyph page showed the tenth line and arrow.
+- translation.md (reuse): a port of the same game that is already translated is the best translation memory. Match on NFKC-normalised Japanese (full-width Latin, ㌻ standing for a space, line breaks removed), then undo the shortenings the smaller screen forced.
+- translation.md (§Story pass): a changed chapter is reviewed again, and a reviewer asked the same question keeps finding Importants. Give the second reading the first report and a stricter bar ("wrong for the player"): 35 of 36 chapters then passed (`tools/review.py again`).
+- translation.md (§Story pass): a finding fixed in one chapter often has copies the reviewer did not list (the keyword, logic topics, other chapters). Grep the old term after every round.
+- platform-psp.md (§Video): a staff roll over still pictures needs no inpainting. The background under a line is what the same pixels show a few frames before and after, between two lines. Only lines that stand still need it.
+- platform-psp.md (§Video): measure a roll's scroll against its own stitched strip and keep the points as data. It is linear until it eases out at the end, where a straight line is 20 px off.
+- pipeline.md (§Checks): test a table of letter widths against the font as the build changes it, not as the disc has it. Two glyphs redrawn by the build had stale widths.
+- SKILL.md (guard): in-place `sed` is refused for any file, and also when a heredoc only mentions it. The Edit tool trims a blank at the end of a line.
 - pipeline.md (skill paths): tools/skill.py exports SCRIPTS as a string. Join with pathlib.Path or an f-string.

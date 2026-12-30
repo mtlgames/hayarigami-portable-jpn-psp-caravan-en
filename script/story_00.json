@@ -267,7 +267,7 @@
   ],
   "max": null,
   "jp": "ここは・・・・・・・・・[wait:30]どこだ？[w]何の前置きもなく、ある日、突然そこに存在する自分。[p]",
-  "en": "Where...[wait:30] am I?[w]With no preamble whatsoever, one day, all of a sudden, there I was.[p]",
+  "en": "Where...[wait:30] am I?[w]One day, without warning or explanation, there I was.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -471,7 +471,7 @@
   ],
   "max": null,
   "jp": "かろうじて口に出さなかったのは、ひとたび口にすれば[n][rb:ことだま]言霊[/rb]となり、悪魔を召喚してしまうような気が[n]したからだ。[p]",
-  "en": "If I only just kept myself from saying it out loud, it was because I felt that, once spoken, it would become a kotodama and summon the devil.[p]",
+  "en": "I barely stopped myself from saying it aloud. I had the feeling that once spoken, it would become a kotodama and summon the devil.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -760,7 +760,7 @@
   ],
   "max": null,
   "jp": "「そうだろう。[wait:50]大抵の人間はキミと同じだ。[w]だが、それは本当のキミではない。[w]キミには我々と同じ世界に来てもらわなければならない」[n][p]",
-  "en": "\"I expected as much. [wait:50]Most people are the same as you.[w]But that is not the real you.[w]You must come into the same world as ours.\"[p]",
+  "en": "\"I expected as much. [wait:50]Most people are just like you.[w]But that is not the real you.[w]You must enter our world.\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -811,7 +811,7 @@
   ],
   "max": null,
   "jp": "「それをわざわざ尋ねたのは、キミに我々と同じ世界に[n]来てもらわなければならないからだ」[p]",
-  "en": "\"I took the trouble to ask because you must come into the same world as ours.\"[p]",
+  "en": "\"I took the trouble to ask because you must enter our world.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -879,7 +879,7 @@
   ],
   "max": null,
   "jp": "手に取った写真の中からは、見覚えのない男がこちらに微[n]笑みかけている。[p]",
-  "en": "I picked it up. From inside the photograph, a man I had never seen before was smiling at me.[p]",
+  "en": "I picked it up. From inside the photograph, a man I didn't recognize was smiling at me.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1100,7 +1100,7 @@
   ],
   "max": null,
   "jp": "「もちろん、彼らの情報の大半は真実だ。[w]しかし、常に真実だけが伝えられているわけではない」[p]",
-  "en": "\"Most of what they tell is, of course, true.[w]But the truth is not always the only thing being told.\"[p]",
+  "en": "\"Most of what they report is, of course, true.[w]But they do not always confine themselves to the truth.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1474,7 +1474,7 @@
   ],
   "max": null,
   "jp": "「友達の友達が流布する噂話に隠された真実を見極めら[n]れるようになるだろう[c:00cf:0800]・・・・・・[c:00cf:0200]」[p]",
-  "en": "\"You will become able to discern the truth hidden in the rumors that friends of friends spread[c:00cf:0800]...[c:00cf:0200]\"[p]",
+  "en": "\"You will learn to discern the truth hidden in the rumors spread by friends of friends[c:00cf:0800]...[c:00cf:0200]\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1491,7 +1491,7 @@
   ],
   "max": null,
   "jp": "男が初めて口にした忠告だった。[w]暗闇に監禁され続けてはいるが、これ以上の危害を[n]加えるつもりはないのだろうか？[p]",
-  "en": "It was the first advice the man had ever given me.[w]He was still keeping me locked up in the dark, but did this mean he had no intention of harming me any further?[p]",
+  "en": "It was the first piece of advice the man had offered.[w]He was still keeping me locked up in the dark, but did this mean he had no intention of harming me any further?[p]",
   "status": "translated",
   "notes": ""
  },

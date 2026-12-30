@@ -3,6 +3,8 @@
     python -X utf8 tools/review.py batch NAME=b007,b008 ..   pairs file -> work/review/NAME.md (report)
     python -X utf8 tools/review.py story [CHAPTER ..]        chapter files that have no verdict yet (default), or these
                                                              -> work/qa/story/reports/CHAPTER.md
+    python -X utf8 tools/review.py again [CHAPTER ..]        the same after the corrections: chapter and old report
+                                                             (moved to reports/before/) are read together
     python -X utf8 tools/review.py fixes REPORT ..           each report's corrections -> work/tl/fix_NAME.tsv, for
                                                              `batches.py fix`; its Minors are listed, not applied
 A report that exists is kept: delete it to review again. The agent is read-only and gets everything in its prompt."""
@@ -70,6 +72,27 @@ def story(args):
              f"{(STORY / 'chapters' / f'{n}.txt').read_text(encoding='utf-8')}", STORY / "reports" / f"{n}.md") for n in names]
 
 
+AGAIN = ("===== SECOND READING =====\nThis part was reviewed before and corrected since; that report is below, after the "
+         "chapter file. Read the whole part again as it stands now. Check that each Critical and Important finding is settled "
+         "(another wording that settles it is fine, and so is a finding turned down for a ruling in the glossary), and that no "
+         "correction broke a neighbouring line, a parallel branch or a callback. Report as Critical or Important only what is "
+         "wrong for the player: a contradiction, a reveal given away, a wrong speaker or meaning, a voice clearly out of "
+         "character. A line you would merely phrase better is Minor (at most 5). With no Critical or Important left, the "
+         "Assessment is `ok`.\n")
+
+
+def again(args):
+    """Chapters whose verdict is not ok or fixed any more, read again with the report of the time before."""
+    jobs = []
+    for prompt, out in story(args):
+        old = out.parent / "before" / out.name
+        if out.exists():
+            old.parent.mkdir(exist_ok=True)
+            out.replace(old)
+        jobs.append((f"{prompt}\n{AGAIN}===== the report before =====\n{old.read_text(encoding='utf-8')}", out))
+    return jobs
+
+
 def fixes(paths):
     for path in map(Path, paths):
         rows, odd, minor, level = {}, [], [], ""
@@ -97,11 +120,11 @@ def fixes(paths):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    if len(sys.argv) < 2 or sys.argv[1] not in ("batch", "story", "fixes"):
+    if len(sys.argv) < 2 or sys.argv[1] not in ("batch", "story", "again", "fixes"):
         sys.exit(__doc__)
     if sys.argv[1] == "fixes":
         return fixes(sys.argv[2:])
-    jobs = {"batch": batch, "story": story}[sys.argv[1]](sys.argv[2:])
+    jobs = {"batch": batch, "story": story, "again": again}[sys.argv[1]](sys.argv[2:])
     failed = 0
     with ThreadPoolExecutor(3) as pool:
         for line in pool.map(lambda j: ask(*j), jobs):

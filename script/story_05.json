@@ -488,7 +488,7 @@
   ],
   "max": null,
   "jp": "どうして美久の素行が悪くなったのか？[w]それには様々な憶測が流れてはいたが、どうやら両親[n]との折り合いが悪いというのが正解であるようだ。[n][p]",
-  "en": "Why had Miku started misbehaving?[w]There was all sorts of speculation, but the right answer seemed to be that she didn't get along with her parents.[p]",
+  "en": "Why had Miku started misbehaving?[w]There were all sorts of theories, but the right answer seemed to be that she didn't get along with her parents.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -709,7 +709,7 @@
   ],
   "max": null,
   "jp": "「どうしたんだよ？ 美久さん！ 何か言って！ [n]知りたい未来を尋ねるのさ！」[w]「・・・・・・・・・・・・」[p]",
-  "en": "\"What's the matter, Miku-san!? Say something! Ask about the future you want to know!\"[w]\"...\"[p]",
+  "en": "\"What's the matter, Miku-san!? Say something! Ask him what you want to know about the future!\"[w]\"...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -794,7 +794,7 @@
   ],
   "max": null,
   "jp": "[c:0193:8080808032000000][c:01f7:0000000032000b00][wait:100][c:01f7:0000000014000000][c:01f7:0000000014000200][c:01f7:8080808014000700][wait:100][c:0393:8c0314000000]「・・・何も教えてもらえなかった・・・」[p]",
-  "en": "[c:0193:8080808032000000][c:01f7:0000000032000b00][wait:100][c:01f7:0000000014000000][c:01f7:0000000014000200][c:01f7:8080808014000700][wait:100][c:0393:8c0314000000]\"...He didn't tell me anything...\"[p]",
+  "en": "[c:0193:8080808032000000][c:01f7:0000000032000b00][wait:100][c:01f7:0000000014000000][c:01f7:0000000014000200][c:01f7:8080808014000700][wait:100][c:0393:8c0314000000]\"...I wasn't told anything...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -913,7 +913,7 @@
   ],
   "max": null,
   "jp": "「負け惜しみを言っても無駄よ」[w][c:01f7:8080808014000000][c:01f7:8080800014000700]「くぅ～～！ アレだろう？ きっと。美久さんの未来がない[n]から、さとるくんは何も言えなかったんじゃないのか！？」[n][p]",
-  "en": "\"It's no use being a sore loser.\"[w][c:01f7:8080808014000000][c:01f7:8080800014000700]\"Grrr! I know what it was. Miku-san doesn't have a future, so there was nothing Satoru-kun could say! Isn't that it!?\"[p]",
+  "en": "\"It's no use being a sore loser.\"[w][c:01f7:8080808014000000][c:01f7:8080800014000700]\"Grrr! I know what it was. Miku-san doesn't have a future, so there was nothing Satoru-kun could say! Isn't that it!?\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -1185,7 +1185,7 @@
   ],
   "max": null,
   "jp": "美久が何者かに[var:a90f]された・・・[c:0321:0100fc03][w]その第一報を受けたのは、昨夜のことだった。[p]",
-  "en": "Miku had fallen victim to a [var:a90f] at unknown hands... [c:0321:0100fc03][w]The first word of it had reached us the night before.[p]",
+  "en": "Miku was dead. It was [var:a90f]...[c:0321:0100fc03][w]We'd first heard the news the night before.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1474,7 +1474,7 @@
   ],
   "max": null,
   "jp": "[c:01f7:0000000032000a00][c:01f7:0000000032008400][c:01f7:8080808032000900][wait:100]淳子は目にいっぱいの涙を溜めている。[w]「き、霧崎くん・・・・・・」[w]「淳子・・・・・・どうしてここに？ さっき電話したんだぞ・・・・・・」[n][p]",
-  "en": "[c:01f7:0000000032000a00][c:01f7:0000000032008400][c:01f7:8080808032000900][wait:100]Atsuko's eyes were brimming with tears.[w]\"K-Kirisaki-kun...\"[w]\"Atsuko... What are you doing here? I tried calling you a while ago...\"[p]",
+  "en": "[c:01f7:0000000032000a00][c:01f7:0000000032008400][c:01f7:8080808032000900][wait:100]Atsuko's eyes were brimming with tears.[w]\"K-Kirisaki-kun...\"[w]\"Atsuko... What are you doing here? I tried calling you a while ago...\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -1984,7 +1984,7 @@
   ],
   "max": null,
   "jp": "淳子・・・大丈夫だろうか・・・？ 心的ストレスが溜らなければ[n]いいが・・・[pause:00000000]今は田井野の戯れ言に付き合っている場合[n]ではない。[p]",
-  "en": "Atsuko... Was she going to be all right...? I hoped the mental stress wouldn't build up in her... [pause:00000000]This was no time to be humoring Taino's nonsense.[p]",
+  "en": "Atsuko... Was she going to be all right...? I hoped the strain wouldn't get to be too much for her... [pause:00000000]This was no time to be humoring Taino's nonsense.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -2562,7 +2562,7 @@
   ],
   "max": null,
   "jp": "「ははっ、やっぱり美久さんは未来が・・・・・・」[n][c:00cf:0000][c:00cd:02ff]「田井野！！」[c:00ce][p]",
-  "en": "\"Haha, so Miku-san really didn't have a future...\"[n][c:00cf:0000][c:00cd:02ff]\"Taino!!\"[c:00ce][p]",
+  "en": "\"Ha ha! So I was right about Miku-san's future--\"[n][c:00cf:0000][c:00cd:02ff]\"Taino!!\"[c:00ce][p]",
   "status": "translated",
   "notes": ""
  },
@@ -2698,7 +2698,7 @@
   ],
   "max": null,
   "jp": "俺が言い返さないのをいいことに調子に乗りやがって。[w]「美久さんは・・・未来を教えてもらえなかったのさ、[n]さとるくんにね」[p]",
-  "en": "Just because I wasn't arguing back, he was getting carried away.[w]\"Miku-san... wasn't told her future, you see. Not by Satoru-kun.\"[p]",
+  "en": "He was getting pretty damn cocky just because I wasn't talking back.[w]\"Miku-san... never did find out her future from Satoru-kun, you see.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -3157,7 +3157,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00016408][slot:1c69a4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「清めの塩[c:00cb][c:006a:00016408][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006408][c:006b]、ちゃんと撒きなさいよ！」[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
-  "en": "[c:006a:00016408][slot:1c69a4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"The purifying salt[c:00cb][c:006a:00016408][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006408][c:006b] -- make sure you sprinkle it properly!\"[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
+  "en": "[c:006a:00016408][slot:1c69a4][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"The purifying salt[c:00cb][c:006a:00016408][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006408][c:006b]--make sure you sprinkle it properly!\"[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
   "status": "translated",
   "notes": ""
  },
@@ -4398,7 +4398,7 @@
   ],
   "max": null,
   "jp": "「そうよ。それで・・・どうなったの？」[w]「それで美久さんはさとるくんに電話をかけて・・・[n]何も教えてもらえなかったって言っていました・・・」[p]",
-  "en": "\"Yes, I did. And then... what happened?\"[w]\"Then Miku-san called Satoru-kun... and she said he didn't tell her anything...\"[p]",
+  "en": "\"Yes, I did. And then... what happened?\"[w]\"Then Miku-san called Satoru-kun... and she said she wasn't told anything...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4534,7 +4534,7 @@
   ],
   "max": null,
   "jp": "[c:0390:0000000062010000][c:0388:0f008000][c:0193:4040408032000200][c:01f7:0000000032000300][c:01f7:8080808032000c00][wait:50][c:0391:6201][c:00cf:0600]「あ、・・・ああ・・・」[w][c:00cf:0200]響子先生は尻餅をつき、桜井を見上げる。[w]その目線は恐怖におののいているようだ。[p]",
-  "en": "[c:0390:0000000062010000][c:0388:0f008000][c:0193:4040408032000200][c:01f7:0000000032000300][c:01f7:8080808032000c00][wait:50][c:0391:6201][c:00cf:0600]\"Ah... aah...\"[w][c:00cf:0200]Ms. Kyoko had fallen on her backside and was looking up at Sakurai.[w]Her eyes seemed to be quaking with terror.[p]",
+  "en": "[c:0390:0000000062010000][c:0388:0f008000][c:0193:4040408032000200][c:01f7:0000000032000300][c:01f7:8080808032000c00][wait:50][c:0391:6201][c:00cf:0600]\"Ah... aah...\"[w][c:00cf:0200]Ms. Kyoko had fallen on her backside and was looking up at Sakurai.[w]There was terror in her eyes.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4619,7 +4619,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・・・・だ、大丈夫・・・ですか、先生？」[p]",
-  "en": "\"...A-Are you... all right, Ms. Kyoko?\"[p]",
+  "en": "\"...A-Are you... all right, Sensei?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -4704,7 +4704,7 @@
   ],
   "max": null,
   "jp": "響子先生は、あのときから怯え始めた。[n]あのときとは・・・・・・[n][c:0066][c:00d6:3e00][choice:0000000000000000]桜井の暴力を受けたときから[c:006a:01009a12][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]桜井が俺を怒ったときから[c:006a:01009b12][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "There was a moment when Ms. Kyoko started to be afraid. And that moment was...[n][c:0066][c:00d6:3e00][choice:0000000000000000]When Sakurai's violence struck her[c:006a:01009a12][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]When Sakurai got angry at me[c:006a:01009b12][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "There was a moment when Ms. Kyoko started to be afraid. And that moment was...[n][c:0066][c:00d6:3e00][choice:0000000000000000]When Sakurai hit her[c:006a:01009a12][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]When Sakurai got angry at me[c:006a:01009b12][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -4721,7 +4721,7 @@
   ],
   "max": null,
   "jp": "桜井の暴力を受けたときから響子先生は怯え始めた。[w]だが、単に暴力だけが理由ではないような気もする・・・[n][c:0066][c:00d6:3e00][choice:0000000000000000]尻餅をついた瞬間から怯えている[c:006a:01009c12][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]桜井の暴力に対してトラウマが？[c:006a:01009d12][c:00d9:0e00][c:006b][/choice][c:0067]",
-  "en": "Ms. Kyoko started to be afraid when Sakurai's violence struck her.[w]But I had a feeling that the violence alone wasn't the reason...[n][c:0066][c:00d6:3e00][choice:0000000000000000]She's been afraid since she fell down[c:006a:01009c12][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]Traumatized by Sakurai's violence?[c:006a:01009d12][c:00d9:0e00][c:006b][/choice][c:0067]",
+  "en": "Ms. Kyoko started to be afraid when Sakurai hit her.[w]But I had a feeling that the violence alone wasn't the reason...[n][c:0066][c:00d6:3e00][choice:0000000000000000]She's been afraid since she fell down[c:006a:01009c12][c:00d9:0e00][c:006b][/choice][c:00d6:3e00][choice:0000000000000000]Traumatized by Sakurai's violence?[c:006a:01009d12][c:00d9:0e00][c:006b][/choice][c:0067]",
   "status": "translated",
   "notes": ""
  },
@@ -5469,7 +5469,7 @@
   ],
   "max": null,
   "jp": "頭の中は確実に混乱している。[p][c:02bd:ffffff8000000000][wait:15][c:0394:8603][c:01f7:8080808000000000][c:01f6:ffffffff752700000000][c:01f7:0000000000000a00][c:02bd:8080800000000000]",
-  "en": "There was no doubt about it. My mind was in confusion.[p][c:02bd:ffffff8000000000][wait:15][c:0394:8603][c:01f7:8080808000000000][c:01f6:ffffffff752700000000][c:01f7:0000000000000a00][c:02bd:8080800000000000]",
+  "en": "There was no doubt about it. I couldn't think straight.[p][c:02bd:ffffff8000000000][wait:15][c:0394:8603][c:01f7:8080808000000000][c:01f6:ffffffff752700000000][c:01f7:0000000000000a00][c:02bd:8080800000000000]",
   "status": "translated",
   "notes": ""
  },
@@ -5673,7 +5673,7 @@
   ],
   "max": null,
   "jp": "そのチラシには[n]「さとるくんを見ないで・・・・・・０３－ＸＸＸＸ－ＸＸＸＸ」[n]と書かれている。[p]",
-  "en": "On that flyer was written:[n]\"Don't look at Satoru-kun... 03-XXXX-XXXX.\"[p]",
+  "en": "The flyer had[n]\"Don't look at Satoru-kun... 03-XXXX-XXXX\"[n]written on it.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5690,7 +5690,7 @@
   ],
   "max": null,
   "jp": "電話番号は綺麗な字で書かれているが、[n]「さとるくんを見ないで」という文章は明らかに他の人物が[n]書き足したように見える。[p]",
-  "en": "The phone number was in neat handwriting, but the words \"Don't look at Satoru-kun\" had clearly been added by a different person.[p]",
+  "en": "The phone number was in neat handwriting, but[n]the words \"Don't look at Satoru-kun\" had clearly been added by a different person.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5741,7 +5741,7 @@
   ],
   "max": null,
   "jp": "[c:0389:05000000][c:00cf:0600][c:00cd:01ff]「見ないで[c:00cf:0200]㊤㊥㊥㊥㊥㊥㊥㊦！！！！！！」[c:00ce][c:00cf:0200][p]",
-  "en": "[c:0389:05000000][c:00cf:0600][c:00cd:01ff]\"Don't look at meeee[c:00cf:0200]eeeeeeee!!!!!!\"[c:00ce][c:00cf:0200][p]",
+  "en": "[c:0389:05000000][c:00cf:0600][c:00cd:01ff]\"Don't look[c:00cf:0200]!!!!!!!!!!!!\"[c:00ce][c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -5809,7 +5809,7 @@
   ],
   "max": null,
   "jp": "「どうだった？ なぁ、霧崎！」[w]田井野は嬉しそうな顔をしている・・・[w]「何も・・・聞けなかったよ・・・」[p]",
-  "en": "\"How was it? Come on, Kirisaki!\"[w]Taino looked delighted...[w]\"I couldn't... hear anything...\"[p]",
+  "en": "\"How was it? Come on, Kirisaki!\"[w]Taino looked delighted...[w]\"I didn't... find out anything...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -5826,7 +5826,7 @@
   ],
   "max": null,
   "jp": "「え？ 何も聞けなかった？ そんなはずはないのになぁ・・・[n]さとるくん・・・何も言わなかったのか？」[w]「ああ」[p]",
-  "en": "\"Huh? You couldn't hear anything? That can't be right... Satoru-kun... didn't say anything?\"[w]\"Nope.\"[p]",
+  "en": "\"Huh? You didn't find out anything? That can't be right... Satoru-kun... didn't say anything?\"[w]\"No.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -6812,7 +6812,7 @@
   ],
   "max": null,
   "jp": "「そうか？ それならいいんだけど」[w][c:01f7:8080808019000000][c:01f7:8080800019000200][wait:30]「じゃあ、ぼくらも帰るさ」[w][c:01f7:8080800019000000][c:01f7:8080808019000200][wait:30]「・・・うん。そうだね・・・」[p]",
-  "en": "\"Yeah? If you say so.\"[w][c:01f7:8080808019000000][c:01f7:8080800019000200][wait:30]\"Then we'll head home, too, naturally.\"[w][c:01f7:8080800019000000][c:01f7:8080808019000200][wait:30]\"...Yeah. Let's...\"[p]",
+  "en": "\"Are you sure? Well, as long as you're okay.\"[w][c:01f7:8080808019000000][c:01f7:8080800019000200][wait:30]\"Then we'd better head home, too.\"[w][c:01f7:8080800019000000][c:01f7:8080808019000200][wait:30]\"...Yeah. Let's...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7339,7 +7339,7 @@
   ],
   "max": null,
   "jp": "父さんは美久の母親と話を続けている。[w]しかし、俺の耳にはそれがどこか遠くで話されているよう[n]に聞こえていた。[pause:00000000]余りの出来事に混乱していたのだろう。[n][p]",
-  "en": "Dad went on talking with Miku's mother.[w]But to my ears, it sounded as if they were speaking somewhere far away. [pause:00000000]I suppose it was all so shocking that my mind was in confusion.[p]",
+  "en": "Dad went on talking with Miku's mother.[w]But their voices sounded as though they were coming from somewhere far away. [pause:00000000]I suppose the shock had left me too confused to take it all in.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7509,7 +7509,7 @@
   ],
   "max": null,
   "jp": "「霧崎～。お前のお父さん、カッコイイ仕事してるなぁ・・・[n]ぼく、憧れちゃうよ！」[w]「え？ ・・・ああ・・・」[p]",
-  "en": "\"Kirisakiii. Your dad's job is so cool... I'm in awe of him, you see!\"[w]\"Huh? ...Yeah...\"[p]",
+  "en": "\"Kirisakiii! Your dad's got such a cool job... I want to be just like him!\"[w]\"Huh? ...Yeah...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7730,7 +7730,7 @@
   ],
   "max": null,
   "jp": "「・・・・・・とにかく、さとるくんには不用意に[n]近づかないようにすることだ。わかったね？」[w]「・・・・・・・・・はい・・・・・・・・・」[p]",
-  "en": "\"...In any case, you are not to go near Satoru-kun carelessly. Do you understand?\"[w]\"...Yes...\"[p]",
+  "en": "\"...In any case, don't go near Satoru-kun without thinking. Is that clear?\"[w]\"...Yes...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -7934,7 +7934,7 @@
   ],
   "max": null,
   "jp": "「ああ、失踪だ」[w]どうして失踪という言い方をするのだろう？[w]遺体が無くなったなら、消失と言うのでは・・・[p]",
-  "en": "\"Yes, disappearance.\"[w]Why did he put it that way?[w]If a body was gone, wouldn't you say it was missing, or stolen...?[p]",
+  "en": "\"Yes, disappearance.\"[w]Why 'disappearance'? That was a word you used for a missing person.[w]With a body, wouldn't you call it a 'vanishing'...?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -8682,7 +8682,7 @@
   ],
   "max": null,
   "jp": "「聞いてるよ、じゃないって。だから、公園に来られるの[n]かって聞いてるんだよ！」[w]「え？ 公園？」[p]",
-  "en": "\"Don't give me 'I'm listening.' I'm asking you whether you can come to the park, you see!\"[w]\"Huh? The park?\"[p]",
+  "en": "\"Don't give me 'I'm listening.' I asked if you could come to the park!\"[w]\"Huh? The park?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -8699,7 +8699,7 @@
   ],
   "max": null,
   "jp": "「淳子も来るってさ。霧崎も来いよ！」[w]「・・・淳子も・・・？」[w]「ああ、公園で待ってるからな、絶対に来いよな！」[p]",
-  "en": "\"Atsuko says she's coming, too. So you come as well, Kirisaki!\"[w]\"...Atsuko, too...?\"[w]\"Yes. We'll be waiting for you in the park, so you'd better be there!\"[p]",
+  "en": "\"Atsuko says she's coming, too. Come on, Kirisaki!\"[w]\"...Atsuko, too...?\"[w]\"Yeah, we'll be waiting for you in the park, so you'd better be there!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -8971,7 +8971,7 @@
   ],
   "max": null,
   "jp": "それは、[c:00cb][c:0193:4040408032000100][c:01f7:4040408032000000][c:01f7:8080808032003d00]一つはクラスの緊急連絡網・・・[pause:00000000][c:01f7:0000000032003d00][c:01f7:8080808032003e00]もう一つは、先日電[n]話ボックスで見つけた、緊急連絡網のプリントだった。[p]",
-  "en": "They were [c:00cb][c:0193:4040408032000100][c:01f7:4040408032000000][c:01f7:8080808032003d00]our class's emergency contact list... [pause:00000000][c:01f7:0000000032003d00][c:01f7:8080808032003e00]and the other copy of the contact list, the one we'd found in the phone booth the other day.[p]",
+  "en": "One was [c:00cb][c:0193:4040408032000100][c:01f7:4040408032000000][c:01f7:8080808032003d00]our class's emergency contact list... [pause:00000000][c:01f7:0000000032003d00][c:01f7:8080808032003e00]The other was the contact list we'd found in the phone booth the other day.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9192,7 +9192,7 @@
   ],
   "max": null,
   "jp": "しかし、こんな夕暮れにカブトムシ捕りもないだろう。[w]「何で森へ行くんだ？」[w][c:01f7:8080808014000000]「まぁ、黙ってついてくるのさ！」[p]",
-  "en": "But surely no one went beetle hunting at dusk like this.[w]\"Why are we going to the woods?\"[w][c:01f7:8080808014000000]\"Oh, just be quiet and follow me, you see!\"[p]",
+  "en": "But surely no one went beetle hunting at dusk like this.[w]\"Why are we going to the woods?\"[w][c:01f7:8080808014000000]\"Oh, just follow me and you'll see!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -9719,7 +9719,7 @@
   ],
   "max": null,
   "jp": "パニックになりそうな頭を、クールにキープしつつ、俺は[n]ここから抜け出す術を探した。[p]",
-  "en": "Keeping a cool head, though it was on the verge of panic, I searched for a way to escape.[p]",
+  "en": "I was on the verge of panic, but I managed to keep my cool and look for a way out.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10960,7 +10960,7 @@
   ],
   "max": null,
   "jp": "何とも幼稚な思考だが、『さとるくん』への妄信が[n]田井野を支配していたとしたら、[n]それを一瞬にして崩壊させた美久に対し・・・・・・[p]",
-  "en": "It was a terribly childish way of thinking, but if Taino had been ruled by his blind faith in 'Satoru-kun,' then against Miku, who had brought it crashing down in an instant...[p]",
+  "en": "It was a terribly childish notion, but suppose Taino was in the grip of blind faith in 'Satoru-kun.' If Miku had shattered that faith in an instant...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -10977,7 +10977,7 @@
   ],
   "max": null,
   "jp": "報復措置を取ることも考えられる。[n]それが・・・・・・美久殺害・・・・・・[p]",
-  "en": "it was conceivable that he would retaliate. And that meant... Miku's murder...[p]",
+  "en": "he might well have wanted to get back at her. And that could have led to... Miku's murder...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11215,7 +11215,7 @@
   ],
   "max": null,
   "jp": "「・・・[c:0392:3c0080800000]霧崎～～！ 危ないさ！！」[p]",
-  "en": "\"...[c:0392:3c0080800000]Kirisakiii!! It's dangerous here, you see!!\"[p]",
+  "en": "\"...[c:0392:3c0080800000]Kirisakiii!! Watch out!!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11266,7 +11266,7 @@
   ],
   "max": null,
   "jp": "「霧崎～、何かロープみたいなものないか？ [wait:50][n]それで引き上げてほしいさ！」[w]「ああ・・・！ ちょっと待ってろ・・・」[p]",
-  "en": "\"Kirisakiii, isn't there something like a rope around? [wait:50]I'd like you to pull me up with it, you see!\"[w]\"Right...! Hang on a second...\"[p]",
+  "en": "\"Kirisakiii, have you got a rope or something? [wait:50]I need you to pull me up!\"[w]\"Right...! Hang on a second...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11300,7 +11300,7 @@
   ],
   "max": null,
   "jp": "「おい、田井野～！ これでとりあえずやってみよう！」[w]「え～～？ 聞こえないさ・・・」[p]",
-  "en": "\"Hey, Tainooo! Let's give it a try with this for now!\"[w]\"Whaaat? I can't hear you, you see...\"[p]",
+  "en": "\"Hey, Tainooo! Let's give this a try!\"[w]\"Whaaat? I can't hear you...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11317,7 +11317,7 @@
   ],
   "max": null,
   "jp": "「だから！ 今から蔓を降ろすから・・・・・・[n]それにつかまってみてくれ！」[w]「わ、わかったさ～！！」[p]",
-  "en": "\"I said, I'm going to lower a vine to you now... so try grabbing on to it!\"[w]\"A-All right, I've got iiit!!\"[p]",
+  "en": "\"I said, I'm going to lower a vine to you now... so try grabbing on to it!\"[w]\"O-Okay, I heee ar you!!\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11385,7 +11385,7 @@
   ],
   "max": null,
   "jp": "[c:0392:600180800000][wait:30][c:0394:6001][c:01f7:8080808014000000][wait:20]「ふぅ・・・助かったさ」[p]",
-  "en": "[c:0392:600180800000][wait:30][c:0394:6001][c:01f7:8080808014000000][wait:20]\"Phew... You saved me, you see.\"[p]",
+  "en": "[c:0392:600180800000][wait:30][c:0394:6001][c:01f7:8080808014000000][wait:20]\"Phew... I thought I was a goner.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11572,7 +11572,7 @@
   ],
   "max": null,
   "jp": "[c:0193:0000000000000300][c:038a][c:0394:8c03][c:01f7:0000000000000000][c:01f7:0000000000000a00]「[c:00cd:03ff][c:00cf:0100]うわぁぁぁぁぁ！！！！[c:00cf:0000][c:00ce]」[p]",
-  "en": "[c:0193:0000000000000300][c:038a][c:0394:8c03][c:01f7:0000000000000000][c:01f7:0000000000000a00]\"[c:00cd:03ff][c:00cf:0100]Uwaaaaah!!!![c:00cf:0000][c:00ce]\"[p]",
+  "en": "[c:0193:0000000000000300][c:038a][c:0394:8c03][c:01f7:0000000000000000][c:01f7:0000000000000a00]\"[c:00cd:03ff][c:00cf:0100]Aaaaaaah!!!![c:00cf:0000][c:00ce]\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11623,7 +11623,7 @@
   ],
   "max": null,
   "jp": "「田井野！」[w]「[c:00cf:0400]うわぁぁぁ・・・[wait:30]霧崎、[wait:30][c:00cf:0100]霧崎！」[c:00cf:0200][p]",
-  "en": "\"Taino!\"[w]\"[c:00cf:0400]Uwaaah... [wait:30]Kirisaki, [wait:30][c:00cf:0100]Kirisaki!\"[c:00cf:0200][p]",
+  "en": "\"Taino!\"[w]\"[c:00cf:0400]Aaaah... [wait:30]Kirisaki, [wait:30][c:00cf:0100]Kirisaki!\"[c:00cf:0200][p]",
   "status": "translated",
   "notes": ""
  },
@@ -11895,7 +11895,7 @@
   ],
   "max": null,
   "jp": "何とも幼稚な思考だが、『さとるくん』への妄信が[n]田井野を支配していたとしたら、[n]それを一瞬にして崩壊させた美久に対し・・・・・・[p]",
-  "en": "It was a terribly childish way of thinking, but if Taino had been ruled by his blind faith in 'Satoru-kun,' then against Miku, who had brought it crashing down in an instant...[p]",
+  "en": "It was a terribly childish notion, but suppose Taino was in the grip of blind faith in 'Satoru-kun.' If Miku had shattered that faith in an instant...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11912,7 +11912,7 @@
   ],
   "max": null,
   "jp": "報復措置を取ることも考えられる。[n]それが・・・・・・美久殺害・・・・・・[p]",
-  "en": "it was conceivable that he would retaliate. And that meant... Miku's murder...[p]",
+  "en": "he might well have wanted to get back at her. And that could have led to... Miku's murder...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -11997,7 +11997,7 @@
   ],
   "max": null,
   "jp": "しかし、美久の一言・・・[n]「何も言われなかったわ・・・」[w]この一言は、田井野のメンツを潰すに充分だった。[p]",
-  "en": "But then came those words of Miku's...[n]\"He didn't tell me anything...\"[w]Those words were more than enough to make Taino lose face.[p]",
+  "en": "But then came those words of Miku's...[n]\"I wasn't told anything...\"[w]Those words were more than enough to make Taino lose face.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -12048,7 +12048,7 @@
   ],
   "max": null,
   "jp": "そういえば俺が感じていた視線の主のもとへと歩いて[n]いこうとしたとき、呼び止めたのは田井野だった。[w]もしかしたら[var:ba0f]がいるのかもしれない。[p]",
-  "en": "Come to think of it, when I'd been about to walk toward the source of the gaze I felt, the one who called me to a stop was Taino.[w]Perhaps he had an [var:ba0f].[p]",
+  "en": "Come to think of it, when I'd started toward the source of that gaze, it was Taino who'd stopped me in my tracks.[w]Perhaps he had an [var:ba0f].[p]",
   "status": "translated",
   "notes": ""
  },
@@ -13476,7 +13476,7 @@
   ],
   "max": null,
   "jp": "俺にはそれが思いつかなかった。[w]俺はただ、淳子の思い出話を聞きたくない、[n]その一心で言った。[p]",
-  "en": "I couldn't think of a single thing.[w]It was only because I didn't want to hear any more of Atsuko's memories, for that reason alone, that I spoke.[p]",
+  "en": "I couldn't think of a thing.[w]I spoke because I couldn't bear to hear another of Atsuko's stories. That was all.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -13544,7 +13544,7 @@
   ],
   "max": null,
   "jp": "できる事・・・[wait:30]それをやれるだけやろう・・・[p]",
-  "en": "Whatever was in my power... [wait:30]I would do all of it that I could...[p]",
+  "en": "Whatever I could do... [wait:30]I'd do it. All of it...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14054,7 +14054,7 @@
   ],
   "max": null,
   "jp": "「せ、先生こそ・・・どうしてここへ？」[w]「見回りだよ。夏休みの間はこうして交代で見回りを[n]するんだ。お前らのような不純な輩が出ないようにな！！」[n][p]",
-  "en": "\"Wh-What about you, sir... What are you doing here?\"[w]\"I'm on patrol. All through summer vacation, we teachers take turns making the rounds like this. To keep indecent little punks like you from popping up!!\"[p]",
+  "en": "\"Wh-What about you, Sensei... Why are you here?\"[w]\"I'm on patrol. All through summer vacation, we teachers take turns making the rounds. To keep indecent little punks like you out of trouble!!\"[n][p]",
   "status": "translated",
   "notes": ""
  },
@@ -14700,7 +14700,7 @@
   ],
   "max": null,
   "jp": "[c:0388:0f008000][c:006a:00016508][slot:1e1d0c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「さとるくんは[var:bc0f][c:00cb][c:006a:00016508][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006508][c:006b]を[rb:しゅうしゅう]蒐集[/rb]していたんだよ・・・[c:0321:0100fb03][n]それが私の最大の心配事だった」[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
-  "en": "[c:0388:0f008000][c:006a:00016508][slot:1e1d0c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Satoru-kun has been collecting each person's imina, their [var:bc0f][c:00cb][c:006a:00016508][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006508][c:006b]... [c:0321:0100fb03]That was my greatest concern.\"[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
+  "en": "[c:0388:0f008000][c:006a:00016508][slot:1e1d0c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Satoru-kun was collecting people's [var:bc0f][c:00cb][c:006a:00016508][c:0515:5e1f000000000000000000000000000000000000][c:0321:01006508][c:006b]... [c:0321:0100fb03]That was my greatest concern.\"[p][c:0516][c:0322:00000000][c:0515:5f1f000000000000000000000000000000000000]",
   "status": "translated",
   "notes": ""
  },
@@ -14734,7 +14734,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00016608][slot:1e1e3c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]「忌み名？」[w]「ああ、[rb:ことだま]言霊[/rb][c:00cb][c:006a:00016608][c:0515:5e1f000003000000000000000000000000000000][c:0321:01006608][c:006b]っていうのは知ってるか？」[p][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000]",
-  "en": "[c:006a:00016608][slot:1e1e3c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]\"A true name?\"[w]\"Yes. Have you heard of kotodama[c:00cb][c:006a:00016608][c:0515:5e1f000003000000000000000000000000000000][c:0321:01006608][c:006b]?\"[p][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000]",
+  "en": "[c:006a:00016608][slot:1e1e3c][c:057b:ea011400a73600000300][c:057a:8080808000000300][c:0322:03000300][c:006b]\"Imina?\"[w]\"Yes. Have you heard of kotodama[c:00cb][c:006a:00016608][c:0515:5e1f000003000000000000000000000000000000][c:0321:01006608][c:006b]?\"[p][c:0516][c:0322:01000100][c:0515:5f1f000001000000000000000000000000000000]",
   "status": "translated",
   "notes": ""
  },
@@ -14819,7 +14819,7 @@
   ],
   "max": null,
   "jp": "「それで・・・忌み名っていうのは？」[p]",
-  "en": "\"So then... what's a true name?\"[p]",
+  "en": "\"So then... what's an imina?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14836,7 +14836,7 @@
   ],
   "max": null,
   "jp": "「忌み名っちゅうのはな・・・」[wait:30][n][c:01f6:5cff0500ffff78002800]父さんと一緒にいた女性が話に割って入る。[n]「そのモノのホンマの名前のことなんや」[p]",
-  "en": "\"A true name, see...\" [wait:30][c:01f6:5cff0500ffff78002800]the woman who was with Dad cut in.[n]\"That's what a thing's really called.\"[p]",
+  "en": "\"An imina, see...\" [wait:30][c:01f6:5cff0500ffff78002800]The woman with Dad cut in.[n]\"It's a thing's real name.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14853,7 +14853,7 @@
   ],
   "max": null,
   "jp": "「ホンマの名前・・・？」[w]「そや、言霊の原則に従えば、ホンマの名前を知られたら[n]大変なことになりよるんや。 わかるか？」[p]",
-  "en": "\"What it's really called...?\"[w]\"Yup. Goin' by the rules of kotodama, ya land in a whole heap of trouble if somebody finds out your real name. Ya follow me?\"[p]",
+  "en": "\"Its real name...?\"[w]\"Right. Goin' by the rules of kotodama, you're in big trouble if somebody finds out your real name. Ya follow me?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -14972,7 +14972,7 @@
   ],
   "max": null,
   "jp": "もしかして、あのプリントは忌み名を書いたもの？[w]何者かが忌み名を蒐集している・・・・・・[w]そうは考えられないか？[p]",
-  "en": "Could it be that the names written on that list were true names?[w]Someone was collecting true names...[w]Wasn't that a possibility?[p]",
+  "en": "Could those names on the list be people's imina?[w]Someone was collecting imina...[w]Wasn't that a possibility?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15125,7 +15125,7 @@
   ],
   "max": null,
   "jp": "見ないで、という叫び。あの声は女性の声だった。[w]あれは、響子先生の声だったのか・・・・・・[p]",
-  "en": "A scream of \"Don't look at me.\" The voice had been a woman's.[w]Had that been Ms. Kyoko's voice...?[p]",
+  "en": "A scream of \"Don't look!\" It was a woman's voice.[w]Had that been Ms. Kyoko's voice...?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15244,7 +15244,7 @@
   ],
   "max": null,
   "jp": "・・・ということは・・・[n][c:01f7:8080808014000900][wait:50]淳子も忌み名を知られている。[c:0321:0100f703][c:0321:0100fa03][w]それを証明するのが、このプリントだ。[p]",
-  "en": "...Which meant... [c:01f7:8080808014000900][wait:50]Atsuko's true name was known, too.[c:0321:0100f703][c:0321:0100fa03][w]And the proof of that was this list.[p]",
+  "en": "...Which meant... [c:01f7:8080808014000900][wait:50]someone knew Atsuko's imina, too.[c:0321:0100f703][c:0321:0100fa03][w]And this list was the proof.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15312,7 +15312,7 @@
   ],
   "max": null,
   "jp": "俺たちは気を失った淳子を抱え、公園へと戻った。[p]",
-  "en": "Holding the unconscious Atsuko between us, we went back to the park.[p]",
+  "en": "We carried the unconscious Atsuko back to the entrance to the park.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15329,7 +15329,7 @@
   ],
   "max": null,
   "jp": "[c:0193:8080808000000200][c:02bd:0000000096000000][wait:200][c:01f7:8080808032008500][wait:100]担いでいた[|]淳子をベンチの上に降ろす。[w]だが、淳子が気付く気配はない。[p]",
-  "en": "[c:0193:8080808000000200][c:02bd:0000000096000000][wait:200][c:01f7:8080808032008500][wait:100]I lowered Atsuko, [|]whom I'd been carrying, onto a bench.[w]But she showed no sign of coming to.[p]",
+  "en": "[c:0193:8080808000000200][c:02bd:0000000096000000][wait:200][c:01f7:8080808032008500][wait:100]I eased [|]Atsuko down onto a bench.[w]She showed no sign of coming to.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15550,7 +15550,7 @@
   ],
   "max": null,
   "jp": "俺はあの名前の書かれたプリントを取り出した。[w]そこには淳子の忌み名と思しき名前が確かに[n]書かれている。[p]",
-  "en": "I took out that list with the names written on it.[w]And there it was, sure enough: a name that seemed to be Atsuko's true name.[p]",
+  "en": "I took out the list with the names written on it.[w]Sure enough, there was what appeared to be Atsuko's imina.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15567,7 +15567,7 @@
   ],
   "max": null,
   "jp": "そうか。あの『さとるくんを見ないで・・・』というチラシは、[n]もしかしたら忌み名を蒐集するための呼び水と[n]なっていたのか？[p]",
-  "en": "Now I see. Could it be that the flyer that said \"Don't look at Satoru-kun...\" had served as bait for collecting true names?[p]",
+  "en": "So that was it. Could the flyer saying 'Don't look at Satoru-kun...' have been bait to collect imina?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15720,7 +15720,7 @@
   ],
   "max": null,
   "jp": "見ないで、という叫び。あの声は女性の声だった。[w]あれは、響子先生の声だったのか・・・・・・[p]",
-  "en": "A scream of \"Don't look at me.\" The voice had been a woman's.[w]Had that been Ms. Kyoko's voice...?[p]",
+  "en": "A scream of \"Don't look!\" It was a woman's voice.[w]Had that been Ms. Kyoko's voice...?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15856,7 +15856,7 @@
   ],
   "max": null,
   "jp": "「まんまと騙されたな・・・私たちが今まで調べていた[n]番号は・・・全てガセだったのだが・・・」[p]",
-  "en": "\"We've been thoroughly taken in... The numbers we've been investigating until now... were every one of them false leads...\"[p]",
+  "en": "\"We've been taken in completely... Every number we've checked so far... has been a false lead...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15873,7 +15873,7 @@
   ],
   "max": null,
   "jp": "[c:01f7:0000000032000500][c:01f7:8080808032000b00][c:01f6:ffff0000ffff64000b00][wait:50]「せやな・・・けど今回は持ち主が特定できたわけや」[w]「ああ、そうだな」[p]",
-  "en": "[c:01f7:0000000032000500][c:01f7:8080808032000b00][c:01f6:ffff0000ffff64000b00][wait:50]\"Sure were... But this time we know who the owner is, don't we?\"[w]\"Yes, indeed.\"[p]",
+  "en": "[c:01f7:0000000032000500][c:01f7:8080808032000b00][c:01f6:ffff0000ffff64000b00][wait:50]\"Yeah... But this time we've got a number we can put a name to, huh?\"[w]\"Yes.\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -15941,7 +15941,7 @@
   ],
   "max": null,
   "jp": "「何？」[w]「・・・公園へ行かない？」[w]何を言い出すんだ、淳子は？[p]",
-  "en": "\"What?\"[w]\"...Why don't we go to the park?\"[w]What on earth was Atsuko saying?[p]",
+  "en": "\"What?\"[w]\"...Why don't we go into the park?\"[w]What on earth was Atsuko saying?[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16264,7 +16264,7 @@
   ],
   "max": null,
   "jp": "[c:02bd:0000000000000000][c:0193:80808080c8000000][wait:250][c:01f7:8080808032008500][wait:100]淳子に誘われるように俺は公園に来てしまった。[w]辺りには人影はない。[w]俺は電話ボックスに入り、あることを確認した。[p]",
-  "en": "[c:02bd:0000000000000000][c:0193:80808080c8000000][wait:250][c:01f7:8080808032008500][wait:100]As if lured there by Atsuko, I had come to the park.[w]There was no one else in sight.[w]I stepped into the phone booth and checked a certain something.[p]",
+  "en": "[c:02bd:0000000000000000][c:0193:80808080c8000000][wait:250][c:01f7:8080808032008500][wait:100]As if drawn along by Atsuko, I found myself inside the park.[w]There was no one else in sight.[w]I stepped into the phone booth to check something.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16689,7 +16689,7 @@
   ],
   "max": null,
   "jp": "「うわぁぁぁっ！！？」[w]突然現れた二つの眼球に、俺は思わず及び腰になった。[w]そして、そこから現れたのは・・・[p]",
-  "en": "\"Uwaaaah!!?\"[w]Two eyeballs had suddenly appeared, and I shrank back in spite of myself.[w]And what emerged from there was...[p]",
+  "en": "\"Aaaaaah!!?\"[w]Two eyeballs appeared out of nowhere. I recoiled instinctively.[w]And out of the bushes came...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16706,7 +16706,7 @@
   ],
   "max": null,
   "jp": "[c:0193:4040408032000000][c:01f7:8080808032000a00][c:01f6:ffff0000ffff32000a00][wait:50]棒きれを持った響子先生だった！[w]「せ、先生・・・！？」[p]",
-  "en": "[c:0193:4040408032000000][c:01f7:8080808032000a00][c:01f6:ffff0000ffff32000a00][wait:50]Ms. Kyoko, holding a stick![w]\"M-Ms. Kyoko...!?\"[p]",
+  "en": "[c:0193:4040408032000000][c:01f7:8080808032000a00][c:01f6:ffff0000ffff32000a00][wait:50]Ms. Kyoko, holding a stick![w]\"S-Sensei...!?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16893,7 +16893,7 @@
   ],
   "max": null,
   "jp": "「うわぁぁぁっ！！？」[w]突然現れた二つの眼球に、俺は思わず及び腰になった。[w]そして、そこから現れたのは・・・[p]",
-  "en": "\"Uwaaaah!!?\"[w]Two eyeballs had suddenly appeared, and I shrank back in spite of myself.[w]And what emerged from there was...[p]",
+  "en": "\"Aaaaaah!!?\"[w]Two eyeballs appeared out of nowhere. I recoiled instinctively.[w]And out of the bushes came...[p]",
   "status": "translated",
   "notes": ""
  },
@@ -16910,7 +16910,7 @@
   ],
   "max": null,
   "jp": "[c:0193:4040408032000000][c:01f7:8080808032000a00][c:01f6:ffff0000ffff32000a00][wait:50]棒きれを持った響子先生だった！[w]「せ、先生・・・！？」[p]",
-  "en": "[c:0193:4040408032000000][c:01f7:8080808032000a00][c:01f6:ffff0000ffff32000a00][wait:50]Ms. Kyoko, holding a stick![w]\"M-Ms. Kyoko...!?\"[p]",
+  "en": "[c:0193:4040408032000000][c:01f7:8080808032000a00][c:01f6:ffff0000ffff32000a00][wait:50]Ms. Kyoko, holding a stick![w]\"S-Sensei...!?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -17114,7 +17114,7 @@
   ],
   "max": null,
   "jp": "「どうしたんだ？ [pause:00000000]お前が見舞いなんて・・・[n]似合わないことするなよ」[p]",
-  "en": "\"What's this? [pause:00000000]You, visiting someone in the hospital... Don't do things that don't suit you.\"[p]",
+  "en": "\"What's this? [pause:00000000]You, making a hospital visit? That's a little out of character, isn't it?\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -17454,7 +17454,7 @@
   ],
   "max": null,
   "jp": "「よく、縁という言葉を使うだろう？[pause:00000000] 縁とは前世での因縁[n]や結びつきが現世で再生されることを言う。[pause:00000000]その[n]亡くなった子を中心とした縁は・・・現世で見事に再生さ[n]れたわけだ・・・」[p]",
-  "en": "\"People often speak of 'ties of fate,' don't they? [pause:00000000]It means that the karma and the bonds of a previous life are brought back to life in this one. [pause:00000000]And the ties that centered on that dead girl... were brought back to life in this world, quite splendidly...\"[p]",
+  "en": "\"People often talk about 'ties of fate,' don't they? [pause:00000000]Those are the bonds we formed in a past life, renewed in this one. [pause:00000000]And all those ties that bound that girl to the people around her... came together again in this life, just as they were meant to...\"[p]",
   "status": "translated",
   "notes": ""
  },
@@ -17998,7 +17998,7 @@
   ],
   "max": null,
   "jp": "願いが通じたのか、淳子は目覚めた。[w]それは・・・本当に嬉しい事だった。[p]",
-  "en": "Maybe my prayers had been heard, for Atsuko woke up.[w]It made me... truly happy.[p]",
+  "en": "Maybe my prayers had been answered. Atsuko was awake.[w]I was... so happy.[p]",
   "status": "translated",
   "notes": ""
  },

@@ -32,4 +32,6 @@ evidence/private/
 !tools/asm/
 !tools/emu-config/
 !tests/saves/**/*.BIN
+# game video, built by tools/movies.py from the disc
+gfx/out/movies/
 !tests/saves/**/*.bin
