@@ -1,0 +1,390 @@
+"""English text -> what each PSP box stores: wrapping and paging. tools/batches.py checks with it, the build uses it.
+
+A message is written as running text. The build breaks its lines at the pixel budget of docs/boxes.tsv and starts a new
+page when the window is full ([np]: a page end, then another message with the same head). Codes stay where the
+translator put them; [n] forces a line break. Notes: docs/re/text-engine.md. Same method as the DS patch.
+
+Positions in the script are in a 640x448 frame: x * 3/4 and y * 17/28 give screen pixels."""
+import functools
+import re
+import struct
+
+from paths import ROOT
+
+ICON = 24  # px of a [c:00d9:...] mark (its skip is 32 script units)
+GLYPHS = 280  # visible characters on a page, choices included (measured cut at about 300)
+CELLS = 8  # letters of the player's names, once the entry grid is widened (docs/status.md)
+WIDEST = CELLS * 19  # px the wrap reserves for a [name:N], whatever the player types
+SPACE = 8
+BRACKET = 19  # the game puts a keyword between two full-width brackets
+CENTRE = 224  # px from the left edge of the text to the middle of the screen
+# Boxes phase 7 makes larger, {box: px at the box's own font scale}: engine work before abbreviations (D4). The
+# measured budget of today's window is in docs/boxes.tsv. Emptied as each one is done there.
+PLANNED = {
+    "choice": 350,  # x56 to the message's own right edge (x442) less one trailing icon; no frame stands there
+    "logic_slot": 350,  # free-floating banner at x275: start it further left (0579 header)
+    "keyword": 260,  # the list panel (x342-454) made wider to the left
+    "logic_topic": 505,  # drawn at 70% instead of 80%; also needs the menu reader to take single bytes (45 letters)
+    "occult_title": 330,  # drawn smaller, or the two key hints beside it moved
+    "name_default": CELLS * 19,  # eight entry cells instead of five
+}
+CHOICE_ROWS = 5  # lines of choices; with more than 3 the build starts the message higher (y), as the original does
+CODE = re.compile(r"(\[[^\]]*\])")
+GAP = re.compile(r"((?<!\bDr\.)(?<!\bMr\.)(?<!\bMs\.)(?<!\bMrs\.) )")  # a line may break here, not after a title
+BREAKS = ("[n]", "[w]", "[p]", "[np]", "[e]")
+REGION = re.compile(r"^(.*?)((?:\[n\])?(?:\[[^\]]*\])*\[c:0066\])(.*)(\[c:0067\].*)$", re.S)
+PICK = re.compile(r"(\[choice:[^\]]*\])(.*?)(\[/choice\])", re.S)
+PLACE = re.compile(r"\[c:(00d2|00d6):([0-9a-f]{4})\]")  # start the text at this pixel
+LINES = re.compile(r"(\[(?:n|w|p|np|e)\])")
+RUBY = re.compile(r"\[/?rb[^\]]*\]")
+SHOWN = re.compile(r"\[(?:name|var):|\[c:00d9:|(?:^|\])[^\[\]]*[^\s\[\]]")  # what a piece draws: a name, an icon, letters
+SENTENCE = re.compile(r"(?:[.!?]|--(?=[\"'>]))[\"'>)]*$")  # letters that end one, quotes included
+ABBREVIATION = re.compile(r"(?:^|[^A-Za-z])(?:Mr|Mrs|Ms|Dr|St|No|vs|[A-Z])\.$")
+CLAUSE = re.compile(r"(?:[,;:]|--|\.\.\.)[\"'>)]*$")
+# a wait for a button in front of a page's first letters: after a page turn, which waits too, it shows an empty box
+PAUSE = re.compile(r"^((?:\[(?!pause:)[^\]]*\])*)\[pause:[^\]]*\]")
+# one word alone on the last line (after the wrap's own break): the word before it goes down with it
+ALONE = re.compile(r"(?<=[^ \]\n]) ((?:(?!\[(?:n|w|p|np|e)\])[^ \n])+)\n((?:(?!\[(?:n|w|p|np|e)\])[^ \n])+)"
+                   r"(?=\[(?:n|w|p|np|e)\]|$)")
+
+
+class Fit(ValueError):
+    """The English does not fit its box."""
+
+
+@functools.cache
+def advances():
+    """{font scale: {character: px}}"""
+    rows = [line.split("\t") for line in (ROOT / "tools/latin_widths.tsv").read_text(encoding="utf-8").splitlines()
+            if not line.startswith("#")]
+    return {face: {chr(int(r[0], 16)): int(r[i]) for r in rows[1:]} for i, face in enumerate(rows[0]) if i}
+
+
+@functools.cache
+def boxes():
+    """{box: (px, font scale, rows)} from docs/boxes.tsv, with PLANNED applied; 0 rows: no limit."""
+    out = {}
+    for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#"):
+            name, _, px, _, note = line.split("\t")
+            face, rows, _ = note.split(" ", 2)
+            out[name] = (PLANNED.get(name, int(px)), face, int(rows))
+    return out
+
+
+def text_width(text, face="A80"):
+    """Characters outside ASCII are the Japanese font's own full-width symbols."""
+    cell = int({"A": 24, "B": 16}[face[0]] * int(face[1:]) / 100)
+    return sum(advances()[face].get(c, cell) for c in text)
+
+
+def number(code):
+    """The s16 argument of a [c:op:hhhh] code."""
+    return struct.unpack("<h", bytes.fromhex(code[8:12]))[0]
+
+
+def px(code):
+    """A placing code's x on the screen."""
+    return round(number(code) * 3 / 4)
+
+
+def unit(pixels):
+    """Screen px -> the hex argument of a placing code."""
+    return struct.pack("<h", round(pixels * 4 / 3)).hex()
+
+
+def code_width(code, words):
+    if code.startswith("[name:"):
+        return WIDEST
+    if code.startswith("[var:"):  # draws keyword XXXX (little-endian id) between two brackets
+        return 2 * BRACKET + text_width(words.get(int.from_bytes(bytes.fromhex(code[5:-1]), "little"), "        "))
+    if code.startswith("[c:00d9:"):
+        return ICON
+    if code.startswith("[c:00d6:"):  # pixels to skip
+        return px(code)
+    return 0
+
+
+def atoms(text, words):
+    """Split at spaces: (pixels, text) of each unbreakable piece, a space, or (None, code) for a break or a code that
+    places the text."""
+    out, piece, size = [], "", 0
+    for part in CODE.split(text):
+        if part in BREAKS or part.startswith(("[c:00d2:", "[c:00d4:")):
+            if piece:
+                out.append((size, piece))
+            out.append((None, part))
+            piece, size = "", 0
+        elif part.startswith("[") and part.endswith("]"):
+            piece += part
+            size += code_width(part, words)
+        else:
+            for word in GAP.split(part):
+                if word == " ":
+                    if piece:
+                        out.append((size, piece))
+                    out.append((0, " "))
+                    piece, size = "", 0
+                else:
+                    piece += word
+                    size += text_width(word)
+    if piece:
+        out.append((size, piece))
+    return out
+
+
+def page_lines(y):
+    """Lines between a message's y and the bottom of the window: 230 (the usual one) holds 4, 0 holds 9."""
+    return max(1, min(9, int((412 - y) / 44.5)))
+
+
+def flow(text, words, line, lines):
+    """Break running text into lines and pages. A page that fills up ends after its last whole sentence, or else after
+    a comma or dash, so that no sentence is cut where the box happens to be full."""
+    pieces, early = atoms(text, words), set()
+    while True:
+        out, cut = lay(pieces, line, lines, early)
+        if cut is None:
+            return ALONE.sub("[n]\\1 \\2", out).replace("\n", "[n]")
+        early.add(cut)
+
+
+def shown(piece):
+    return CODE.sub("", piece)
+
+
+def lay(pieces, line, lines, early):
+    """(text, None), or (None, index of the gap where the page that overflowed should end). early: such gaps so far.
+    Spaces that open a line the translator broke stay (they centre it)."""
+    out, left, x, row, gap = [], 0, 0, 1, 0
+    fresh = False  # nothing drawn yet on a page the build added
+    placed = {}  # the last margin and height codes: a page the build adds starts with them again
+    said, sentence, clause = "", None, None  # last letters on this page; its last gaps after a sentence, a clause
+
+    def rest(at):
+        """Pixels from this gap to the end of its sentence."""
+        total = 0
+        for i in range(at + 1, len(pieces)):
+            size, piece = pieces[i]
+            if size is None and piece in ("[p]", "[np]", "[e]"):
+                break
+            total += SPACE if piece == " " else size or 0
+            if SENTENCE.search(shown(piece)) and not ABBREVIATION.search(shown(piece)):
+                break
+        return total
+
+    def newline(code):
+        nonlocal x, row, gap, fresh
+        x, gap = left, 0
+        if code in ("[n]", "[w]") and row >= lines:
+            code = "[np]"
+        out.append(code)
+        fresh = code == "[np]"
+        if fresh:
+            out.extend(placed.values())
+        row = 1 if code in ("[np]", "[p]", "[e]") else row + 1
+
+    last = max((i for i, (size, piece) in enumerate(pieces) if size is not None and SHOWN.search(piece)), default=-1)
+    for i, (size, piece) in enumerate(pieces):
+        if i in early:
+            newline("[np]")
+            said, sentence, clause = "", None, None
+            continue
+        if piece in (" ", "[n]", "[w]") and i < last:
+            after = next((shown(p) for size_, p in pieces[i + 1:] if size_ is not None and shown(p).strip()), "")
+            if SENTENCE.search(said) and not ABBREVIATION.search(said) and not after[:1].islower():
+                sentence, clause = i, None
+            elif CLAUSE.search(said) and row > 1:
+                clause = i
+        elif piece in ("[p]", "[np]", "[e]") or piece.startswith("[c:00d4:"):
+            said, sentence, clause = "", None, None
+        if size is None:
+            if i > last and row >= lines and piece in ("[n]", "[w]"):  # a new page would be an empty box
+                if piece == "[w]":
+                    out.append(piece)
+            elif piece.startswith("[c:00d2:"):
+                out.append(piece)
+                left = x = px(piece)
+                placed["margin"] = piece
+            elif piece.startswith("[c:00d4:"):
+                out.append(piece)
+                lines, row, x = page_lines(number(piece)), 1, left
+                placed["height"] = piece
+            else:
+                newline(piece)
+        elif piece == " ":
+            gap += SPACE
+        else:
+            if left + size > line:
+                raise Fit(f"{size} px word in a {line - left} px line: {piece}")
+            if x > left and x + gap + size > line:
+                if row >= lines:
+                    full = 0.9 * lines * (line - left)  # what a page holds, less the ragged line ends
+                    for cut in (sentence, clause):
+                        if cut is not None and rest(cut) <= full:
+                            return None, cut
+                    said, sentence, clause = "", None, None
+                newline("[n]")
+                if out[-1] == "[n]":
+                    out[-1] = "\n"  # the wrap's own line break, for ALONE
+            out.append(" " * (gap // SPACE))
+            x, gap = x + gap + size, 0
+            if fresh:
+                piece = PAUSE.sub("\\1", piece)
+                fresh = not SHOWN.search(piece)
+            out.append(piece)
+            said = shown(piece).strip() or said
+    return "".join(out), None
+
+
+def wrap_choices(region, words):
+    """Every [choice] of a region (0066 to 0067) on lines of its own under the message. What stands between the
+    choices only places them: a choice starts where the last 00D6 and 00D9 codes before it left off, and a line the
+    build adds must be moved there again. Returns the region and the lines it takes."""
+    out, pos, seen, used = [], 0, set(), 0
+    budget = boxes()["choice"][0]
+    for m in PICK.finditer(region):
+        between = region[pos:m.start()]
+        out.append(between)
+        pos = m.end()
+        x = sum(code_width(code, words) for code in re.findall(r"\[c:00d[69]:[0-9a-f]*\]", between))
+        lines, current, size, gap = [], "", 0, 0
+        for width, piece in atoms(m[2], words):
+            if width is None:
+                raise Fit(f"{piece} inside a choice")
+            if piece == " ":
+                gap += SPACE
+            elif width > budget:
+                raise Fit(f"{width} px word in a {budget} px choice: {piece}")
+            else:
+                if size and size + gap + width > budget:
+                    lines.append(current)
+                    current, size, gap = "", 0, 0
+                current += " " * (gap // SPACE) + piece
+                size, gap = size + gap + width, 0
+        lines.append(current)
+        if len(lines) > 2:
+            raise Fit(f"a choice of {len(lines)} lines, 2 at most: {CODE.sub('', m[2])}")
+        out += [m[1], f"[n][c:00d6:{unit(x)}]".join(lines), m[3]]
+        plain = CODE.sub("", m[2])
+        if plain not in seen:  # a condition shows one of two copies of the same choice
+            seen.add(plain)
+            used += len(lines)
+    out.append(region[pos:])
+    return "".join(out), used
+
+
+def drawn(text, words):
+    """(px before the first letter, px of the letters) of one line."""
+    start = size = 0
+    seen = False
+    for part in CODE.split(text):
+        code = part.startswith("[") and part.endswith("]")
+        width = (px(part) if part.startswith("[c:00d2:") else code_width(part, words)) if code else text_width(part)
+        letters = part.startswith(("[name:", "[var:")) if code else bool(part)
+        seen = seen or letters and width > 0
+        if seen:
+            size += width
+        else:
+            start += width
+    return start, size
+
+
+def place(text, jp, words, line):
+    """Lines the Japanese puts at a fixed x ([c:00d2:x], [c:00d6:x]): one that would run out of the window starts
+    further left, and lines of one column move together."""
+    if "[c:0066]" in jp or not PLACE.search(jp):
+        return text
+    parts = LINES.split(text)
+    left = {}
+    for part in parts[::2]:
+        size = drawn(part, words)[1]
+        for code in PLACE.findall(part)[:1]:
+            at = px(f"[c:{code[0]}:{code[1]}]")
+            left[code] = min(left.get(code, at), max(0, line - size))
+    out = []
+    for part, stop in zip(parts[::2], parts[1::2] + [""]):
+        if len(PLACE.findall(part)) == 1 and "[c:00d9:" not in part:
+            code = PLACE.search(part)
+            if left[code.groups()] != px(code[0]):
+                part = part[:code.start()] + f"[c:{code[1]}:{unit(left[code.groups()])}]" + part[code.end():]
+        out += [part, stop]
+    return "".join(out)
+
+
+def wrap_message(text, words=None, y=230, line=None):
+    """Break a message's lines and pages. Its choices stand under its last page, in the same window."""
+    words = words or {}
+    line = line or boxes()["msg"][0]
+    lines, tail = page_lines(y), ""
+    if region := REGION.match(text):
+        choices, used = wrap_choices(region[3], words)
+        text, tail = region[1], region[2] + choices + region[4]
+        if used > CHOICE_ROWS:
+            raise Fit(f"{used} lines of choices, {CHOICE_ROWS} at most")
+        lines = max(1, lines - used)
+    wrapped = flow(text, words, line, lines) + tail
+    if any(glyphs(page) > GLYPHS for page in re.split(r"\[np\]|\[p\]", wrapped)):
+        raise Fit(f"more than {GLYPHS} characters on one page")
+    return wrapped
+
+
+def glyphs(page):
+    """What a page puts in the engine's character array. A name or keyword counts as 12 letters."""
+    seen = {CODE.sub("", m[2]) for m in PICK.finditer(page)}
+    text = CODE.sub("", PICK.sub("", page)) + "".join(seen)
+    return len(text) + 12 * len(re.findall(r"\[(?:name|var):", page))
+
+
+def wrap_lines(text, line, face):
+    """[n]-separated lines of a box that draws stored lines. No word stands alone on a paragraph's last line."""
+    def fits(words):
+        return text_width(" ".join(words), face) <= line
+
+    out = []
+    for paragraph in text.split("[n]"):
+        rows = [[]]
+        for word in paragraph.split(" "):
+            if not fits([word]):
+                raise Fit(f"{text_width(word, face)} px word in a {line} px line: {word}")
+            if rows[-1] and not fits(rows[-1] + [word]):
+                rows.append([])
+            rows[-1].append(word)
+        if len(rows) > 1 and len(rows[-1]) == 1 and len(rows[-2]) > 2 and fits(rows[-2][-1:] + rows[-1]):
+            rows[-1].insert(0, rows[-2].pop())
+        out += [" ".join(row) for row in rows]
+    return out
+
+
+def fit(box, group, text, jp, words=None, y=230):
+    """The stored form of one English string. group: its row of docs/boxes.tsv. y: of a message's 0003 command."""
+    if box == "msg":
+        line = boxes()["diary" if group == "diary" else "msg"][0]
+        return wrap_message(place(text, jp, words or {}, line), words, y, line)
+    if group not in boxes():  # the firmware draws it (docs/re/text-engine.md)
+        return text
+    room, face, rows = boxes()[group]
+    if box in ("occult_body", "logic_profile"):
+        lines = wrap_lines(text, room, face)
+        if rows and len(lines) > rows:
+            raise Fit(f"{len(lines)} lines, the box holds {rows}")
+        return "[n]".join(lines)
+    if box in ("drama_body", "sharing", "save"):
+        lines = wrap_lines(re.sub(r"\[0D\]|\r", "", text).replace("[0A]", "[n]").replace("\n", "[n]"), room, face)
+        if len(lines) > rows:
+            raise Fit(f"{len(lines)} lines, the box holds {rows}")
+        return ("[0D][0A]" if "[0D]" in jp else "[0A]").join(lines)
+    if box == "name_default" and len(text) > CELLS:
+        raise Fit(f"{len(text)} letters, a name holds {CELLS}: {text}")
+    lines = re.split(r"\[n\]|\n", CODE.sub(lambda m: m[0] if m[0] == "[n]" else "", text).replace("%s", ""))
+    if rows and len(lines) > rows:
+        raise Fit(f"{len(lines)} lines, the {group} box holds {rows}")
+    for part in lines:
+        if text_width(part, face) > room:
+            raise Fit(f"{text_width(part, face)} px in the {room} px {group} box: {part}")
+    return text
+
+
+def pages(stored):
+    """What each page of a fitted message shows, for tests and the text QA."""
+    return [CODE.sub("", re.sub(r"\[[nw]\]", "\n", page)) for page in re.split(r"\[(?:np|p|e)\]", stored)]

@@ -17,8 +17,8 @@
   ],
   "max": null,
   "jp": "はい",
-  "en": "",
-  "status": "new",
+  "en": "Yes",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   ],
   "max": null,
   "jp": "いいえ",
-  "en": "",
-  "status": "new",
+  "en": "No",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   ],
   "max": null,
   "jp": "はい　いいえ",
-  "en": "",
-  "status": "new",
+  "en": "Yes  No",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -371,8 +371,8 @@
   ],
   "max": null,
   "jp": "苗字の変更",
-  "en": "",
-  "status": "new",
+  "en": "Change Surname",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -393,8 +393,8 @@
   ],
   "max": null,
   "jp": "風海",
-  "en": "",
-  "status": "new",
+  "en": "Kazami",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   ],
   "max": null,
   "jp": "名前の変更",
-  "en": "",
-  "status": "new",
+  "en": "Change Given Name",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   ],
   "max": null,
   "jp": "純也",
-  "en": "",
-  "status": "new",
+  "en": "Junya",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -481,8 +481,8 @@
   ],
   "max": null,
   "jp": "タイトル画面へ戻ります",
-  "en": "",
-  "status": "new",
+  "en": "Return to the title screen?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -525,8 +525,8 @@
   ],
   "max": null,
   "jp": "%s　%s",
-  "en": "",
-  "status": "new",
+  "en": "%s %s",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -569,8 +569,8 @@
   ],
   "max": null,
   "jp": "シナリオ選択中",
-  "en": "",
-  "status": "new",
+  "en": "Choosing...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1603,8 +1603,8 @@
   ],
   "max": null,
   "jp": "初期値",
-  "en": "",
-  "status": "new",
+  "en": "Default",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1685,8 +1685,8 @@
   ],
   "max": null,
   "jp": "これでよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Is this correct?",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2149,8 +2149,8 @@
   ],
   "max": null,
   "jp": "%s　%s",
-  "en": "",
-  "status": "new",
+  "en": "%s %s",
+  "status": "translated",
   "notes": ""
  },
  {

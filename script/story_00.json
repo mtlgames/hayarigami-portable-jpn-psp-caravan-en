@@ -29,8 +29,8 @@
   ],
   "max": null,
   "jp": "【怪談】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: Ghost Stories",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   ],
   "max": null,
   "jp": "【都市伝説】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: Urban Legends",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   ],
   "max": null,
   "jp": "【耳袋】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: Mimibukuro",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   ],
   "max": null,
   "jp": "「いずれも大人なら誰も信じはしない荒唐無稽な内容だ。[w]しかし、現実にそれらの噂話は[wait:30]『怪談』[c:00cb][c:0515:5e1f000000000000000000000000000000000000][wait:30]『都市伝説』[c:00cb][c:0515:5e1f000001000000000000000000000000000000][wait:30]『耳袋』[c:00cb][c:0515:5e1f000002000000000000000000000000000000][n]などと呼ばれ、私たちの身近に存在している」[p][c:0516][c:0515:5f1f000000000000000000000000000000000000][c:0515:5f1f000001000000000000000000000000000000][c:0515:5f1f000002000000000000000000000000000000]",
-  "en": "",
-  "status": "new",
+  "en": "\"Each of them is an absurdity that no adult would believe.[w]And yet in reality such rumors, known as [wait:30]'ghost stories,' [c:00cb][c:0515:5e1f000000000000000000000000000000000000][wait:30]'urban legends,' [c:00cb][c:0515:5e1f000001000000000000000000000000000000][wait:30]'Mimibukuro' [c:00cb][c:0515:5e1f000002000000000000000000000000000000]and the like, exist right here beside us.\"[p][c:0516][c:0515:5f1f000000000000000000000000000000000000][c:0515:5f1f000001000000000000000000000000000000][c:0515:5f1f000002000000000000000000000000000000]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   ],
   "max": null,
   "jp": "風海",
-  "en": "",
-  "status": "new",
+  "en": "Kazami",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   ],
   "max": null,
   "jp": "純也",
-  "en": "",
-  "status": "new",
+  "en": "Junya",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   ],
   "max": null,
   "jp": "風海",
-  "en": "",
-  "status": "new",
+  "en": "Kazami",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   ],
   "max": null,
   "jp": "純也",
-  "en": "",
-  "status": "new",
+  "en": "Junya",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   ],
   "max": null,
   "jp": "ここは・・・・・・・・・[wait:30]どこだ？[w]何の前置きもなく、ある日、突然そこに存在する自分。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Where...[wait:30] am I?[w]With no preamble whatsoever, one day, all of a sudden, there I was.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   ],
   "max": null,
   "jp": "無意識の機械にスイッチが入り、やがて徐々に意識が[n]呼び覚まされてゆく。[p]",
-  "en": "",
-  "status": "new",
+  "en": "A switch was thrown in the machine of the unconscious, and little by little, awareness began to stir.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   ],
   "max": null,
   "jp": "スイッチが入れられるその瞬間まで、[wait:30]呼吸も、[wait:30]鼓動も、[wait:30]記憶[n]も、[wait:30]細胞の一つ一つまでもが活動を停止していたのかも[n]しれない。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Perhaps, until the very instant that switch was thrown, everything had been at a standstill: [wait:30]my breath, [wait:30]my heartbeat, [wait:30]my memory, [wait:30]every last one of my cells.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   ],
   "max": null,
   "jp": "何もかもが綺麗に抜け落ちてしまっている自分だけを認識[n]することができた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "All I could recognize was myself, with anything and everything else fallen clean away.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   ],
   "max": null,
   "jp": "暗闇の住人に奪われた視力を、時の妖精が取り戻してくれ[n]た。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The sight that the dwellers in the darkness had stolen from me was given back by the fairy of time.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   ],
   "max": null,
   "jp": "「キミはＦ.Ｏ.Ａ.Ｆ.という言葉を聞いたことはあるか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Have you ever heard the term F.O.A.F.?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   ],
   "max": null,
   "jp": "闇が支配する世界に悪魔の声が[rb:こだま]木霊[/rb]する。[w]もちろん悪魔の声など聞いたことはないが、無機質で[n]無感情な声は、悪魔を連想させた。[p]",
-  "en": "",
-  "status": "new",
+  "en": "In a world ruled by darkness, the voice of a devil echoed.[w]I had never heard a devil's voice, of course, but this one, inorganic and without feeling, made me think of one.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -420,8 +420,8 @@
   ],
   "max": null,
   "jp": "「キミはＦ.Ｏ.Ａ.Ｆ.という言葉を聞いたことはあるか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Have you ever heard the term F.O.A.F.?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   ],
   "max": null,
   "jp": "悪魔の声が同じ質問を繰り返す。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The devil's voice repeated the same question.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -454,8 +454,8 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600]エフ・オー・エー・エフ・・・・・・？[c:00cf:0200][w]初めて聞く言葉を心の中で[rb:はんすう]反芻[/rb]する。[p]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00cf:0600]Eff, oh, ay, eff...?[c:00cf:0200][w]I turned the unfamiliar word over in my mind.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   ],
   "max": null,
   "jp": "かろうじて口に出さなかったのは、ひとたび口にすれば[n][rb:ことだま]言霊[/rb]となり、悪魔を召喚してしまうような気が[n]したからだ。[p]",
-  "en": "",
-  "status": "new",
+  "en": "If I only just kept myself from saying it out loud, it was because I felt that, once spoken, it would become a kotodama and summon the devil.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   ],
   "max": null,
   "jp": "初めて耳にしたはずの言葉に、これほどの警戒心を示す[n]とは自分でも驚きだった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I was surprised at myself for being so wary of a word I was supposed to be hearing for the first time.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -505,8 +505,8 @@
   ],
   "max": null,
   "jp": "「Ｆ.Ｏ.Ａ.Ｆ.とは、フレンド・オブ・ア・フレンドの略。[w]直訳すると、友達の友達という意味だ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"F.O.A.F. is an abbreviation. It stands for the English words 'Friend of a Friend.'[w]It means just what it says: a friend of a friend.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -522,8 +522,8 @@
   ],
   "max": null,
   "jp": "声の主は、こちらの警戒など[n]気にかけるつもりはないらしい。[w]かまわずＦ.Ｏ.Ａ.Ｆ.とやらの説明を続ける。[p]",
-  "en": "",
-  "status": "new",
+  "en": "The owner of the voice did not seem inclined to pay any heed to my wariness.[w]The explanation of this 'F.O.A.F.' went on regardless.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -539,8 +539,8 @@
   ],
   "max": null,
   "jp": "「友達の友達から聞いた・・・・・・。[w][c:00cf:0300]友達の友達が見た・・・・・・。[w][c:00cf:0400]友達の友達・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I heard it from a friend of a friend...[w][c:00cf:0300]A friend of a friend saw it...[w][c:00cf:0400]A friend of a friend...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
   ],
   "max": null,
   "jp": "「その誰も存在を確認することができない人物によって[n]もたらされる、たわいもない噂話」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Idle rumors, brought to us by a person whose existence no one is able to confirm.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -573,8 +573,8 @@
   ],
   "max": null,
   "jp": "「それらは友達から友達へ、そしてさらにその友達へと徐々[n]に広がり、ついには事実として語られるようになる」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"They spread little by little, from friend to friend, and then on to that friend's friend, until at last they come to be told as fact.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -590,8 +590,8 @@
   ],
   "max": null,
   "jp": "[slot:527c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][slot:52c4][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][slot:5310][c:057b:ea017800a73600000200][c:057a:8080808000000200][c:0322:02000200]「キミも聞いたことぐらいあるだろう？[pause:00000000] トイレの花子さん、[c:006a:0001d507][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100d507][c:006b][wait:20][n]消えるヒッチハイカー、[c:006a:0001d607][c:0515:5e1f000001000000000000000000000000000000][c:0321:0100d607][c:006b][wait:20]ベッドの下の斧男[c:006a:0001d707][c:0515:5e1f000002000000000000000000000000000000][c:0321:0100d707][c:006b]・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "[slot:527c][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][slot:52c4][c:057b:ea014600a73600000100][c:057a:8080808000000100][c:0322:01000100][slot:5310][c:057b:ea017800a73600000200][c:057a:8080808000000200][c:0322:02000200]\"You must have heard of them, at least. [pause:00000000]Hanako-san of the Toilet, [c:006a:0001d507][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100d507][c:006b][wait:20]the Vanishing Hitchhiker, [c:006a:0001d607][c:0515:5e1f000001000000000000000000000000000000][c:0321:0100d607][c:006b][wait:20]the Axe Man Under the Bed[c:006a:0001d707][c:0515:5e1f000002000000000000000000000000000000][c:0321:0100d707][c:006b]...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   ],
   "max": null,
   "jp": "【トイレの花子さん】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: Hanako-san of the Toilet",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -641,8 +641,8 @@
   ],
   "max": null,
   "jp": "【ベッドの下の斧男】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: The Axe Man...",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -675,8 +675,8 @@
   ],
   "max": null,
   "jp": "【怪談】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: Ghost Stories",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -692,8 +692,8 @@
   ],
   "max": null,
   "jp": "【都市伝説】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: Urban Legends",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -709,8 +709,8 @@
   ],
   "max": null,
   "jp": "【耳袋】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: Mimibukuro",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -743,8 +743,8 @@
   ],
   "max": null,
   "jp": "考えたこともない。[wait:30]そう答えた。[w]発した声は、しゃがれていて、[n]焼けるような痛みを[rb:ともな]伴[/rb]った。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I've never thought about it. [wait:30]That was my answer.[w]The voice that came out of me was hoarse, and it brought a burning pain with it.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -760,8 +760,8 @@
   ],
   "max": null,
   "jp": "「そうだろう。[wait:50]大抵の人間はキミと同じだ。[w]だが、それは本当のキミではない。[w]キミには我々と同じ世界に来てもらわなければならない」[n][p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I expected as much. [wait:50]Most people are the same as you.[w]But that is not the real you.[w]You must come into the same world as ours.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -777,8 +777,8 @@
   ],
   "max": null,
   "jp": "これまで機械的に言葉をつむいでいた声に、初めて感情[n]が介入した。[w]脅し、[wait:30]強制、[wait:30]有無を言わせぬ服従がそこにあった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Until now the voice had spun out its words mechanically. For the first time, emotion entered into it.[w]A threat, [wait:30]coercion, [wait:30]a demand for submission that brooked no argument: it was all there.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -794,8 +794,8 @@
   ],
   "max": null,
   "jp": "「ふふ[c:00cf:0800]・・・・・・[c:00cf:0200]自分の心を偽るのは良くないな。[w]普通の、[wait:10]常識ある人間なら、[n]こんな話を信じるはずがない」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Heh heh[c:00cf:0800]... [c:00cf:0200]It is not good to deceive your own heart.[w]No ordinary person, [wait:10]no person of common sense, would believe such stories.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   ],
   "max": null,
   "jp": "「それをわざわざ尋ねたのは、キミに我々と同じ世界に[n]来てもらわなければならないからだ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"I took the trouble to ask because you must come into the same world as ours.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -828,8 +828,8 @@
   ],
   "max": null,
   "jp": "これまで機械的に言葉をつむいでいた声に、初めて感情[n]が介入した。[w]脅し、[wait:30]強制、[wait:30]有無を言わせぬ服従がそこにあった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "Until now the voice had spun out its words mechanically. For the first time, emotion entered into it.[w]A threat, [wait:30]coercion, [wait:30]a demand for submission that brooked no argument: it was all there.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -845,8 +845,8 @@
   ],
   "max": null,
   "jp": "「その写真を見たまえ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Look at that photograph.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   ],
   "max": null,
   "jp": "手に取った写真の中からは、見覚えのない男がこちらに微[n]笑みかけている。[p]",
-  "en": "",
-  "status": "new",
+  "en": "I picked it up. From inside the photograph, a man I had never seen before was smiling at me.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -896,8 +896,8 @@
   ],
   "max": null,
   "jp": "「キミは、その人物について知らなければならない」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"You must learn about that person.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -913,8 +913,8 @@
   ],
   "max": null,
   "jp": "「まずは彼のプロフィールに目を通してもらおうか。[w]彼の名は㊤㊥㊦」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"First, I will have you look over his profile.[w]His name is--\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -930,8 +930,8 @@
   ],
   "max": null,
   "jp": "風海",
-  "en": "",
-  "status": "new",
+  "en": "Kazami",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -947,8 +947,8 @@
   ],
   "max": null,
   "jp": "純也",
-  "en": "",
-  "status": "new",
+  "en": "Junya",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -964,8 +964,8 @@
   ],
   "max": null,
   "jp": "苗字を入力してください",
-  "en": "",
-  "status": "new",
+  "en": "Please enter your surname.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -981,8 +981,8 @@
   ],
   "max": null,
   "jp": "名前を入力してください",
-  "en": "",
-  "status": "new",
+  "en": "Please enter your given name.",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -998,8 +998,8 @@
   ],
   "max": null,
   "jp": "「そう。[wait:30]彼の名は[name:8][name:9]。[w]警察組織内の、ある特殊な部署に所属する刑事だった」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Yes. [wait:30]His name is [name:9] [name:8].[w]He was a detective, assigned to a certain special department within the police organization.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1015,8 +1015,8 @@
   ],
   "max": null,
   "jp": "「しかし、彼はある日を境に突如失踪してしまった・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"One day, however, he suddenly disappeared...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1032,8 +1032,8 @@
   ],
   "max": null,
   "jp": "「いつ？[wait:30] どこで？[wait:30] なぜ？[wait:30] それを知る者はいない。[w]新聞やテレビでも一切報道されていない情報だ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"When? [wait:30]Where? [wait:30]Why? [wait:30]No one knows.[w]It is information that has never been reported, not in the newspapers and not on television.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1049,8 +1049,8 @@
   ],
   "max": null,
   "jp": "「所詮、ニュースとして流されている情報など、表の部分で[n]しかないのだよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The information that is broadcast as news is, after all, no more than the surface.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1066,8 +1066,8 @@
   ],
   "max": null,
   "jp": "「その影で見え隠れしている裏の部分こそが我々の世界[n]㊤㊥㊦[pause:00000000]テリトリーなのだ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"The hidden side, glimpsed now and then in its shadow, is our world--[pause:00000000]our territory.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1083,8 +1083,8 @@
   ],
   "max": null,
   "jp": "「キミはマスコミの流す情報だけが真実だと思うか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Do you believe that only the information put out by the media is the truth?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   ],
   "max": null,
   "jp": "「もちろん、彼らの情報の大半は真実だ。[w]しかし、常に真実だけが伝えられているわけではない」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Most of what they tell is, of course, true.[w]But the truth is not always the only thing being told.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1117,8 +1117,8 @@
   ],
   "max": null,
   "jp": "「わずかではあるが意図的に操作されて流される真実も[n]あるのだよ」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"There are also truths, if only a few, that are deliberately manipulated before they are released.\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1134,8 +1134,8 @@
   ],
   "max": null,
   "jp": "「決して表舞台では発表されず、友達の友達が流布する[n]都市伝説や怪談へと姿を変えて人々の耳に入ってゆく[n]真実がね・・・・・・」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Truths that are never announced on the public stage, but reach people's ears changed into the urban legends and ghost stories a friend of a friend spreads...\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1151,8 +1151,8 @@
   ],
   "max": null,
   "jp": "こいつは一体何を言っているんだ？[p]",
-  "en": "",
-  "status": "new",
+  "en": "What on earth was this voice talking about?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1168,8 +1168,8 @@
   ],
   "max": null,
   "jp": "すると、何か？[pause:00000000] ゴシップ誌が取り上げるような、くだらない[n]噂話の中に真実が存在すると言うのか？[p]",
-  "en": "",
-  "status": "new",
+  "en": "What, then? [pause:00000000]Was I supposed to believe that there was truth in the sort of worthless rumors a gossip magazine would print?[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1185,8 +1185,8 @@
   ],
   "max": null,
   "jp": "そんなバカな・・・・・・[p]",
-  "en": "",
-  "status": "new",
+  "en": "That was absurd...[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1202,8 +1202,8 @@
   ],
   "max": null,
   "jp": "しかし、その疑念を見透かしたように悪魔は断言した。[p]",
-  "en": "",
-  "status": "new",
+  "en": "But the devil, as if seeing right through my doubts, spoke with utter certainty.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1236,8 +1236,8 @@
   ],
   "max": null,
   "jp": "それは近い将来、我が身に[rb:ふ]降[/rb]り[rb:かか]懸[/rb]るであろう災いの予言で[n]もあった。[p]",
-  "en": "",
-  "status": "new",
+  "en": "It was also a prophecy of the calamity that would befall me in the near future.[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1253,8 +1253,8 @@
   ],
   "max": null,
   "jp": "「ところで、キミはこんな話を聞いたことはあるか？」[p]",
-  "en": "",
-  "status": "new",
+  "en": "\"Incidentally, have you ever heard this story?\"[p]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1270,8 +1270,8 @@
   ],
   "max": null,
   "jp": "[c:00d4:aa00]   「これは[c:00cf:0600]友人の友人から[c:00cf:0a00]聞いた話なのだが・・・・・・」[c:00cf:0200][p][c:00d8:8080800078000000][wait:240]",
-  "en": "",
-  "status": "new",
+  "en": "[c:00d4:aa00][n]\"This is a story I heard [c:00cf:0600]from[n]a friend of a friend[c:00cf:0a00]...\"[c:00cf:0200][p][c:00d8:8080800078000000][wait:240]",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1304,8 +1304,8 @@
   ],
   "max": null,
   "jp": "【ブルンバン】登録",
-  "en": "",
-  "status": "new",
+  "en": "Added: Brunvand",
+  "status": "translated",
   "notes": ""
  },
  {
