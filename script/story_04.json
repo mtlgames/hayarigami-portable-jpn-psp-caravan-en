@@ -488,7 +488,7 @@
   ],
   "max": null,
   "jp": "松浦教授はオモチャを取り上げられた子供のように[n]駄々をこねたが、厳しい人見ママがそれを許すはずもなく、[n]あっさりと締め出された。[p]",
-  "en": "Professor Matsuura whined like a child whose toy had been taken away, but strict Mama Hitomi was never going to allow it, and he was promptly shut out of the room.[p]",
+  "en": "Professor Matsuura whined like a child who'd lost his toy. Strict Mama Hitomi was never going to allow it, and promptly shut him out.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1780,7 +1780,7 @@
   ],
   "max": null,
   "jp": "[c:006a:00014b08][slot:196bd0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]「[name:9]くんは聞いたことない？ 地下鉄には首都[n]防衛機能が備わってるとか、地下鉄の永田町駅には[n]有事のために戦車が格納されてるって都市伝説[c:006a:00014b08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01004b08][c:006b]」[p]",
-  "en": "[c:006a:00014b08][slot:196bd0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Haven't you ever heard them, [name:9]-kun? The urban legends that say, like, the subway's equipped to defend the capital, or there are tanks stored at Nagatacho Station in case of an emergency[c:006a:00014b08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01004b08][c:006b]?\"[p]",
+  "en": "[c:006a:00014b08][slot:196bd0][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]\"Haven't you heard them, [name:9]-kun? The urban legends that the subway can defend the capital, or that tanks are stored at Nagatacho Station for emergencies[c:006a:00014b08][c:0515:5e1f000000000000000000000000000000000000][c:0321:01004b08][c:006b]?\"[p]",
   "status": "translated",
   "notes": ""
  },

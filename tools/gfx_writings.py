@@ -526,9 +526,168 @@ def overlay():
     save(out, "tex4121")
 
 
+def phone_cg():
+    """Episode 0 flip-phone CG (tex4114): slanted chain mail on LCD + tiny keypad labels."""
+    a = orig("tex4114")
+    # 1. Clean LCD screen interior and redraw slanted English chain-mail lines
+    lcd_poly = [(250, 0), (382, 0), (313, 62), (247, 1)]
+    lift(a, lcd_poly, thresh=10, k=21, grow=2)
+    quad = [(322, -24), (382, 36), (324, 94), (264, 34)]
+    im = canvas((92, 86), [
+        ("Within 7 days,", 48, 22, 10.5, PRINT, "mm", 80),
+        ("send this same", 48, 36, 10.5, PRINT, "mm", 80),
+        ("mail to 5 people.", 48, 50, 10.5, PRINT, "mm", 80),
+        ("[Edit]", 48, 66, 10, PRINT, "mm", 66),
+    ])
+    c = cover(a, quad, im) * polygon(a, [(254, 1), (378, 1), (312, 60), (252, 2)])
+    ink(a, c, 0.28, gain=1.15)
+    # 2. Clean keypad Japanese labels (メモ, 電話帳, 伝言, 文字, クリア, マナー) and redraw tiny English labels
+    for poly in (
+        [(161, 41), (174, 41), (175, 55), (160, 54)],
+        [(141, 45), (156, 44), (163, 62), (149, 64)],
+        [(176, 39), (189, 39), (191, 55), (177, 55)],
+        [(131, 78), (145, 76), (149, 92), (135, 95)],
+        [(132, 102), (148, 101), (150, 112), (133, 112)],
+        [(218, 101), (233, 101), (234, 112), (218, 112)],
+    ):
+        lift(a, poly, thresh=14, k=11, grow=1)
+    for cx, cy, w, h, deg, lbl in (
+        (168, 48, 20, 10, 44, "Memo"),
+        (151, 54, 24, 10, 44, "Phone"),
+        (139, 85, 20, 10, 44, "Text"),
+        (141, 108, 16, 9, 44, "Clr"),
+    ):
+        c2 = cover(a, rot_quad(cx, cy, w, h, deg), canvas((w, h), [(lbl, w / 2, h / 2, 6.5, PRINT, "mm", w - 2)]))
+        ink(a, c2, 0.35, gain=1.1)
+    save(a, "tex4114")
+
+
+def leg_cast():
+    """Episode 2 hospital leg cast CG (tex4422): replace 骨折 and small kanji with English marker graffiti."""
+    a = orig("tex4422")
+    lift(a, [(0, 91), (46, 86), (62, 109), (16, 134), (0, 125)], thresh=14, k=25, grow=2)
+    lift(a, [(37, 45), (59, 43), (58, 63), (37, 73)], thresh=14, k=15, grow=1)
+    c1 = cover(a, [(3, 100), (54, 86), (61, 111), (10, 127)],
+               canvas((72, 28), [("BROKEN!", 36, 14, 20, HAND, "mm", 66)]))
+    ink(a, c1, 0.25, gain=1.2)
+    c2 = cover(a, [(38, 60), (58, 45), (63, 55), (43, 70)],
+               canvas((44, 14), [("Get Well!", 22, 7, 11, HAND, "mm", 42)]))
+    ink(a, c2, 0.38, gain=1.1)
+    save(a, "tex4422")
+
+
+def contact_list_top():
+    """Kirisaki's Chapter class emergency contact list top half (tex4797)."""
+    a = orig("tex4797")
+    # 1. Top-left "2年2組" -> "Class 2-2"
+    lift(a, [(134, 20), (176, 17), (177, 36), (135, 39)], thresh=14, k=17, grow=1)
+    c0 = cover(a, [(126, 22), (186, 16), (188, 34), (128, 40)],
+               canvas((62, 18), [("Class 2-2", 31, 9, 12.5, PRINT, "mm", 58)]))
+    ink(a, c0, 0.15, gain=1.25)
+    # 2. Clean text inside the table cells while keeping grid lines and 03-xxxx-xxxx phone numbers intact
+    # Sheet row slope: dy = -0.123 * dx; col boundaries at y_top (row 0 top) -> y_bot (row 7 bottom)
+    def col_poly(x0, y0, x1, y1, h_px):
+        return [(x0, y0), (x1, y1), (x1 + round(h_px * 0.12), y1 + h_px), (x0 + round(h_px * 0.12), y0 + h_px)]
+
+    # Header cells: No. | Name | Phone | Address
+    for poly in (
+        col_poly(184, 52, 224, 47, 12),   # 担任
+        col_poly(229, 39, 303, 30, 75),   # Name column (header + rows)
+        col_poly(307, 29, 395, 19, 12),   # Phone header only
+    ):
+        lift(a, poly, thresh=10, k=15, grow=1)
+    # Address column sits in deep shadow on the right edge: erase each cell interior via flatten() keeping grid lines
+    for ry in range(7):
+        y0 = 20 + ry * 12
+        y1 = 11 + ry * 12
+        x0 = 401 + round(ry * 1.45)
+        band = [(x0, y0), (479, y1), (479, y1 + 10), (x0 + 1, y0 + 10)]
+        flatten(a, band, thresh=5, grow=1)
+        lift(a, band, thresh=5, k=13, grow=1)
+
+    # Perspective-mapped English text matching each column's exact grid geometry
+    c_homeroom = cover(a, col_poly(184, 53, 225, 48, 11),
+                       canvas((44, 12), [("Teacher", 22, 6, 9.5, PRINT, "mm", 40)]))
+    ink(a, c_homeroom, 0.15, gain=1.2)
+
+    names = [
+        ("Name", 6), ("Kyoko Nagasaki", 18), ("Toshiyoshi Asama", 30),
+        ("Ryota Inoue", 42), ("Hiroki Udagawa", 54), ("Suimei Kirisaki", 66), ("Kazuo Kimura", 78),
+    ]
+    c_names = cover(a, col_poly(229, 39, 303, 30, 82),
+                    canvas((84, 84), [(t, 4, y, 10.5, PRINT, "lm", 78) for t, y in names]))
+    ink(a, c_names, 0.14, gain=1.25)
+
+    c_phone = cover(a, col_poly(308, 29, 394, 19, 12),
+                    canvas((86, 12), [("Phone", 43, 6, 10.5, PRINT, "mm", 80)]))
+    ink(a, c_phone, 0.14, gain=1.25)
+
+    addrs = [
+        ("Address", 6), ("Tokyo, Suginami...", 18), ("Tokyo, Suginami...", 30),
+        ("Tokyo, Suginami...", 42), ("Tokyo, Suginami...", 54), ("Tokyo, Suginami...", 66), ("Tokyo, Suginami...", 78),
+    ]
+    c_addr = cover(a, col_poly(400, 18, 478, 9, 82),
+                   canvas((84, 84), [(t, 3, y, 10.0, PRINT, "lm", 78) for t, y in addrs]))
+    ink(a, c_addr, 0.18, gain=1.15)
+    save(a, "tex4797")
+
+
+def contact_list_bottom():
+    """Kirisaki's Chapter class emergency contact list bottom half (tex4798, mothers' names in blue/red ink)."""
+    a = orig("tex4798")
+    # Reconstruct the Name column paper surface from the clean blank column immediately to its left (x=235..262),
+    # then redraw crisp dark grid lines matching the adjacent columns + English student & mothers' names.
+    rows = [
+        (17, "Karami Sakai", "Yukiyo", False),
+        (32, "Kaede Sagawa", "Shuko", False),
+        (46, "Keiko Satake", "Yayoi", False),
+        (61, "Atsuko Shiina", "Kaiko", True),
+        (76, "Eri Suyama", "Mako", False),
+        (91, "Isako Togawa", "Izumi", False),
+        (106, "Miku Harada", "Keiko", True),
+    ]
+    # Replace Name column interior (leaving left/right vertical border lines intact) with clean paper tone
+    col = [(281, 0), (384, 0), (400, 112), (297, 112)]
+    m_col = polygon(a, col)
+    ys, xs = np.nonzero(m_col)
+    # Sample smooth paper brightness from blank column ~55 px to the left at matching slant
+    sx = np.clip(xs - 55, 225, 265)
+    sy = np.clip((ys + 10).astype(int), 0, a.shape[0] - 1)
+    paper = cv2.GaussianBlur(a[..., :3], (0, 0), 2.5)
+    rng = np.random.default_rng(7)
+    noise = rng.normal(0, 3.5, (len(ys), 1))
+    # Match paper gradient smoothly across the column
+    t = np.clip((xs - (281 + 0.143 * ys)) / 104.0, 0, 1)[:, None]
+    base_rgb = paper[sy, sx].astype(float) * (0.96 + 0.08 * t) + noise
+    a[ys, xs, :3] = np.clip(base_rgb, 0, 255).astype(np.uint8)
+    # Redraw thin horizontal ruled lines connecting the left and right grid lines
+    for y_line in (10, 25, 39, 54, 69, 84, 99):
+        xl = 281 + 0.143 * y_line
+        xr = 385 + 0.143 * y_line
+        yr = y_line - 0.185 * (xr - xl)
+        line_im = Image.new("L", (104 * S, 6 * S), 0)
+        ImageDraw.Draw(line_im).line([(0, 3 * S), (104 * S, 3 * S)], fill=255, width=S + 1)
+        c_l = cover(a, [(xl, y_line - 3), (xr, yr - 3), (xr, yr + 3), (xl, y_line + 3)], line_im)
+        ink(a, c_l, 0.18, gain=1.1)
+    for yc, student, mother, is_red in rows:
+        xl = 281 + 0.143 * yc
+        xr = 385 + 0.143 * yc
+        yr = yc - 0.185 * (xr - xl)
+        xm = xl + 0.62 * (xr - xl)
+        ym = yc - 0.185 * (xm - xl)
+        q_stu = [(xl + 2, yc - 6), (xm, ym - 6), (xm + 1, ym + 6), (xl + 3, yc + 6)]
+        c_s = cover(a, q_stu, canvas((66, 13), [(student, 2, 7, 10.5, PRINT, "lm", 62)]))
+        ink(a, c_s, 0.14, gain=1.25)
+        q_mom = [(xm + 1, ym - 6), (xr - 1, yr - 6), (xr, yr + 6), (xm + 2, ym + 6)]
+        c_m = cover(a, q_mom, canvas((42, 13), [(mother, 21, 7, 12.0, HAND, "mm", 38)]))
+        ink(a, c_m, (150, 32, 28) if is_red else (42, 66, 122), strength=0.92, gain=1.2)
+    save(a, "tex4798")
+
+
 JOBS = {
     **{n: (lambda n=n: board(n)) for n in BOARDS},
-    "tex3113": mail, "tex4109": misfortune, "tex4438": note, "bg3422": onee_chan,
+    "tex3113": mail, "tex4109": misfortune, "tex4114": phone_cg, "tex4422": leg_cast,
+    "tex4438": note, "bg3422": onee_chan, "tex4797": contact_list_top, "tex4798": contact_list_bottom,
     "tex3511": clipping, "tex4439": rekindled, "tex4612": stone, "tex4416": clinic, "tex4505": floor_plan,
     "tex4710": lambda: case_file("tex4710"), "tex4711": lambda: case_file("tex4711"), "tex4712": sketch,
     "bg3423": resume, "bg3418": portrait, "bg3421": verse, "tex4121": overlay,

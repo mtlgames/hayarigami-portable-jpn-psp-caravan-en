@@ -50,12 +50,12 @@ on load (it sets bit 0 of the byte in RAM once it has converted a picture). Foll
 
 | Texture(s) | Source | What |
 |---|---|---|
-| `tex3113`, `tex4109` | `tp*.dat` | Chain mail body, handwritten chain letter |
+| `tex3113`, `tex4109`, `tex4114` | `tp*.dat` | Chain mail body, handwritten chain letter, flip-phone chain-mail CG |
 | `tex3313`, `bg1328`, `bg1329` | `tp*.dat`, `USRDIR/` | Kokkuri-san board (kana grid is plot-relevant; follow DS approach in Phase 6) |
 | `tex3511`, `tex4439` | `tp*.dat` | Newspaper articles/headlines |
 | `tex4121` | `tp*.dat` | Bloody horror text overlay `お前だ!!` |
 | `tex4303..4304`, `tex4905` | `tp*.dat` | Charm/ofuda papers (`犬`, `狐神子哀願`) |
-| `tex4416`, `tex4438`, `tex4505`, `tex4612`, `tex4710..4712` | `tp*.dat` | Clinic sign (`産婦人科 グラナダ マタニティクリニック`), handwritten note, school floorplan, stone inscription, case file covers (`警視庁非公認事件記録 被験者 霧崎水明`), sketch note |
+| `tex4416`, `tex4422`, `tex4438`, `tex4505`, `tex4612`, `tex4710..4712`, `tex4797..4798` | `tp*.dat` | Clinic sign (`産婦人科 グラナダ マタニティクリニック`), hospital leg cast (`骨折`), handwritten note, school floorplan, stone inscription, case file covers (`警視庁非公認事件記録 被験者 霧崎水明`), sketch note, class emergency contact list (`2年2組` + mothers' names) |
 | `tex4801..4802`, `tex4808..4809` | `tp*.dat` | `手術中` lamp (normal & bloody), blood graffiti, `都市伝説` book cover |
 | `bg0901`, `bg1005`, `bg1310..1313`, `bg1320`, `bg1343`, `bg1500..1501`, `bg1702`, `bg1712`, `bg4312` | `USRDIR/` | Hospital (`須未乃大学付属病院`), school gate, bus stop, funeral, door signs |
 | `bg1304..1305`, `bg1332..1333`, `bg1711`, `bg1806` | `USRDIR/` | Library shelf (`歴史`), university gate (`須未乃大学`), park board (`子どもの森`), corridor (`2病棟`) |

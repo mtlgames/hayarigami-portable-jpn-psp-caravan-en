@@ -182,7 +182,7 @@
   ],
   "max": null,
   "jp": "                『友達の友達程度の間柄において[n]                  口伝という手段によって伝播する噂』[c:01f6:620097ffffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
-  "en": " 'A rumor spread by word of mouth[n] between people who are friends of friends'[c:01f6:620097ffffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
+  "en": " 'A rumor spread by word of mouth[n] between people who are friends[n] of friends'[c:01f6:620097ffffff00000100][c:01f7:8080808064000100][c:00d8:8080808064000000][wait:300][c:01f7:0000000064000100][c:00d8:8080800064000000][wait:300]",
   "status": "translated",
   "notes": ""
  },

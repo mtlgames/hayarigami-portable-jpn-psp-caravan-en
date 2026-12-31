@@ -113,8 +113,7 @@ def story_entry_spans(iso_path):
         if op == 0x3E9:
             import fit
             header = header[:2] + bytes([fit.CELLS]) + header[3:]
-        raw = (insert.latin(texts[e.id], wide=False, invert=True) if op == 0x579
-               else insert.latin(texts[e.id], invert=True)) + b"\0"
+        raw = insert.slot_bytes(texts[e.id], compact=True) if op == 0x579 else insert.latin(texts[e.id], invert=True) + b"\0"
         slots[e.pos] = command(op, header + (pad(raw, 2) if op == 0x579 else raw))
 
     out_len = 0

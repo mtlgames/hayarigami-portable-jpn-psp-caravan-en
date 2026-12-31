@@ -1831,7 +1831,7 @@
   ],
   "max": null,
   "jp": "《[c:00cf:0700]おのれ、言わせておけば！[c:00cf:0200][c:044e:14000000c800][c:02be:140001320400] [c:00cd:05ff]人間めぇぇっ！》[c:00ce][p]",
-  "en": "<<[c:00cf:0700]Curse you! This one lets you speak, and you dare...! [c:00cf:0200][c:044e:14000000c800][c:02be:140001320400] [c:00cd:05ff]You wretched mortal!>>[c:00ce][p]",
+  "en": "<<[c:00cf:0700]Curse you! This one lets you speak, and you dare...![n][c:00cf:0200][c:044e:14000000c800][c:02be:140001320400] [c:00cd:05ff]Wretched mortal!>>[c:00ce][p]",
   "status": "translated",
   "notes": ""
  },
@@ -2868,7 +2868,7 @@
   ],
   "max": null,
   "jp": "[c:00cd:0a01]うわぁぁぁぁあああ[n]あああっっ！！！！[c:00ce][wait:120]",
-  "en": "[n][n][c:00cd:0a01]Aaaaaaaaaaaaaah!!!![c:00ce][wait:120]",
+  "en": "[n][n][c:00cd:0a01]Aaaaaaaa[n]aaaaaah!!!![c:00ce][wait:120]",
   "status": "translated",
   "notes": ""
  },

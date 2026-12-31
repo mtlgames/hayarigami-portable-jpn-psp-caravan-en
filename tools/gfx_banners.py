@@ -109,13 +109,15 @@ def strips():
     for name, parts in STRIPS.items():
         before = np.array(kit.open_art(name))
         h, w = before.shape[:2]
+        # tex5700 is 432 px wide with 16 px of transparent right padding; the game crops it at u=416 like tex5500/5800
+        w_vis = 416 if name == "tex5700" else w
         colours, counts = np.unique(before.reshape(-1, 4), axis=0, return_counts=True)
         ground = tuple(int(v) for v in colours[counts.argmax()])
         wides = [kit.width(p, size=size) for p in parts]
-        fit = min(1.0, (w - 8 - gap * (len(parts) - 1)) / sum(wides))
+        fit = min(1.0, (w_vis - 8 - gap * (len(parts) - 1)) / sum(wides))
         if fit < 0.86:
             raise ValueError(f"{name}: {parts} does not fit")
-        x = (w - sum(wides) * fit - gap * (len(parts) - 1)) / 2
+        x = (w_vis - sum(wides) * fit - gap * (len(parts) - 1)) / 2
         mask = Image.new("L", (w, h), 0)
         for part, wide in zip(parts, wides):
             box = (round(x), 0, round(x) + int(np.ceil(wide * fit)), min(h, 29))

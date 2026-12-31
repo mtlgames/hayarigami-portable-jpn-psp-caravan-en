@@ -135,6 +135,29 @@ def pages(text, head, slots, wide):
     return bytes(out)
 
 
+def slot_bytes(text, *, compact):
+    """Encoded bytes of a 0x0579 floating-text slot. In English builds, "Added: ..." F.O.A.F. banners carry a 2-byte
+    prefix [1-scale, shift+1] (inverted with the string) unpacked by SLOT_DRAW so short titles sit inside the 240 px
+    tan strip at x250..472 and longer ones scale down (80->70->60->56%) before overhanging left only as needed."""
+    if not compact:
+        return latin(text, invert=True) + b"\0"
+    prefix = b""
+    if text.startswith("Added: "):
+        plain = fit.CODE.sub("", text)
+        w80 = fit.text_width(plain, "A80")
+        spaces = plain.count(" ")
+        scale, shift = 0, 0
+        for step, pct in ((0, 100), (-1, 90), (-2, 80), (-3, 70), (-4, 60)):
+            w = w80 * pct // 100 + spaces * (8 - 8 * pct // 100)
+            scale = step
+            if w <= BANNER_ROOM:
+                shift = 0
+                break
+            shift = min(120, w - BANNER_ROOM)
+        prefix = bytes([1 - scale, shift + 1]).translate(INVERT)
+    return prefix + latin(text, wide=False, invert=True) + b"\0"
+
+
 def story(bank, texts, compact=False):
     slots = {}
     for e in bank.entries:
@@ -146,8 +169,7 @@ def story(bank, texts, compact=False):
             if header[2] != 5:
                 raise ValueError(f"name prompt at {e.pos:x} asks for {header[2]} letters")
             header = header[:2] + bytes([fit.CELLS]) + header[3:]
-        raw = (latin(texts[e.id], wide=False, invert=True) if compact and op == 0x579
-               else latin(texts[e.id], invert=True)) + b"\0"
+        raw = slot_bytes(texts[e.id], compact=compact) if op == 0x579 else latin(texts[e.id], invert=True) + b"\0"
         slots[e.pos] = command(op, header + (pad(raw, 2) if op == 0x579 else raw))
 
     # Label commands lie between messages. Relocate them as we copy each gap.
@@ -187,23 +209,30 @@ def story(bank, texts, compact=False):
     return pad(bytes(out), 16)
 
 
-# A registration banner starts off the screen and one of these moves (0x057b: x, y, z, frames) brings it to x275, the
-# same three for every banner. The English is wider than that leaves room for.
+# A registration banner starts off the screen and two shared script routines slide the 240 px tan strip (0x01f6:
+# x265 -> x240 so all 240 px sit on screen) and its text (0x057b: x275 -> x250, 10 px inside the strip). Per-banner
+# scale and any extra left shift are stored in the 2-byte slot_bytes() prefix and unpacked by SLOT_DRAW.
+STRIP_ORIG_X = 265
+STRIP_NEW_X = 240
 BANNER_X = 275
+BANNER_NEW_X = 251  # 251 - (shift + 1) = 250 - shift (saves an instruction in banner_hdr)
 BANNER_ROWS = (20, 70, 120)
-BANNER_RIGHT = 474
+BANNER_ROOM = 205  # x250..455 cleanly inside the 240 px strip at x240..480 with right margin
 
 
 def slide_banners(out, texts):
-    """Stop the banners far enough left for the widest one."""
-    widest = max(fit.text_width(fit.CODE.sub("", text), "A80") for text in texts)
-    x = min(BANNER_X, BANNER_RIGHT - widest)
+    """Bring the full 240 px F.O.A.F. strip onto screen at x240 and align the banner text start to x250."""
     found = 0
     for y in BANNER_ROWS:
         command_ = b"\xff\x0e\x7b\x05" + BANNER_X.to_bytes(2, "little") + y.to_bytes(2, "little")
         at = out.find(command_)
         while at >= 0:
-            pack_into("<H", out, at+4, x)
+            pack_into("<H", out, at+4, BANNER_NEW_X)
+            # The matching 0x01f6 sprite move stands 16 bytes right before 0x057b (ff 0e f6 01 09 01 ff ff ff ff 1e 00 ...)
+            sp = at - 16
+            if out[sp:sp+6] != b"\xff\x0e\xf6\x01" + STRIP_ORIG_X.to_bytes(2, "little"):
+                raise ValueError(f"missing 0x01f6 strip move before 0x057b at {at:x}")
+            pack_into("<H", out, sp+4, STRIP_NEW_X)
             found += 1
             at = out.find(command_, at+1)
     if found != 2*len(BANNER_ROWS):

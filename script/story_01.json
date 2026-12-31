@@ -250,7 +250,7 @@
   ],
   "max": null,
   "jp": "[c:006a:0001da07][slot:8e10][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]ここは警視庁[c:006a:0001da07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100da07][c:006b]の地下５階。[w]膨大な書類が保管されている資料室のようなものだ。[p]",
-  "en": "[c:006a:0001da07][slot:8e10][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]This was Metropolitan Police headquarters[c:006a:0001da07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100da07][c:006b], basement level 5.[w]Think of it as a kind of archive, where an enormous volume of documents was stored.[p]",
+  "en": "[c:006a:0001da07][slot:8e10][c:057b:ea011400a73600000000][c:057a:8080808000000000][c:0322:00000000][c:006b]This was Metropolitan Police headquarters[c:006a:0001da07][c:0515:5e1f000000000000000000000000000000000000][c:0321:0100da07][c:006b], basement level 5.[w]Think of it as a kind of archive, where a huge volume of documents was stored.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1151,7 +1151,7 @@
   ],
   "max": null,
   "jp": "【チュートリアル『カリッジ・ポイント』】[w][c:01f7:8080808064009200][c:01f7:8080808064009300][c:01f7:8080808064009400][c:01f7:8080808064009500][c:01f7:8080808064009a00]画面右上に表示されているゲージは[n]『カリッジ・ポイント』と呼ばれるものです。[p]",
-  "en": "Tutorial: Courage Points[w][c:01f7:8080808064009200][c:01f7:8080808064009300][c:01f7:8080808064009400][c:01f7:8080808064009500][c:01f7:8080808064009a00]The gauge at the top right of the screen shows your Courage Points.[p]",
+  "en": "Tutorial: Courage Points[w][c:01f7:8080808064009200][c:01f7:8080808064009300][c:01f7:8080808064009400][c:01f7:8080808064009500][c:01f7:8080808064009a00]The gauge at the top right of the[n]screen shows your Courage Points.[p]",
   "status": "translated",
   "notes": ""
  },
@@ -1185,7 +1185,7 @@
   ],
   "max": null,
   "jp": "カリッジポイントが無くなってしまうと、[n][c:0322:03000802][c:0515:4b1f000000000000000000000000000000000000][c:057a:8080808064000300][c:00d9:0d00]マークの付いている選択肢を選ぶことが[n]できなくなります。[wait:80][p]",
-  "en": "Once you run out of Courage Points, you can no longer choose the options marked with a [c:0322:03000802][c:0515:4b1f000000000000000000000000000000000000][c:057a:8080808064000300][c:00d9:0d00] symbol.[wait:80][p]",
+  "en": "Once you run out of Courage Points,[n]you can no longer choose options[n]marked with a [c:0322:03000802][c:0515:4b1f000000000000000000000000000000000000][c:057a:8080808064000300][c:00d9:0d00] symbol.[wait:80][p]",
   "status": "translated",
   "notes": ""
  },
@@ -5435,7 +5435,7 @@
   ],
   "max": null,
   "jp": "[c:0392:5a0080800000][wait:5][c:00cd:0901]うわあああぁぁぁぁ[n]ぁあああああっっ！！[c:00ce][wait:50]",
-  "en": "[c:0392:5a0080800000][wait:5][c:00cd:0901]Aaaaaaaaaaaaaaaaaaaahhh!![c:00ce][wait:50]",
+  "en": "[c:0392:5a0080800000][wait:5][c:00cd:0901]Aaaaaaaaa[n]aaaaaaaahhh!![c:00ce][wait:50]",
   "status": "translated",
   "notes": ""
  },

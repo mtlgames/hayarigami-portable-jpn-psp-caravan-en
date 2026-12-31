@@ -95,10 +95,15 @@ def code_width(code, words):
     return 0
 
 
+def scale_mult(level):
+    """Dialogue font scale multiplier for a [c:00cd:XXYY] level (only enlarge >0; diary -1 uses its own budget)."""
+    return (100 + 20 * level) / 100 if level > 0 else 1.0
+
+
 def atoms(text, words):
-    """Split at spaces: (pixels, text) of each unbreakable piece, a space, or (None, code) for a break or a code that
-    places the text."""
-    out, piece, size = [], "", 0
+    """Split at spaces: (pixels, text) of each unbreakable piece, (space_px, " ") for a space, or (None, code) for a
+    break or a code that places the text. Tracks the [c:00cd]/[c:00ce] font-scale stack for enlarged shouts/emphasis."""
+    out, piece, size, stack = [], "", 0, [0]
     for part in CODE.split(text):
         if part in BREAKS or part.startswith(("[c:00d2:", "[c:00d4:")):
             if piece:
@@ -106,18 +111,24 @@ def atoms(text, words):
             out.append((None, part))
             piece, size = "", 0
         elif part.startswith("[") and part.endswith("]"):
+            if part.startswith("[c:00cd:") and len(part) >= 10:
+                n = struct.unpack("<b", bytes.fromhex(part[8:10]))[0]
+                stack.append(n if -10 <= n <= 10 else stack[-1])
+            elif part == "[c:00ce]" and len(stack) > 1:
+                stack.pop()
             piece += part
-            size += code_width(part, words)
+            size += round(code_width(part, words) * scale_mult(stack[-1]))
         else:
+            mult = scale_mult(stack[-1])
             for word in GAP.split(part):
                 if word == " ":
                     if piece:
                         out.append((size, piece))
-                    out.append((0, " "))
+                    out.append((round(SPACE * mult), " "))
                     piece, size = "", 0
                 else:
                     piece += word
-                    size += text_width(word)
+                    size += round(text_width(word) * mult)
     if piece:
         out.append((size, piece))
     return out
@@ -146,7 +157,7 @@ def shown(piece):
 def lay(pieces, line, lines, early):
     """(text, None), or (None, index of the gap where the page that overflowed should end). early: such gaps so far.
     Spaces that open a line the translator broke stay (they centre it)."""
-    out, left, x, row, gap = [], 0, 0, 1, 0
+    out, left, x, row, gap, gap_n = [], 0, 0, 1, 0, 0
     fresh = False  # nothing drawn yet on a page the build added
     placed = {}  # the last margin and height codes: a page the build adds starts with them again
     said, sentence, clause = "", None, None  # last letters on this page; its last gaps after a sentence, a clause
@@ -158,14 +169,14 @@ def lay(pieces, line, lines, early):
             size, piece = pieces[i]
             if size is None and piece in ("[p]", "[np]", "[e]"):
                 break
-            total += SPACE if piece == " " else size or 0
+            total += size or 0
             if SENTENCE.search(shown(piece)) and not ABBREVIATION.search(shown(piece)):
                 break
         return total
 
     def newline(code):
-        nonlocal x, row, gap, fresh
-        x, gap = left, 0
+        nonlocal x, row, gap, gap_n, fresh
+        x, gap, gap_n = left, 0, 0
         if code in ("[n]", "[w]") and row >= lines:
             code = "[np]"
         out.append(code)
@@ -203,7 +214,8 @@ def lay(pieces, line, lines, early):
             else:
                 newline(piece)
         elif piece == " ":
-            gap += SPACE
+            gap += size
+            gap_n += 1
         else:
             if left + size > line:
                 raise Fit(f"{size} px word in a {line - left} px line: {piece}")
@@ -217,8 +229,8 @@ def lay(pieces, line, lines, early):
                 newline("[n]")
                 if out[-1] == "[n]":
                     out[-1] = "\n"  # the wrap's own line break, for ALONE
-            out.append(" " * (gap // SPACE))
-            x, gap = x + gap + size, 0
+            out.append(" " * gap_n)
+            x, gap, gap_n = x + gap + size, 0, 0
             if fresh:
                 piece = PAUSE.sub("\\1", piece)
                 fresh = not SHOWN.search(piece)
@@ -238,7 +250,9 @@ def wrap_choices(region, words):
         between = region[pos:m.start()]
         out.append(between)
         pos = m.end()
-        x = sum(code_width(code, words) for code in re.findall(r"\[c:00d[69]:[0-9a-f]*\]", between))
+        # 0x00d6 inside a choice region subtracts 32 from its byte arg (0x00d184); [n] already indents to choice x
+        x = sum((max(0, number(code) - 32) if code.startswith("[c:00d6:") else code_width(code, words))
+                for code in re.findall(r"\[c:00d[69]:[0-9a-f]*\]", between))
         room = min(budget, msg_line - x)
         rows = [[]]
         size, gap = 0, 0
@@ -246,14 +260,14 @@ def wrap_choices(region, words):
             if width is None:
                 raise Fit(f"{piece} inside a choice")
             if piece == " ":
-                gap += SPACE
+                gap += width
             elif width > room:
                 raise Fit(f"{width} px word in a {room} px choice: {piece}")
             else:
                 if size and size + gap + width > room:
                     rows.append([])
                     size, gap = 0, 0
-                rows[-1].append((width, " " * (gap // SPACE) + piece, piece))
+                rows[-1].append((width, " " * (1 if gap else 0) + piece, piece))
                 size, gap = size + gap + width, 0
         # Avoid a single orphan word alone on line 2 when pulling the previous word fits
         if len(rows) == 2 and len(rows[1]) == 1 and len(rows[0]) > 2:
@@ -266,7 +280,7 @@ def wrap_choices(region, words):
         lines = ["".join(tok for _, tok, _ in row).lstrip(" ") for row in rows]
         if len(lines) > 2:
             raise Fit(f"a choice of {len(lines)} lines, 2 at most: {CODE.sub('', m[2])}")
-        out += [m[1], f"[n][c:00d6:{unit(x)}]".join(lines), m[3]]
+        out += [m[1], (f"[n][c:00d6:{arg_for('00d6', x)}]" if x else "[n]").join(lines), m[3]]
         plain = CODE.sub("", m[2])
         if plain not in seen:  # a condition shows one of two copies of the same choice
             seen.add(plain)

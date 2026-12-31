@@ -31,20 +31,26 @@ def assemble(lines, at):
     for i, line in enumerate(code):
         here = at + 4 * i
         words = line.replace(",", " ").split()
-        if words[0] in ("beq", "bne", "beqz", "bnez", "b"):
+        if words[0] in ("beq", "bne", "beqz", "bnez", "b", "bal"):
             target = labels[words[-1]] if words[-1] in labels else int(words[-1], 16)
             offset = (target - here - 4) >> 2
+            if not -0x8000 <= offset <= 0x7FFF:
+                raise ValueError(f"branch out of range at {here:x}: {line!r}")
             regs = {"$zero": 0, "$v0": 2, "$v1": 3, "$a0": 4, "$a1": 5, "$a2": 6, "$a3": 7, "$t0": 8,
-                    "$s0": 16, "$s1": 17, "$s2": 18, "$s3": 19, "$s4": 20, "$s5": 21, "$s6": 22}
+                    "$t1": 9, "$t2": 10, "$s0": 16, "$s1": 17, "$s2": 18, "$s3": 19, "$s4": 20, "$s5": 21, "$s6": 22}
             op = words[0]
-            rs = 0 if op == "b" else regs[words[1]]
-            rt = regs[words[2]] if op in ("beq", "bne") else 0
-            major = 5 if op in ("bne", "bnez") else 4
-            out += (major << 26 | rs << 21 | rt << 16 | offset & 0xFFFF).to_bytes(4, "little")
-        elif words[0] == "movn":  # Allegrex has it; keystone's MIPS32 mode may not take it with these names
-            regs = {"$zero": 0, "$v0": 2, "$t0": 8}
+            if op == "bal":
+                out += (1 << 26 | 0x11 << 16 | offset & 0xFFFF).to_bytes(4, "little")
+            else:
+                rs = 0 if op == "b" else regs[words[1]]
+                rt = regs[words[2]] if op in ("beq", "bne") else 0
+                major = 5 if op in ("bne", "bnez") else 4
+                out += (major << 26 | rs << 21 | rt << 16 | offset & 0xFFFF).to_bytes(4, "little")
+        elif words[0] in ("movn", "movz"):  # Allegrex has them; keystone's MIPS32 mode may not take these names
+            regs = {"$zero": 0, "$v0": 2, "$v1": 3, "$a1": 5, "$t0": 8}
             rd, rs, rt = (regs[w] for w in words[1:])
-            out += (rs << 21 | rt << 16 | rd << 11 | 0x0B).to_bytes(4, "little")
+            fn = 0x0B if words[0] == "movn" else 0x0A
+            out += (rs << 21 | rt << 16 | rd << 11 | fn).to_bytes(4, "little")
         else:
             encoded, _ = ks.asm(line, here)
             if words[0] == "jr":
@@ -172,7 +178,7 @@ DRAW = (0x41E8, 0x431C, [
     "lw $s5, 0x434($sp)",
     "lw $s4, 0x430($sp)",
     "lw $s3, 0x42c($sp)",
-    "lw $s2, 0x428($sp)",
+    "lw $s2, 8($sp)" if False else "lw $s2, 0x428($sp)",
     "lw $s1, 0x424($sp)",
     "lw $s0, 0x420($sp)",
     "jr $ra",
@@ -307,8 +313,9 @@ TAB_BRACKET = (0x25898, 0x258A8, [
 # Floating-text slots (0x0579: 16 slots, stride 0x4a at seg1+0x6C8E0) originally copied at most 30 bytes into an
 # inline 32-byte buffer, truncating long English "Added: ..." banners and tutorial prompts. Store up to 63 bytes
 # per slot in 1 KB appended to .bss (seg1+0xF4D00 = base + 0x88420) and keep the pointer at struct[slot]+0.
-SLOTS = (0xB1D4, 0xB284, [
-    "move $s0, $a1",
+# Extending over set_slot_text's own epilogue + dead <32B strcpy branch (0xB284..0xB2E8) gives room for the
+# banner_hdr helper and the three Backlog exact-offset helpers right here with zero new relocations.
+SLOTS = (0xB1D4, 0xB2E8, [
     "keep 0xb1e0",  # addiu $v1, $s5, -0x3720  -> $v1 = base (seg1 + 0x6C8E0)
     "lui $t0, 8",
     "ori $t0, $t0, 0x8420",
@@ -321,7 +328,9 @@ SLOTS = (0xB1D4, 0xB284, [
     "addu $v0, $v0, $v1",
     "swl $a0, 3($v0)",
     "swr $a0, 0($v0)",
-    "move $a1, $s0",
+    "sb $s2, 0x48($v0)",
+    "sb $s3, 0x46($v0)",
+    "sb $s4, 0x47($v0)",
     "addiu $a2, $zero, 63",
     "copy:",
     "lbu $v1, 0($a1)",
@@ -331,8 +340,59 @@ SLOTS = (0xB1D4, 0xB284, [
     "addiu $a2, $a2, -1",
     "bnez $a2, copy",
     "addiu $a0, $a0, 1",
-    "sb $zero, 0($a0)",
     "done:",
+    "sb $zero, 0($a0)",
+    "lw $ra, 0x18($sp)",
+    "lw $s5, 0x14($sp)",
+    "lw $s4, 0x10($sp)",
+    "lw $s3, 0xc($sp)",
+    "lw $s2, 8($sp)",
+    "lw $s1, 4($sp)",
+    "jr $ra",
+    "addiu $sp, $sp, 0x20",
+    # 0xB25C: banner_hdr (called via bal from SLOT_DRAW): unpacks optional 2-byte [1-scale, shift+1] prefix
+    # (BANNER_NEW_X = 251 so x - (shift+1) = 250 - shift with no extra addiu)
+    "addu $a0, $v0, $v1",
+    "lbu $v0, 0($a3)",
+    "sltiu $v1, $v0, 8",
+    "beqz $v1, shared_ret",
+    "addiu $v1, $zero, 1",
+    "subu $t1, $v1, $v0",
+    "lbu $v0, 1($a3)",
+    "subu $a0, $a0, $v0",
+    "jr $ra",
+    "addiu $a3, $a3, 2",
+    # 0xB284: backlog_save_cur (called via bal from 0x00bacc in 0003 start): save exact 0003 offset -> seg1+0xF5100
+    "sw $a3, 0x4010($v1)",
+    "lw $v0, 0x10($s0)",
+    "lbu $t0, 1($s1)",
+    "subu $v0, $v0, $t0",
+    "lui $t0, 7",
+    "ori $t0, $t0, 0x7f64",
+    "addu $t0, $v1, $t0",
+    "jr $ra",
+    "sw $v0, 0($t0)",
+    # 0xB2A8: backlog_load_ring (called via bal from 0x139dc in show_backlog): load ring_msg_off[idx] -> CTX8.off
+    "subu $a2, $s0, $s1",
+    "addu $a1, $s1, $s2",
+    "addu $a1, $a1, $a2",
+    "addiu $a1, $a1, 4",
+    "b bl_common",
+    "move $a2, $v0",
+    # 0xB2C0: backlog_load_cur (called via bal from 0x13a54 in exit_backlog): load cur_msg_off -> CTX8.off
+    "move $a1, $s1",
+    "move $a2, $s0",
+    "bl_common:",
+    "lui $v1, 7",
+    "ori $v1, $v1, 0x7f64",
+    "addu $a1, $a1, $v1",
+    "lw $a1, 0($a1)",
+    "beqz $a1, shared_ret",
+    "lw $v1, 0x20b8($a2)",
+    "sw $a1, 0x20b4($a2)",
+    "shared_ret:",
+    "jr $ra",
+    "nop",
 ])
 
 SLOT_DRAW = (0xB0C0, 0xB118, [
@@ -350,14 +410,52 @@ SLOT_DRAW = (0xB0C0, 0xB118, [
     "lw $v0, 0x4a0($a2)",
     "lbu $t0, 0x47($a0)",
     "lh $a2, 0x34($a0)",
+    "bal 0xb254",  # banner_hdr: addu $a0,$v0,$v1 + unpack optional [1-scale, shift+1] header
     "lb $t1, 0x48($a0)",
-    "addu $a0, $v0, $v1",
     "keep 0xb108",  # jal 0x8b00
     "sw $zero, ($sp)",
     "done:",
     "lw $ra, 0x10($sp)",
     "jr $ra",
     "addiu $sp, $sp, 0x20",
+])
+
+# push_backlog (0x138C0..0x1393C): also records cur_msg_off into ring_msg_off[idx] at seg1+0xF5104 so scrolling up
+# in Backlog shows every page of [np]-split messages distinctly instead of repeating page 1.
+BACKLOG_PUSH = (0x138C0, 0x1393C, [
+    "keep 0x138c0",  # lui $a3, 7
+    "keep 0x138c4",  # addiu $a3, $a3, -0x2e64
+    "lui $t0, 1",
+    "addu $t2, $a3, $t0",
+    "lhu $v0, 0x4008($t2)",
+    "addiu $t1, $v0, 1",
+    "addu $v1, $v0, $a3",
+    "sll $v0, $v0, 2",
+    "addu $v1, $v1, $t0",
+    "addu $a2, $v0, $a3",
+    "sw $a0, 8($a2)",
+    "sb $a1, 8($v1)",
+    "lui $a2, 7",
+    "ori $a2, $a2, 0x7f64",
+    "addu $a2, $t2, $a2",
+    "lw $a0, 0($a2)",
+    "addu $a2, $a2, $v0",
+    "sw $a0, 4($a2)",
+    "slti $a2, $t1, 0x4000",
+    "bnez $a2, head_ok",
+    "sh $t1, 0x4008($t2)",
+    "sh $zero, 0x4008($t2)",
+    "head_ok:",
+    "lhu $v0, 0x400a($t2)",
+    "lh $a0, 0x4008($t2)",
+    "bne $a0, $v0, push_done",
+    "addiu $a1, $v0, 1",
+    "slti $v1, $a1, 0x4000",
+    "movz $a1, $zero, $v1",
+    "sh $a1, 0x400a($t2)",
+    "push_done:",
+    "jr $ra",
+    "nop",
 ])
 
 
@@ -397,11 +495,16 @@ BOXES = [
     # Save Play Data header name: Western order (given name slot 9, then surname slot 8; D1)
     (0x1FB40, "addiu $a0, $zero, 8", "addiu $a0, $zero, 9"),
     (0x1FB4C, "addiu $a0, $zero, 9", "addiu $a0, $zero, 8"),
+    # Backlog exact-offset hooks: record & restore the exact 0003 page offset so [np]-split pages never softlock
+    (0x00BACC, "sw $a3, 0x4010($v1)", "bal 0xb27c"),
+    (0x0139DC, "lw $v1, 0x20b8($v0)", "bal 0xb2a0"),
+    (0x013A54, "lw $v1, 0x20b8($s0)", "bal 0xb2b8"),
 ]
 
 
-def extend_bss(raw, extra=0x404):
-    """Grow PHDR 1's p_memsz and .bss's sh_size so the 16 x 64-byte slot text table sits at seg1 + 0xF4D00."""
+def extend_bss(raw, extra=0x10408):
+    """Grow PHDR 1's p_memsz and .bss's sh_size for the 16 x 64-byte slot text table (seg1+0xF4D00)
+    plus cur_msg_off (seg1+0xF5100) and ring_msg_off[0x4000] (seg1+0xF5104)."""
     phoff = u32(raw, 28)
     phent = u16(raw, 42)
     ph1 = phoff + phent
@@ -425,7 +528,7 @@ def extend_bss(raw, extra=0x404):
 def engine(boot):
     """BOOT.BIN with the patched readers and boxes."""
     raw = bytearray(boot)
-    for start, end, source in (DRAW, WIDTH, TABS, TAB_BRACKET, SLOTS, SLOT_DRAW):
+    for start, end, source in (DRAW, WIDTH, TABS, TAB_BRACKET, SLOTS, SLOT_DRAW, BACKLOG_PUSH):
         replace(raw, start, end, source)
     for at, old, new in BOXES:
         if bytes(raw[at + TEXT_OFFSET:at + TEXT_OFFSET + 4]) != assemble([old], at):
