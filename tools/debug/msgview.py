@@ -181,7 +181,7 @@ def parse_specs(id_specs, text_specs, story):
     return items
 
 
-def render_items(iso, out_dir, items, *, state=None, sheet=False, crop=None, verify_distinct=False):
+def render_items(iso, out_dir, items, *, state=None, sheet=False, crop=None, verify_distinct=False, all_pages=False):
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     run = warpmod.start_psp(iso, out, state=state)
@@ -214,13 +214,20 @@ def render_items(iso, out_dir, items, *, state=None, sheet=False, crop=None, ver
 
                 # Step until the message reaches stop_pc (pressing circle on any internal [w]/[p] waits)
                 done = False
+                page_no = 0
                 # A ten-line Latin diary entry may type for over 720 frames.
                 for _ in range(180):
                     cur += 8
                     run.run_to(cur)
                     st, sub, lbl, off, pc, flg = warpmod.read_ctx0(run.ws)
                     if st == 2:
-                        # 00C9 timed wait (e.g. chapter title cards): zero the wait limit so it finishes immediately
+                        # 00C9 timed wait (e.g. chapter title cards or buttonless [np] page turns):
+                        # if all_pages and the next command clears the page (00CC 00 03), capture this page first!
+                        if all_pages and pc < stop_pc and blob[pc : pc + 8] == bytes([0xFF, 6, 0xCC, 0, 0, 3, 0, 0]):
+                            page_no += 1
+                            p_shot = Path(run.shot(f"v_{item_id}_p{page_no}.png"))
+                            if not psp.blank(str(p_shot)):
+                                shots.append((f"{item_id}_p{page_no}", p_shot))
                         warpmod.wbytes(run.ws, warpmod.CTX0 + 0x6E, b"\x00\x00")
                         continue
                     if st == 9 and sub == 1:
@@ -230,6 +237,11 @@ def render_items(iso, out_dir, items, *, state=None, sheet=False, crop=None, ver
                         if pc >= stop_pc:
                             done = True
                             break
+                        if all_pages:
+                            page_no += 1
+                            p_shot = Path(run.shot(f"v_{item_id}_p{page_no}.png"))
+                            if not psp.blank(str(p_shot)):
+                                shots.append((f"{item_id}_p{page_no}", p_shot))
                         # Intermediate wait inside multi-page message: advance
                         cur = warpmod.run_route(run, cur, "6 circle;12 -")
                 if not done:

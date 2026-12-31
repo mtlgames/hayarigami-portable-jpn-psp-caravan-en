@@ -59,7 +59,8 @@ def code_writes():
             texts[e.id] = e.jp
     new = bootpatch.engine(insert.fields(bank, texts, compact=True))
     allowed = set()
-    for start, end, _ in (bootpatch.DRAW, bootpatch.WIDTH, bootpatch.TABS, bootpatch.TAB_BRACKET):
+    for start, end, _ in (bootpatch.DRAW, bootpatch.WIDTH, bootpatch.TABS, bootpatch.TAB_BRACKET,
+                          bootpatch.SLOTS, bootpatch.SLOT_DRAW):
         allowed.update(range(start, end, 4))
     allowed.update(at for at, _, _ in bootpatch.BOXES)
     for e in bank.entries:

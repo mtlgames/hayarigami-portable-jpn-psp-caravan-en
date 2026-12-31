@@ -70,6 +70,15 @@ def fonts(files):
             off = dst+y*size//2
             bitmap[off:off+size//2] = bytes(a + (b<<4) for a,b in zip(row[::2],row[1::2]))
         pack_into("<bb", trims, 2+2*94, 0, size-15)
+        # In FONTA, lowercase 'p' and 'q' sit 2 px too high (y=5..18 vs 'o' y=8..20), reading like small capitals.
+        # Shift both glyphs down 2 rows so their bowls align with x-height and their descenders reach row 23.
+        if face == "A":
+            row_bytes = size // 2
+            for ch in ("p", "q"):
+                dst = 0x410 + (ord(ch) - 32) * stride
+                bmp = bytes(bitmap[dst : dst + stride])
+                bitmap[dst : dst + 2 * row_bytes] = bytes(2 * row_bytes)
+                bitmap[dst + 2 * row_bytes : dst + stride] = bmp[: stride - 2 * row_bytes]
         for ext, data in zip((".FNT", ".FTD", ".FTX"), (table, trims, bitmap)):
             files[stem+ext] = bytes(data)
 
@@ -137,7 +146,7 @@ def story(bank, texts, compact=False):
             if header[2] != 5:
                 raise ValueError(f"name prompt at {e.pos:x} asks for {header[2]} letters")
             header = header[:2] + bytes([fit.CELLS]) + header[3:]
-        raw = (stored(texts[e.id], None, invert=True) if compact and op == 0x579
+        raw = (latin(texts[e.id], wide=False, invert=True) if compact and op == 0x579
                else latin(texts[e.id], invert=True)) + b"\0"
         slots[e.pos] = command(op, header + (pad(raw, 2) if op == 0x579 else raw))
 

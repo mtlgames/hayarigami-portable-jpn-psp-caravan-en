@@ -1,0 +1,9 @@
+# id<TAB>reason
+# Firmware UTF-8 savedata utility and XMB strings rendered only by PSP OS firmware (never drawn by headless PPSSPP).
+boot:06b73c	PSP firmware savedata utility title (UTF-8, byte-checked in firmware.tsv; headless PPSSPP does not render XMB/OS labels)
+boot:06b754	PSP firmware savedata utility title (UTF-8, byte-checked in firmware.tsv; headless PPSSPP does not render XMB/OS labels)
+boot:06b774	PSP firmware savedata utility title (UTF-8, byte-checked in firmware.tsv; headless PPSSPP does not render XMB/OS labels)
+boot:06b798	PSP firmware savedata utility detail (UTF-8, byte-checked in firmware.tsv; headless PPSSPP does not render XMB/OS labels)
+boot:06b8ec	PSP firmware savedata utility subtitle (UTF-8, byte-checked in firmware.tsv; headless PPSSPP does not render XMB/OS labels)
+boot:06b920	PSP firmware savedata utility detail (UTF-8, byte-checked in firmware.tsv; headless PPSSPP does not render XMB/OS labels)
+sfo:000158	PARAM.SFO XMB game title (UTF-8, byte-checked in firmware.tsv; headless PPSSPP never renders the PSP XMB)

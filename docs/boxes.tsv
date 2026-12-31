@@ -1,7 +1,7 @@
 # group	wrap	line_max	shot	note
 # Face + percent, simultaneous lines (0 for scrolling/script pagination), geometry in native 480x272.
 msg	px	426	work/qa/markers/viewer/v_normal.png	A80 4 Stored breaks. x16 y161 pitch 27, reserve 18 for page arrow. Upper window uses same x.
-choice	px	350	work/qa/markers/viewer/v_choice.png	A80 4 x56 after 0048 skip. Leave space for icons, other skips and right edge. Phase 7: x56 to the message's right edge; no frame stands there.
+choice	px	380	work/qa/markers/viewer/v_choice.png	A80 4 x56 after 0048 skip. Leave space for icons, other skips and right edge. Phase 8: x56 to the message's right edge (426 - x, capped at 380); no frame stands there.
 positioned	px	426	work/qa/markers/viewer/v_positioned.png	A80 0 Subtract each 00D2/00D6 offset. Preserve original vertical placement.
 diary	px	400	work/qa/markers/viewer/v_diary.png	A72 10 x48 y18 pitch 25. Preserve stored rows, 280 visible characters per page.
 logic_prompt	px	318	work/qa/markers/ep0_10041/prompt.png	A80 3 x30, 32 glyph records per row, 40 pitch. Reserve 102 for the inserted answer.

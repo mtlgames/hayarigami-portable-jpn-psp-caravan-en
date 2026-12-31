@@ -19,6 +19,29 @@ USR = "/PSP_GAME/USRDIR/"
 BOOT = "/PSP_GAME/SYSDIR/BOOT.BIN"
 SFO = "/PSP_GAME/PARAM.SFO"
 CACHE = ROOT / "build/cache/gfx"
+BANK_TAG = {"story": 0x01, "logic": 0x02, "occult": 0x03, "keyword": 0x04,
+            "selecter": 0x05, "boot": 0x06, "sfo": 0x07}
+
+
+def string_key(entry_id):
+    bank, hex_off = entry_id.split(":", 1)
+    return (BANK_TAG[bank] << 24) | int(hex_off, 16)
+
+
+def write_exports():
+    """Write build/text.tsv (id, group, jp, en) and build/strings.tsv (id, hex key) for qa_gate and textcover."""
+    out_dir = ROOT / "build"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    text_rows = ["id\tgroup\tjp\ten"]
+    str_rows = ["# id\thex_key"]
+    for _, _, entries in batches.docs():
+        for e in entries:
+            jp = (e["jp"] or "").replace("\t", " ").replace("\n", "\\n")
+            en = (e["en"] or "").replace("\t", " ").replace("\n", "\\n")
+            text_rows.append(f"{e['id']}\t{e['box']}\t{jp}\t{en}")
+            str_rows.append(f"{e['id']}\t{string_key(e['id']):08X}")
+    (out_dir / "text.tsv").write_text("\n".join(text_rows) + "\n", encoding="utf-8", newline="\n")
+    (out_dir / "strings.tsv").write_text("\n".join(str_rows) + "\n", encoding="utf-8", newline="\n")
 
 
 def translations():
@@ -104,3 +127,4 @@ def make(files, temp):
     files[archive] = bytes(archives.pack_start(start))
     for path, movie in movies.files().items():
         files[path] = movie.read_bytes()
+    write_exports()

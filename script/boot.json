@@ -231,8 +231,8 @@
   ],
   "max": null,
   "jp": "〔　？　〕",
-  "en": "",
-  "status": "new",
+  "en": "{ ? }",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   ],
   "max": null,
   "jp": "〔",
-  "en": "",
-  "status": "new",
+  "en": "{",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   ],
   "max": null,
   "jp": "〕",
-  "en": "",
-  "status": "new",
+  "en": "}",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -1033,7 +1033,7 @@
   ],
   "max": null,
   "jp": "死亡原因があまりに現実離れし[0D][0A]ている場合、医者は嘘をつくことが[0D][0A]あるって聞いたんだけど・・・",
-  "en": "I've heard that when the real cause of death is just too hard to believe, doctors sometimes lie about it...",
+  "en": "I've heard that when the real cause of death is too hard to believe, doctors sometimes lie.",
   "status": "translated",
   "notes": ""
  },
@@ -1489,8 +1489,8 @@
   ],
   "max": null,
   "jp": "＊",
-  "en": "",
-  "status": "new",
+  "en": "*",
+  "status": "translated",
   "notes": ""
  },
  {
@@ -2425,7 +2425,7 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱を入れて",
-  "en": "Insert a Memory Stick Duo™,",
+  "en": "Please insert a",
   "status": "translated",
   "notes": ""
  },
@@ -2521,7 +2521,7 @@
   ],
   "max": null,
   "jp": "ください。",
-  "en": "please.",
+  "en": "Memory Stick Duo™.",
   "status": "translated",
   "notes": ""
  },

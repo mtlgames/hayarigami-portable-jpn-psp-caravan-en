@@ -10790,7 +10790,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400]ぼくたちは見た[c:00cf:0600]・・・・・・[c:00cf:0400][wait:50][n]突き破られた扉からあふれ返る亡者の群れを[c:00cf:0600]・・・・・・[n][wait:50][c:00cf:0400]憎しみ、[wait:10]恨み、[wait:10]悲しみ、[wait:10]嘆き[c:00cf:0600]・・・・・・[wait:50][c:00cf:0400][n]様々な感情のるつぼが押し寄せてくる[c:00cf:0600]・・・・・・[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
-  "en": "[c:00cf:0400]We saw them[c:00cf:0600]...[c:00cf:0400][wait:50] the horde of the dead, pouring in through the broken door[c:00cf:0600]...[wait:50][c:00cf:0400] Hatred, [wait:10]resentment, [wait:10]sorrow, [wait:10]grief[c:00cf:0600]...[wait:50][c:00cf:0400] A seething cauldron of emotions came surging toward us[c:00cf:0600]...[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
+  "en": "[c:00cf:0400]We saw them[c:00cf:0600]...[c:00cf:0400][wait:50] the horde of the dead, pouring through the broken door[c:00cf:0600]...[wait:50][c:00cf:0400] Hatred, [wait:10]resentment, [wait:10]sorrow, [wait:10]grief[c:00cf:0600]...[wait:50][c:00cf:0400][n]A cauldron of emotions surged at us[c:00cf:0600]...[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
   "status": "translated",
   "notes": ""
  },
@@ -11912,7 +11912,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400]ぼくたちは見た[c:00cf:0600]・・・・・・[c:00cf:0400][wait:50][n]突き破られた扉からあふれ返る亡者の群れを[c:00cf:0600]・・・・・・[n][wait:50][c:00cf:0400]憎しみ、[wait:10]恨み、[wait:10]悲しみ、[wait:10]嘆き[c:00cf:0600]・・・・・・[wait:50][c:00cf:0400][n]様々な感情のるつぼが押し寄せてくる[c:00cf:0600]・・・・・・[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
-  "en": "[c:00cf:0400]We saw them[c:00cf:0600]...[c:00cf:0400][wait:50] the horde of the dead, pouring in through the broken door[c:00cf:0600]...[wait:50][c:00cf:0400] Hatred, [wait:10]resentment, [wait:10]sorrow, [wait:10]grief[c:00cf:0600]...[wait:50][c:00cf:0400] A seething cauldron of emotions came surging toward us[c:00cf:0600]...[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
+  "en": "[c:00cf:0400]We saw them[c:00cf:0600]...[c:00cf:0400][wait:50] the horde of the dead, pouring through the broken door[c:00cf:0600]...[wait:50][c:00cf:0400] Hatred, [wait:10]resentment, [wait:10]sorrow, [wait:10]grief[c:00cf:0600]...[wait:50][c:00cf:0400][n]A cauldron of emotions surged at us[c:00cf:0600]...[c:00cf:0400][wait:150][c:00d8:8080800064000000][c:01f7:0000000064001400][wait:100]",
   "status": "translated",
   "notes": ""
  },

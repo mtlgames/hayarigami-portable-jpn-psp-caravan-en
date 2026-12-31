@@ -16077,7 +16077,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0400][c:00d6:5f00]何が真実で、何が嘘なのか[c:00cf:0800]・・・・・・[n][c:00d6:3200][c:00cf:0200]残されたのは、虚無のような現実だけだった。[c:00cf:0200][wait:180][c:02bd:0000008064000000][wait:100]",
-  "en": "[c:00cf:0400][c:00d6:5f00]What was the truth, and what was a lie[c:00cf:0800]...[n][c:00d6:3200][c:00cf:0200]All I had left[n]was the emptiness of reality.[c:00cf:0200][wait:180][c:02bd:0000008064000000][wait:100]",
+  "en": "[c:00cf:0400][c:00d6:5f00]What was truth, and what was a lie[c:00cf:0800]...[n][c:00d6:3200][c:00cf:0200]All I had left[n]was the emptiness of reality.[c:00cf:0200][wait:180][c:02bd:0000008064000000][wait:100]",
   "status": "translated",
   "notes": ""
  },

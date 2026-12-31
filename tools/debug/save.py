@@ -73,6 +73,18 @@ CHAPTER_TITLES = {
     8: "退魔師　犬童蘭子",
 }
 
+CHAPTER_TITLES_EN = {
+    0: "Prologue",
+    1: "Episode 0",
+    2: "Episode 1",
+    3: "Episode 2",
+    4: "Finale",
+    5: "Kirisaki",
+    6: "Hitomi",
+    7: "Yuuka",
+    8: "Exorcist",
+}
+
 
 def chapter_for_label(label_id):
     if label_id < 10000:
@@ -81,10 +93,21 @@ def chapter_for_label(label_id):
     return ch if 1 <= ch <= 8 else 0
 
 
-def load_story_labels(start_dat=None):
-    """Return {label_id: byte_offset} from unpacked start.dat's STORY.DAT."""
-    path = Path(start_dat) if start_dat else ROOT / "work/iso/PSP_GAME/USRDIR/start.dat"
-    sd = path.read_bytes()
+def load_story_labels(start_dat=None, *, rom=None):
+    """Return {label_id: byte_offset} from unpacked start.dat or directly from an ISO's start.dat."""
+    if rom is not None:
+        import iso9660
+        with Path(rom).open("rb") as f:
+            for p, lba, size, _ in iso9660.listing(f):
+                if p.lower().endswith("/start.dat"):
+                    f.seek(lba * 2048)
+                    sd = f.read(size)
+                    break
+            else:
+                raise RuntimeError(f"start.dat not found in {rom}")
+    else:
+        path = Path(start_dat) if start_dat else ROOT / "work/iso/PSP_GAME/USRDIR/start.dat"
+        sd = path.read_bytes()
     cnt, = struct.unpack_from("<I", sd, 0)
     for i in range(cnt):
         nm = sd[4 + i * 24 : 4 + i * 24 + 16].split(b"\x00")[0].decode("ascii")
@@ -92,11 +115,15 @@ def load_story_labels(start_dat=None):
         if nm == "STORY.DAT":
             _, n = struct.unpack_from("<II", sd, o)
             return dict(struct.unpack_from("<II", sd, o + 8 + j * 8) for j in range(n))
-    raise RuntimeError(f"STORY.DAT not found in {path}")
+    raise RuntimeError(f"STORY.DAT not found in {rom or path}")
 
 
-def _set_cstr(buf, off, max_len, text):
-    raw = text.encode("cp932", errors="replace")[: max_len - 1]
+def _set_cstr(buf, off, max_len, text, *, wide_latin=False):
+    if wide_latin:
+        import insert
+        raw = insert.latin(text, wide=True)[: max_len - 1]
+    else:
+        raw = text.encode("cp932", errors="replace")[: max_len - 1]
     buf[off : off + max_len] = raw + b"\x00" * (max_len - len(raw))
 
 
@@ -126,23 +153,28 @@ def parse_playtime(spec):
 
 
 def edit_play_data(data, *, label=None, chapter=None, surname=None, given=None, title=None,
-                   playtime=None, all_flags=False, stress=False, labels_map=None):
+                   playtime=None, all_flags=False, stress=False, labels_map=None, rom=None, english=False):
     if len(data) != PLAY_SIZE:
         raise ValueError(f"expected play DATA.BIN of {PLAY_SIZE:#x} bytes, got {len(data):#x}")
     buf = bytearray(data)
     if stress:
-        surname = surname or "ＷＷＷＷＷ"
-        given = given or "ＷＷＷＷＷ"
+        surname = surname or ("WWWWWWWW" if english else "ＷＷＷＷＷ")
+        given = given or ("WWWWWWWW" if english else "ＷＷＷＷＷ")
         playtime = playtime or "999:59:59"
         all_flags = True
     if surname is not None:
-        _set_cstr(buf, OFF_NAMES_BASE + NAME_SLOT_SURNAME * NAME_STRIDE, NAME_STRIDE, surname)
+        _set_cstr(buf, OFF_NAMES_BASE + NAME_SLOT_SURNAME * NAME_STRIDE, NAME_STRIDE, surname, wide_latin=english)
     if given is not None:
-        _set_cstr(buf, OFF_NAMES_BASE + NAME_SLOT_GIVEN * NAME_STRIDE, NAME_STRIDE, given)
+        _set_cstr(buf, OFF_NAMES_BASE + NAME_SLOT_GIVEN * NAME_STRIDE, NAME_STRIDE, given, wide_latin=english)
     if surname is not None or given is not None:
-        cur_sur = _get_cstr(buf, OFF_NAMES_BASE + NAME_SLOT_SURNAME * NAME_STRIDE, NAME_STRIDE)
-        cur_giv = _get_cstr(buf, OFF_NAMES_BASE + NAME_SLOT_GIVEN * NAME_STRIDE, NAME_STRIDE)
-        _set_cstr(buf, OFF_HDR_NAME, 44, f"{cur_sur}　{cur_giv}")
+        if english:
+            sur_t = surname if surname is not None else "Kazami"
+            giv_t = given if given is not None else "Junya"
+            _set_cstr(buf, OFF_HDR_NAME, 44, f"{giv_t} {sur_t}", wide_latin=False)
+        else:
+            cur_sur = _get_cstr(buf, OFF_NAMES_BASE + NAME_SLOT_SURNAME * NAME_STRIDE, NAME_STRIDE)
+            cur_giv = _get_cstr(buf, OFF_NAMES_BASE + NAME_SLOT_GIVEN * NAME_STRIDE, NAME_STRIDE)
+            _set_cstr(buf, OFF_HDR_NAME, 44, f"{cur_sur}　{cur_giv}")
     if playtime is not None:
         h, m, s = parse_playtime(playtime)
         struct.pack_into("<HBBB", buf, OFF_HDR_HOURS, h & 0xFFFF, m & 0xFF, s & 0xFF, 0)
@@ -150,7 +182,7 @@ def edit_play_data(data, *, label=None, chapter=None, surname=None, given=None, 
     if all_flags:
         buf[OFF_STORY_FLAGS : OFF_STORY_FLAGS + 0x400] = b"\xFF" * 0x400
     if label is not None:
-        lmap = labels_map if labels_map is not None else load_story_labels()
+        lmap = labels_map if labels_map is not None else load_story_labels(rom=rom)
         if label not in lmap:
             raise ValueError(f"unknown STORY.DAT label {label}")
         loff = lmap[label]
@@ -161,8 +193,9 @@ def edit_play_data(data, *, label=None, chapter=None, surname=None, given=None, 
             chapter = chapter_for_label(label)
     if chapter is not None:
         buf[OFF_CHAPTER] = chapter & 0xFF
-        if title is None and chapter in CHAPTER_TITLES:
-            title = CHAPTER_TITLES[chapter]
+        titles = CHAPTER_TITLES_EN if english else CHAPTER_TITLES
+        if title is None and chapter in titles:
+            title = titles[chapter]
     if title is not None:
         _set_cstr(buf, OFF_HDR_TITLE, 66, title)
     return bytes(buf)
@@ -261,6 +294,8 @@ def main(argv=None):
     p_edit.add_argument("--all-flags", action="store_true")
     p_edit.add_argument("--unlock-sys", action="store_true")
     p_edit.add_argument("--stress", action="store_true")
+    p_edit.add_argument("--rom", type=Path)
+    p_edit.add_argument("--english", action="store_true")
 
     a = ap.parse_args(argv)
     if a.cmd == "info":
@@ -281,6 +316,7 @@ def main(argv=None):
             edited = edit_play_data(
                 raw, label=a.label, chapter=a.chapter, surname=a.surname, given=a.given,
                 title=a.title, playtime=a.playtime, all_flags=a.all_flags, stress=a.stress,
+                rom=a.rom, english=a.english,
             )
             b.write_bytes(edited)
         elif len(raw) == SYS_SIZE and (a.unlock_sys or a.stress):

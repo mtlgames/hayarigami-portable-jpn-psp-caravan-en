@@ -29,7 +29,7 @@
   ],
   "max": null,
   "jp": "[c:00d8:0000000000000000]                               　　　 井上円了[n]                                『妖怪学講義』より[c:00d8:8080808064000000][wait:400][c:00d8:0000000064000000][wait:200]",
-  "en": "[c:00d8:0000000000000000][n]                                          Enryo Inoue[n]                  From 'Lectures on Yokai Studies'[c:00d8:8080808064000000][wait:400][c:00d8:0000000064000000][wait:200]",
+  "en": "[c:00d8:0000000000000000]                                Enryo Inoue[n]        From 'Lectures on Yokai Studies'[c:00d8:8080808064000000][wait:400][c:00d8:0000000064000000][wait:200]",
   "status": "translated",
   "notes": ""
  },
@@ -4619,7 +4619,7 @@
   ],
   "max": null,
   "jp": "[c:00cf:0600][c:00d6:2800]学校の怪談で一躍スターダムにのし上がった[n][c:00d6:9b00]トイレの花子さん。[wait:100][n][c:00d6:2300]音楽室から独りでに流れるショパンの『雨だれ』。[wait:100][n][c:00d6:4600]夜な夜な徘徊する理科室の人体模型。[wait:100][n][c:00d6:5500]トラックを駆け回る二ノ宮金次郎像。[wait:200][c:00d8:8080800096000000][wait:150][c:00cf:0200]",
-  "en": "[c:00cf:0600][c:00d6:2800]Shot to stardom by school ghost stories:[n][c:00d6:9b00]Hanako-san of the Toilet.[wait:100][n][c:00d6:2300]Chopin's 'Raindrop' prelude, playing[n]all by itself in the music room.[wait:100][n][c:00d6:4600]The lab's anatomy model, prowling nightly.[wait:100][n][c:00d6:5500]Kinjiro Ninomiya's statue, running laps.[wait:200][c:00d8:8080800096000000][wait:150][c:00cf:0200]",
+  "en": "[c:00cf:0600][c:00d6:2800]Famous from school ghost stories:[n][c:00d6:9b00]Hanako-san of the Toilet.[wait:100][n][c:00d6:2300]Chopin's 'Raindrop' prelude, playing[n]all by itself in the music room.[wait:100][n][c:00d6:4600]The lab's prowling anatomy model.[wait:100][n][c:00d6:5500]Kinjiro Ninomiya's statue, running laps.[wait:200][c:00d8:8080800096000000][wait:150][c:00cf:0200]",
   "status": "translated",
   "notes": ""
  },
@@ -47595,7 +47595,7 @@
   ],
   "max": null,
   "jp": "[c:00d8:8080808000000000][c:00d2:3b00]《なかなか楽しませてもろうたぞ、人間ども》[p][c:00d8:0000000064000000][wait:120]",
-  "en": "[c:00d8:8080808000000000][c:00d2:3b00]<<You have amused this one well,[n]mortals.>>[p][c:00d8:0000000064000000][wait:120]",
+  "en": "[c:00d8:8080808000000000][c:00d2:3b00]<<You have amused this one well, mortals.>>[p][c:00d8:0000000064000000][wait:120]",
   "status": "translated",
   "notes": ""
  },

@@ -266,9 +266,9 @@ TABS = (0x250C4, 0x25158, [
     "move $s6, $zero",
     "addiu $s4, $zero, 3",
     "addiu $s5, $zero, 4",
-    "addiu $s0, $zero, 256",
-    "lui $s2, 0x2120",  # widths 55, 58, 32, 33
-    "ori $s2, $s2, 0x3a37",
+    "addiu $s0, $zero, 252",
+    "lui $s2, 0x1c17",  # widths 51, 55, 23, 28
+    "ori $s2, $s2, 0x3733",
     "nop",
     "nop",
     "nop",
@@ -277,7 +277,7 @@ TABS = (0x250C4, 0x25158, [
     "nop",
     "top:",
     "lbu $v0, 2($s3)",
-    "addiu $s0, $s0, 8",
+    "addiu $s0, $s0, 13",
     "beq $v0, $s6, 0x25898",  # the chosen tab: draw its bracket first
     "keep 0x25114",  # lui $v1
     "beq $s6, $s4, 0x2588c",
@@ -304,6 +304,62 @@ TAB_BRACKET = (0x25898, 0x258A8, [
     "andi $a3, $s2, 0xff",
 ])
 
+# Floating-text slots (0x0579: 16 slots, stride 0x4a at seg1+0x6C8E0) originally copied at most 30 bytes into an
+# inline 32-byte buffer, truncating long English "Added: ..." banners and tutorial prompts. Store up to 63 bytes
+# per slot in 1 KB appended to .bss (seg1+0xF4D00 = base + 0x88420) and keep the pointer at struct[slot]+0.
+SLOTS = (0xB1D4, 0xB284, [
+    "move $s0, $a1",
+    "keep 0xb1e0",  # addiu $v1, $s5, -0x3720  -> $v1 = base (seg1 + 0x6C8E0)
+    "lui $t0, 8",
+    "ori $t0, $t0, 0x8420",
+    "addu $t0, $v1, $t0",
+    "sll $a0, $s1, 6",
+    "addu $a0, $t0, $a0",
+    "addiu $v0, $zero, 0x4a",
+    "mult $s1, $v0",
+    "mflo $v0",
+    "addu $v0, $v0, $v1",
+    "swl $a0, 3($v0)",
+    "swr $a0, 0($v0)",
+    "move $a1, $s0",
+    "addiu $a2, $zero, 63",
+    "copy:",
+    "lbu $v1, 0($a1)",
+    "sb $v1, 0($a0)",
+    "beqz $v1, done",
+    "addiu $a1, $a1, 1",
+    "addiu $a2, $a2, -1",
+    "bnez $a2, copy",
+    "addiu $a0, $a0, 1",
+    "sb $zero, 0($a0)",
+    "done:",
+])
+
+SLOT_DRAW = (0xB0C0, 0xB118, [
+    "lbu $v0, 0x23($a0)",
+    "beqz $v0, done",
+    "lwl $a3, 3($a0)",
+    "lwr $a3, 0($a0)",
+    "beqz $a3, done",
+    "move $t2, $zero",
+    "addiu $t3, $a0, 0x20",
+    "lw $a1, 0x4a4($a2)",
+    "lh $v0, 0x32($a0)",
+    "addu $a1, $a1, $v0",
+    "lh $v1, 0x30($a0)",
+    "lw $v0, 0x4a0($a2)",
+    "lbu $t0, 0x47($a0)",
+    "lh $a2, 0x34($a0)",
+    "lb $t1, 0x48($a0)",
+    "addu $a0, $v0, $v1",
+    "keep 0xb108",  # jal 0x8b00
+    "sw $zero, ($sp)",
+    "done:",
+    "lw $ra, 0x10($sp)",
+    "jr $ra",
+    "addiu $sp, $sp, 0x20",
+])
+
 
 # Labels moved or drawn a size step smaller, one instruction each: (vaddr, the original, the new one). A label's size
 # argument $t1 is in steps of 10%: 0 is 100%, -1 90%, -2 80%.
@@ -326,16 +382,54 @@ BOXES = [
     (0x24EDC, "addiu $s0, $a0, 0x20", "addiu $s0, $a0, 12"),     # the letters
     (0x25938, "addiu $a0, $a0, 0x1e", "addiu $a0, $a0, 10"),     # the bar under the next one
     (0x2623C, "addiu $s1, $zero, 0x20", "addiu $s1, $zero, 12"),  # the letters behind "Is this correct?"
+    # open the name entry on the ABC tab (2) instead of Hiragana (0)
+    (0x24CE0, "addiu $v0, $zero, 4", "addiu $v0, $zero, 2"),
+    (0x24D0C, "sb $zero, 2($s0)", "nop"),
+    # centre the Yes/No confirmation dialogs (Return to Title, Name Confirm): 4($s2) is 232 (240-8)
+    (0x0A430, "addiu $a0, $a0, 0x10", "addiu $a0, $a0, 8"),     # question line: 232 + 8 - w/2 = 240 - w/2
+    (0x0A468, "addiu $a0, $a0, -0x10", "addiu $a0, $a0, -4"),   # Yes text
+    (0x0A5A0, "addiu $s0, $s0, -0x10", "addiu $s0, $s0, -4"),   # Yes bracket
+    (0x0A498, "addiu $a0, $a0, 0x10", "addiu $a0, $a0, 0x18"),  # No text
+    (0x0A504, "addiu $a0, $a0, 0x10", "addiu $a0, $a0, 0x18"),  # No bracket
+    # hidden-panel return hint ("x Back"): move left so "Back" clears the right screen edge
+    (0x1D410, "addiu $a1, $zero, 0x1a0", "addiu $a1, $zero, 402"),
+    (0x1D434, "addiu $a0, $zero, 0x1b8", "addiu $a0, $zero, 426"),
+    # Save Play Data header name: Western order (given name slot 9, then surname slot 8; D1)
+    (0x1FB40, "addiu $a0, $zero, 8", "addiu $a0, $zero, 9"),
+    (0x1FB4C, "addiu $a0, $zero, 9", "addiu $a0, $zero, 8"),
 ]
+
+
+def extend_bss(raw, extra=0x404):
+    """Grow PHDR 1's p_memsz and .bss's sh_size so the 16 x 64-byte slot text table sits at seg1 + 0xF4D00."""
+    phoff = u32(raw, 28)
+    phent = u16(raw, 42)
+    ph1 = phoff + phent
+    msz = u32(raw, ph1 + 20)
+    if msz != 0xF4CFC:
+        raise ValueError(f"unexpected PHDR 1 p_memsz {msz:#x}")
+    pack_into("<I", raw, ph1 + 20, msz + extra)
+    shoff = u32(raw, 32)
+    shent = u16(raw, 46)
+    for i in range(u16(raw, 48)):
+        sh = shoff + i * shent
+        if u32(raw, sh + 4) == 8 and u32(raw, sh + 12) == 0xAE700:  # SHT_NOBITS .bss
+            sz = u32(raw, sh + 20)
+            if sz != 0xEC93C:
+                raise ValueError(f"unexpected .bss sh_size {sz:#x}")
+            pack_into("<I", raw, sh + 20, sz + extra)
+            return
+    raise ValueError(".bss section header not found")
 
 
 def engine(boot):
     """BOOT.BIN with the patched readers and boxes."""
     raw = bytearray(boot)
-    for start, end, source in (DRAW, WIDTH, TABS, TAB_BRACKET):
+    for start, end, source in (DRAW, WIDTH, TABS, TAB_BRACKET, SLOTS, SLOT_DRAW):
         replace(raw, start, end, source)
     for at, old, new in BOXES:
         if bytes(raw[at + TEXT_OFFSET:at + TEXT_OFFSET + 4]) != assemble([old], at):
             raise ValueError(f"{at:x} is not {old!r}")
         replace(raw, at, at + 4, [new])
+    extend_bss(raw)
     return bytes(raw)

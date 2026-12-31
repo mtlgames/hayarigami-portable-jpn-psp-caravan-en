@@ -233,26 +233,37 @@ def wrap_choices(region, words):
     build adds must be moved there again. Returns the region and the lines it takes."""
     out, pos, seen, used = [], 0, set(), 0
     budget = boxes()["choice"][0]
+    msg_line = boxes()["msg"][0]
     for m in PICK.finditer(region):
         between = region[pos:m.start()]
         out.append(between)
         pos = m.end()
         x = sum(code_width(code, words) for code in re.findall(r"\[c:00d[69]:[0-9a-f]*\]", between))
-        lines, current, size, gap = [], "", 0, 0
+        room = min(budget, msg_line - x)
+        rows = [[]]
+        size, gap = 0, 0
         for width, piece in atoms(m[2], words):
             if width is None:
                 raise Fit(f"{piece} inside a choice")
             if piece == " ":
                 gap += SPACE
-            elif width > budget:
-                raise Fit(f"{width} px word in a {budget} px choice: {piece}")
+            elif width > room:
+                raise Fit(f"{width} px word in a {room} px choice: {piece}")
             else:
-                if size and size + gap + width > budget:
-                    lines.append(current)
-                    current, size, gap = "", 0, 0
-                current += " " * (gap // SPACE) + piece
+                if size and size + gap + width > room:
+                    rows.append([])
+                    size, gap = 0, 0
+                rows[-1].append((width, " " * (gap // SPACE) + piece, piece))
                 size, gap = size + gap + width, 0
-        lines.append(current)
+        # Avoid a single orphan word alone on line 2 when pulling the previous word fits
+        if len(rows) == 2 and len(rows[1]) == 1 and len(rows[0]) > 2:
+            moved_w, _, moved_p = rows[0][-1]
+            tail_w = sum(w for w, _, _ in rows[1]) + SPACE * len(rows[1])
+            if moved_w + tail_w <= room:
+                rows[0].pop()
+                rows[1][0] = (rows[1][0][0], " " + rows[1][0][2], rows[1][0][2])
+                rows[1].insert(0, (moved_w, moved_p, moved_p))
+        lines = ["".join(tok for _, tok, _ in row).lstrip(" ") for row in rows]
         if len(lines) > 2:
             raise Fit(f"a choice of {len(lines)} lines, 2 at most: {CODE.sub('', m[2])}")
         out += [m[1], f"[n][c:00d6:{unit(x)}]".join(lines), m[3]]
@@ -280,33 +291,91 @@ def drawn(text, words):
     return start, size
 
 
+def arg_for(op, pixels):
+    """Both 00D2 and 00D6 place text in 1:1 screen pixels relative to x16 (verified in PPSSPP shots)."""
+    return struct.pack("<h", pixels).hex()
+
+
+def centred_codes(jp, words):
+    """{code: every Japanese line that uses it stands near the middle of the screen}."""
+    centred = {}
+    if "[c:0066]" in jp or not PLACE.search(jp):
+        return centred
+    for part in LINES.split(jp)[::2]:
+        _, size = drawn(PLACE.sub("", part), words)
+        # Japanese middle dot '・' is half-width in FONTA, not full 19px
+        size -= 10 * part.count("・")
+        for code in PLACE.findall(part)[:1]:
+            start = number(f"[c:{code[0]}:{code[1]}]")
+            is_mid = size > 0 and (abs(start + size / 2 - CENTRE) <= 45 or (start <= 30 and start + size >= 380))
+            centred[code] = centred.get(code, True) and is_mid
+    return centred
+
+
 def place(text, jp, words, line):
     """Lines the Japanese puts at a fixed x ([c:00d2:x], [c:00d6:x]): one it centred is centred again on the English
     width, one that would run out of the window starts further left, and lines of one column move together."""
-    if "[c:0066]" in jp or not PLACE.search(jp):
+    centred = centred_codes(jp, words)
+    if not centred:
         return text
-    centred = {}  # {code: every Japanese line that uses it stands in the middle of the screen}
-    for part in LINES.split(jp)[::2]:
-        start, size = drawn(part, words)
-        for code in PLACE.findall(part)[:1]:
-            centred[code] = centred.get(code, True) and size > 0 and abs(start + size / 2 - CENTRE) <= 12
     parts = LINES.split(text)
     left = {}
     for part in parts[::2]:
-        start, size = drawn(part, words)
+        _, size = drawn(PLACE.sub("", part), words)
         for code in PLACE.findall(part)[:1]:
-            at = px(f"[c:{code[0]}:{code[1]}]")
+            at = number(f"[c:{code[0]}:{code[1]}]")
             if centred.get(code):  # a column of centred lines stands on its widest one
-                middle = max(0, round(CENTRE - size / 2 - (start - at)))
+                middle = max(0, round(CENTRE - size / 2))
                 left[code] = min(left.get(code, middle), middle)
             else:
                 left[code] = min(left.get(code, at), max(0, line - size))
     out = []
+    carry_centred = None
     for part, stop in zip(parts[::2], parts[1::2] + [""]):
-        if len(PLACE.findall(part)) == 1 and "[c:00d9:" not in part:
+        found = PLACE.findall(part)
+        if len(found) == 1 and "[c:00d9:" not in part:
             code = PLACE.search(part)
-            if left[code.groups()] != px(code[0]):
-                part = part[:code.start()] + f"[c:{code[1]}:{unit(left[code.groups()])}]" + part[code.end():]
+            grp = code.groups()
+            cur_at = number(code[0])
+            if left[grp] != cur_at:
+                part = part[:code.start()] + f"[c:{code[1]}:{arg_for(code[1], left[grp])}]" + part[code.end():]
+            carry_centred = grp[0] if centred.get(grp) else None
+        elif not found and carry_centred and SHOWN.search(part):
+            # Continuation line after a centred [c:00d2/00d6:...] line: centre it individually instead of left-aligning
+            _, size = drawn(part, words)
+            mid = max(0, round(CENTRE - size / 2))
+            if mid > 0:
+                part = f"[c:{carry_centred}:{arg_for(carry_centred, mid)}]" + part
+        else:
+            carry_centred = None
+        if stop in ("[p]", "[np]", "[e]"):
+            carry_centred = None
+        out += [part, stop]
+    return "".join(out)
+
+
+def recenter_wrapped(wrapped, jp, words):
+    """After flow() wraps a centred placed message, centre every resulting line individually on its wrapped width."""
+    centred = centred_codes(jp, words)
+    if not any(centred.values()):
+        return wrapped
+    parts = LINES.split(wrapped)
+    out = []
+    active = None
+    for part, stop in zip(parts[::2], parts[1::2] + [""]):
+        found = PLACE.findall(part)
+        if len(found) == 1 and "[c:00d9:" not in part:
+            code = PLACE.search(part)
+            active = code[1]
+            _, size = drawn(PLACE.sub("", part), words)
+            mid = max(0, round(CENTRE - size / 2))
+            part = part[:code.start()] + f"[c:{active}:{arg_for(active, mid)}]" + part[code.end():]
+        elif not found and active and SHOWN.search(part):
+            _, size = drawn(part, words)
+            mid = max(0, round(CENTRE - size / 2))
+            part = f"[c:{active}:{arg_for(active, mid)}]" + part
+        if stop in ("[p]", "[np]", "[e]"):
+            active = None
         out += [part, stop]
     return "".join(out)
 
@@ -359,7 +428,8 @@ def fit(box, group, text, jp, words=None, y=230):
     """The stored form of one English string. group: its row of docs/boxes.tsv. y: of a message's 0003 command."""
     if box == "msg":
         line = boxes()["diary" if group == "diary" else "msg"][0]
-        return wrap_message(place(text, jp, words or {}, line), words, y, line)
+        w = words or {}
+        return recenter_wrapped(wrap_message(place(text, jp, w, line), w, y, line), jp, w)
     if group not in boxes():  # the firmware draws it (docs/re/text-engine.md)
         return text
     room, face, rows = boxes()[group]

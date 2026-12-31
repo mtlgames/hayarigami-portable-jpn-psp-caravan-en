@@ -218,11 +218,13 @@ def bus_stop(name):
     disc[(xx - 280.3) ** 2 + (yy - 65) ** 2 <= 18.3 ** 2] = True
     top = disc & (yy >= 47) & (yy <= 57)
     middle = disc & (yy >= 59) & (yy <= 71)
+    bottom = disc & (yy >= 73) & (yy <= 83)
     top_ground = percent(a, top, 20, 65)
     white = percent(a, middle, 65, 95)
     dark = percent(a, middle, 0, 8)
     paint(a, top, top_ground, 3)
     paint(a, middle, white, 3, 5)
+    paint(a, bottom, top_ground, 3, 7)
     first, second = ENGLISH["bus"]
     light = np.clip(white * 1.2 + 15, 0, 255)
     write(a, box(262, 46.5, 298, 58.5), (36, 12), [(first, 18, 6.5, 10, PRINT, 28)], light, gain=1.3)
