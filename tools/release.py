@@ -19,7 +19,7 @@ ORIGINAL = "rom/Hayarigami_Portable_JPN_PSP-Caravan.iso"
 BUILT = "build/hayarigami_portable_en.iso"
 ZIP_README = "docs/release/README.md"
 XDELTA = "xdelta3"
-MAX_CARRY_MB = 16
+MAX_CARRY_MB = 64             # 49.0 MB re-encoded .pmf movies (D3/D14/D18) + 9.6 MB text/art/EBOOT (D22)
 STEPS = {
     "build": PY + ["tools/build.py"],
     "tests": PY + ["tools/check.py"],
