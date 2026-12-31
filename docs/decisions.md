@@ -13,7 +13,7 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-12-30 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version. Owner's standing answer. |
 | D6 | 2026-12-30 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-30 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
-| D8 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | `codex`, through the skill's `review_agent.py` (harness setting; it wins over this file). |
+| D8 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | `codex`, through the skill's `review_agent.py` (harness setting; it wins over this file). Since 2027-01-01 the harness's setting is `claude:claude-sonnet-5-6`. |
 | D9 | 2026-12-30 | Publishing | - | Push commits to `main`; never create a GitHub release or change the repo's visibility. The run ends at a built, verified release zip. |
 | D10 | 2026-12-30 | Slow commands | - | Run every check as often as before, but split independent slow work and run it in parallel; measuring scripts should take about a minute unless a reliable answer needs longer. Never overload the machine or weaken a result for speed. |
 | D11 | 2026-12-30 | Names and terms shared with the owner's DS patches (not asked) | translate anew, follow them | Follow them: `../hayarigami-ds-toshi-densetsu-kaii-jiken-en` (same first game, v1.1) and `../hayarigami-2-ds-toshidensetsu-kaii-jiken-en` (v1.0) are the earlier patches D2 points to. |

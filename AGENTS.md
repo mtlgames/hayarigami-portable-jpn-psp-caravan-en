@@ -3,7 +3,8 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json). `python tools/skill.py` prints its folder; `python tools/skill.py X.py ...` runs one of its scripts. Read its SKILL.md before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py --identity` -> build/hayarigami_portable_en.iso (default, byte comparison). `--marker` inserts IDs. `python -X utf8 tools/marker_check.py` runs the marker gate.
+- Build:    `python -X utf8 tools/build.py` -> build/hayarigami_portable_en.iso, the English image.
+- Other builds: `tools/build.py --identity` (byte copy of the Japanese disc) and `--marker` (line IDs; gate `tools/marker_check.py`) overwrite that same file: run the plain Build again after either, before smoke, warp or QA.
 - Check:    `python -X utf8 tools/check.py`  (every `tests/test_*.py`; the pre-commit hook runs this)
 - Text:     `python -X utf8 tools/batches.py lint` (all lines) / `fix FILE.tsv --since none` (id, English). Review: `tools/review.py`. Phase-6 gate: `tools/translated.py`
 - Art:      `python -X utf8 tools/gfx.py check|todo|show NAME`; generators `tools/gfx_<group>.py`. Movies: `python -X utf8 tools/movies.py build|check|preview` (8 min each, 2 encoders; output not in git)

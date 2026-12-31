@@ -1,4 +1,4 @@
-"""Independent translation reviews through the review agent of docs/decisions.md (codex), AT_ONCE at a time.
+"""Independent translation reviews through the review agent of docs/decisions.md (D8), AT_ONCE at a time.
 
     python -X utf8 tools/review.py batch NAME=b007,b008 ..   pairs file -> work/review/NAME.md (report)
     python -X utf8 tools/review.py story [CHAPTER ..]        chapter files that have no verdict yet (default), or these
@@ -22,7 +22,7 @@ from pathlib import Path
 from paths import ROOT
 from skill import SKILL
 
-AGENT = "codex"
+AGENT = "claude:claude-sonnet-5-6"  # D8
 AT_ONCE = 6 # the work is done elsewhere, each only waits here
 STORY = ROOT / "work/qa/story"
 SECTION = {"opening": "Prologue", "ep0": "Episode 0", "ep1": "Episode 1", "ep2": "Episode 2", "finale": "Final Episode",
@@ -81,6 +81,7 @@ def story(args):
     if not names:
         verdicts = STORY / "verdicts"
         names = [p.stem for p in sorted((STORY / "chapters").glob("*.txt")) if not (verdicts / f"{p.stem}.tsv").exists()]
+    note_changes()  # before the report: qa_gate drops a verdict whose report is older than this note
     jobs, known = [], background()
     for name in names:
         brief = read("docs/reviewer-brief.md") + LISTED if "_list_" in name else read("docs/story-reviewer-brief.md")
@@ -119,13 +120,18 @@ def again(args):
     return jobs
 
 
+GATE = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/qa_gate.py")]
+
+
+def note_changes():
+    subprocess.run([*GATE, "init", str(STORY / "manifest.tsv"), str(STORY / "chapters"), "--glob", "*.txt"], check=True, cwd=ROOT)
+
+
 def verdicts(names):
     """One verdict per report, through the skill's qa_gate.py, and the Minors of the chapters that are ok into
     docs/polish.md. Exit 1 when a report was not written about the chapter as it is now."""
     late, commands = [], []
-    gate = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/qa_gate.py")]
-    # first of all: a verdict older than the manifest's note of the change does not count
-    subprocess.run([*gate, "init", str(STORY / "manifest.tsv"), str(STORY / "chapters"), "--glob", "*.txt"], check=True, cwd=ROOT)
+    note_changes()
     for chapter in sorted((STORY / "chapters").glob("*.txt")):
         name = chapter.stem
         if names and name not in names:
@@ -135,7 +141,7 @@ def verdicts(names):
         if not report.exists() or not seen.exists() or seen.read_text(encoding="utf-8") != digest(chapter):
             late.append(name)
             continue
-        commands.append([*gate, "verdict", str(report), str(out)])
+        commands.append([*GATE, "verdict", str(report), str(out)])
     with ThreadPoolExecutor(AT_ONCE) as pool:
         list(pool.map(lambda c: subprocess.run(c, check=True, cwd=ROOT), commands))
     for command in commands:  # one after the other: they share the polish file

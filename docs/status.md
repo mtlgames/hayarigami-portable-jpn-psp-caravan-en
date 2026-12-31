@@ -26,6 +26,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Fixed on the way: TX2 palettes are only reordered when header byte 15 bit 1 is clear (all 447 pictures redrawn); PPSSPP stops at x264's own SEIs, so the movies keep the original's (`tools/pmf.py`); keyword furigana dropped; eight-letter names.
     - Warp states hold the loaded game data: regenerate them after any change (`warp.py regen ... --rom build/hayarigami_portable_en.iso`). `tools/debug/look.py` plays on from a state, `tools/debug/draws.py` finds what draws a string.
 - **Next:** Phase 8. Visual QA over every chapter; `docs/phase7.md` names what to look at.
-- **Open bugs:** none known.
+- **Phase 7 review (failed, settled 2027-01-01):** both Important findings fixed: the save notices reworded in phase 7 were reviewed again (`ok`, by the review agent of D8), and `AGENTS.md` gives the English build as the build. `translated.py`, `phase7.py` and `smoke.py` exit 0.
+- **Open bugs:** none known. Minors of that review, not fixed: the name entry opens on the Hiragana grid (phase 8: patch to ABC or record a ruling); `tools/phase7.py` neither reads the built BOOT.BIN nor compares data entries; boot:06a824 + 06a8c8 leave "please." alone on a row; some declined lines in `docs/polish.md` claim meaning errors and were not checked against the Japanese.
 - **Not checked:** Physical hardware, XMB rendering, firmware utility text chosen by the OS, keyboard input in the PPSSPP GUI, or every individual script path. `emu.py --selfcheck` fails by design (see `AGENTS.md`).
 - **Waiting on the user:** nothing that holds the work up. Staff names the DS patch does not have are best guesses (D14): corrections go into `gfx/credits.tsv`.

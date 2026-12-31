@@ -2775,7 +2775,7 @@
   ],
   "max": null,
   "jp": "メモリースティック㌻デュオ㈱を認識中です",
-  "en": "Recognizing the Memory Stick Duo™...",
+  "en": "Detecting the Memory Stick Duo™...",
   "status": "translated",
   "notes": ""
  },
@@ -2955,7 +2955,7 @@
   ],
   "max": null,
   "jp": "ロードを行わないとシステムデータの更新が行えません。",
-  "en": "Updating system data needs a load first.",
+  "en": "Can't update system data without loading.",
   "status": "translated",
   "notes": ""
  },
